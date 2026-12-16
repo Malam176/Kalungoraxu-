@@ -1,0 +1,1336 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalungoraxu — Le cousinage à plaisanterie en direct</title>
+    <!-- Chargement de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Polices typographiques chaleureuses et éditoriales -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Fraunces"', 'serif'],
+                    },
+                    colors: {
+                        ebony: '#1D1611',
+                        'ebony-soft': '#4F4238',
+                        cream: '#FAF6F0',
+                        'ivory-card': '#FFFDF9',
+                        'peach-light': '#FCEEE8',
+                        ochre: '#D97724',
+                        terracotta: '#C85A32',
+                        forest: '#2E5A44',
+                        'border-warm': '#DFD3C3'
+                    },
+                    boxShadow: {
+                        'ebony': '0 4px 0 0 #1D1611',
+                        'ebony-sm': '0 2px 0 0 #1D1611',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Suppression des marges externes : le cadre textile touche les bords de l'écran */
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100vh;
+            background-color: #1D1611;
+            color: #1D1611;
+            overflow-x: hidden;
+        }
+
+        /* Cadre extérieur rectangulaire habillé de patchwork textile africain */
+        #textile-frame {
+            width: 100%;
+            min-height: 100vh;
+            padding: 16px;
+            background-color: #2B1D14;
+            background-repeat: repeat;
+            background-size: 360px 360px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        @media (min-width: 640px) {
+            #textile-frame {
+                padding: 26px;
+            }
+        }
+
+        /* Intérieur du site 100 % uni, propre et apaisant (#FAF6F0) */
+        #site-interior {
+            flex: 1;
+            width: 100%;
+            background-color: #FAF6F0;
+            border: 2.5px solid #1D1611;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), inset 0 0 0 2px rgba(255, 253, 249, 0.7);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* Barre de défilement fine pour les grilles d'ethnies et le salon de chat */
+        .custom-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scroll::-webkit-scrollbar-track {
+            background: #F1E7DA;
+            border-radius: 9999px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: #B8A693;
+            border-radius: 9999px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb:hover {
+            background: #1D1611;
+        }
+
+        /* Animation douce des bulles de message */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .msg-bubble {
+            animation: fadeUp 0.2s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-ochre selection:text-white">
+
+    <!-- CADRE EXTÉRIEUR RECTANGULAIRE EN PATCHWORK TEXTILE AFRICAIN -->
+    <div id="textile-frame">
+
+        <!-- INTÉRIEUR DU SITE 100 % UNI ET ÉPURÉ (#FAF6F0) -->
+        <div id="site-interior">
+
+            <!-- 1. EN-TÊTE ET IDENTITÉ VISUELLE -->
+            <header class="bg-cream border-b-2 border-ebony px-4 py-4 sm:px-6 sm:py-5">
+                <div class="w-full max-w-4xl mx-auto">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <!-- Logo Afrique continentale exacte (#C85A32, sans Madagascar) + 2 bulles en diagonale (haut-gauche et bas-droite) -->
+                        <div class="flex items-start sm:items-center gap-3 sm:gap-4 min-w-0 flex-1">
+                            <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-ivory-card border-2 border-ebony shadow-ebony-sm flex items-center justify-center shrink-0 p-1.5" aria-label="Logo Kalungoraxu">
+                                <svg viewBox="0 0 100 100" class="w-full h-full" preserveAspectRatio="xMidYMid meet">
+                                    <!-- Silhouette géographique de l'Afrique continentale uniquement (sans Madagascar ni îles) -->
+                                    <path d="M 38.5 11.5
+                                             L 44.5 10.5
+                                             L 49.5 11.2
+                                             L 51.8 14.5
+                                             L 54.5 15.2
+                                             L 60.5 16.2
+                                             L 65.5 16.5
+                                             L 67.8 20.5
+                                             L 73.5 31.5
+                                             L 76.2 35.8
+                                             L 81.5 35.2
+                                             L 78.2 42.5
+                                             L 71.5 49.5
+                                             L 67.2 55.5
+                                             L 66.5 63.5
+                                             L 63.8 71.5
+                                             L 59.5 79.5
+                                             L 54.8 86.5
+                                             L 50.2 88.2
+                                             L 46.8 85.5
+                                             L 45.2 76.5
+                                             L 43.2 66.5
+                                             L 41.2 56.5
+                                             L 39.5 48.5
+                                             L 34.5 46.2
+                                             L 27.5 46.8
+                                             L 21.8 44.2
+                                             L 18.2 38.5
+                                             L 18.8 32.5
+                                             L 23.2 26.5
+                                             L 27.8 21.2
+                                             L 33.5 15.2 Z"
+                                          fill="#C85A32" stroke="#1D1611" stroke-width="2" stroke-linejoin="round"/>
+
+                                    <!-- Bulle de discussion HAUT-GAUCHE (#2E5A44) -->
+                                    <g transform="translate(5, 8)">
+                                        <rect x="0" y="0" width="27" height="19" rx="6" fill="#2E5A44" stroke="#1D1611" stroke-width="1.9"/>
+                                        <polygon points="16,19 23,19 22,25.5" fill="#2E5A44" stroke="#1D1611" stroke-width="1.6" stroke-linejoin="round"/>
+                                        <circle cx="8" cy="9.5" r="1.7" fill="#FFFDF9"/>
+                                        <circle cx="13.5" cy="9.5" r="1.7" fill="#FFFDF9"/>
+                                        <circle cx="19" cy="9.5" r="1.7" fill="#FFFDF9"/>
+                                    </g>
+
+                                    <!-- Bulle de discussion BAS-DROITE (#D96B43) -->
+                                    <g transform="translate(69, 64)">
+                                        <rect x="0" y="0" width="27" height="19" rx="6" fill="#D96B43" stroke="#1D1611" stroke-width="1.9"/>
+                                        <polygon points="4,19 11,19 5,25.5" fill="#D96B43" stroke="#1D1611" stroke-width="1.6" stroke-linejoin="round"/>
+                                        <circle cx="8" cy="9.5" r="1.7" fill="#FFFDF9"/>
+                                        <circle cx="13.5" cy="9.5" r="1.7" fill="#FFFDF9"/>
+                                        <circle cx="19" cy="9.5" r="1.7" fill="#FFFDF9"/>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <!-- Titre + Sous-titre complet -->
+                            <div class="min-w-0 flex-1">
+                                <h1 class="font-serif text-2xl sm:text-3xl font-black tracking-tight text-ebony leading-none">
+                                    Kalungoraxu
+                                </h1>
+                                <p id="ui-subtitle" class="mt-1.5 text-xs sm:text-sm font-bold text-ebony-soft whitespace-normal leading-snug">
+                                    Le cousinage à plaisanterie en direct • Live Joking-Kinship Cultural Chat
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Indicateur 554 en direct avec point vert pulsant -->
+                        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border-2 border-ebony shadow-ebony-sm self-start sm:self-center shrink-0">
+                            <span class="w-2.5 h-2.5 rounded-full bg-forest animate-pulse"></span>
+                            <span id="liveCount" class="text-xs sm:text-sm font-extrabold text-ebony">554</span>
+                            <span id="ui-live-label" class="text-xs font-bold text-ebony-soft">en direct</span>
+                        </div>
+                    </div>
+
+                    <!-- Barre de sélection des 6 langues -->
+                    <div class="mt-4 pt-3 border-t border-border-warm flex flex-wrap items-center justify-center gap-1.5 sm:gap-2" role="group" aria-label="Choisir la langue">
+                        <span class="text-terracotta text-sm mr-0.5" aria-hidden="true">🌐</span>
+                        <button type="button" onclick="setLanguage('fr')" data-lang="fr" class="lang-btn px-3 py-1 rounded-full text-xs font-extrabold border-2 transition-all cursor-pointer">Français</button>
+                        <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-3 py-1 rounded-full text-xs font-extrabold border-2 transition-all cursor-pointer">English</button>
+                        <button type="button" onclick="setLanguage('wo')" data-lang="wo" class="lang-btn px-3 py-1 rounded-full text-xs font-extrabold border-2 transition-all cursor-pointer">Wolof</button>
+                        <button type="button" onclick="setLanguage('ff')" data-lang="ff" class="lang-btn px-3 py-1 rounded-full text-xs font-extrabold border-2 transition-all cursor-pointer">Pulaar</button>
+                        <button type="button" onclick="setLanguage('bm')" data-lang="bm" class="lang-btn px-3 py-1 rounded-full text-xs font-extrabold border-2 transition-all cursor-pointer">Bamanankan</button>
+                        <button type="button" onclick="setLanguage('snk')" data-lang="snk" class="lang-btn px-3 py-1 rounded-full text-xs font-extrabold border-2 transition-all cursor-pointer">Sooninkanxoore</button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- VUE 1 : ACCUEIL & CONFIGURATION -->
+            <main id="view-home" class="w-full max-w-4xl mx-auto flex-1 p-4 sm:p-6 space-y-5 bg-cream">
+
+                <!-- 2. BANNIÈRE PRINCIPALE AVEC PHOTO PERSONNELLE INTACTE (SANS FILTRE) -->
+                <section class="relative w-full min-h-[340px] sm:min-h-[450px] lg:min-h-[520px] rounded-2xl border-2 border-ebony shadow-ebony overflow-hidden flex flex-col justify-end bg-stone-200">
+                    <img
+                        src="https://i.ibb.co/xq2GKrBF/20240401-175745.jpg"
+                        alt="Baobab, palmier, soleil et mer"
+                        class="absolute inset-0 w-full h-full object-cover object-center"
+                    />
+                    <div class="relative z-10 m-3 sm:m-4 px-3.5 py-2.5 rounded-xl bg-ivory-card/95 border-2 border-ebony shadow-ebony-sm">
+                        <p id="ui-hero-caption" class="text-xs sm:text-sm font-extrabold text-ebony leading-snug">
+                            <span class="text-terracotta uppercase tracking-wider font-black">ARBRE À PALABRE •</span>
+                            <span>Brisez la glace entre cultures africaines en un clic.</span>
+                        </p>
+                    </div>
+                </section>
+
+                <!-- 3. ÉTAPE 1 : TON PSEUDO (OPTIONNEL) -->
+                <section class="bg-ivory-card rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-7 h-7 rounded-full bg-ebony text-ivory-card text-xs font-black flex items-center justify-center shrink-0">1</span>
+                            <h2 class="text-xs sm:text-sm font-black uppercase tracking-wider text-ebony">
+                                <span id="ui-step1-title">TON PSEUDO</span>
+                                <span id="ui-step1-opt" class="font-semibold text-ebony-soft lowercase">(optionnel)</span>
+                            </h2>
+                        </div>
+
+                        <!-- Aperçu en direct de l'identité + drapeaux emojis natifs -->
+                        <div id="identity-badge" class="inline-flex items-center flex-wrap gap-1.5 px-3 py-1 rounded-full bg-peach-light border border-ebony text-xs font-extrabold text-ebony">
+                            Anonyme • Soninké 🇲🇱 🇸🇳 🇲🇷 🇬🇲
+                        </div>
+                    </div>
+
+                    <div>
+                        <input
+                            id="nicknameInput"
+                            type="text"
+                            maxlength="28"
+                            oninput="updateIdentityPreview()"
+                            placeholder="Ex : Bakary, Aïssata, Mamadou..."
+                            class="w-full px-4 py-3 rounded-xl bg-cream border-2 border-border-warm focus:border-ebony focus:bg-white focus:outline-none text-sm sm:text-base font-bold text-ebony placeholder:text-ebony-soft/60 transition-colors"
+                        />
+                        <p id="ui-step1-hint" class="mt-1.5 text-[11px] sm:text-xs font-semibold text-ebony-soft">
+                            Laisse vide pour rester Anonyme
+                        </p>
+                    </div>
+                </section>
+
+                <!-- 4. ÉTAPE 2 : TON ETHNIE D'ORIGINE (37 ETHNIES CÔTE À CÔTE) -->
+                <section class="bg-ivory-card rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-7 h-7 rounded-full bg-ebony text-ivory-card text-xs font-black flex items-center justify-center shrink-0">2</span>
+                            <h2 id="ui-step2-title" class="text-xs sm:text-sm font-black uppercase tracking-wider text-ebony">
+                                TON ETHNIE D'ORIGINE
+                            </h2>
+                        </div>
+                        <span id="ui-eth-count" class="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-peach-light border border-ebony text-ebony">
+                            37 ethnies
+                        </span>
+                    </div>
+
+                    <div id="originGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2 max-h-[245px] sm:max-h-[285px] overflow-y-auto pr-1 custom-scroll"></div>
+                </section>
+
+                <!-- 5. ÉTAPE 3 : AVEC QUI VEUX-TU DISCUTER ? (SURPRISE + 37 ETHNIES CÔTE À CÔTE) -->
+                <section class="bg-ivory-card rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony space-y-3">
+                    <div class="flex items-center gap-2.5">
+                        <span class="w-7 h-7 rounded-full bg-forest text-white text-xs font-black flex items-center justify-center shrink-0">3</span>
+                        <h2 id="ui-step3-title" class="text-xs sm:text-sm font-black uppercase tracking-wider text-ebony">
+                            AVEC QUI VEUX-TU DISCUTER ?
+                        </h2>
+                    </div>
+
+                    <div id="targetGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2 max-h-[245px] sm:max-h-[285px] overflow-y-auto pr-1 custom-scroll"></div>
+                </section>
+
+                <!-- 6. ENCART DYNAMIQUE « LE MOT QUI NOUS RASSEMBLE » -->
+                <section id="wordCard" class="rounded-2xl border-2 border-ebony bg-peach-light p-4 sm:p-5 shadow-ebony space-y-3 transition-all">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span id="ui-word-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ebony text-ochre text-[11px] font-black uppercase tracking-wider">
+                            ✨ LE MOT QUI NOUS RASSEMBLE
+                        </span>
+                        <span id="word-eth-pill" class="inline-flex items-center flex-wrap gap-1.5 text-xs font-extrabold text-ebony bg-ivory-card px-3 py-1 rounded-full border border-ebony">
+                            🎲 Surprise • Soninké 🇲🇱 🇸🇳 🇲🇷 🇬🇲
+                        </span>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-ivory-card p-3.5 rounded-xl border-2 border-ebony">
+                        <div class="space-y-0.5">
+                            <div class="flex flex-wrap items-baseline gap-2">
+                                <span id="word-expression" class="font-serif text-lg sm:text-xl font-black text-terracotta">
+                                    « An moho ! / Jam naani ! »
+                                </span>
+                                <span id="word-phonetic" class="text-xs font-bold text-ebony-soft">
+                                    [An mo-ho / Djam na-ni]
+                                </span>
+                            </div>
+                            <p id="word-meaning" class="text-xs sm:text-sm font-extrabold text-ebony">
+                                « Bonne arrivée ! / La paix est là ! »
+                            </p>
+                        </div>
+
+                        <button
+                            type="button"
+                            onclick="startChatWithGreeting()"
+                            class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-forest hover:bg-emerald-800 text-white text-xs sm:text-sm font-black border-2 border-ebony shadow-ebony-sm active:translate-y-0.5 transition-all shrink-0 cursor-pointer"
+                        >
+                            <span>💬</span>
+                            <span id="ui-greet-btn">Saluer !</span>
+                        </button>
+                    </div>
+                    <p id="word-context" class="text-xs font-semibold text-ebony-soft leading-relaxed">
+                        Le salut emblématique qui unit immédiatement deux Soninkés, de Kayes à Bakel en passant par Sélibaby.
+                    </p>
+                </section>
+
+                <!-- 7. GRAND BOUTON D'ACTION TERRE CUITE : LANCER LA DISCUSSION -->
+                <div>
+                    <button
+                        type="button"
+                        onclick="startChat(false)"
+                        class="w-full py-4 px-6 rounded-2xl bg-terracotta hover:bg-[#b24b26] text-white font-serif text-lg sm:text-xl font-black tracking-wide border-2 border-ebony shadow-ebony active:translate-y-0.5 transition-all flex items-center justify-center gap-3 cursor-pointer"
+                    >
+                        <span id="ui-launch-btn">LANCER LA DISCUSSION</span>
+                        <span>🎤</span>
+                    </button>
+                </div>
+
+                <!-- 8. SECTION FIXE : TRADITION VIVANTE (PRÉCISANT QUE KALUNGORAXU EST UN MOT SONINKÉ) -->
+                <section class="bg-ivory-card rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony space-y-1.5">
+                    <h3 id="ui-tradition-title" class="text-xs sm:text-sm font-black uppercase tracking-wider text-terracotta">
+                        TRADITION VIVANTE — Qu'est-ce que le Kalungoraxu ?
+                    </h3>
+                    <p id="ui-tradition-desc" class="text-xs sm:text-sm font-semibold text-ebony-soft leading-relaxed">
+                        Le mot Kalungoraxu est un mot soninké qui désigne une alliance ancestrale sacrée de cousinage à plaisanterie entre peuples d'Afrique (Kalungoraxu en soninké, Sanankuya, Kal, Dendiraagal, Sinankunya). On se taquine avec bienveillance pour désamorcer les tensions, célébrer nos racines et sceller la fraternité.
+                    </p>
+                </section>
+
+            </main>
+
+            <!-- VUE 2 : SALON DE DISCUSSION EN DIRECT (MODE CHAT) -->
+            <section id="view-chat" class="hidden w-full max-w-4xl mx-auto flex-1 flex flex-col min-h-[560px] bg-cream">
+                <!-- Barre supérieure du salon -->
+                <div class="bg-ebony text-white px-4 py-3.5 sm:px-6 flex items-center justify-between gap-3 border-b-2 border-ebony">
+                    <div class="flex items-center gap-3 min-w-0">
+                        <button
+                            type="button"
+                            onclick="leaveChat()"
+                            class="px-3 py-1.5 rounded-xl bg-ivory-card text-ebony text-xs font-black border border-ebony hover:bg-peach-light transition-colors shrink-0 cursor-pointer"
+                        >
+                            ← <span id="ui-back-btn">Retour</span>
+                        </button>
+                        <div class="min-w-0">
+                            <div class="flex items-center gap-2">
+                                <h2 id="partner-name" class="font-serif text-sm sm:text-lg font-black text-white flex items-center flex-wrap gap-1.5">
+                                    Said • Comorien 🇰🇲
+                                </h2>
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0"></span>
+                            </div>
+                            <p id="partner-city" class="text-[11px] sm:text-xs text-stone-300 font-semibold truncate">
+                                En ligne depuis Moroni
+                            </p>
+                        </div>
+                    </div>
+
+                    <button
+                        type="button"
+                        onclick="startChat(false)"
+                        class="px-3 py-1.5 rounded-xl bg-ochre text-ebony text-xs font-black border border-white/30 hover:brightness-110 transition-all shrink-0 cursor-pointer"
+                    >
+                        🔄 <span id="ui-next-cousin">Changer de partenaire</span>
+                    </button>
+                </div>
+
+                <!-- Bandeau d'alliance culturelle -->
+                <div id="alliance-banner" class="bg-peach-light border-b-2 border-ebony px-4 py-2 text-xs font-bold text-ebony flex items-center justify-between gap-2">
+                    <div id="alliance-text" class="leading-snug">
+                        Kalungoraxu actif — Taquinez-vous dans la joie et le respect !
+                    </div>
+                </div>
+
+                <!-- Zone des messages -->
+                <div id="chatMessages" class="flex-1 overflow-y-auto p-4 sm:p-5 space-y-3 custom-scroll bg-cream"></div>
+
+                <!-- Raccourcis d'accroches culturelles en 1 clic & Formulaire d'envoi -->
+                <div class="bg-ivory-card border-t-2 border-ebony p-3 sm:p-4 space-y-2.5">
+                    <div class="flex flex-wrap items-center gap-1.5">
+                        <button
+                            type="button"
+                            id="quick-word-btn"
+                            onclick="sendQuickGreeting()"
+                            class="px-3 py-1 rounded-full bg-emerald-50 hover:bg-emerald-100 text-forest border border-ebony text-xs font-extrabold transition-colors cursor-pointer"
+                        >
+                            ✨ Saluer dans sa langue
+                        </button>
+                        <button
+                            type="button"
+                            onclick="sendTeaseMessage()"
+                            class="px-3 py-1 rounded-full bg-peach-light hover:bg-orange-100 text-terracotta border border-ebony text-xs font-extrabold transition-colors cursor-pointer"
+                        >
+                            😄 Taquiner gentiment
+                        </button>
+                        <button
+                            type="button"
+                            onclick="sendProverbMessage()"
+                            class="px-3 py-1 rounded-full bg-amber-50 hover:bg-amber-100 text-ebony border border-ebony text-xs font-extrabold transition-colors cursor-pointer"
+                        >
+                            🥁 Proverbe d'alliance
+                        </button>
+                    </div>
+
+                    <form onsubmit="handleSendMessage(event)" class="flex items-center gap-2">
+                        <input
+                            id="chatInput"
+                            type="text"
+                            autocomplete="off"
+                            placeholder="Écris ton message à ton cousin..."
+                            class="flex-1 px-4 py-2.5 rounded-xl bg-cream border-2 border-ebony focus:bg-white focus:outline-none text-sm font-bold text-ebony"
+                        />
+                        <button
+                            type="submit"
+                            class="px-5 py-2.5 rounded-xl bg-terracotta hover:bg-[#b24b26] text-white text-sm font-black border-2 border-ebony shadow-ebony-sm active:translate-y-0.5 transition-all shrink-0 cursor-pointer"
+                        >
+                            <span id="ui-send-btn">Envoyer</span> ➤
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <script>
+        // =========================================================================
+        // 1. GÉNÉRATION PROCÉDURALE PURE DES 12 TISSUS AFRICAINS SUR CANVAS
+        // =========================================================================
+        function generateAuthenticAfricanTextileFrame() {
+            const frameEl = document.getElementById("textile-frame");
+            if (!frameEl) return;
+
+            const size = 360;
+            const cell = 90;
+            const canvas = document.createElement("canvas");
+            canvas.width = size;
+            canvas.height = size;
+            const ctx = canvas.getContext("2d");
+
+            function applyCottonWeave(ox, oy, w, h, alpha) {
+                for (let y = oy; y < oy + h; y += 2) {
+                    ctx.fillStyle = (y % 4 === 0)
+                        ? `rgba(255, 250, 240, ${alpha * 0.7})`
+                        : `rgba(18, 12, 8, ${alpha})`;
+                    ctx.fillRect(ox, y, w, 1);
+                }
+                for (let x = ox; x < ox + w; x += 2) {
+                    ctx.fillStyle = (x % 4 === 0)
+                        ? `rgba(255, 250, 240, ${alpha * 0.7})`
+                        : `rgba(18, 12, 8, ${alpha})`;
+                    ctx.fillRect(x, oy, 1, h);
+                }
+            }
+
+            const weavers = [
+                // 0. Tapisserie berbère
+                (ox, oy, w, h) => {
+                    ctx.fillStyle = "#8C2D38";
+                    ctx.fillRect(ox, oy, w, h);
+                    const bands = [
+                        { y: 8, h: 8, c: "#F4EAD5" },
+                        { y: 20, h: 6, c: "#295F7A" },
+                        { y: 32, h: 26, c: "#6B1D26" },
+                        { y: 64, h: 6, c: "#295F7A" },
+                        { y: 74, h: 8, c: "#F4EAD5" }
+                    ];
+                    bands.forEach(b => {
+                        ctx.fillStyle = b.c;
+                        ctx.fillRect(ox, oy + b.y, w, b.h);
+                    });
+                    ctx.strokeStyle = "#F4EAD5";
+                    ctx.lineWidth = 1.6;
+                    for (let x = 15; x < w; x += 30) {
+                        ctx.beginPath();
+                        ctx.moveTo(ox + x, oy + 35);
+                        ctx.lineTo(ox + x + 10, oy + 45);
+                        ctx.lineTo(ox + x, oy + 55);
+                        ctx.lineTo(ox + x - 10, oy + 45);
+                        ctx.closePath();
+                        ctx.stroke();
+                    }
+                    applyCottonWeave(ox, oy, w, h, 0.2);
+                },
+                // 1. Indigo touareg plissé
+                (ox, oy, w, h) => {
+                    const grad = ctx.createLinearGradient(ox, oy, ox, oy + h);
+                    grad.addColorStop(0, "#4F7CAC");
+                    grad.addColorStop(0.25, "#7CA5CE");
+                    grad.addColorStop(0.5, "#3B628E");
+                    grad.addColorStop(0.75, "#8BB4DC");
+                    grad.addColorStop(1, "#32567E");
+                    ctx.fillStyle = grad;
+                    ctx.fillRect(ox, oy, w, h);
+                    ctx.strokeStyle = "rgba(255,255,255,0.22)";
+                    ctx.lineWidth = 1.5;
+                    for (let y = 10; y < h; y += 14) {
+                        ctx.beginPath();
+                        ctx.moveTo(ox, oy + y);
+                        ctx.quadraticCurveTo(ox + w / 2, oy + y + 5, ox + w, oy + y - 2);
+                        ctx.stroke();
+                    }
+                    applyCottonWeave(ox, oy, w, h, 0.16);
+                },
+                // 2. Bleu royal drapé profond
+                (ox, oy, w, h) => {
+                    const grad = ctx.createLinearGradient(ox, oy, ox + w, oy + h);
+                    grad.addColorStop(0, "#0A2472");
+                    grad.addColorStop(0.45, "#153B9E");
+                    grad.addColorStop(0.7, "#071952");
+                    grad.addColorStop(1, "#1C49B8");
+                    ctx.fillStyle = grad;
+                    ctx.fillRect(ox, oy, w, h);
+                    applyCottonWeave(ox, oy, w, h, 0.18);
+                },
+                // 3. Bogolan malien
+                (ox, oy, w, h) => {
+                    ctx.fillStyle = "#1B1511";
+                    ctx.fillRect(ox, oy, w, h);
+                    ctx.strokeStyle = "#EFE2CA";
+                    ctx.fillStyle = "#EFE2CA";
+                    ctx.lineWidth = 2;
+                    const step = 30;
+                    for (let r = 0; r < 3; r++) {
+                        for (let c = 0; c < 3; c++) {
+                            const cx = ox + c * step;
+                            const cy = oy + r * step;
+                            ctx.strokeRect(cx + 3, cy + 3, step - 6, step - 6);
+                            if ((r + c) % 2 === 0) {
+                                ctx.beginPath();
+                                ctx.moveTo(cx + 3, cy + 3);
+                                ctx.lineTo(cx + step - 3, cy + step - 3);
+                                ctx.moveTo(cx + step - 3, cy + 3);
+                                ctx.lineTo(cx + 3, cy + step - 3);
+                                ctx.stroke();
+                            } else {
+                                ctx.beginPath();
+                                ctx.arc(cx + step / 2, cy + step / 2, 5, 0, Math.PI * 2);
+                                ctx.fill();
+                            }
+                        }
+                    }
+                    applyCottonWeave(ox, oy, w, h, 0.22);
+                },
+                // 4. Kente ghanéen / ivoirien
+                (ox, oy, w, h) => {
+                    ctx.fillStyle = "#E5A31A";
+                    ctx.fillRect(ox, oy, w, h);
+                    for (let row = 0; row < 5; row++) {
+                        const y = oy + row * 18;
+                        ctx.fillStyle = (row % 2 === 0) ? "#136B38" : "#C42026";
+                        ctx.fillRect(ox, y, w, 10);
+                        ctx.fillStyle = "#161210";
+                        ctx.fillRect(ox, y + 10, w, 3);
+                        for (let col = 0; col < w; col += 18) {
+                            if ((row + col / 18) % 2 === 0) {
+                                ctx.fillStyle = "#F7CA3E";
+                                ctx.fillRect(ox + col + 3, y + 2, 12, 6);
+                            }
+                        }
+                    }
+                    applyCottonWeave(ox, oy, w, h, 0.19);
+                },
+                // 5. Adire indigo yoruba
+                (ox, oy, w, h) => {
+                    ctx.fillStyle = "#162C4E";
+                    ctx.fillRect(ox, oy, w, h);
+                    ctx.strokeStyle = "#DCE7F5";
+                    ctx.lineWidth = 1.5;
+                    for (let r = 0; r < 3; r++) {
+                        for (let c = 0; c < 3; c++) {
+                            const cx = ox + c * 30 + 15;
+                            const cy = oy + r * 30 + 15;
+                            ctx.setLineDash([2.5, 2]);
+                            ctx.beginPath();
+                            ctx.arc(cx, cy, 10, 0, Math.PI * 2);
+                            ctx.stroke();
+                            ctx.setLineDash([]);
+                            ctx.beginPath();
+                            ctx.arc(cx, cy, 4.5, 0, Math.PI * 2);
+                            ctx.stroke();
+                        }
+                    }
+                    applyCottonWeave(ox, oy, w, h, 0.19);
+                },
+                // 6. Wax floral à éventails jaunes et rouges sur fond bleu
+                (ox, oy, w, h) => {
+                    ctx.fillStyle = "#2A579A";
+                    ctx.fillRect(ox, oy, w, h);
+                    for (let r = 0; r < 2; r++) {
+                        for (let c = 0; c < 2; c++) {
+                            const cx = ox + c * 45 + 22.5;
+                            const cy = oy + r * 45 + 22.5;
+                            ctx.fillStyle = "#F7C926";
+                            ctx.strokeStyle = "#141A26";
+                            ctx.lineWidth = 1.4;
+                            for (let a = 0; a < 6; a++) {
+                                const ang = (a * Math.PI) / 3;
+                                ctx.beginPath();
+                                ctx.ellipse(cx + Math.cos(ang) * 10, cy + Math.sin(ang) * 10, 7, 4, ang, 0, Math.PI * 2);
+                                ctx.fill();
+                                ctx.stroke();
+                            }
+                            ctx.fillStyle = "#D4362E";
+                            ctx.beginPath();
+                            ctx.arc(cx, cy, 5.5, 0, Math.PI * 2);
+                            ctx.fill();
+                            ctx.stroke();
+                        }
+                    }
+                    applyCottonWeave(ox, oy, w, h, 0.14);
+                },
+                // 7. Brocart fleuri rouge et or
+                (ox, oy, w, h) => {
+                    ctx.fillStyle = "#C3262E";
+                    ctx.fillRect(ox, oy, w, h);
+                    ctx.strokeStyle = "#F3D5B5";
+                    ctx.lineWidth = 1.4;
+                    for (let r = 0; r < 2; r++) {
+                        for (let c = 0; c < 2; c++) {
+                            const cx = ox + c * 45 + 22.5;
+                            const cy = oy + r * 45 + 22.5;
+                            ctx.beginPath();
+                            ctx.arc(cx, cy, 14, 0, Math.PI * 2);
+                            ctx.stroke();
+                            ctx.beginPath();
+                            ctx.arc(cx, cy, 7, 0, Math.PI * 2);
+                            ctx.stroke();
+                        }
+                    }
+                    applyCottonWeave(ox, oy, w, h, 0.18);
+                },
+                // 8. Rayures Masaï / Éthiopiennes
+                (ox, oy, w, h) => {
+                    ctx.fillStyle = "#FAF0DF";
+                    ctx.fillRect(ox, oy, w, h);
+                    const stripes = [
+                        { x: 0, w: 12, c: "#C4262E" },
+                        { x: 15, w: 5, c: "#181310" },
+                        { x: 24, w: 10, c: "#21693B" },
+                        { x: 38, w: 14, c: "#E39D1E" },
+                        { x: 56, w: 5, c: "#181310" },
+                        { x: 65, w: 12, c: "#C4262E" },
+                        { x: 80, w: 10, c: "#1F4B8E" }
+                    ];
+                    stripes.forEach(s => {
+                        ctx.fillStyle = s.c;
+                        ctx.fillRect(ox + s.x, oy, s.w, h);
+                    });
+                    applyCottonWeave(ox, oy, w, h, 0.21);
+                },
+                // 9. Raphia Kuba / Velours du Kasaï
+                (ox, oy, w, h) => {
+                    ctx.fillStyle = "#C4975E";
+                    ctx.fillRect(ox, oy, w, h);
+                    ctx.strokeStyle = "#2A1A0E";
+                    ctx.lineWidth = 2;
+                    for (let r = 0; r < 2; r++) {
+                        for (let c = 0; c < 2; c++) {
+                            const cx = ox + c * 45 + 22.5;
+                            const cy = oy + r * 45 + 22.5;
+                            [18, 11, 5].forEach((rad, i) => {
+                                ctx.beginPath();
+                                ctx.moveTo(cx, cy - rad);
+                                ctx.lineTo(cx + rad, cy);
+                                ctx.lineTo(cx, cy + rad);
+                                ctx.lineTo(cx - rad, cy);
+                                ctx.closePath();
+                                if (i === 2) {
+                                    ctx.fillStyle = "#2A1A0E";
+                                    ctx.fill();
+                                }
+                                ctx.stroke();
+                            });
+                        }
+                    }
+                    applyCottonWeave(ox, oy, w, h, 0.22);
+                },
+                // 10. Kitenge est-africain
+                (ox, oy, w, h) => {
+                    ctx.fillStyle = "#F9F3E8";
+                    ctx.fillRect(ox, oy, w, h);
+                    for (let r = 0; r < 4; r++) {
+                        for (let c = 0; c < 4; c++) {
+                            const cx = ox + c * 22.5 + 11;
+                            const cy = oy + r * 22.5 + 11;
+                            ctx.fillStyle = ((r + c) % 2 === 0) ? "#7A1F2B" : "#C97A22";
+                            ctx.beginPath();
+                            ctx.arc(cx, cy, 4, 0, Math.PI * 2);
+                            ctx.fill();
+                        }
+                    }
+                    applyCottonWeave(ox, oy, w, h, 0.16);
+                },
+                // 11. Shweshwe sud-africain
+                (ox, oy, w, h) => {
+                    ctx.fillStyle = "#4A3A31";
+                    ctx.fillRect(ox, oy, w, h);
+                    ctx.strokeStyle = "#F4ECE1";
+                    ctx.lineWidth = 1.6;
+                    for (let r = 0; r < 3; r++) {
+                        for (let c = 0; c < 3; c++) {
+                            const cx = ox + c * 30 + 15;
+                            const cy = oy + r * 30 + 15;
+                            ctx.beginPath();
+                            ctx.moveTo(cx, cy - 11);
+                            ctx.lineTo(cx + 11, cy);
+                            ctx.lineTo(cx, cy + 11);
+                            ctx.lineTo(cx - 11, cy);
+                            ctx.closePath();
+                            ctx.stroke();
+                            ctx.fillStyle = "#F4ECE1";
+                            ctx.beginPath();
+                            ctx.arc(cx, cy, 2.5, 0, Math.PI * 2);
+                            ctx.fill();
+                        }
+                    }
+                    applyCottonWeave(ox, oy, w, h, 0.2);
+                }
+            ];
+
+            let idx = 0;
+            for (let row = 0; row < 4; row++) {
+                for (let col = 0; col < 4; col++) {
+                    const drawTile = weavers[(idx + row * 3) % weavers.length];
+                    drawTile(col * cell, row * cell, cell, cell);
+                    idx++;
+                }
+            }
+
+            ctx.strokeStyle = "#FFFDF9";
+            ctx.lineWidth = 2.5;
+            for (let p = cell; p < size; p += cell) {
+                ctx.beginPath();
+                ctx.moveTo(p, 0);
+                ctx.lineTo(p, size);
+                ctx.stroke();
+
+                ctx.beginPath();
+                ctx.moveTo(0, p);
+                ctx.lineTo(size, p);
+                ctx.stroke();
+            }
+
+            frameEl.style.backgroundImage = `url(${canvas.toDataURL("image/png")})`;
+        }
+
+        // =========================================================================
+        // 2. TRADUCTIONS DE L'INTERFACE DANS LES 6 LANGUES
+        // =========================================================================
+        const UI_STRINGS = {
+            fr: {
+                subtitle: "Le cousinage à plaisanterie en direct • Live Joking-Kinship Cultural Chat",
+                liveLabel: "en direct",
+                heroCaptionPrefix: "ARBRE À PALABRE •",
+                heroCaptionText: "Brisez la glace entre cultures africaines en un clic.",
+                step1Title: "TON PSEUDO",
+                step1Opt: "(optionnel)",
+                step1Placeholder: "Ex : Bakary, Aïssata, Mamadou...",
+                step1Hint: "Laisse vide pour rester Anonyme",
+                step2Title: "TON ETHNIE D'ORIGINE",
+                ethCount: "37 ethnies",
+                step3Title: "AVEC QUI VEUX-TU DISCUTER ?",
+                surpriseTitle: "Surprise 🎲",
+                surpriseSub: "(Toutes les ethnies)",
+                wordBadge: "✨ LE MOT QUI NOUS RASSEMBLE",
+                greetBtn: "Saluer !",
+                launchBtn: "LANCER LA DISCUSSION",
+                traditionTitle: "TRADITION VIVANTE — Qu'est-ce que le Kalungoraxu ?",
+                traditionDesc: "Le mot Kalungoraxu est un mot soninké qui désigne une alliance ancestrale sacrée de cousinage à plaisanterie entre peuples d'Afrique (Kalungoraxu en soninké, Sanankuya, Kal, Dendiraagal, Sinankunya). On se taquine avec bienveillance pour désamorcer les tensions, célébrer nos racines et sceller la fraternité.",
+                backBtn: "Retour",
+                nextCousin: "Changer de partenaire",
+                sendBtn: "Envoyer",
+                chatPlaceholder: "Écris ton message à ton cousin...",
+                onlineFrom: "En ligne depuis"
+            },
+            en: {
+                subtitle: "Live Joking-Kinship Cultural Chat • Le cousinage à plaisanterie en direct",
+                liveLabel: "live",
+                heroCaptionPrefix: "PALAVER TREE •",
+                heroCaptionText: "Break the ice across African cultures in one click.",
+                step1Title: "YOUR NICKNAME",
+                step1Opt: "(optional)",
+                step1Placeholder: "E.g.: Bakary, Aïssata, Mamadou...",
+                step1Hint: "Leave blank to stay Anonymous",
+                step2Title: "YOUR HOME ETHNICITY",
+                ethCount: "37 ethnic groups",
+                step3Title: "WHO DO YOU WANT TO CHAT WITH?",
+                surpriseTitle: "Surprise 🎲",
+                surpriseSub: "(All ethnic groups)",
+                wordBadge: "✨ THE WORD THAT UNITES US",
+                greetBtn: "Greet!",
+                launchBtn: "START THE CHAT",
+                traditionTitle: "LIVING TRADITION — What is Kalungoraxu?",
+                traditionDesc: "The word Kalungoraxu is a Soninké word referring to a sacred ancestral joking-kinship alliance across African peoples (Kalungoraxu in Soninké, Sanankuya, Kal, Dendiraagal). Cousins tease each other playfully to defuse tension, celebrate shared roots, and strengthen brotherhood.",
+                backBtn: "Back",
+                nextCousin: "Switch partner",
+                sendBtn: "Send",
+                chatPlaceholder: "Write a message to your cousin...",
+                onlineFrom: "Online from"
+            },
+            wo: {
+                subtitle: "Kal ak njaay-njaay ci jàmm • Live Joking-Kinship Cultural Chat",
+                liveLabel: "ci jàmm",
+                heroCaptionPrefix: "PÉNC MI •",
+                heroCaptionText: "Tàmbali waxtaan ak sa mbokki Afrig ci benn bës.",
+                step1Title: "SA TUR",
+                step1Opt: "(bu la neexee)",
+                step1Placeholder: "Misaal : Bakary, Aïssata, Modou...",
+                step1Hint: "Bàyyi ko mu nekk Anonyme",
+                step2Title: "SA XEETU COSAAN",
+                ethCount: "37 xeet",
+                step3Title: "KAN NGA BËGGA WAXTAANAL ?",
+                surpriseTitle: "Surprise 🎲",
+                surpriseSub: "(Xeet yépp)",
+                wordBadge: "✨ BAAT BI NU BOOLOO",
+                greetBtn: "Nuyu !",
+                launchBtn: "TÀMBALI WAXTAAN WI",
+                traditionTitle: "COSAAN BU DUND — Lan mooy Kalungoraxu ?",
+                traditionDesc: "Baat bii di Kalungoraxu baat la bu jóge ci sarakole (soninké). Diggante mbokk ak kal gu mag ci Afrig (Kalungoraxu, Sanankuya, Kal, Dendiraagal). Ñu ngi kaf ci jàmm ngir fey xuloo te dëgëral mbokk.",
+                backBtn: "Dellu",
+                nextCousin: "Wut beneen mbokk",
+                sendBtn: "Yónnee",
+                chatPlaceholder: "Bindal sa mbokk...",
+                onlineFrom: "Mi ngi ci"
+            },
+            ff: {
+                subtitle: "Dendiraagal e belal haala • Live Joking-Kinship Cultural Chat",
+                liveLabel: "e nguurndam",
+                heroCaptionPrefix: "BANTARE •",
+                heroCaptionText: "Fuɗɗo yeewtere hakkunde pinal Afrik e ɓernde laaɓnde.",
+                step1Title: "INDE MAA",
+                step1Opt: "(so a yiɗii)",
+                step1Placeholder: "Yeru : Bakary, Aïssata, Amadou...",
+                step1Hint: "Woppu mehre ngam heddaade Anonyme",
+                step2Title: "LENYOL MAA",
+                ethCount: "37 leƴƴi",
+                step3Title: "E MOYI NGIƊ-ƊAA YEEWTIDDE ?",
+                surpriseTitle: "Surprise 🎲",
+                surpriseSub: "(Leƴƴi fof)",
+                wordBadge: "✨ KONNGOL HAWRUNGOL EN",
+                greetBtn: "Salmin !",
+                launchBtn: "FUƊƊO YEEWTERE NDE",
+                traditionTitle: "FINAA-TAWAA — Hol ko woni Kalungoraxu ?",
+                traditionDesc: "Helmunde Kalungoraxu ko helmunde soninkéere. Dendiraagal ɓooyngal hakkunde leƴƴi Afrik (Kalungoraxu, Dendiraagal, Sanankuya). En njaɓɓondirta e jalnere ngam ittude fitina e semmbinde banndiraagal.",
+                backBtn: "Rutto",
+                nextCousin: "Waylu dendiraaɗo",
+                sendBtn: "Neldu",
+                chatPlaceholder: "Winndu dendiraaɗo maa...",
+                onlineFrom: "Omo woni to"
+            },
+            bm: {
+                subtitle: "Sinankunya baro kɛnɛ kan • Live Joking-Kinship Cultural Chat",
+                liveLabel: "sisan",
+                heroCaptionPrefix: "BARO JIRI •",
+                heroCaptionText: "Baro daminɛ Farafinna siw ni ɲɔgɔn cɛ.",
+                step1Title: "I TƆGƆ",
+                step1Opt: "(n'i b'a fɛ)",
+                step1Placeholder: "Misali : Bakary, Aïssata, Drissa...",
+                step1Hint: "A to lakolon walasa ka kɛ Anonyme",
+                step2Title: "I KA SI",
+                ethCount: "Si 37",
+                step3Title: "I B'A FƐ KA BARO KƐ NI JƆN YE ?",
+                surpriseTitle: "Surprise 🎲",
+                surpriseSub: "(Si bɛɛ)",
+                wordBadge: "✨ KUMA MIN B'AN FARA ƝƆGƆN KAN",
+                greetBtn: "Fo !",
+                launchBtn: "BARO DAMINƐ",
+                traditionTitle: "LAADA — Kalungoraxu ye mun ye ?",
+                traditionDesc: "Kalungoraxu ye soninké kuma ye. Bɛnbaliya banbaga ni badenya sira kɔrɔ Farafinna siw ni ɲɔgɔn cɛ. An bɛ ɲɔgɔn tulon kɛ ni hɛrɛ ye.",
+                backBtn: "Segin",
+                nextCousin: "Sinankun wɛrɛ",
+                sendBtn: "Ci",
+                chatPlaceholder: "I ka kuma sɛbɛn i sinankun ma...",
+                onlineFrom: "A bɛ"
+            },
+            snk: {
+                subtitle: "Kalungoraxu do xibaare • Live Joking-Kinship Cultural Chat",
+                liveLabel: "saasa",
+                heroCaptionPrefix: "XIBAARE YITTE •",
+                heroCaptionText: "Xibaare daama Farafinna xabilanu naxan.",
+                step1Title: "AN TOXON",
+                step1Opt: "(n'a mulla)",
+                step1Placeholder: "Misali : Bakary, Aïssata, Mamadou...",
+                step1Hint: "A banna Anonyme",
+                step2Title: "AN XABILAN",
+                ethCount: "Xabilanu 37",
+                step3Title: "AN MULLA KA XIBAARE DO KƆ ?",
+                surpriseTitle: "Surprise 🎲",
+                surpriseSub: "(Xabilanu su)",
+                wordBadge: "✨ XANNE NAXAN N'O KAFU",
+                greetBtn: "Sellu !",
+                launchBtn: "XIBAARE DAAMA",
+                traditionTitle: "LAADA — Kalungoraxu ti manni ?",
+                traditionDesc: "Kalungoraxu ti sooninkanxanne xanne. Kalungoraxu ni badenya do xirise kɔrɔ Farafinna xabilanu naxan. O na ɲɔgɔn tulon do hɛrɛ.",
+                backBtn: "Sagi",
+                nextCousin: "Kalungora tanana",
+                sendBtn: "Xeyi",
+                chatPlaceholder: "An xibaare safandi...",
+                onlineFrom: "A wa"
+            }
+        };
+
+        // =========================================================================
+        // 3. DRAPEAUX EN EMOJIS UNICODE NATIFS PARTOUT
+        // =========================================================================
+        const FLAG_EMOJIS = {
+            GM: "🇬🇲", SN: "🇸🇳", ML: "🇲🇱", MR: "🇲🇷", GN: "🇬🇳", GW: "🇬🇼",
+            CI: "🇨🇮", BF: "🇧🇫", NE: "🇳🇪", NG: "🇳🇬", CM: "🇨🇲", KM: "🇰🇲",
+            DZ: "🇩🇿", GH: "🇬🇭", TG: "🇹🇬", BJ: "🇧🇯", TD: "🇹🇩", GA: "🇬🇦",
+            GQ: "🇬🇶", CG: "🇨🇬", CD: "🇨🇩", AO: "🇦🇴", RW: "🇷🇼", BI: "🇧🇮",
+            MG: "🇲🇬", CF: "🇨🇫", ET: "🇪🇹", ER: "🇪🇷", DJ: "🇩🇯", SO: "🇸🇴",
+            KE: "🇰🇪", TZ: "🇹🇿", UG: "🇺🇬", MZ: "🇲🇿", ZM: "🇿🇲", ZW: "🇿🇼",
+            BW: "🇧🇼", NA: "🇳🇦", ZA: "🇿🇦", MA: "🇲🇦", TN: "🇹🇳", LY: "🇱🇾",
+            EG: "🇪🇬", SD: "🇸🇩", SS: "🇸🇸", SL: "🇸🇱", LR: "🇱🇷"
+        };
+
+        function renderFlags(codes) {
+            if (!Array.isArray(codes)) return "";
+            return `<span class="inline-flex items-center flex-wrap gap-1 text-sm sm:text-base leading-none">${codes.map(c => `<span>${FLAG_EMOJIS[c] || c}</span>`).join("")}</span>`;
+        }
+
+        // =========================================================================
+        // 4. LISTE COMPLÈTE DES 37 ETHNIES (INCLUANT COMORIEN & MALGACHE)
+        // =========================================================================
+        const ETHNICITIES = [
+            { id: "soninke", name: "Soninké", flags: ["ML", "SN", "MR", "GM"], word: "« An moho ! / Jam naani ! »", phonetic: "[An mo-ho / Djam na-ni]", meaning: "« Bonne arrivée ! / La paix est là ! »", context: "Le salut emblématique qui unit immédiatement deux Soninkés, de Kayes à Bakel en passant par Sélibaby.", names: ["Bakary", "Aïssata", "Mamadou", "Fanta"], cities: ["Kayes", "Bakel", "Sélibaby", "Bamako"], dish: "le lakh au lait caillé" },
+            { id: "peul", name: "Peul", flags: ["SN", "GN", "ML", "NG", "CM"], word: "« A jaaraama ! / Jam tan ! »", phonetic: "[A dja-ra-ma / Djam tane]", meaning: "« Bienvenue ! / Rien que la paix ! »", context: "La salutation universelle du Pulaar/Fulfulde à travers tout le Sahel.", names: ["Aïssata", "Amadou", "Mariama", "Oumar"], cities: ["Dakar", "Labé", "Podor", "Mopti"], dish: "le kosam (lait caillé)" },
+            { id: "wolof", name: "Wolof", flags: ["SN", "GM", "MR"], word: "« Nanga def ! / Mangi fi rekk ! »", phonetic: "[Nan-ga déf / Man-gui fi rèk]", meaning: "« Comment vas-tu ! / Je suis là, en paix ! »", context: "La salutation pleine de teranga qui lance aussitôt la conversation au Sénégal et en Gambie.", names: ["Modou", "Fatou", "Cheikh", "Ndèye"], cities: ["Dakar", "Saint-Louis", "Touba", "Banjul"], dish: "le ceebu jën (thiéboudiène)" },
+            { id: "bambara", name: "Bambara", flags: ["ML", "CI", "BF"], word: "« I ni ce ! / An ka taa ! »", phonetic: "[I ni tché / An ka ta]", meaning: "« Bravo ! / Allons-y ensemble ! »", context: "L'expression chaleureuse du Bamanankan qui célèbre l'amitié et l'élan collectif.", names: ["Drissa", "Rokia", "Seydou", "Djénéba"], cities: ["Ségou", "Bamako", "Sikasso", "Koulikoro"], dish: "le tigadèguèna" },
+            { id: "mandingue", name: "Mandingue", flags: ["GM", "GN", "ML", "SN", "CI"], word: "« I ni baara ! / Hɛrɛ sira ! »", phonetic: "[I ni ba-ra / Hè-rè si-ra]", meaning: "« Bon courage ! / As-tu passé la nuit en paix ? »", context: "Le salut ancestral de l'empire du Mandé qui honore la fraternité et l'hospitalité.", names: ["Lamine", "Aminata", "Sory", "Salimata"], cities: ["Kangaba", "Kankan", "Ziguinchor", "Brikama"], dish: "le mafé à la pâte d'arachide" },
+            { id: "diakhanke", name: "Diakhanké", flags: ["GM", "GN", "SN", "ML"], word: "« Tana m'bɛɛ ! / Baraka ! »", phonetic: "[Ta-na m-bè / Ba-ra-ka]", meaning: "« Aucun mal (tout va bien) ! / Bénédiction ! »", context: "Expression empreinte de sagesse et de sérénité partagée entre familles diakhankés.", names: ["Karamoko", "Maimouna", "Fodé", "Sira"], cities: ["Touba (Guinée)", "Kédougou", "Tambacounda", "Basse"], dish: "le couscous de mil au lait frais" },
+            { id: "comorien", name: "Comorien", flags: ["KM"], word: "« Bariza ! / Kweli ! »", phonetic: "[Ba-ri-za / Kwé-li]", meaning: "« Quelles sont les nouvelles ? / Tout va bien ! »", context: "Le salut chaleureux en shikomor des îles de la Lune (Ngazidja, Ndzuwani, Mwali, Maore).", names: ["Said", "Salma", "Fahad", "Nadjma"], cities: ["Moroni", "Mutsamudu", "Fomboni", "Mitsamiouli"], dish: "la langouste à la vanille et les mabawa" },
+            { id: "malgache", name: "Malgache", flags: ["MG"], word: "« Salama ! / Misaotra ! »", phonetic: "[Sa-la-ma / Mi-saou-tra]", meaning: "« Bonjour / Paix ! / Merci ! »", context: "Le fihavanana (lien de parenté sacré) de la Grande Île.", names: ["Andry", "Fanja", "Hery", "Miora"], cities: ["Antananarivo", "Toamasina", "Mahajanga", "Nosy Be"], dish: "le romazava et le ravitoto" },
+            { id: "serere", name: "Sérère", flags: ["SN", "GM"], word: "« Nam fi ? / Jam rek ! »", phonetic: "[Nam fi / Djam rèk]", meaning: "« Comment vas-tu ? / Rien que la paix ! »", context: "Le lien sacré du Sine-Saloum, célèbre pour son cousinage légendaire avec les Peuls et les Diolas.", names: ["Samba", "Coumba", "Pape", "Yacine"], cities: ["Fatick", "Kaolack", "Joal-Fadiouth", "Banjul"], dish: "le thiéré au mboum" },
+            { id: "diola", name: "Diola", flags: ["SN", "GM", "GW"], word: "« Kasumay kep ! »", phonetic: "[Ka-sou-maï kèp]", meaning: "« Rien que la paix ! »", context: "Le mot de ralliement de la Casamance verte, symbole d'hospitalité et d'harmonie.", names: ["Ansoumana", "Marie", "Landing", "Safiatou"], cities: ["Oussouye", "Ziguinchor", "Bignona", "Cap Skirring"], dish: "le riz de Casamance au poisson" },
+            { id: "toucouleur", name: "Toucouleur", flags: ["SN", "MR", "ML"], word: "« Mbaɗa selli ! / Jam tan ! »", phonetic: "[Mba-da sèl-li / Djam tane]", meaning: "« Es-tu en bonne santé ? / Rien que la paix ! »", context: "L'expression noble du Fouta-Toro le long du fleuve Sénégal.", names: ["Thierno", "Aïssata", "El Hadji", "Oumou"], cities: ["Matam", "Podor", "Boghé", "Kaédi"], dish: "le haako et le thiéboudiène" },
+            { id: "khassonke", name: "Khassonké", flags: ["ML", "SN"], word: "« I ni sɔgɔma ! / Hɛrɛ bɛ ! »", phonetic: "[I ni so-go-ma / Hè-rè bè]", meaning: "« Bonjour ! / La paix est là ! »", context: "La chaleur légendaire de Kayes et Bafoulabé autour du khassonké-dundun.", names: ["Diallo", "Sira", "Mady", "Hawa"], cities: ["Kayes", "Bafoulabé", "Mahina", "Kéniéba"], dish: "le tô de mil au beurre de karité" },
+            { id: "maure", name: "Maure", flags: ["MR", "ML"], word: "« Marhaban ! / Labas ? »", phonetic: "[Mar-ha-bane / La-bass]", meaning: "« Bienvenue ! / Tout va bien ? »", context: "L'hospitalité chaleureuse du Sahara autour des trois verres d'atay.", names: ["Sidi", "Mariem", "Cheikhna", "Aïchetou"], cities: ["Nouakchott", "Chinguetti", "Atar", "Néma"], dish: "le méchoui et le thé à la menthe" },
+            { id: "soussou", name: "Soussou", flags: ["GN", "SL"], word: "« Tana mu na ? / Tana yo mu na ! »", phonetic: "[Ta-na mou na / Ta-na yo mou na]", meaning: "« Y a-t-il un mal ? / Aucun mal ! »", context: "Le salut lumineux de Conakry et de la Basse-Côte guinéenne.", names: ["Bangoura", "Kadiatou", "Camara", "Fatoumata"], cities: ["Conakry", "Kindia", "Boké", "Forécariah"], dish: "le riz au gras et la sauce feuille" },
+            { id: "guerze", name: "Guerzé", flags: ["GN", "LR"], word: "« Yaa kɛ ! / Kɛlɛɛ ! »", phonetic: "[Ya kè / Kè-lè]", meaning: "« Bonjour ! / La paix ! »", context: "La convivialité de la Guinée forestière autour de Nzérékoré.", names: ["Kolié", "Hélène", "Pépé", "Cécile"], cities: ["Nzérékoré", "Yomou", "Lola", "Ganta"], dish: "le riz de montagne à la sauce palme" },
+            { id: "kissi", name: "Kissi", flags: ["GN", "SL", "LR"], word: "« I yoo ! / Kɛndia ! »", phonetic: "[I yo / Kèn-dia]", meaning: "« Salut ! / La santé et la paix ! »", context: "Le salut fraternel de Kissidougou et Guéckédou.", names: ["Tamba", "Sia", "Faya", "Kumba"], cities: ["Kissidougou", "Guéckédou", "Koindu", "Foya"], dish: "le foufou à la sauce gombo" },
+            { id: "toma", name: "Toma", flags: ["GN", "LR"], word: "« I sɛɛ ! / Wɛlɛ ! »", phonetic: "[I sè / Wè-lè]", meaning: "« Bonjour ! / Bienvenue ! »", context: "L'hospitalité des montagnes de Macenta.", names: ["Zézé", "Martine", "Koïvogui", "Thérèse"], cities: ["Macenta", "Sérédou", "Voinjama", "Zorzor"], dish: "le riz étuvé aux arachides grillées" },
+            { id: "mossi", name: "Mossi", flags: ["BF", "CI"], word: "« Ne y yibeogo ! / Laafi bala ! »", phonetic: "[Né y yi-bé-o-go / La-fi ba-la]", meaning: "« Bonjour ! / Rien que la santé et la paix ! »", context: "La salutation emblématique du Mooré au cœur du Burkina Faso.", names: ["Wendpanga", "Rasmata", "Issouf", "Pokou"], cities: ["Ouagadougou", "Koudougou", "Ouahigouya", "Kaya"], dish: "le babenda et le poulet flambé" },
+            { id: "gourounsi", name: "Gourounsi", flags: ["BF", "GH"], word: "« N de la ! / Yɩɩla ! »", phonetic: "[N dé la / Yi-la]", meaning: "« Bonjour ! / La paix ! »", context: "La joie et l'architecture peinte de Tiébélé et Léo.", names: ["Kaboré", "Abibata", "Bationo", "Clarisse"], cities: ["Léo", "Tiébélé", "Réo", "Navrongo"], dish: "le tô de sorgho rouge" },
+            { id: "bobo", name: "Bobo", flags: ["BF", "ML"], word: "« A ni sɔgɔma ! / Kaala ! »", phonetic: "[A ni so-go-ma / Ka-la]", meaning: "« Bonjour ! / La paix ! »", context: "La joie et le rythme des masques de Bobo-Dioulasso.", names: ["Sanou", "Bintou", "Traoré", "Mariam"], cities: ["Bobo-Dioulasso", "Houndé", "Dédougou", "Tominian"], dish: "le tô à la sauce oseille" },
+            { id: "lobi", name: "Lobi", flags: ["BF", "CI", "GH"], word: "« Mi yɛrɛ ! / Bɛɛrɛ ! »", phonetic: "[Mi yè-rè / Bè-rè]", meaning: "« Salut ! / Tout va bien ! »", context: "La fierté et la solidarité du Sud-Ouest burkinabè.", names: ["Pooda", "Ini", "Kambou", "Sami"], cities: ["Gaoua", "Diébougou", "Bouna", "Lawra"], dish: "le gâteau de mil au sésame" },
+            { id: "baoule", name: "Baoulé", flags: ["CI"], word: "« Akwaba ! / N'da ! »", phonetic: "[A-kwa-ba / N-da]", meaning: "« Bienvenue ! / La paix ! »", context: "Symbole de raffinement et d'hospitalité au centre de la Côte d'Ivoire.", names: ["Koffi", "Aya", "Kouassi", "Affoué"], cities: ["Abidjan", "Bouaké", "Yamoussoukro", "Toumodi"], dish: "le foutou igname à la sauce graine" },
+            { id: "bete", name: "Bété", flags: ["CI"], word: "« Ayo ! / Zôkô ! »", phonetic: "[A-yo / Zô-kô]", meaning: "« Bonjour / Bienvenue ! / La joie ! »", context: "La convivialité légendaire de Gagnoa et Daloa.", names: ["Gnahoré", "Gisèle", "Zadi", "Nadège"], cities: ["Gagnoa", "Daloa", "Soubré", "Issia"], dish: "le placali à la sauce kplé" },
+            { id: "senoufo", name: "Sénoufo", flags: ["CI", "ML", "BF"], word: "« Folô ! / Yaka ! »", phonetic: "[Fo-lô / Ya-ka]", meaning: "« Bonjour / Bienvenue ! / Merci ! »", context: "L'accueil chaleureux de Korhogo et Sikasso, berceau du balafon.", names: ["Coulibaly", "Sita", "Silué", "Mawa"], cities: ["Korhogo", "Ferkessédougou", "Sikasso", "Boundiali"], dish: "le kabato à la sauce feuille" },
+            { id: "agni", name: "Agni", flags: ["CI", "GH"], word: "« Mo ! / Akwaba ! »", phonetic: "[Mo / A-kwa-ba]", meaning: "« Bravo / Salut ! / Bienvenue ! »", context: "La noblesse et l'accueil chaleureux d'Abengourou et Bondoukou.", names: ["Aka", "Amoin", "Brou", "Akissi"], cities: ["Abengourou", "Agnibilékrou", "Bondoukou", "Sefwi"], dish: "le foutou banane au poisson fumé" },
+            { id: "fon", name: "Fon", flags: ["BJ", "TG"], word: "« Kwabɔ ! / A fɔn ganjí à ? »", phonetic: "[Kwa-bô / A fôn gan-dji a]", meaning: "« Bienvenue ! / As-tu bien dormi ? »", context: "L'héritage royal d'Abomey et de Ouidah au Bénin.", names: ["Sèna", "Mahugnon", "Gilles", "Fifamè"], cities: ["Abomey", "Cotonou", "Ouidah", "Bohicon"], dish: "l'amiwo au poulet braisé" },
+            { id: "yoruba", name: "Yoruba", flags: ["NG", "BJ", "TG"], word: "« Ẹ kú àárọ̀ ! / Báwo ni ? »", phonetic: "[É kou a-ro / Ba-wo ni]", meaning: "« Bonjour ! / Comment ça va ? »", context: "Une salutation riche de respect et de vitalité qui réunit tout le pays yoruba.", names: ["Tunde", "Yetunde", "Adebayo", "Bisi"], cities: ["Lagos", "Ibadan", "Abeokuta", "Porto-Novo"], dish: "le jollof rice fumé" },
+            { id: "igbo", name: "Igbo", flags: ["NG"], word: "« Ụtụtụ ọma ! / Kedu ? »", phonetic: "[Ou-tou-tou o-ma / Ké-dou]", meaning: "« Bonjour ! / Comment vas-tu ? »", context: "L'énergie fraternelle d'Enugu, Onitsha et Owerri.", names: ["Chinedu", "Ngozi", "Emeka", "Amaka"], cities: ["Enugu", "Onitsha", "Owerri", "Aba"], dish: "la soupe egusi au fufu" },
+            { id: "haoussa", name: "Haoussa", flags: ["NG", "NE", "CM"], word: "« Sannu ! / Lafiya lau ! »", phonetic: "[San-nou / La-fi-ya laou]", meaning: "« Salut ! / En parfaite santé ! »", context: "Le salut célèbre des grandes cités commerçantes de Kano, Zinder et Maradi.", names: ["Sani", "Hadiza", "Abubakar", "Zainab"], cities: ["Kano", "Zinder", "Maradi", "Niamey"], dish: "le suya (brochettes épicées)" },
+            { id: "touareg", name: "Touareg", flags: ["ML", "NE", "DZ", "BF"], word: "« Oyoy ! / Manik antul ? »", phonetic: "[O-yoï / Ma-nik an-toul]", meaning: "« Salut ! / Comment vas-tu ? »", context: "Le salut des hommes bleus autour du thé à la menthe et de la poésie du désert.", names: ["Moussa ag", "Tin Hinan", "Rhissa", "Fadimata"], cities: ["Kidal", "Agadez", "Tamanrasset", "Tombouctou"], dish: "la taguella cuite sous le sable" },
+            { id: "songhai", name: "Songhaï", flags: ["ML", "NE"], word: "« Mate ni kaani ? / Baani sami ! »", phonetic: "[Ma-té ni ka-ni / Ba-ni sa-mi]", meaning: "« Comment as-tu dormi ? / Uniquement la paix ! »", context: "La salutation historique de Tombouctou et Gao sur la boucle du Niger.", names: ["Alassane", "Fati", "Mahamane", "Balkissa"], cities: ["Tombouctou", "Gao", "Bourem", "Ansongo"], dish: "le fakoye parfumé" },
+            { id: "kanouri", name: "Kanouri", flags: ["NG", "NE", "TD", "CM"], word: "« Wushe ! / Kəlewa ! »", phonetic: "[Wou-ché / Ké-lé-wa]", meaning: "« Bienvenue ! / La paix ! »", context: "L'héritage millénaire du Kanem-Bornou autour du lac Tchad.", names: ["Bukar", "Falmatam", "Mustapha", "Zara"], cities: ["Maiduguri", "Diffa", "Zinder", "N'Djamena"], dish: "le karkanji et le riz du Bornou" },
+            { id: "djerma", name: "Djerma", flags: ["NE", "NG"], word: "« Fofo ! / Baani ! »", phonetic: "[Fo-fo / Ba-ni]", meaning: "« Salut ! / La paix ! »", context: "L'accueil chaleureux des rives du fleuve Niger à Niamey et Dosso.", names: ["Seyni", "Aïssa", "Boubacar", "Ramatou"], cities: ["Niamey", "Dosso", "Tillabéri", "Birni-N'Konni"], dish: "le dambou au moringa" },
+            { id: "fang", name: "Fang", flags: ["GA", "GQ", "CM"], word: "« Mbolo ! / A ne mvo'é ! »", phonetic: "[Mbo-lo / A né mvo-é]", meaning: "« Salut ! / Que la paix soit là ! »", context: "L'expression emblématique de fraternité d'Afrique centrale.", names: ["Ondo", "Sylvie", "Mba", "Chantal"], cities: ["Libreville", "Oyem", "Bata", "Ebolowa"], dish: "le poulet nyembwe" },
+            { id: "bamileke", name: "Bamiléké", flags: ["CM"], word: "« O li'i ! / Mbwog ! »", phonetic: "[O li-i / Mbwog]", meaning: "« Bonjour ! / La paix et la bénédiction ! »", context: "La convivialité des hauts plateaux de l'Ouest-Cameroun.", names: ["Kamga", "Sandrine", "Tchouassi", "Carine"], cities: ["Bafoussam", "Dschang", "Bangangté", "Douala"], dish: "le ndolé et le koki" },
+            { id: "kongo", name: "Kongo", flags: ["CG", "CD", "AO"], word: "« Mbote ! / Yenge ! »", phonetic: "[Mbo-té / Yén-gué]", meaning: "« Bonjour ! / La paix et l'harmonie ! »", context: "Le salut historique des rives du fleuve Congo, de Brazzaville à Kinshasa.", names: ["Makaya", "Grace", "Nzinga", "Mireille"], cities: ["Brazzaville", "Kinshasa", "Matadi", "Mbanza-Kongo"], dish: "le saka-saka au poisson fumé" },
+            { id: "zoulou", name: "Zoulou", flags: ["ZA"], word: "« Sawubona ! / Yebo ! »", phonetic: "[Sa-wou-bo-na / Yé-bo]", meaning: "« Je te vois (Bonjour) ! / Oui, la paix ! »", context: "La philosophie Ubuntu du KwaZulu-Natal : « Je suis parce que nous sommes ».", names: ["Sipho", "Thandi", "Bongani", "Nomalanga"], cities: ["Durban", "Johannesburg", "Ulundi", "Pietermaritzburg"], dish: "le chakalaka et le pap" }
+        ];
+
+        // =========================================================================
+        // 5. ÉTAT GLOBAL DE L'APPLICATION
+        // =========================================================================
+        let currentLang = "fr";
+        let myEthnicityId = "soninke";
+        let targetEthnicityId = "surprise";
+        let currentPartner = null;
+
+        function escapeHtml(text) {
+            const div = document.createElement("div");
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // =========================================================================
+        // 6. GESTION DES 6 LANGUES
+        // =========================================================================
+        function setLanguage(lang) {
+            if (!UI_STRINGS[lang]) return;
+            currentLang = lang;
+            const t = UI_STRINGS[lang];
+
+            document.getElementById("ui-subtitle").textContent = t.subtitle;
+            document.getElementById("ui-live-label").textContent = t.liveLabel;
+            document.getElementById("ui-hero-caption").innerHTML = `<span class="text-terracotta uppercase tracking-wider font-black">${t.heroCaptionPrefix}</span> <span>${t.heroCaptionText}</span>`;
+            document.getElementById("ui-step1-title").textContent = t.step1Title;
+            document.getElementById("ui-step1-opt").textContent = t.step1Opt;
+            document.getElementById("nicknameInput").placeholder = t.step1Placeholder;
+            document.getElementById("ui-step1-hint").textContent = t.step1Hint;
+            document.getElementById("ui-step2-title").textContent = t.step2Title;
+            document.getElementById("ui-eth-count").textContent = t.ethCount;
+            document.getElementById("ui-step3-title").textContent = t.step3Title;
+            document.getElementById("ui-word-badge").textContent = t.wordBadge;
+            document.getElementById("ui-greet-btn").textContent = t.greetBtn;
+            document.getElementById("ui-launch-btn").textContent = t.launchBtn;
+            document.getElementById("ui-tradition-title").textContent = t.traditionTitle;
+            document.getElementById("ui-tradition-desc").textContent = t.traditionDesc;
+            document.getElementById("ui-back-btn").textContent = t.backBtn;
+            document.getElementById("ui-next-cousin").textContent = t.nextCousin;
+            document.getElementById("ui-send-btn").textContent = t.sendBtn;
+            document.getElementById("chatInput").placeholder = t.chatPlaceholder;
+
+            document.querySelectorAll(".lang-btn").forEach(btn => {
+                const isActive = btn.dataset.lang === lang;
+                btn.className = `lang-btn px-3 py-1 rounded-full text-xs font-extrabold border-2 transition-all cursor-pointer ${
+                    isActive
+                        ? "bg-ebony text-ivory-card border-ebony shadow-ebony-sm"
+                        : "bg-ivory-card text-ebony border-border-warm hover:border-ebony"
+                }`;
+            });
+
+            renderTargetEthnicities();
+            updateTargetWordCard();
+        }
+
+        // =========================================================================
+        // 7. RENDU DES GRILLES D'ETHNIES (NOM EN HAUT + DRAPEAUX EMOJIS EN DESSOUS)
+        // =========================================================================
+        function renderMyEthnicities() {
+            const container = document.getElementById("originGrid");
+            if (!container) return;
+
+            container.innerHTML = ETHNICITIES.map(eth => {
+                const isSelected = eth.id === myEthnicityId;
+                return `
+                    <button
+                        type="button"
+                        onclick="selectMyEthnicity('${eth.id}')"
+                        class="w-full px-2.5 py-2 rounded-xl border-2 text-left flex flex-col items-start justify-between gap-1.5 transition-all cursor-pointer ${
+                            isSelected
+                                ? "bg-ebony text-ivory-card border-ebony shadow-ebony-sm"
+                                : "bg-cream text-ebony border-border-warm hover:border-ebony hover:bg-peach-light/60"
+                        }"
+                    >
+                        <span class="text-xs sm:text-[13px] font-bold leading-tight text-left">${eth.name}</span>
+                        ${renderFlags(eth.flags)}
+                    </button>
+                `;
+            }).join("");
+        }
+
+        function renderTargetEthnicities() {
+            const container = document.getElementById("targetGrid");
+            if (!container) return;
+            const t = UI_STRINGS[currentLang];
+            const isSurprise = targetEthnicityId === "surprise";
+
+            const surpriseCard = `
+                <button
+                    type="button"
+                    onclick="selectTargetEthnicity('surprise')"
+                    class="w-full col-span-2 sm:col-span-3 md:col-span-4 px-3 py-2.5 rounded-xl border-2 text-left flex items-center gap-2.5 transition-all cursor-pointer ${
+                        isSurprise
+                            ? "bg-emerald-100 text-ebony border-ebony shadow-ebony-sm"
+                            : "bg-emerald-50/80 text-ebony border-border-warm hover:border-ebony"
+                    }"
+                >
+                    <span class="text-xl shrink-0">🎲</span>
+                    <div class="min-w-0 flex-1">
+                        <span class="font-extrabold text-xs sm:text-[13px] block text-ebony leading-tight">${t.surpriseTitle}</span>
+                        <span class="text-[11px] text-ebony-soft font-semibold block">${t.surpriseSub}</span>
+                    </div>
+                </button>
+            `;
+
+            const ethButtons = ETHNICITIES.map(eth => {
+                const isSelected = eth.id === targetEthnicityId;
+                return `
+                    <button
+                        type="button"
+                        onclick="selectTargetEthnicity('${eth.id}')"
+                        class="w-full px-2.5 py-2 rounded-xl border-2 text-left flex flex-col items-start justify-between gap-1.5 transition-all cursor-pointer ${
+                            isSelected
+                                ? "bg-forest text-white border-ebony shadow-ebony-sm"
+                                : "bg-cream text-ebony border-border-warm hover:border-ebony hover:bg-peach-light/60"
+                        }"
+                    >
+                        <span class="text-xs sm:text-[13px] font-bold leading-tight text-left">${eth.name}</span>
+                        ${renderFlags(eth.flags)}
+                    </button>
+                `;
+            }).join("");
+
+            container.innerHTML = surpriseCard + ethButtons;
+        }
+
+        function selectMyEthnicity(id) {
+            myEthnicityId = id;
+            renderMyEthnicities();
+            updateIdentityPreview();
+            updateTargetWordCard();
+        }
+
+        function selectTargetEthnicity(id) {
+            targetEthnicityId = id;
+            renderTargetEthnicities();
+            updateTargetWordCard();
+        }
+
+        function updateIdentityPreview() {
+            const inputEl = document.getElementById("nicknameInput");
+            const badgeEl = document.getElementById("identity-badge");
+            if (!inputEl || !badgeEl) return;
+
+            const pseudo = inputEl.value.trim() || "Anonyme";
+            const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
+            badgeEl.innerHTML = `<span>${escapeHtml(pseudo)} • ${myEth.name}</span> ${renderFlags(myEth.flags)}`;
+        }
+
+        function updateTargetWordCard() {
+            const pill = document.getElementById("word-eth-pill");
+            if (!pill) return;
+
+            const activeEth = (targetEthnicityId === "surprise")
+                ? (ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0])
+                : (ETHNICITIES.find(e => e.id === targetEthnicityId) || ETHNICITIES[0]);
+
+            pill.innerHTML = (targetEthnicityId === "surprise")
+                ? `<span>🎲 Surprise • ${activeEth.name}</span> ${renderFlags(activeEth.flags)}`
+                : `<span>${activeEth.name}</span> ${renderFlags(activeEth.flags)}`;
+
+            document.getElementById("word-expression").textContent = activeEth.word;
+            document.getElementById("word-phonetic").textContent = activeEth.phonetic;
+            document.getElementById("word-meaning").textContent = activeEth.meaning;
+            document.getElementById("word-context").textContent = activeEth.context;
+        }
+
+        // =========================================================================
+        // 8. SALON DE DISCUSSION EN DIRECT (MODE CHAT INTERACTIF)
+        // =========================================================================
+        function startChatWithGreeting() {
+            startChat(true);
+        }
+
+        function startChat(sendInitialGreeting) {
+            const t = UI_STRINGS[currentLang];
+            const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
+
+            let partnerEth;
+            if (targetEthnicityId === "surprise") {
+                const others = ETHNICITIES.filter(e => e.id !== myEth.id);
+                partnerEth = others[Math.floor(Math.random() * others.length)];
+            } else {
+                partnerEth = ETHNICITIES.find(e => e.id === targetEthnicityId) || ETHNICITIES[1];
+            }
+
+            const randomName = partnerEth.names[Math.floor(Math.random() * partnerEth.names.length)];
+            const randomCity = partnerEth.cities[Math.floor(Math.random() * partnerEth.cities.length)];
+
+            currentPartner = {
+                name: randomName,
+                city: randomCity,
+                eth: partnerEth
+            };
+
+            document.getElementById("partner-name").innerHTML = `<span>${randomName} • ${partnerEth.name}</span> ${renderFlags(partnerEth.flags)}`;
+            document.getElementById("partner-city").textContent = `${t.onlineFrom} ${randomCity}`;
+            document.getElementById("alliance-text").innerHTML = `
+                <span class="inline-flex items-center flex-wrap gap-1.5">
+                    <strong>Kalungoraxu : ${myEth.name}</strong> ${renderFlags(myEth.flags)}
+                    <span>↔</span>
+                    <strong>${partnerEth.name}</strong> ${renderFlags(partnerEth.flags)}
+                    <span>— Cousins d'alliance : taquinez-vous autour de ${partnerEth.dish} !</span>
+                </span>
+            `;
+
+            const cleanWord = partnerEth.word.replace(/[«»]/g, "").trim();
+            document.getElementById("quick-word-btn").textContent = `✨ Dire ${cleanWord}`;
+
+            const chatBox = document.getElementById("chatMessages");
+            chatBox.innerHTML = "";
+
+            document.getElementById("view-home").classList.add("hidden");
+            document.getElementById("view-chat").classList.remove("hidden");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+
+            if (sendInitialGreeting) {
+                appendMessage("me", `${cleanWord} ! Salut cousin ${partnerEth.name} !`);
+                triggerPartnerReply(true);
+            } else {
+                setTimeout(() => {
+                    const myCleanWord = myEth.word.replace(/[«»]/g, "").trim();
+                    appendMessage("partner", `${myCleanWord} ! Bienvenue cousin ${myEth.name} ! Ici ${randomName} depuis ${randomCity}. Alors, tu as déjà goûté ${partnerEth.dish} ou tu fais encore semblant ? 😄`);
+                }, 400);
+            }
+        }
+
+        function leaveChat() {
+            document.getElementById("view-chat").classList.add("hidden");
+            document.getElementById("view-home").classList.remove("hidden");
+        }
+
+        function appendMessage(sender, text) {
+            const chatBox = document.getElementById("chatMessages");
+            const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
+            const myPseudo = document.getElementById("nicknameInput").value.trim() || "Anonyme";
+
+            const isMe = sender === "me";
+            const authorHtml = isMe
+                ? `<span>${escapeHtml(myPseudo)} • ${myEth.name}</span> ${renderFlags(myEth.flags)}`
+                : `<span>${currentPartner.name} • ${currentPartner.eth.name}</span> ${renderFlags(currentPartner.eth.flags)}`;
+
+            const wrapper = document.createElement("div");
+            wrapper.className = `msg-bubble flex flex-col ${isMe ? "items-end" : "items-start"}`;
+            wrapper.innerHTML = `
+                <span class="text-[11px] font-extrabold text-ebony-soft mb-1 px-1 inline-flex items-center flex-wrap gap-1.5">
+                    ${authorHtml}
+                </span>
+                <div class="max-w-[84%] sm:max-w-[72%] px-4 py-2.5 rounded-2xl border-2 border-ebony text-xs sm:text-sm font-semibold leading-relaxed shadow-ebony-sm ${
+                    isMe
+                        ? "bg-ebony text-ivory-card rounded-br-sm"
+                        : "bg-ivory-card text-ebony rounded-bl-sm"
+                }">
+                    ${escapeHtml(text)}
+                </div>
+            `;
+
+            chatBox.appendChild(wrapper);
+            chatBox.scrollTop = chatBox.scrollHeight;
+        }
+
+        function handleSendMessage(e) {
+            e.preventDefault();
+            const input = document.getElementById("chatInput");
+            const text = input.value.trim();
+            if (!text || !currentPartner) return;
+
+            appendMessage("me", text);
+            input.value = "";
+            triggerPartnerReply(false);
+        }
+
+        function sendQuickGreeting() {
+            if (!currentPartner) return;
+            const cleanWord = currentPartner.eth.word.replace(/[«»]/g, "").trim();
+            appendMessage("me", `${cleanWord} ! Comment ça va à ${currentPartner.city} ?`);
+            triggerPartnerReply(false);
+        }
+
+        function sendTeaseMessage() {
+            if (!currentPartner) return;
+            const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
+            const teases = [
+                `Avoue que chez les ${myEth.name}, on cuisine encore mieux que ${currentPartner.eth.dish} ! 😄`,
+                `Depuis ${currentPartner.city}, vous savez bien que les ${myEth.name} sont vos aînés dans le Kalungoraxu ! 🤝`,
+                `Prépare ${currentPartner.eth.dish}, j'arrive en visite chez mes cousins ${currentPartner.eth.name} !`
+            ];
+            appendMessage("me", teases[Math.floor(Math.random() * teases.length)]);
+            triggerPartnerReply(false);
+        }
+
+        function sendProverbMessage() {
+            if (!currentPartner) return;
+            const proverbs = [
+                `« Le cousinage à plaisanterie est l'eau fraîche qui éteint toutes les étincelles. » 🌊`,
+                `« Un seul doigt ne peut pas ramasser un caillou : ensemble, nos deux cultures soulèvent des montagnes ! » 🌍`,
+                `« Celui qui rit avec son cousin ne connaîtra jamais la querelle. » 😄`
+            ];
+            appendMessage("me", proverbs[Math.floor(Math.random() * proverbs.length)]);
+            triggerPartnerReply(false);
+        }
+
+        function triggerPartnerReply(isInitial) {
+            if (!currentPartner) return;
+            const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
+            const partnerCleanWord = currentPartner.eth.word.replace(/[«»]/g, "").trim();
+
+            setTimeout(() => {
+                let reply = "";
+                if (isInitial) {
+                    reply = `${partnerCleanWord} ! Enchanté cousin ${myEth.name} ! Je te réponds depuis ${currentPartner.city}. Ça fait plaisir d'entendre notre langue !`;
+                } else {
+                    const replies = [
+                        `Haha ! Typique d'un cousin ${myEth.name} ça ! À ${currentPartner.city}, on dit toujours que vous adorez ${currentPartner.eth.dish} en secret 😄`,
+                        `La paix soit sur toi cousin ! Le Kalungoraxu est sacré entre les ${myEth.name} et les ${currentPartner.eth.name}. D'où m'écris-tu aujourd'hui ?`,
+                        `Tu me fais trop rire ! Quand tu passes à ${currentPartner.city}, c'est moi qui t'invite autour de ${currentPartner.eth.dish}.`,
+                        `${partnerCleanWord} ! Rien ne vaut cette fraternité entre nos peuples. Raconte-moi un peu comment est l'ambiance chez toi !`
+                    ];
+                    reply = replies[Math.floor(Math.random() * replies.length)];
+                }
+                appendMessage("partner", reply);
+            }, 600);
+        }
+
+        // =========================================================================
+        // 9. INITIALISATION AU CHARGEMENT DU DOM
+        // =========================================================================
+        document.addEventListener("DOMContentLoaded", () => {
+            generateAuthenticAfricanTextileFrame();
+            renderMyEthnicities();
+            renderTargetEthnicities();
+            updateIdentityPreview();
+            setLanguage("fr");
+
+            setInterval(() => {
+                const el = document.getElementById("liveCount");
+                if (!el) return;
+                const base = parseInt(el.textContent, 10) || 554;
+                const delta = Math.random() > 0.5 ? 1 : -1;
+                el.textContent = Math.max(520, Math.min(595, base + delta));
+            }, 6000);
+        });
+    </script>
+</body>
+</html>
+```
