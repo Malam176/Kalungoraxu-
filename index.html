@@ -1330,6 +1330,10 @@
                 el.textContent = Math.max(520, Math.min(595, base + delta));
             }, 6000);
         });
-    </script>
+ETHNICITIES.push(
+  { id: "swahili", name: "Swahili", flags: ["TZ", "KE"], word: "« Habari gani ? / Nzuri sana ! »", phonetic: "[Ha-ba-ri ga-ni / N-zou-ri sa-na]", meaning: "« Quelles nouvelles ? / Très bonnes ! »", context: "Le salut de la côte swahilie, de Zanzibar à Mombasa.", names: ["Juma", "Amani", "Baraka", "Zawadi"], cities: ["Zanzibar", "Dar es Salaam", "Mombasa", "Lamu"], dish: "le pilau aux épices" },
+  { id: "arabe", name: "Arabe", flags: ["MA", "DZ", "TN", "LY", "EG", "SD"], word: "« As-salamu alaykum ! / Wa alaykum as-salam ! »", phonetic: "[As-sa-la-mou a-lèy-koum / Oua a-lèy-koum as-sa-lam]", meaning: "« La paix sur vous ! / Et sur vous la paix ! »", context: "Le salut partagé du Maghreb à la vallée du Nil.", names: ["Youssef", "Amina", "Karim", "Leïla"], cities: ["Casablanca", "Tunis", "Le Caire", "Khartoum"], dish: "le couscous du vendredi" }
+);
+Object.values(UI_STRINGS).forEach(t => t.ethCount = t.ethCount.replace("37", "39"));    </script>
 </body>
 </html>
