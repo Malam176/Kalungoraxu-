@@ -5,16 +5,16 @@
     <meta charset="UTF-8">
     <meta name="color-scheme" content="only light">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kalungoraxu — Le cousinage à plaisanterie en direct</title>
-    <meta name="description" content="Discute en direct avec un cousin d'alliance d'une autre culture africaine : salutations, taquineries et proverbes, dans la joie et le respect. 39 ethnies, 6 langues.">
+    <title>Kalungoraxu — La fraternité africaine en direct</title>
+    <meta name="description" content="La fraternité africaine en direct, enracinée dans le cousinage à plaisanterie : discute avec un frère ou une sœur d'une autre culture, salutations, taquineries et proverbes. 39 ethnies, 6 langues.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Kalungoraxu">
-    <meta property="og:title" content="Kalungoraxu — Le cousinage à plaisanterie en direct 🌍">
-    <meta property="og:description" content="Viens discuter en direct avec un cousin d'alliance d'une autre culture africaine. Saluer, taquiner gentiment, partager un proverbe.">
+    <meta property="og:title" content="Kalungoraxu — La fraternité africaine en direct 🌍">
+    <meta property="og:description" content="Viens vivre la fraternité africaine en direct : discuter avec un frère ou une sœur d'une autre culture, se saluer, se taquiner gentiment, partager un proverbe.">
     <meta property="og:url" content="https://kalungoraxu.vercel.app">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Kalungoraxu — Le cousinage à plaisanterie en direct 🌍">
-    <meta name="twitter:description" content="Discute en direct avec un cousin d'alliance d'une autre culture africaine.">
+    <meta name="twitter:title" content="Kalungoraxu — La fraternité africaine en direct 🌍">
+    <meta name="twitter:description" content="La fraternité africaine en direct, enracinée dans le cousinage à plaisanterie.">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
     <!-- Chargement de Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -240,7 +240,7 @@
                                     Kalungoraxu
                                 </h1>
                                 <p id="ui-subtitle" class="mt-1.5 text-xs sm:text-sm font-bold text-ebony-soft whitespace-normal leading-snug">
-                                    Le cousinage à plaisanterie en direct • Live Joking-Kinship Cultural Chat
+                                    La fraternité africaine en direct • enracinée dans le cousinage à plaisanterie
                                 </p>
                             </div>
                         </div>
@@ -417,8 +417,8 @@
 
                 <!-- Partage : faire venir les cousins -->
                 <section class="bg-ivory-card border-2 border-ebony rounded-2xl p-4 sm:p-5 shadow-ebony-sm text-center space-y-3">
-                    <h3 class="font-serif text-base sm:text-lg font-black">🤝 Invite tes cousins !</h3>
-                    <p class="text-xs sm:text-sm font-semibold text-ebony-soft">Plus on est nombreux, plus les rencontres sont rapides. Partage Kalungoraxu autour de toi.</p>
+                    <h3 class="font-serif text-base sm:text-lg font-black">🤝 Invite tes frères et sœurs !</h3>
+                    <p class="text-xs sm:text-sm font-semibold text-ebony-soft">Plus on est nombreux, plus la fraternité grandit. Partage Kalungoraxu autour de toi.</p>
                     <div class="flex flex-wrap justify-center gap-2">
                         <a href="https://wa.me/?text=Viens%20discuter%20en%20direct%20avec%20un%20cousin%20d%27alliance%20d%27une%20autre%20culture%20africaine%20sur%20Kalungoraxu%20%F0%9F%8C%8D%20https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#25D366] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">💬 WhatsApp</a>
                         <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#1877F2] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">📘 Facebook</a>
@@ -847,7 +847,7 @@
         // =========================================================================
         const UI_STRINGS = {
             fr: {
-                subtitle: "Le cousinage à plaisanterie en direct • Live Joking-Kinship Cultural Chat",
+                subtitle: "La fraternité africaine en direct • enracinée dans le cousinage à plaisanterie",
                 liveLabel: "en direct",
                 heroCaptionPrefix: "ARBRE À PALABRE •",
                 heroCaptionText: "Brisez la glace entre cultures africaines en un clic.",
@@ -872,7 +872,7 @@
                 onlineFrom: "En ligne depuis"
             },
             en: {
-                subtitle: "Live Joking-Kinship Cultural Chat • Le cousinage à plaisanterie en direct",
+                subtitle: "African Brotherhood Live Chat • rooted in joking kinship",
                 liveLabel: "live",
                 heroCaptionPrefix: "PALAVER TREE •",
                 heroCaptionText: "Break the ice across African cultures in one click.",
@@ -1286,10 +1286,10 @@
                 return;
             }
 
-            document.getElementById("partner-name").textContent = "Recherche d'un cousin…";
+            document.getElementById("partner-name").textContent = "Recherche d'un frère, d'une sœur…";
             document.getElementById("partner-city").textContent = "En attente d'une vraie personne connectée";
-            document.getElementById("alliance-text").textContent = "Kalungoraxu : on te met en relation avec un cousin d'alliance réel.";
-            appendSystem("On cherche un cousin d'alliance connecté en ce moment… Reste sur cette page. 🤝");
+            document.getElementById("alliance-text").textContent = "Kalungoraxu : on te met en relation avec un frère ou une sœur d'une autre culture.";
+            appendSystem("On cherche un frère ou une sœur connecté en ce moment… Reste sur cette page. 🤝");
 
             const { data, error } = await sb.rpc("find_or_queue", {
                 p_id: myId, p_pseudo: myPseudo, p_eth: myEth.id, p_target: targetEthnicityId
