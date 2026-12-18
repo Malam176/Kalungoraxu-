@@ -385,15 +385,17 @@
                     </p>
                 </section>
 
+
+                <!-- Charte de respect : case obligatoire -->
+                <label class="flex items-start gap-3 bg-ivory-card border-2 border-ebony rounded-2xl p-4 shadow-ebony-sm cursor-pointer">
+                    <input type="checkbox" id="charterCheck" class="mt-1 w-5 h-5 shrink-0 accent-[#1E7A4F] cursor-pointer">
+                    <span class="text-xs sm:text-sm font-semibold text-ebony leading-relaxed">
+                        🤝 <strong>Charte de la fraternité :</strong> je m'engage à respecter mon interlocuteur. Le harcèlement, les propos haineux, racistes ou discriminatoires, les insultes et les contenus choquants sont <strong>strictement interdits</strong> sur Kalungoraxu. Tout mauvais comportement peut être signalé et entraîner un blocage.
+                    </span>
+                </label>
+
                 <!-- 7. GRAND BOUTON D'ACTION TERRE CUITE : LANCER LA DISCUSSION -->
                 <div>
-                    <button
-                        type="button"
-                        onclick="reportPartner()"
-                        class="px-3 py-1.5 rounded-xl bg-red-700 text-white text-xs font-black border border-white/30 hover:brightness-110 transition-all shrink-0 cursor-pointer"
-                    >
-                        🚨 Signaler
-                    </button>
                     <button
                         type="button"
                         onclick="startChat(false)"
@@ -1267,6 +1269,14 @@
         function startChatWithGreeting() { startChat(true); }
 
         async function startChat(sendInitialGreeting) {
+            const charter = document.getElementById("charterCheck");
+            if (charter && !charter.checked && document.getElementById("view-home") && !document.getElementById("view-home").classList.contains("hidden")) {
+                charter.scrollIntoView({ behavior: "smooth", block: "center" });
+                charter.parentElement.style.outline = "3px solid #C85A32";
+                setTimeout(() => charter.parentElement.style.outline = "", 2000);
+                alert("🤝 Coche d'abord la Charte de la fraternité pour lancer la discussion.");
+                return;
+            }
             const t = UI_STRINGS[currentLang];
             const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
             const myPseudo = document.getElementById("nicknameInput").value.trim() || "Anonyme";
