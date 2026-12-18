@@ -1300,7 +1300,7 @@
                 .on("postgres_changes", { event: "INSERT", schema: "public", table: "messages", filter: "room_id=eq." + roomId },
                     (payload) => {
                         const m = payload.new;
-                        if (m.sender_id !== myId) { if (currentPartner) currentPartner.id = m.sender_id; appendMessage("partner", cleanText(m.text)); }
+                        if (m.sender_id !== myId) { if (currentPartner) currentPartner.id = m.sender_id; appendMessage("partner", m.text); }
                     })
                 .subscribe();
 
@@ -1338,7 +1338,6 @@
             const now = Date.now();
             if (now - lastSendAt < 800) { appendSystem("Doucement, cousin ! Laisse le temps de lire. 😄"); return; }
             lastSendAt = now;
-            text = cleanText(text);
             appendMessage("me", text);
             const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
             const myPseudo = document.getElementById("nicknameInput").value.trim() || "Anonyme";
