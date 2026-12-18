@@ -1266,6 +1266,7 @@
 
             // En file d'attente : on surveille l'arrivee d'un partenaire
             queuePoll = setInterval(async () => {
+                await sb.from("queue").update({ created_at: new Date().toISOString() }).eq("id", myId).is("room_id", null);
                 const { data: q } = await sb.from("queue").select("*").eq("id", myId).single();
                 if (q && q.room_id) {
                     clearInterval(queuePoll); queuePoll = null;
