@@ -192,10 +192,10 @@
                             </div>
                         </div>
 
-                        <!-- Indicateur 554 en direct avec point vert pulsant -->
+                        <!-- Indicateur de presence reelle (Supabase Realtime Presence) -->
                         <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border-2 border-ebony shadow-ebony-sm self-start sm:self-center shrink-0">
                             <span class="w-2.5 h-2.5 rounded-full bg-forest animate-pulse"></span>
-                            <span id="liveCount" class="text-xs sm:text-sm font-extrabold text-ebony">554</span>
+                            <span id="liveCount" class="text-xs sm:text-sm font-extrabold text-ebony">—</span>
                             <span id="ui-live-label" class="text-xs font-bold text-ebony-soft">en direct</span>
                         </div>
                     </div>
@@ -448,7 +448,8 @@
         </div>
     </div>
 
-    <script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
         // =========================================================================
         // 1. GÉNÉRATION PROCÉDURALE PURE DES 12 TISSUS AFRICAINS SUR CANVAS
         // =========================================================================
@@ -1158,64 +1159,129 @@
         // =========================================================================
         // 8. SALON DE DISCUSSION EN DIRECT (MODE CHAT INTERACTIF)
         // =========================================================================
-        function startChatWithGreeting() {
-            startChat(true);
+        // =========================================================================
+        // CHAT REEL (Supabase) - aucun partenaire simule, aucun compteur fictif.
+        // Renseigner SUPABASE_URL et SUPABASE_ANON_KEY (voir SUPABASE_SETUP.md).
+        // =========================================================================
+        const SUPABASE_URL = "";       // ex. https://xxxx.supabase.co
+        const SUPABASE_ANON_KEY = "";  // cle publique "anon" du projet
+        const sb = (SUPABASE_URL && SUPABASE_ANON_KEY && window.supabase)
+            ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+        const myId = (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random());
+        let currentRoom = null;
+        let msgChannel = null;
+        let queuePoll = null;
+
+        function setLiveCount(n) {
+            const el = document.getElementById("liveCount");
+            if (el) el.textContent = (n === null || n === undefined) ? "—" : String(n);
         }
 
-        function startChat(sendInitialGreeting) {
+        function initPresence() {
+            if (!sb) { setLiveCount(null); return; }
+            const ch = sb.channel("kalungoraxu-presence", { config: { presence: { key: myId } } });
+            ch.on("presence", { event: "sync" }, () => {
+                setLiveCount(Object.keys(ch.presenceState()).length);
+            }).subscribe(async (status) => {
+                if (status === "SUBSCRIBED") await ch.track({ online_at: new Date().toISOString() });
+            });
+        }
+
+        function startChatWithGreeting() { startChat(true); }
+
+        async function startChat(sendInitialGreeting) {
             const t = UI_STRINGS[currentLang];
             const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
-
-            let partnerEth;
-            if (targetEthnicityId === "surprise") {
-                const others = ETHNICITIES.filter(e => e.id !== myEth.id);
-                partnerEth = others[Math.floor(Math.random() * others.length)];
-            } else {
-                partnerEth = ETHNICITIES.find(e => e.id === targetEthnicityId) || ETHNICITIES[1];
-            }
-
-            const randomName = partnerEth.names[Math.floor(Math.random() * partnerEth.names.length)];
-            const randomCity = partnerEth.cities[Math.floor(Math.random() * partnerEth.cities.length)];
-
-            currentPartner = {
-                name: randomName,
-                city: randomCity,
-                eth: partnerEth
-            };
-
-            document.getElementById("partner-name").innerHTML = `<span>${randomName} • ${partnerEth.name}</span> ${renderFlags(partnerEth.flags)}`;
-            document.getElementById("partner-city").textContent = `${t.onlineFrom} ${randomCity}`;
-            document.getElementById("alliance-text").innerHTML = `
-                <span class="inline-flex items-center flex-wrap gap-1.5">
-                    <strong>Kalungoraxu : ${myEth.name}</strong> ${renderFlags(myEth.flags)}
-                    <span>↔</span>
-                    <strong>${partnerEth.name}</strong> ${renderFlags(partnerEth.flags)}
-                    <span>— Cousins d'alliance : taquinez-vous autour de ${partnerEth.dish} !</span>
-                </span>
-            `;
-
-            const cleanWord = partnerEth.word.replace(/[«»]/g, "").trim();
-            document.getElementById("quick-word-btn").textContent = `✨ Dire ${cleanWord}`;
-
-            const chatBox = document.getElementById("chatMessages");
-            chatBox.innerHTML = "";
+            const myPseudo = document.getElementById("nicknameInput").value.trim() || "Anonyme";
 
             document.getElementById("view-home").classList.add("hidden");
             document.getElementById("view-chat").classList.remove("hidden");
             window.scrollTo({ top: 0, behavior: "smooth" });
+            const chatBox = document.getElementById("chatMessages");
+            chatBox.innerHTML = "";
+            currentPartner = null; currentRoom = null;
+
+            if (!sb) {
+                document.getElementById("partner-name").textContent = "Chat réel en cours d'activation";
+                document.getElementById("partner-city").textContent = "Le serveur de discussion n'est pas encore branché.";
+                document.getElementById("alliance-text").textContent = "Aucun partenaire fictif : dès que le serveur sera activé, tu discuteras avec de vraies personnes.";
+                appendSystem("Le chat en direct arrive très bientôt. En attendant, aucun faux partenaire ne te répondra ici. 🌍");
+                return;
+            }
+
+            document.getElementById("partner-name").textContent = "Recherche d'un cousin…";
+            document.getElementById("partner-city").textContent = "En attente d'une vraie personne connectée";
+            document.getElementById("alliance-text").textContent = "Kalungoraxu : on te met en relation avec un cousin d'alliance réel.";
+            appendSystem("On cherche un cousin d'alliance connecté en ce moment… Reste sur cette page. 🤝");
+
+            const { data, error } = await sb.rpc("find_or_queue", {
+                p_id: myId, p_pseudo: myPseudo, p_eth: myEth.id, p_target: targetEthnicityId
+            });
+            if (error) { appendSystem("Oups, la recherche a échoué. Réessaie dans un instant."); return; }
+            const row = Array.isArray(data) ? data[0] : data;
+            if (row && row.room_id) { await joinRoom(row.room_id, row.partner_pseudo, row.partner_eth, sendInitialGreeting); return; }
+
+            // En file d'attente : on surveille l'arrivee d'un partenaire
+            queuePoll = setInterval(async () => {
+                const { data: q } = await sb.from("queue").select("*").eq("id", myId).single();
+                if (q && q.room_id) {
+                    clearInterval(queuePoll); queuePoll = null;
+                    const { data: partner } = await sb.from("queue").select("*").eq("room_id", q.room_id).neq("id", myId).single();
+                    await joinRoom(q.room_id, partner ? partner.pseudo : "Cousin", partner ? partner.eth : "surprise", sendInitialGreeting);
+                }
+            }, 2000);
+        }
+
+        async function joinRoom(roomId, partnerPseudo, partnerEthId, sendInitialGreeting) {
+            const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
+            const partnerEth = ETHNICITIES.find(e => e.id === partnerEthId) || myEth;
+            currentRoom = roomId;
+            currentPartner = { name: partnerPseudo || "Cousin", city: "", eth: partnerEth };
+            document.getElementById("partner-name").innerHTML = `<span>${escapeHtml(currentPartner.name)} • ${partnerEth.name}</span> ${renderFlags(partnerEth.flags)}`;
+            document.getElementById("partner-city").textContent = "Connecté en direct";
+            document.getElementById("alliance-text").innerHTML = `<strong>Kalungoraxu : ${myEth.name}</strong> ${renderFlags(myEth.flags)} <span>↔</span> <strong>${partnerEth.name}</strong> ${renderFlags(partnerEth.flags)} <span>— Cousins d'alliance : taquinez-vous dans la joie et le respect !</span>`;
+            const cleanWord = partnerEth.word.replace(/[«»]/g, "").trim();
+            document.getElementById("quick-word-btn").textContent = `✨ Dire ${cleanWord}`;
+            appendSystem(`Tu es en relation avec ${currentPartner.name}, cousin ${partnerEth.name}. Belle discussion ! 🌍`);
+
+            if (msgChannel) sb.removeChannel(msgChannel);
+            msgChannel = sb.channel("room-" + roomId)
+                .on("postgres_changes", { event: "INSERT", schema: "public", table: "messages", filter: "room_id=eq." + roomId },
+                    (payload) => {
+                        const m = payload.new;
+                        if (m.sender_id !== myId) appendMessage("partner", m.text);
+                    })
+                .subscribe();
 
             if (sendInitialGreeting) {
-                appendMessage("me", `${cleanWord} ! Salut cousin ${partnerEth.name} !`);
-                triggerPartnerReply(true);
-            } else {
-                setTimeout(() => {
-                    const myCleanWord = myEth.word.replace(/[«»]/g, "").trim();
-                    appendMessage("partner", `${myCleanWord} ! Bienvenue cousin ${myEth.name} ! Ici ${randomName} depuis ${randomCity}. Alors, tu as déjà goûté ${partnerEth.dish} ou tu fais encore semblant ? 😄`);
-                }, 400);
+                await sendRealMessage(`${cleanWord} ! Salut cousin ${partnerEth.name} !`);
             }
         }
 
-        function leaveChat() {
+        async function sendRealMessage(text) {
+            if (!sb || !currentRoom) { appendSystem("Pas encore de partenaire connecté : ton message partira dès la mise en relation."); return; }
+            appendMessage("me", text);
+            const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
+            const myPseudo = document.getElementById("nicknameInput").value.trim() || "Anonyme";
+            await sb.from("messages").insert({ room_id: currentRoom, sender_id: myId, pseudo: myPseudo, eth: myEth.id, text });
+        }
+
+        function appendSystem(text) {
+            const chatBox = document.getElementById("chatMessages");
+            const div = document.createElement("div");
+            div.className = "text-center text-xs font-bold text-ebony-soft px-4 py-2";
+            div.textContent = text;
+            chatBox.appendChild(div);
+            chatBox.scrollTop = chatBox.scrollHeight;
+        }
+
+        async function leaveChat() {
+            if (queuePoll) { clearInterval(queuePoll); queuePoll = null; }
+            if (sb) {
+                if (msgChannel) { sb.removeChannel(msgChannel); msgChannel = null; }
+                await sb.from("queue").delete().eq("id", myId);
+            }
+            currentPartner = null; currentRoom = null;
             document.getElementById("view-chat").classList.add("hidden");
             document.getElementById("view-home").classList.remove("hidden");
         }
@@ -1224,27 +1290,15 @@
             const chatBox = document.getElementById("chatMessages");
             const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
             const myPseudo = document.getElementById("nicknameInput").value.trim() || "Anonyme";
-
             const isMe = sender === "me";
             const authorHtml = isMe
                 ? `<span>${escapeHtml(myPseudo)} • ${myEth.name}</span> ${renderFlags(myEth.flags)}`
-                : `<span>${currentPartner.name} • ${currentPartner.eth.name}</span> ${renderFlags(currentPartner.eth.flags)}`;
-
+                : `<span>${escapeHtml(currentPartner ? currentPartner.name : "Cousin")} • ${currentPartner ? currentPartner.eth.name : ""}</span> ${currentPartner ? renderFlags(currentPartner.eth.flags) : ""}`;
             const wrapper = document.createElement("div");
             wrapper.className = `msg-bubble flex flex-col ${isMe ? "items-end" : "items-start"}`;
             wrapper.innerHTML = `
-                <span class="text-[11px] font-extrabold text-ebony-soft mb-1 px-1 inline-flex items-center flex-wrap gap-1.5">
-                    ${authorHtml}
-                </span>
-                <div class="max-w-[84%] sm:max-w-[72%] px-4 py-2.5 rounded-2xl border-2 border-ebony text-xs sm:text-sm font-semibold leading-relaxed shadow-ebony-sm ${
-                    isMe
-                        ? "bg-ebony text-ivory-card rounded-br-sm"
-                        : "bg-ivory-card text-ebony rounded-bl-sm"
-                }">
-                    ${escapeHtml(text)}
-                </div>
-            `;
-
+                <span class="text-[11px] font-extrabold text-ebony-soft mb-1 px-1 inline-flex items-center flex-wrap gap-1.5">${authorHtml}</span>
+                <div class="max-w-[84%] sm:max-w-[72%] px-4 py-2.5 rounded-2xl border-2 border-ebony text-xs sm:text-sm font-semibold leading-relaxed shadow-ebony-sm ${isMe ? "bg-ebony text-ivory-card rounded-br-sm" : "bg-ivory-card text-ebony rounded-bl-sm"}">${escapeHtml(text)}</div>`;
             chatBox.appendChild(wrapper);
             chatBox.scrollTop = chatBox.scrollHeight;
         }
@@ -1253,63 +1307,36 @@
             e.preventDefault();
             const input = document.getElementById("chatInput");
             const text = input.value.trim();
-            if (!text || !currentPartner) return;
-
-            appendMessage("me", text);
+            if (!text) return;
             input.value = "";
-            triggerPartnerReply(false);
+            sendRealMessage(text);
         }
 
         function sendQuickGreeting() {
-            if (!currentPartner) return;
+            if (!currentPartner) { appendSystem("Attends la mise en relation avec un vrai cousin pour le saluer. 🤝"); return; }
             const cleanWord = currentPartner.eth.word.replace(/[«»]/g, "").trim();
-            appendMessage("me", `${cleanWord} ! Comment ça va à ${currentPartner.city} ?`);
-            triggerPartnerReply(false);
+            sendRealMessage(`${cleanWord} ! Comment ça va, cousin ${currentPartner.eth.name} ?`);
         }
 
         function sendTeaseMessage() {
-            if (!currentPartner) return;
+            if (!currentPartner) { appendSystem("Attends la mise en relation avec un vrai cousin pour le taquiner. 😄"); return; }
             const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
             const teases = [
                 `Avoue que chez les ${myEth.name}, on cuisine encore mieux que ${currentPartner.eth.dish} ! 😄`,
-                `Depuis ${currentPartner.city}, vous savez bien que les ${myEth.name} sont vos aînés dans le Kalungoraxu ! 🤝`,
+                `Vous savez bien que les ${myEth.name} sont vos aînés dans le Kalungoraxu ! 🤝`,
                 `Prépare ${currentPartner.eth.dish}, j'arrive en visite chez mes cousins ${currentPartner.eth.name} !`
             ];
-            appendMessage("me", teases[Math.floor(Math.random() * teases.length)]);
-            triggerPartnerReply(false);
+            sendRealMessage(teases[Math.floor(Math.random() * teases.length)]);
         }
 
         function sendProverbMessage() {
-            if (!currentPartner) return;
+            if (!currentPartner) { appendSystem("Attends la mise en relation avec un vrai cousin pour partager un proverbe. 🌍"); return; }
             const proverbs = [
                 `« Le cousinage à plaisanterie est l'eau fraîche qui éteint toutes les étincelles. » 🌊`,
                 `« Un seul doigt ne peut pas ramasser un caillou : ensemble, nos deux cultures soulèvent des montagnes ! » 🌍`,
                 `« Celui qui rit avec son cousin ne connaîtra jamais la querelle. » 😄`
             ];
-            appendMessage("me", proverbs[Math.floor(Math.random() * proverbs.length)]);
-            triggerPartnerReply(false);
-        }
-
-        function triggerPartnerReply(isInitial) {
-            if (!currentPartner) return;
-            const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
-            const partnerCleanWord = currentPartner.eth.word.replace(/[«»]/g, "").trim();
-
-            setTimeout(() => {
-                let reply = "";
-                if (isInitial) {
-                    reply = `${partnerCleanWord} ! Enchanté cousin ${myEth.name} ! Je te réponds depuis ${currentPartner.city}. Ça fait plaisir d'entendre notre langue !`;
-                } else {
-                    const replies = [
-                        `Haha ! Typique d'un cousin ${myEth.name} ça ! À ${currentPartner.city}, on dit toujours que vous adorez ${currentPartner.eth.dish} en secret 😄`,
-                        `La paix soit sur toi cousin ! Le Kalungoraxu est sacré entre les ${myEth.name} et les ${currentPartner.eth.name}. D'où m'écris-tu aujourd'hui ?`,
-                        `Tu me fais trop rire ! Quand tu passes à ${currentPartner.city}, c'est moi qui t'invite autour de ${currentPartner.eth.dish}.`,
-                        `${partnerCleanWord} ! Rien ne vaut cette fraternité entre nos peuples. Raconte-moi un peu comment est l'ambiance chez toi !`
-                    ];
-                    reply = replies[Math.floor(Math.random() * replies.length)];
-                }
-                appendMessage("partner", reply);
-            }, 600);
+            sendRealMessage(proverbs[Math.floor(Math.random() * proverbs.length)]);
         }
 
         // =========================================================================
@@ -1321,14 +1348,7 @@
             renderTargetEthnicities();
             updateIdentityPreview();
             setLanguage("fr");
-
-            setInterval(() => {
-                const el = document.getElementById("liveCount");
-                if (!el) return;
-                const base = parseInt(el.textContent, 10) || 554;
-                const delta = Math.random() > 0.5 ? 1 : -1;
-                el.textContent = Math.max(520, Math.min(595, base + delta));
-            }, 6000);
+            initPresence();
         });
 ETHNICITIES.push(
   { id: "swahili", name: "Swahili", flags: ["TZ", "KE"], word: "« Habari gani ? / Nzuri sana ! »", phonetic: "[Ha-ba-ri ga-ni / N-zou-ri sa-na]", meaning: "« Quelles nouvelles ? / Très bonnes ! »", context: "Le salut de la côte swahilie, de Zanzibar à Mombasa.", names: ["Juma", "Amani", "Baraka", "Zawadi"], cities: ["Zanzibar", "Dar es Salaam", "Mombasa", "Lamu"], dish: "le pilau aux épices" },
