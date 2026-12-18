@@ -1206,8 +1206,8 @@
         // CHAT REEL (Supabase) - aucun partenaire simule, aucun compteur fictif.
         // Renseigner SUPABASE_URL et SUPABASE_ANON_KEY (voir SUPABASE_SETUP.md).
         // =========================================================================
-        const SUPABASE_URL = "";       // ex. https://xxxx.supabase.co
-        const SUPABASE_ANON_KEY = "";  // cle publique "anon" du projet
+        const SUPABASE_URL = "https://amonxnflbvdjwoffcvpx.supabase.co";       // ex. https://xxxx.supabase.co
+        const SUPABASE_ANON_KEY = "sb_publishable_Co-l7VGy7VJnTNp74TZWxA_LPrFuYyC";  // cle publique "anon" du projet
         const sb = (SUPABASE_URL && SUPABASE_ANON_KEY && window.supabase)
             ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
         const myId = (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random());
