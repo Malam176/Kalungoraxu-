@@ -379,6 +379,13 @@
                 <div>
                     <button
                         type="button"
+                        onclick="reportPartner()"
+                        class="px-3 py-1.5 rounded-xl bg-red-700 text-white text-xs font-black border border-white/30 hover:brightness-110 transition-all shrink-0 cursor-pointer"
+                    >
+                        🚨 Signaler
+                    </button>
+                    <button
+                        type="button"
                         onclick="startChat(false)"
                         class="w-full py-4 px-6 rounded-2xl bg-terracotta hover:bg-[#b24b26] text-white font-serif text-lg sm:text-xl font-black tracking-wide border-2 border-ebony shadow-ebony active:translate-y-0.5 transition-all flex items-center justify-center gap-3 cursor-pointer"
                     >
@@ -1293,7 +1300,7 @@
                 .on("postgres_changes", { event: "INSERT", schema: "public", table: "messages", filter: "room_id=eq." + roomId },
                     (payload) => {
                         const m = payload.new;
-                        if (m.sender_id !== myId) appendMessage("partner", m.text);
+                        if (m.sender_id !== myId) { if (currentPartner) currentPartner.id = m.sender_id; appendMessage("partner", cleanText(m.text)); }
                     })
                 .subscribe();
 
@@ -1302,8 +1309,36 @@
             }
         }
 
+
+        // ===== Moderation : filtre anti-insultes, signalement, blocage =====
+        const BAD_WORDS = ["connard","connasse","salope","pute","putain","encule","enculé","batard","bâtard","nique","fdp","fils de pute","merdeux","abruti","imbecile","imbécile","cretin","crétin","debile","débile","negre","nègre","bougnoule","youpin","pede","pédé","tapette","gouine","enfoire","enfoiré","ordure","salaud","pouffiasse","chienne","cochon","porc","vermine","racaille","terroriste","sale arabe","sale noir","sale blanc","sale juif"];
+        function cleanText(text) {
+            let out = text;
+            for (const w of BAD_WORDS) {
+                const re = new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
+                out = out.replace(re, "***");
+            }
+            return out;
+        }
+        let lastSendAt = 0;
+        async function reportPartner() {
+            if (!currentRoom || !currentPartner) { appendSystem("Aucun partenaire à signaler pour le moment."); return; }
+            if (!confirm("Signaler ce partenaire et quitter la discussion ? Il ne pourra plus être mis en relation avec toi sur cet appareil.")) return;
+            try {
+                const blocked = JSON.parse(localStorage.getItem("kal_blocked") || "[]");
+                if (currentPartner.id) { blocked.push(currentPartner.id); localStorage.setItem("kal_blocked", JSON.stringify(blocked)); }
+                if (sb) await sb.from("reports").insert({ room_id: currentRoom, reporter_id: myId, reported_pseudo: currentPartner.name, reported_eth: currentPartner.eth.id });
+            } catch (e) {}
+            appendSystem("Merci, signalement envoyé. On te cherche un autre cousin…");
+            setTimeout(() => startChat(false), 800);
+        }
+
         async function sendRealMessage(text) {
             if (!sb || !currentRoom) { appendSystem("Pas encore de partenaire connecté : ton message partira dès la mise en relation."); return; }
+            const now = Date.now();
+            if (now - lastSendAt < 800) { appendSystem("Doucement, cousin ! Laisse le temps de lire. 😄"); return; }
+            lastSendAt = now;
+            text = cleanText(text);
             appendMessage("me", text);
             const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
             const myPseudo = document.getElementById("nicknameInput").value.trim() || "Anonyme";
