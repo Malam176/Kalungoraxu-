@@ -250,7 +250,6 @@
                             <span class="w-2.5 h-2.5 rounded-full bg-forest animate-pulse"></span>
                             <span id="liveCount" class="text-xs sm:text-sm font-extrabold text-ebony">—</span>
                             <span id="ui-live-label" class="text-xs font-bold text-ebony-soft">en direct</span>
-                            <span id="liveByEth" class="block text-[11px] font-bold text-forest"></span>
                         </div>
                     </div>
 
@@ -1257,12 +1256,6 @@
             presenceChannel.on("presence", { event: "sync" }, () => {
                 const state = presenceChannel.presenceState();
                 setLiveCount(Object.keys(state).length);
-                const counts = {};
-                Object.values(state).forEach(list => list.forEach(m => { if (m.eth) counts[m.eth] = (counts[m.eth] || 0) + 1; }));
-                const parts = Object.entries(counts).sort((a,b) => b[1]-a[1]).slice(0,4)
-                    .map(([id,n]) => { const e = ETHNICITIES.find(x => x.id === id); return (e ? e.name : id) + " ×" + n; });
-                const el = document.getElementById("liveByEth");
-                if (el) el.textContent = parts.length ? "🟢 " + parts.join(" • ") : "";
             }).subscribe(async (status) => {
                 if (status === "SUBSCRIBED") await presenceChannel.track({ eth: myEthnicityId, online_at: new Date().toISOString() });
             });
