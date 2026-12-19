@@ -438,7 +438,15 @@
             <!-- VUE 2 : SALON DE DISCUSSION EN DIRECT (MODE CHAT) -->
             <section id="view-chat" class="hidden w-full max-w-4xl mx-auto flex-1 flex flex-col min-h-[560px] bg-cream">
                 <!-- Barre supérieure du salon -->
-                <div class="bg-ebony text-white px-4 py-3.5 sm:px-6 flex items-center justify-between gap-3 border-b-2 border-ebony">
+                <div class="relative bg-ebony text-white px-4 py-3.5 sm:px-6 flex items-center justify-between gap-3 border-b-2 border-ebony">
+
+                    <button
+                        type="button"
+                        onclick="reportPartner()"
+                        class="absolute top-2 right-2 px-2.5 py-1 rounded-lg bg-red-700 text-white text-xs font-black border border-white/30 hover:brightness-110 transition-all shrink-0 cursor-pointer"
+                    >
+                        🚨 Signaler
+                    </button>
                     <div class="flex items-center gap-3 min-w-0">
                         <button
                             type="button"
@@ -459,14 +467,6 @@
                             </p>
                         </div>
                     </div>
-
-                    <button
-                        type="button"
-                        onclick="reportPartner()"
-                        class="px-3 py-1.5 rounded-xl bg-red-700 text-white text-xs font-black border border-white/30 hover:brightness-110 transition-all shrink-0 cursor-pointer"
-                    >
-                        🚨 Signaler
-                    </button>
                     <button
                         type="button"
                         onclick="startChat(false)"
