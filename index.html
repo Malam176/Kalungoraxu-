@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="only light">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kalungoraxu — La fraternité africaine en direct</title>
-    <meta name="description" content="La fraternité africaine en direct, enracinée dans le cousinage à plaisanterie : discute avec un frère ou une sœur d'une autre culture, salutations, taquineries et proverbes. 45 ethnies, 6 langues.">
+    <meta name="description" content="La fraternité africaine en direct, enracinée dans le cousinage à plaisanterie : discute avec un frère ou une sœur d'une autre culture, salutations, taquineries et proverbes. 53 ethnies, 6 langues.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Kalungoraxu">
     <meta property="og:title" content="Kalungoraxu — La fraternité africaine en direct 🌍">
@@ -326,7 +326,7 @@
                             </h2>
                         </div>
                         <span id="ui-eth-count" class="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-peach-light border border-ebony text-ebony">
-                            37 ethnies
+                            53 ethnies
                         </span>
                     </div>
 
@@ -864,7 +864,7 @@
                 step1Placeholder: "Ex : Bakary, Aïssata, Mamadou...",
                 step1Hint: "Laisse vide pour rester Anonyme",
                 step2Title: "TON ETHNIE D'ORIGINE",
-                ethCount: "37 ethnies",
+                ethCount: "53 ethnies",
                 step3Title: "AVEC QUI VEUX-TU DISCUTER ?",
                 surpriseTitle: "Surprise 🎲",
                 surpriseSub: "(Toutes les ethnies)",
@@ -1024,10 +1024,11 @@
         // =========================================================================
         const ETHNICITIES = [
             { id: "soninke", name: "Soninké", flags: ["ML", "SN", "MR", "GM"], word: "« An moho ! / Jam naani ! »", phonetic: "[An mo-ho / Djam na-ni]", meaning: "« Bonne arrivée ! / La paix est là ! »", context: "Le salut emblématique qui unit immédiatement deux Soninkés, de Kayes à Bakel en passant par Sélibaby.", dish: "le lakh au lait caillé" },
-            { id: "peul", name: "Peul", flags: ["SN", "GN", "ML", "NG", "CM"], word: "« A jaaraama ! / Jam tan ! »", phonetic: "[A dja-ra-ma / Djam tane]", meaning: "« Bienvenue ! / Rien que la paix ! »", context: "La salutation universelle du Pulaar/Fulfulde à travers tout le Sahel.", dish: "le kosam (lait caillé)" },
+            { id: "peul", name: "Peul", flags: ["SN", "GN", "ML", "NG", "CM", "MR", "BF"], word: "« A jaaraama ! / Jam tan ! »", phonetic: "[A dja-ra-ma / Djam tane]", meaning: "« Bienvenue ! / Rien que la paix ! »", context: "La salutation universelle du Pulaar/Fulfulde à travers tout le Sahel.", dish: "le kosam (lait caillé)" },
             { id: "wolof", name: "Wolof", flags: ["SN", "GM", "MR"], word: "« Nanga def ! / Mangi fi rekk ! »", phonetic: "[Nan-ga déf / Man-gui fi rèk]", meaning: "« Comment vas-tu ! / Je suis là, en paix ! »", context: "La salutation pleine de teranga qui lance aussitôt la conversation au Sénégal et en Gambie.", dish: "le ceebu jën (thiéboudiène)" },
             { id: "bambara", name: "Bambara", flags: ["ML", "CI", "BF"], word: "« I ni ce ! / An ka taa ! »", phonetic: "[I ni tché / An ka ta]", meaning: "« Bravo ! / Allons-y ensemble ! »", context: "L'expression chaleureuse du Bamanankan qui célèbre l'amitié et l'élan collectif.", dish: "le tigadèguèna" },
             { id: "mandinka", name: "Mandinka", flags: ["GM", "SN", "ML", "GW"], word: "« I ni ce ! / Heremakono ! »", phonetic: "[I ni tché / Héré-ma-ko-no]", meaning: "« Bonjour ! / La paix est là ! »", context: "Le salut noble de l'empire du Mali, de la Gambie à la Guinée-Bissau, terre des griots et de la kora.", dish: "le domoda à la pâte d'arachide" },
+            { id: "malinke", name: "Malinké", flags: ["GN", "ML", "CI", "SN"], word: "« I ni ce ! / Heremakono ! »", phonetic: "[I ni tché / Héré-ma-ko-no]", meaning: "« Bonjour ! / La paix est là ! »", context: "Le salut des Malinkés, héritiers de Soundiata Keïta et de l'empire du Mali, de Kankan à Bamako.", dish: "le tô malinké à la sauce arachide" },
             { id: "diakhanke", name: "Diakhanké", flags: ["GM", "GN", "SN", "ML"], word: "« Tana m'bɛɛ ! / Baraka ! »", phonetic: "[Ta-na m-bè / Ba-ra-ka]", meaning: "« Aucun mal (tout va bien) ! / Bénédiction ! »", context: "Expression empreinte de sagesse et de sérénité partagée entre familles diakhankés.", dish: "le couscous de mil au lait frais" },
             { id: "comorien", name: "Comorien", flags: ["KM"], word: "« Bariza ! / Kweli ! »", phonetic: "[Ba-ri-za / Kwé-li]", meaning: "« Quelles sont les nouvelles ? / Tout va bien ! »", context: "Le salut chaleureux en shikomor des îles de la Lune (Ngazidja, Ndzuwani, Mwali, Maore).", dish: "la langouste à la vanille et les mabawa" },
             { id: "merina", name: "Merina", flags: ["MG"], word: "« Salama ! / Misaotra ! »", phonetic: "[Sa-la-ma / Mi-saou-tra]", meaning: "« Bonjour / Paix ! / Merci ! »", context: "Le fihavanana, lien de parenté sacré des hautes terres de Madagascar.", dish: "le romazava et le ravitoto" },
@@ -1067,6 +1068,13 @@
             { id: "chaoui", name: "Chaoui", flags: ["DZ"], word: "« Azul ! / Labas ? »", phonetic: "[A-zoul / La-bass]", meaning: "« Bonjour ! / Comment vas-tu ? »", context: "Le salut des Aurès, montagnes fières de l'est algérien, terre de la reine Kahina.", dish: "la rechta et le berkoukes" },
             { id: "rifain", name: "Rifain", flags: ["MA"], word: "« Azul ! / Manik ? »", phonetic: "[A-zoul / Ma-nik]", meaning: "« Bonjour ! / Comment vas-tu ? »", context: "Le salut du Rif, montagnes du nord du Maroc face à la Méditerranée, terre d'Abdelkrim.", dish: "le tajine rifain aux figues" },
             { id: "chleuh", name: "Chleuh", flags: ["MA"], word: "« Azul ! / Manik ak ? »", phonetic: "[A-zoul / Ma-nik ak]", meaning: "« Bonjour ! / Comment vas-tu ? »", context: "Le salut du Souss et de l'Anti-Atlas, gardiens de l'arganier et des greniers fortifiés.", dish: "le tajine soussi à l'huile d'argan" },
+            { id: "dioula", name: "Dioula", flags: ["CI", "BF", "ML"], word: "« I ni ce ! / Heremakono ! »", phonetic: "[I ni tché / Héré-ma-ko-no]", meaning: "« Bonjour ! / La paix est là ! »", context: "Le salut des Dioulas, grands commerçants mandingues de Côte d'Ivoire et du Burkina Faso.", dish: "le garba et l'attiéké poisson" },
+            { id: "akan", name: "Akan", flags: ["GH", "CI"], word: "« Maakye ! / Medaase ! »", phonetic: "[Maa-tché / Mé-daa-sé]", meaning: "« Bonjour ! / Merci ! »", context: "Le salut des Akans, peuple de l'or et des kente, du Ghana à la Côte d'Ivoire.", dish: "le fufu à la soupe d'arachide" },
+            { id: "luba", name: "Luba", flags: ["CD"], word: "« Moyo ! / Tuasakidila ! »", phonetic: "[Mo-yo / Toua-sa-ki-di-la]", meaning: "« Bonjour ! / Merci ! »", context: "Le salut des Lubas du Kasaï, sculpteurs et gardiens des masques au cœur du Congo.", dish: "le bukari au poisson fumé" },
+            { id: "duala", name: "Duala", flags: ["CM"], word: "« Mbote ! / Na soma ! »", phonetic: "[Mbo-té / Na so-ma]", meaning: "« Bonjour ! / Merci ! »", context: "Le salut des Dualas de Douala, peuple du fleuve Wouri et du Ngondo.", dish: "le ndolé aux crevettes" },
+            { id: "swahili", name: "Swahili", flags: ["TZ", "KE", "UG", "CD"], word: "« Jambo ! / Karibu ! »", phonetic: "[Djam-bo / Ka-ri-bou]", meaning: "« Bonjour ! / Bienvenue ! »", context: "Le salut de la côte swahilie, de Zanzibar à Mombasa, carrefour de l'océan Indien.", dish: "le pilau et les brochettes mishkaki" },
+            { id: "somali", name: "Somali", flags: ["SO", "DJ", "ET", "KE"], word: "« Salaam ! / Mahadsanid ! »", phonetic: "[Sa-laam / Ma-had-sa-nid]", meaning: "« Bonjour / Paix ! / Merci ! »", context: "Le salut des Somalis, peuple des poètes et des dromadaires, de la Corne de l'Afrique.", dish: "le canjeero et le suqaar" },
+            { id: "ewe", name: "Éwé", flags: ["GH", "TG", "BJ"], word: "« Ŋdi na wò ! / Akpe ! »", phonetic: "[Ndi na wo / A-kpé]", meaning: "« Bonjour ! / Merci ! »", context: "Le salut des Éwés, du Ghana au Togo, peuple des tambours et des tissus kente.", dish: "l'akple à la sauce gombo" },
             { id: "mozabite", name: "Mozabite", flags: ["DZ"], word: "« Azul ! / Labas ? »", phonetic: "[A-zoul / La-bass]", meaning: "« Bonjour ! / Comment vas-tu ? »", context: "Le salut de la vallée du M'zab, cités de pierre et de palmeraies au cœur du Sahara algérien.", dish: "le couscous mozabite aux dattes" }
         ];
 
