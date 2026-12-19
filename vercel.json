@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/partage.jpg", "destination": "/api/og" }
+  ]
+}
