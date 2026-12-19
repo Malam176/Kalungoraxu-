@@ -1286,6 +1286,7 @@
         const SUPABASE_ANON_KEY = "sb_publishable_Co-l7VGy7VJnTNp74TZWxA_LPrFuYyC";  // cle publique "anon" du projet
         const sb = (SUPABASE_URL && SUPABASE_ANON_KEY && window.supabase)
             ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+        if (sb) { try { sb.from('visits').insert({}).then(()=>{},()=>{}); } catch(e){} }
         const myId = (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random());
         let currentRoom = null;
         let msgChannel = null;
