@@ -1300,14 +1300,14 @@
                 document.getElementById("partner-name").textContent = "Chat réel en cours d'activation";
                 document.getElementById("partner-city").textContent = "Le serveur de discussion n'est pas encore branché.";
                 (document.getElementById("alliance-text")||{}).textContent = "Aucun partenaire fictif : dès que le serveur sera activé, tu discuteras avec de vraies personnes.";
-                appendSystem("Le chat en direct arrive très bientôt. En attendant, aucun faux partenaire ne te répondra ici. 🌍");
+                appendSystem("Le chat en direct arrive très bientôt. En attendant, aucun faux partenaire ne te répondra ici.");
                 return;
             }
 
             document.getElementById("partner-name").textContent = "Recherche d'un frère, d'une sœur…";
             document.getElementById("partner-city").textContent = "En attente d'une vraie personne connectée";
             (document.getElementById("alliance-text")||{}).textContent = "Kalungoraxu : on te met en relation avec un frère ou une sœur d'une autre culture.";
-            appendSystem("On cherche un frère ou une sœur connecté en ce moment… Reste sur cette page. 🤝");
+            appendSystem("On cherche un frère ou une sœur connecté en ce moment… Reste sur cette page.");
 
             const { data, error } = await sb.rpc("find_or_queue", {
                 p_id: myId, p_pseudo: myPseudo, p_eth: myEth.id, p_target: targetEthnicityId
@@ -1382,7 +1382,7 @@
         async function sendRealMessage(text) {
             if (!sb || !currentRoom) { appendSystem("Pas encore de partenaire connecté : ton message partira dès la mise en relation."); return; }
             const now = Date.now();
-            if (now - lastSendAt < 800) { appendSystem("Doucement, cousin ! Laisse le temps de lire. 😄"); return; }
+            if (now - lastSendAt < 800) { appendSystem("Doucement, cousin ! Laisse le temps de lire."); return; }
             lastSendAt = now;
             appendMessage("me", text);
             const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
@@ -1437,13 +1437,13 @@
         }
 
         function sendQuickGreeting() {
-            if (!currentPartner) { appendSystem("Attends la mise en relation avec un frère ou une sœur pour le saluer. 🤝"); return; }
+            if (!currentPartner) { appendSystem("Attends la mise en relation avec un frère ou une sœur pour le saluer."); return; }
             const cleanWord = currentPartner.eth.word.replace(/[«»]/g, "").trim();
             sendRealMessage(`${cleanWord} ! Comment ça va, cousin ${currentPartner.eth.name} ?`);
         }
 
         function sendTeaseMessage() {
-            if (!currentPartner) { appendSystem("Attends la mise en relation avec un frère ou une sœur pour le taquiner. 😄"); return; }
+            if (!currentPartner) { appendSystem("Attends la mise en relation avec un frère ou une sœur pour le taquiner."); return; }
             const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
             const teases = [
                 `Avoue que chez les ${myEth.name}, on cuisine encore mieux que ${currentPartner.eth.dish} ! 😄`,
@@ -1454,7 +1454,7 @@
         }
 
         function sendProverbMessage() {
-            if (!currentPartner) { appendSystem("Attends la mise en relation avec un frère ou une sœur pour partager un proverbe. 🌍"); return; }
+            if (!currentPartner) { appendSystem("Attends la mise en relation avec un frère ou une sœur pour partager un proverbe."); return; }
             const proverbs = [
                 `« Le cousinage à plaisanterie est l'eau fraîche qui éteint toutes les étincelles. » 🌊`,
                 `« Un seul doigt ne peut pas ramasser un caillou : ensemble, nos deux cultures soulèvent des montagnes ! » 🌍`,
