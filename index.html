@@ -439,14 +439,6 @@
             <section id="view-chat" class="hidden w-full max-w-4xl mx-auto flex-1 flex flex-col min-h-[560px] bg-cream">
                 <!-- Barre supérieure du salon -->
                 <div class="relative bg-ebony text-white px-4 py-3.5 sm:px-6 flex items-center justify-between gap-3 border-b-2 border-ebony">
-
-                    <button
-                        type="button"
-                        onclick="reportPartner()"
-                        class="absolute top-2 right-2 px-2.5 py-1 rounded-lg bg-red-700 text-white text-xs font-black border border-white/30 hover:brightness-110 transition-all shrink-0 cursor-pointer"
-                    >
-                        🚨 Signaler
-                    </button>
                     <div class="flex items-center gap-3 min-w-0">
                         <button
                             type="button"
@@ -477,10 +469,11 @@
                 </div>
 
                 <!-- Bandeau d'alliance culturelle -->
-                <div id="alliance-banner" class="bg-peach-light border-b-2 border-ebony px-4 py-2 text-xs font-bold text-ebony flex items-center justify-between gap-2">
-                    <div id="alliance-text" class="leading-snug">
-                        Kalungoraxu actif — Taquinez-vous dans la joie et le respect !
-                    </div>
+
+
+                <!-- Barre signalement -->
+                <div class="bg-peach-light border-b-2 border-ebony px-4 py-1.5 flex items-center justify-end">
+                    <button type="button" onclick="reportPartner()" class="px-3 py-1 rounded-lg bg-red-700 text-white text-xs font-black border border-ebony hover:brightness-110 transition-all cursor-pointer">🚨 Signaler</button>
                 </div>
 
                 <!-- Zone des messages -->
@@ -1306,14 +1299,14 @@
             if (!sb) {
                 document.getElementById("partner-name").textContent = "Chat réel en cours d'activation";
                 document.getElementById("partner-city").textContent = "Le serveur de discussion n'est pas encore branché.";
-                document.getElementById("alliance-text").textContent = "Aucun partenaire fictif : dès que le serveur sera activé, tu discuteras avec de vraies personnes.";
+                (document.getElementById("alliance-text")||{}).textContent = "Aucun partenaire fictif : dès que le serveur sera activé, tu discuteras avec de vraies personnes.";
                 appendSystem("Le chat en direct arrive très bientôt. En attendant, aucun faux partenaire ne te répondra ici. 🌍");
                 return;
             }
 
             document.getElementById("partner-name").textContent = "Recherche d'un frère, d'une sœur…";
             document.getElementById("partner-city").textContent = "En attente d'une vraie personne connectée";
-            document.getElementById("alliance-text").textContent = "Kalungoraxu : on te met en relation avec un frère ou une sœur d'une autre culture.";
+            (document.getElementById("alliance-text")||{}).textContent = "Kalungoraxu : on te met en relation avec un frère ou une sœur d'une autre culture.";
             appendSystem("On cherche un frère ou une sœur connecté en ce moment… Reste sur cette page. 🤝");
 
             const { data, error } = await sb.rpc("find_or_queue", {
@@ -1342,7 +1335,7 @@
             currentPartner = { name: partnerPseudo || "Cousin", city: "", eth: partnerEth };
             document.getElementById("partner-name").innerHTML = `<span>${escapeHtml(currentPartner.name)} • ${partnerEth.name}</span> ${renderFlags(partnerEth.flags)}`;
             document.getElementById("partner-city").textContent = "Connecté en direct";
-            document.getElementById("alliance-text").innerHTML = `<strong>Kalungoraxu : ${myEth.name}</strong> ${renderFlags(myEth.flags)} <span>↔</span> <strong>${partnerEth.name}</strong> ${renderFlags(partnerEth.flags)} <span>— Cousins d'alliance : taquinez-vous dans la joie et le respect !</span>`;
+            (document.getElementById("alliance-text")||{}).innerHTML = `<strong>Kalungoraxu : ${myEth.name}</strong> ${renderFlags(myEth.flags)} <span>↔</span> <strong>${partnerEth.name}</strong> ${renderFlags(partnerEth.flags)} <span>— Cousins d'alliance : taquinez-vous dans la joie et le respect !</span>`;
             const cleanWord = partnerEth.word.replace(/[«»]/g, "").trim();
             document.getElementById("quick-word-btn").textContent = `✨ Dire ${cleanWord}`;
             appendSystem(`Tu es en relation avec ${currentPartner.name}, cousin ${partnerEth.name}. Belle discussion ! 🌍`);
