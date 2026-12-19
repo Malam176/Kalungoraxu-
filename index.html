@@ -1437,13 +1437,13 @@
         }
 
         function sendQuickGreeting() {
-            if (!currentPartner) { appendSystem("Attends la mise en relation avec un vrai cousin pour le saluer. 🤝"); return; }
+            if (!currentPartner) { appendSystem("Attends la mise en relation avec un frère ou une sœur pour le saluer. 🤝"); return; }
             const cleanWord = currentPartner.eth.word.replace(/[«»]/g, "").trim();
             sendRealMessage(`${cleanWord} ! Comment ça va, cousin ${currentPartner.eth.name} ?`);
         }
 
         function sendTeaseMessage() {
-            if (!currentPartner) { appendSystem("Attends la mise en relation avec un vrai cousin pour le taquiner. 😄"); return; }
+            if (!currentPartner) { appendSystem("Attends la mise en relation avec un frère ou une sœur pour le taquiner. 😄"); return; }
             const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
             const teases = [
                 `Avoue que chez les ${myEth.name}, on cuisine encore mieux que ${currentPartner.eth.dish} ! 😄`,
@@ -1454,7 +1454,7 @@
         }
 
         function sendProverbMessage() {
-            if (!currentPartner) { appendSystem("Attends la mise en relation avec un vrai cousin pour partager un proverbe. 🌍"); return; }
+            if (!currentPartner) { appendSystem("Attends la mise en relation avec un frère ou une sœur pour partager un proverbe. 🌍"); return; }
             const proverbs = [
                 `« Le cousinage à plaisanterie est l'eau fraîche qui éteint toutes les étincelles. » 🌊`,
                 `« Un seul doigt ne peut pas ramasser un caillou : ensemble, nos deux cultures soulèvent des montagnes ! » 🌍`,
