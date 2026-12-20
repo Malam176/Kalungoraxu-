@@ -1352,6 +1352,10 @@
             const chatBox = document.getElementById("chatMessages");
             chatBox.innerHTML = "";
             currentPartner = null; currentRoom = null;
+            // Quitter proprement l'ancien salon : le partenaire est prévenu et on ne reçoit plus ses messages.
+            if (queuePoll) { clearInterval(queuePoll); queuePoll = null; }
+            if (sb && msgChannel) { sb.removeChannel(msgChannel); msgChannel = null; }
+            resetRoomPresenceState();
 
             if (!sb) {
                 document.getElementById("partner-name").textContent = "Chat réel en cours d'activation";
@@ -1401,19 +1405,58 @@
             if (navigator.vibrate) navigator.vibrate([120, 60, 120]);
 
             if (msgChannel) sb.removeChannel(msgChannel);
-            msgChannel = sb.channel("room-" + roomId)
+            resetRoomPresenceState();
+            const roomChannel = sb.channel("room-" + roomId, { config: { presence: { key: myId } } });
+            msgChannel = roomChannel;
+            roomChannel
                 .on("postgres_changes", { event: "INSERT", schema: "public", table: "messages", filter: "room_id=eq." + roomId },
                     (payload) => {
                         const m = payload.new;
                         if (m.sender_id !== myId) { if (currentPartner) currentPartner.id = m.sender_id; appendMessage("partner", cleanText(m.text)); if (document.hidden && navigator.vibrate) navigator.vibrate(80); }
                     })
-                .subscribe();
+                .on("presence", { event: "sync" }, onRoomPresenceChange)
+                .subscribe(async (status) => {
+                    if (status === "SUBSCRIBED") {
+                        try { await roomChannel.track({ online_at: new Date().toISOString() }); } catch (e) {}
+                    }
+                });
 
             if (sendInitialGreeting) {
                 await sendRealMessage(`${cleanWord} ! Salut cousin ${partnerEth.name} !`);
             }
         }
 
+
+        // ===== Presence dans le salon : prevenir quand le partenaire part =====
+        let partnerSeen = false, partnerLeft = false, partnerGoneTimer = null;
+        function resetRoomPresenceState() {
+            partnerSeen = false; partnerLeft = false;
+            if (partnerGoneTimer) { clearTimeout(partnerGoneTimer); partnerGoneTimer = null; }
+        }
+        function partnerIsPresent() {
+            if (!msgChannel) return false;
+            return Object.keys(msgChannel.presenceState()).some(k => k !== myId);
+        }
+        function onRoomPresenceChange() {
+            if (partnerLeft) return;
+            if (partnerIsPresent()) {
+                partnerSeen = true;
+                if (partnerGoneTimer) { clearTimeout(partnerGoneTimer); partnerGoneTimer = null; }
+            } else if (partnerSeen && !partnerGoneTimer) {
+                // Delai de grace : une micro-coupure reseau ne doit pas afficher un faux depart.
+                partnerGoneTimer = setTimeout(() => {
+                    partnerGoneTimer = null;
+                    if (!partnerLeft && currentRoom && !partnerIsPresent()) showPartnerLeft();
+                }, 6000);
+            }
+        }
+        function showPartnerLeft() {
+            partnerLeft = true;
+            const city = document.getElementById("partner-city");
+            if (city) city.textContent = "Discussion terminée";
+            appendSystem("La personne a quitté la discussion. Clique sur « Changer de partenaire » pour continuer avec quelqu'un d'autre.");
+            if (navigator.vibrate) navigator.vibrate(80);
+        }
 
         // ===== Moderation : filtre anti-insultes, signalement, blocage =====
         const BAD_WORDS = ["connard","connasse","salope","pute","putain","encule","enculé","batard","bâtard","nique","fdp","fils de pute","merdeux","abruti","imbecile","imbécile","cretin","crétin","debile","débile","negre","nègre","bougnoule","youpin","pede","pédé","tapette","gouine","enfoire","enfoiré","ordure","salaud","pouffiasse","chienne","vermine","racaille","terroriste","sale arabe","sale noir","sale blanc","sale juif"];
@@ -1431,13 +1474,14 @@
                 if (sb) { const { error } = await sb.rpc("report_partner", { p_room: currentRoom }); if (error) reportOk = false; }
             } catch (e) { reportOk = false; }
             appendSystem(reportOk
-                ? "Merci, signalement envoyé. On te cherche un autre cousin…"
-                : "Le signalement n'a pas pu être enregistré. Écris-nous à kalungoraxu@gmail.com. On te cherche un autre cousin…");
+                ? "Merci, signalement envoyé. On te cherche quelqu'un d'autre…"
+                : "Le signalement n'a pas pu être enregistré. Écris-nous à kalungoraxu@gmail.com. On te cherche quelqu'un d'autre…");
             setTimeout(() => startChat(false), 800);
         }
 
         async function sendRealMessage(text) {
             if (!sb || !currentRoom) { appendSystem("Pas encore de partenaire connecté : ton message partira dès la mise en relation."); return; }
+            if (partnerLeft) { appendSystem("La personne a quitté la discussion. Clique sur « Changer de partenaire » pour continuer."); return; }
             const now = Date.now();
             if (now - lastSendAt < 800) { appendSystem("Doucement, cousin ! Laisse le temps de lire."); return; }
             lastSendAt = now;
@@ -1464,6 +1508,7 @@
                 await sb.from("queue").delete().eq("id", myId);
             }
             currentPartner = null; currentRoom = null;
+            resetRoomPresenceState();
             document.getElementById("view-chat").classList.add("hidden");
             document.getElementById("view-home").classList.remove("hidden");
         }
