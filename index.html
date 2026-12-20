@@ -1291,7 +1291,21 @@
         const sb = (SUPABASE_URL && SUPABASE_ANON_KEY && window.supabase)
             ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
         if (sb) { try { sb.from('visits').insert({}).then(()=>{},()=>{}); } catch(e){} }
-        const myId = (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random());
+        let myId = null;
+        let authReady = null;
+        async function ensureAnonymousAuth() {
+            if (!sb) return false;
+            if (myId) return true;
+            if (!authReady) authReady = (async () => {
+                const { data: existing } = await sb.auth.getSession();
+                if (existing && existing.session) { myId = existing.session.user.id; return true; }
+                const { data, error } = await sb.auth.signInAnonymously();
+                if (error || !data || !data.session) { authReady = null; return false; }
+                myId = data.session.user.id;
+                return true;
+            })();
+            return authReady;
+        }
         let currentRoom = null;
         let msgChannel = null;
         let queuePoll = null;
@@ -1302,8 +1316,9 @@
         }
 
         let presenceChannel = null;
-        function initPresence() {
+        async function initPresence() {
             if (!sb) { setLiveCount(null); return; }
+            if (!(await ensureAnonymousAuth())) { setLiveCount(null); return; }
             presenceChannel = sb.channel("kalungoraxu-presence", { config: { presence: { key: myId } } });
             presenceChannel.on("presence", { event: "sync" }, () => {
                 const state = presenceChannel.presenceState();
@@ -1350,6 +1365,7 @@
             document.getElementById("partner-city").textContent = "En attente d'une vraie personne connectée";
             (document.getElementById("alliance-text")||{}).textContent = "Kalungoraxu : on te met en relation avec un frère ou une sœur d'une autre culture.";
             appendSystem("On cherche un frère ou une sœur connecté en ce moment… Reste sur cette page.");
+            if (!(await ensureAnonymousAuth())) { appendSystem("Connexion sécurisée impossible pour le moment. Vérifie ta connexion puis réessaie."); return; }
 
             try { sb.rpc("increment_attempts").then(()=>{},()=>{}); } catch(e){}
             const { data, error } = await sb.rpc("find_or_queue", {
@@ -1357,7 +1373,7 @@
             });
             if (error) { appendSystem("Oups, la recherche a échoué. Réessaie dans un instant."); return; }
             const row = Array.isArray(data) ? data[0] : data;
-            if (row && row.room_id) { await joinRoom(row.room_id, row.partner_pseudo, row.partner_eth, sendInitialGreeting); return; }
+            if (row && row.room_id) { await joinRoom(row.room_id, row.partner_pseudo, row.partner_eth, sendInitialGreeting, row.partner_id); return; }
 
             // En file d'attente : on surveille l'arrivee d'un partenaire
             queuePoll = setInterval(async () => {
@@ -1366,16 +1382,16 @@
                 if (q && q.room_id) {
                     clearInterval(queuePoll); queuePoll = null;
                     const { data: partner } = await sb.from("queue").select("*").eq("room_id", q.room_id).neq("id", myId).single();
-                    await joinRoom(q.room_id, partner ? partner.pseudo : "Cousin", partner ? partner.eth : "surprise", sendInitialGreeting);
+                    await joinRoom(q.room_id, partner ? partner.pseudo : "Cousin", partner ? partner.eth : "surprise", sendInitialGreeting, partner ? partner.id : null);
                 }
             }, 2000);
         }
 
-        async function joinRoom(roomId, partnerPseudo, partnerEthId, sendInitialGreeting) {
+        async function joinRoom(roomId, partnerPseudo, partnerEthId, sendInitialGreeting, partnerId) {
             const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
             const partnerEth = ETHNICITIES.find(e => e.id === partnerEthId) || myEth;
             currentRoom = roomId;
-            currentPartner = { name: partnerPseudo || "Cousin", city: "", eth: partnerEth };
+            currentPartner = { id: partnerId || null, name: partnerPseudo || "Cousin", city: "", eth: partnerEth };
             document.getElementById("partner-name").innerHTML = `<span>${escapeHtml(currentPartner.name)} • ${partnerEth.name}</span> ${renderFlags(partnerEth.flags)}`;
             document.getElementById("partner-city").textContent = "Connecté en direct";
             (document.getElementById("alliance-text")||{}).innerHTML = `<strong>Kalungoraxu : ${myEth.name}</strong> ${renderFlags(myEth.flags)} <span>↔</span> <strong>${partnerEth.name}</strong> ${renderFlags(partnerEth.flags)} <span>— Cousins d'alliance : taquinez-vous dans la joie et le respect !</span>`;
@@ -1409,11 +1425,9 @@
         let lastSendAt = 0;
         async function reportPartner() {
             if (!currentRoom || !currentPartner) { appendSystem("Aucun partenaire à signaler pour le moment."); return; }
-            if (!confirm("Signaler ce partenaire et quitter la discussion ? Il ne pourra plus être mis en relation avec toi sur cet appareil.")) return;
+            if (!confirm("Signaler ce partenaire et quitter la discussion ? Il ne pourra plus être mis en relation avec toi.")) return;
             try {
-                const blocked = JSON.parse(localStorage.getItem("kal_blocked") || "[]");
-                if (currentPartner.id) { blocked.push(currentPartner.id); localStorage.setItem("kal_blocked", JSON.stringify(blocked)); }
-                if (sb) await sb.from("reports").insert({ room_id: currentRoom, reporter_id: myId, reported_pseudo: currentPartner.name, reported_eth: currentPartner.eth.id });
+                if (sb) await sb.rpc("report_partner", { p_room: currentRoom });
             } catch (e) {}
             appendSystem("Merci, signalement envoyé. On te cherche un autre cousin…");
             setTimeout(() => startChat(false), 800);
