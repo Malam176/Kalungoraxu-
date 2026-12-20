@@ -87,6 +87,7 @@ begin
     from public.queue q
    where q.room_id is null
      and q.id <> p_id
+     and (q.eth <> p_eth or p_target = q.eth or q.target = p_eth)
      and (p_target = 'surprise' or q.eth = p_target)
      and (q.target = 'surprise' or q.target = p_eth)
      and not exists (
@@ -99,7 +100,7 @@ begin
    for update skip locked;
 
   if found then
-    update public.queue set room_id = v_room where id = v_partner.id;
+    update public.queue set room_id = v_room, created_at = now() where id = v_partner.id;
     insert into public.queue (id, pseudo, eth, target, room_id)
     values (p_id, p_pseudo, p_eth, p_target, v_room)
     on conflict (id) do update

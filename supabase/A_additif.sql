@@ -50,7 +50,8 @@ alter table public.reports enable row level security;
 --    - exclut les partenaires bloqués dans les deux sens ;
 --    - si auth.uid() est présent, p_id doit lui être égal
 --      (l'ancien client sans session continue de fonctionner) ;
---    - même ethnie autorisée (comportement actuel de production).
+--    - même règle de mise en relation que la production : deux personnes de la même
+--      ethnie ne sont reliées que si l'une d'elles vise explicitement cette ethnie.
 --    Le type de retour change : drop nécessaire avant create.
 drop function if exists public.find_or_queue(uuid, text, text, text);
 create function public.find_or_queue(
@@ -77,6 +78,7 @@ begin
     from public.queue q
    where q.room_id is null
      and q.id <> p_id
+     and (q.eth <> p_eth or p_target = q.eth or q.target = p_eth)
      and (p_target = 'surprise' or q.eth = p_target)
      and (q.target = 'surprise' or q.target = p_eth)
      and not exists (
@@ -89,7 +91,7 @@ begin
    for update skip locked;
 
   if found then
-    update public.queue set room_id = v_room where id = v_partner.id;
+    update public.queue set room_id = v_room, created_at = now() where id = v_partner.id;
     insert into public.queue (id, pseudo, eth, target, room_id)
     values (p_id, p_pseudo, p_eth, p_target, v_room)
     on conflict (id) do update
@@ -178,14 +180,3 @@ begin
   end if;
 end $$;
 
--- 6. Nettoyage périodique : messages > 7 jours, queue > 24 h.
-create extension if not exists pg_cron;
-select cron.unschedule(jobid) from cron.job where jobname = 'kalungoraxu-nettoyage';
-select cron.schedule(
-  'kalungoraxu-nettoyage',
-  '17 4 * * *',
-  $$
-    delete from public.messages where created_at < now() - interval '7 days';
-    delete from public.queue    where created_at < now() - interval '24 hours';
-  $$
-);
