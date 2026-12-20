@@ -9,8 +9,15 @@
 --    ⚠️ Vérifier les noms réels avant exécution (voir SCHEMA_ACTUEL.md) :
 --    select policyname from pg_policies
 --     where schemaname = 'public' and tablename in ('queue','messages','reports');
-drop policy if exists "queue libre" on public.queue;
-drop policy if exists "messages libre" on public.messages;
+do $$
+declare r record;
+begin
+  for r in select policyname, tablename from pg_policies
+            where schemaname = 'public' and tablename in ('queue', 'messages', 'reports')
+  loop
+    execute format('drop policy %I on public.%I', r.policyname, r.tablename);
+  end loop;
+end $$;
 
 alter table public.queue enable row level security;
 alter table public.messages enable row level security;
@@ -27,6 +34,11 @@ create policy "queue update soi" on public.queue
 create policy "queue delete soi" on public.queue
   for delete to authenticated
   using (id = auth.uid());
+-- Le client ne choisit jamais son salon : seul le heartbeat (created_at) est
+-- autorisé en écriture directe ; la création de salon passe par find_or_queue().
+revoke insert, update on public.queue from anon, authenticated;
+grant update (created_at) on public.queue to authenticated;
+
 create policy "queue select soi ou salon" on public.queue
   for select to authenticated
   using (id = auth.uid() or (room_id is not null and room_id = public.my_room()));
@@ -59,6 +71,7 @@ language plpgsql
 security definer
 set search_path = public
 as $$
+#variable_conflict use_column
 declare
   v_partner public.queue%rowtype;
   v_room uuid := gen_random_uuid();

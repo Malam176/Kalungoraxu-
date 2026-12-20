@@ -1426,10 +1426,13 @@
         async function reportPartner() {
             if (!currentRoom || !currentPartner) { appendSystem("Aucun partenaire à signaler pour le moment."); return; }
             if (!confirm("Signaler ce partenaire et quitter la discussion ? Il ne pourra plus être mis en relation avec toi.")) return;
+            let reportOk = true;
             try {
-                if (sb) await sb.rpc("report_partner", { p_room: currentRoom });
-            } catch (e) {}
-            appendSystem("Merci, signalement envoyé. On te cherche un autre cousin…");
+                if (sb) { const { error } = await sb.rpc("report_partner", { p_room: currentRoom }); if (error) reportOk = false; }
+            } catch (e) { reportOk = false; }
+            appendSystem(reportOk
+                ? "Merci, signalement envoyé. On te cherche un autre cousin…"
+                : "Le signalement n'a pas pu être enregistré. Écris-nous à kalungoraxu@gmail.com. On te cherche un autre cousin…");
             setTimeout(() => startChat(false), 800);
         }
 

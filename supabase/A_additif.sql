@@ -60,6 +60,7 @@ language plpgsql
 security definer
 set search_path = public
 as $$
+#variable_conflict use_column
 declare
   v_partner public.queue%rowtype;
   v_room uuid := gen_random_uuid();
@@ -110,41 +111,72 @@ revoke all on function public.find_or_queue(uuid, text, text, text) from public;
 grant execute on function public.find_or_queue(uuid, text, text, text) to anon, authenticated;
 
 -- 5. Signalement + blocage en une opération, côté serveur.
---    Le partenaire est retrouvé depuis queue (jamais fourni par le client).
+--    Le partenaire est retrouvé côté serveur (jamais fourni par le client) :
+--    d'abord dans queue ; s'il a déjà quitté le salon, via ses messages.
 create or replace function public.report_partner(p_room uuid)
 returns void
 language plpgsql
 security definer
 set search_path = public
 as $$
+#variable_conflict use_column
 declare
   v_me uuid := auth.uid();
-  v_partner public.queue%rowtype;
+  v_pid uuid;
+  v_ppseudo text;
+  v_peth text;
 begin
   if v_me is null then
     raise exception 'session requise';
-  end if;
-  select * into v_partner from public.queue
-   where room_id = p_room and id <> v_me
-   limit 1;
-  if not found then
-    raise exception 'partenaire introuvable dans ce salon';
   end if;
   -- L'appelant doit bien appartenir au salon signalé.
   if not exists (select 1 from public.queue where id = v_me and room_id = p_room) then
     raise exception 'salon invalide';
   end if;
 
+  select id, pseudo, eth into v_pid, v_ppseudo, v_peth
+    from public.queue
+   where room_id = p_room and id <> v_me
+   limit 1;
+  if v_pid is null then
+    select sender_id, pseudo, eth into v_pid, v_ppseudo, v_peth
+      from public.messages
+     where room_id = p_room and sender_id <> v_me
+     order by created_at desc
+     limit 1;
+  end if;
+  if v_pid is null then
+    raise exception 'partenaire introuvable dans ce salon';
+  end if;
+
   insert into public.reports (room_id, reporter_id, reported_id, reported_pseudo, reported_eth)
-  values (p_room, v_me, v_partner.id, v_partner.pseudo, v_partner.eth);
+  values (p_room, v_me, v_pid, v_ppseudo, v_peth);
 
   insert into public.blocks (blocker, blocked)
-  values (v_me, v_partner.id)
+  values (v_me, v_pid)
   on conflict do nothing;
 end;
 $$;
 revoke all on function public.report_partner(uuid) from public;
 grant execute on function public.report_partner(uuid) to authenticated;
+
+-- 5 bis. Compteurs existants (visits, stats, increment_attempts) : ils étaient
+--    ouverts au rôle anon. Un visiteur connecté (session anonyme) a le rôle
+--    authenticated : sans cette étape, ses visites et tentatives ne seraient
+--    plus comptées, sans aucune erreur visible.
+do $$
+declare r record;
+begin
+  for r in select policyname, tablename from pg_policies
+            where schemaname = 'public' and tablename in ('visits', 'stats')
+              and roles = '{anon}'
+  loop
+    execute format('alter policy %I on public.%I to anon, authenticated', r.policyname, r.tablename);
+  end loop;
+  if to_regprocedure('public.increment_attempts()') is not null then
+    execute 'grant execute on function public.increment_attempts() to anon, authenticated';
+  end if;
+end $$;
 
 -- 6. Nettoyage périodique : messages > 7 jours, queue > 24 h.
 create extension if not exists pg_cron;
