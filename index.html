@@ -453,10 +453,10 @@
                             <p><strong>Responsabilité :</strong> les propos tenus sont de la seule responsabilité de leurs auteurs. Kalungoraxu met en relation des personnes, ne contrôle pas les échanges en temps réel et ne garantit ni la disponibilité continue du service ni le comportement des utilisateurs. En cas de danger immédiat, contacte les services d'urgence de ton pays.</p>
                             <p><strong>Propriété intellectuelle :</strong> le nom, le logo, les textes et le design du site appartiennent à l'éditeur de Kalungoraxu. Les proverbes et salutations traditionnels appartiennent au patrimoine commun des peuples concernés.</p>
                             <p><strong>Modification et droit applicable :</strong> ces conditions peuvent évoluer ; la date de mise à jour figure ci-dessus et continuer à utiliser le site vaut acceptation. Elles sont soumises au droit français.</p>
-                            <p><strong>Politique de confidentialité — en toute transparence.</strong> Kalungoraxu ne demande ni compte, ni nom, ni e-mail, ni numéro de téléphone, et ne vend aucune donnée. Pour te mettre en relation, le site utilise seulement ce que tu choisis de donner : un pseudo (facultatif), l'ethnie que tu sélectionnes, tes messages pendant la discussion et un identifiant de session anonyme généré automatiquement. Des données techniques minimales (comme l'adresse IP) sont traitées par nos hébergeurs pour la sécurité. Des statistiques anonymes comptent le nombre de visites et de tentatives de discussion, sans identifier les personnes. Responsable : l'éditeur de Kalungoraxu, kalungoraxu@gmail.com.</p>
+                            <p><strong>Politique de confidentialité — en toute transparence.</strong> Kalungoraxu ne demande ni compte, ni nom, ni e-mail, ni numéro de téléphone, et ne vend aucune donnée. Pour te mettre en relation, le site utilise seulement ce que tu choisis de donner : un pseudo (facultatif), l'ethnie que tu sélectionnes, tes messages pendant la discussion et un identifiant de session anonyme généré automatiquement. Des données techniques minimales (comme l'adresse IP) sont traitées par nos hébergeurs et par la vérification anti-robots pour la sécurité. Des statistiques anonymes comptent le nombre de visites et de tentatives de discussion, sans identifier les personnes. Responsable : l'éditeur de Kalungoraxu, kalungoraxu@gmail.com.</p>
                             <p><strong>Ethnie d'origine, donnée sensible :</strong> l'origine ethnique est une catégorie particulière de données au sens du RGPD. Elle n'est traitée qu'avec ton consentement explicite (case à cocher avant la discussion), uniquement pour faire fonctionner la mise en relation, les salutations et les proverbes adaptés. Tu peux retirer ton consentement à tout moment en quittant le site ou en écrivant à kalungoraxu@gmail.com.</p>
                             <p><strong>Conservation :</strong> les messages transitent par notre prestataire technique (Supabase) pour l'affichage en direct, ne sont pas exploités à d'autres fins et sont supprimés automatiquement après 7 jours ; pendant la discussion, seules les deux personnes concernées y ont accès. Les données de mise en relation (pseudo, ethnie choisie) sont supprimées sous 24 heures. L'identifiant de session anonyme est supprimé après 30 jours d'inactivité. En cas de signalement, l'identifiant anonyme, le pseudo et l'ethnie des deux personnes sont conservés 6 mois, sans les messages, pour examiner le signalement et empêcher une nouvelle mise en relation. Les données techniques sont conservées par nos hébergeurs pour la sécurité et la prévention des abus.</p>
-                            <p><strong>Destinataires et transferts :</strong> nous ne vendons aucune donnée. Elles sont traitées par nos prestataires techniques : Vercel Inc. (hébergement du site, États-Unis) et Supabase (chat en direct). Elles peuvent être transmises aux autorités si la loi l'exige.</p>
+                            <p><strong>Destinataires et transferts :</strong> nous ne vendons aucune donnée. Elles sont traitées par nos prestataires techniques : Vercel Inc. (hébergement du site, États-Unis), Supabase (chat en direct) et Cloudflare (vérification anti-robots Turnstile, sans cookie publicitaire ni de suivi). Elles peuvent être transmises aux autorités si la loi l'exige.</p>
                             <p><strong>Tes droits :</strong> accès, rectification, effacement, limitation, opposition et retrait du consentement, en écrivant à kalungoraxu@gmail.com. Tu peux aussi saisir l'autorité de protection des données de ton pays (en France, la CNIL).</p>
                             <p><strong>Cookies :</strong> Kalungoraxu n'utilise aucun cookie publicitaire ni de suivi. Seul un stockage local technique est conservé sur ton appareil : un identifiant de session anonyme, nécessaire au fonctionnement du chat.</p>
                             <p><strong>Sécurité :</strong> connexion HTTPS et accès limité aux données. Aucun système n'étant infaillible, ne partage jamais d'informations sensibles dans le chat.</p>
@@ -1293,13 +1293,62 @@
         if (sb) { try { sb.from('visits').insert({}).then(()=>{},()=>{}); } catch(e){} }
         let myId = null;
         let authReady = null;
+
+        // ===== CAPTCHA anti-robots (Cloudflare Turnstile) =====
+        // Clé PUBLIQUE du site (jamais la clé secrète). Vide = CAPTCHA désactivé côté site.
+        const TURNSTILE_SITE_KEY = "0x4AAAAAAG5tyyWDjkGy54z4";
+        let turnstileLoad = null;
+        function loadTurnstile() {
+            if (turnstileLoad) return turnstileLoad;
+            turnstileLoad = new Promise((resolve, reject) => {
+                if (window.turnstile) return resolve(window.turnstile);
+                const s = document.createElement("script");
+                s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+                s.async = true; s.defer = true;
+                s.onload = () => window.turnstile ? resolve(window.turnstile) : reject(new Error("turnstile"));
+                s.onerror = () => { turnstileLoad = null; reject(new Error("turnstile")); };
+                document.head.appendChild(s);
+            });
+            return turnstileLoad;
+        }
+        function getCaptchaToken() {
+            if (!TURNSTILE_SITE_KEY) return Promise.resolve(null);
+            return loadTurnstile().then(ts => new Promise((resolve) => {
+                let box = document.getElementById("captcha-box");
+                if (!box) {
+                    box = document.createElement("div");
+                    box.id = "captcha-box";
+                    box.style.cssText = "position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:9999";
+                    document.body.appendChild(box);
+                }
+                box.innerHTML = "";
+                let finished = false, widgetId = null;
+                const done = (token) => {
+                    if (finished) return;
+                    finished = true;
+                    setTimeout(() => { try { if (widgetId !== null) ts.remove(widgetId); } catch (e) {} box.innerHTML = ""; }, 0);
+                    resolve(token || null);
+                };
+                widgetId = ts.render(box, {
+                    sitekey: TURNSTILE_SITE_KEY,
+                    appearance: "interaction-only",
+                    language: currentLang === "en" ? "en" : "fr",
+                    callback: (t) => done(t),
+                    "error-callback": () => done(null),
+                    "expired-callback": () => done(null),
+                    "timeout-callback": () => done(null)
+                });
+            })).catch(() => null);
+        }
+
         async function ensureAnonymousAuth() {
             if (!sb) return false;
             if (myId) return true;
             if (!authReady) authReady = (async () => {
                 const { data: existing } = await sb.auth.getSession();
                 if (existing && existing.session) { myId = existing.session.user.id; return true; }
-                const { data, error } = await sb.auth.signInAnonymously();
+                const captchaToken = await getCaptchaToken();
+                const { data, error } = await sb.auth.signInAnonymously(captchaToken ? { options: { captchaToken } } : undefined);
                 if (error || !data || !data.session) { authReady = null; return false; }
                 myId = data.session.user.id;
                 return true;
