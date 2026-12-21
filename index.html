@@ -1311,29 +1311,60 @@
             });
             return turnstileLoad;
         }
+        // Fenetre de verification : invisible tant que Cloudflare ne demande rien,
+        // affichee au centre sur fond assombri seulement si une interaction est necessaire.
+        function buildCaptchaOverlay() {
+            const overlay = document.createElement("div");
+            overlay.id = "captcha-overlay";
+            overlay.setAttribute("role", "dialog");
+            overlay.setAttribute("aria-modal", "true");
+            overlay.setAttribute("aria-labelledby", "captcha-title");
+            overlay.style.cssText = "position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,0);pointer-events:none;transition:background .2s";
+            const card = document.createElement("div");
+            card.style.cssText = "background:#FFF8EE;color:#2B1A10;border-radius:18px;padding:20px 18px 16px;max-width:340px;width:100%;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.35);opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s";
+            const title = document.createElement("p");
+            title.id = "captcha-title";
+            title.style.cssText = "font-weight:800;font-size:16px;margin:0 0 4px";
+            title.textContent = currentLang === "en" ? "Quick anti-robot check" : "Vérification rapide anti-robots";
+            const hint = document.createElement("p");
+            hint.style.cssText = "font-size:13px;margin:0 0 14px;opacity:.75";
+            hint.textContent = currentLang === "en" ? "Tick the box to join the chat." : "Coche la case pour rejoindre le chat.";
+            const box = document.createElement("div");
+            box.id = "captcha-box";
+            box.style.cssText = "display:flex;justify-content:center;min-height:0";
+            card.appendChild(title); card.appendChild(hint); card.appendChild(box);
+            overlay.appendChild(card);
+            document.body.appendChild(overlay);
+            return {
+                overlay, box,
+                show() {
+                    overlay.style.background = "rgba(0,0,0,.55)";
+                    overlay.style.pointerEvents = "auto";
+                    card.style.opacity = "1"; card.style.transform = "none";
+                },
+                remove() { overlay.remove(); }
+            };
+        }
         function getCaptchaToken() {
             if (!TURNSTILE_SITE_KEY) return Promise.resolve(null);
             return loadTurnstile().then(ts => new Promise((resolve) => {
-                let box = document.getElementById("captcha-box");
-                if (!box) {
-                    box = document.createElement("div");
-                    box.id = "captcha-box";
-                    box.style.cssText = "position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:9999";
-                    document.body.appendChild(box);
-                }
-                box.innerHTML = "";
+                const old = document.getElementById("captcha-overlay");
+                if (old) old.remove();
+                const ui = buildCaptchaOverlay();
                 let finished = false, widgetId = null;
                 const done = (token) => {
                     if (finished) return;
                     finished = true;
-                    setTimeout(() => { try { if (widgetId !== null) ts.remove(widgetId); } catch (e) {} box.innerHTML = ""; }, 0);
+                    setTimeout(() => { try { if (widgetId !== null) ts.remove(widgetId); } catch (e) {} ui.remove(); }, 0);
                     resolve(token || null);
                 };
-                widgetId = ts.render(box, {
+                widgetId = ts.render(ui.box, {
                     sitekey: TURNSTILE_SITE_KEY,
                     appearance: "interaction-only",
+                    size: "flexible",
                     language: currentLang === "en" ? "en" : "fr",
                     callback: (t) => done(t),
+                    "before-interactive-callback": () => ui.show(),
                     "error-callback": () => done(null),
                     "expired-callback": () => done(null),
                     "timeout-callback": () => done(null)
