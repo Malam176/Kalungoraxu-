@@ -25,15 +25,26 @@
     <meta name="twitter:title" content="Kalungoraxu — La fraternité africaine en direct 🌍">
     <meta name="twitter:description" content="La fraternité africaine en direct, enracinée dans le cousinage à plaisanterie.">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
-    <!-- Chargement de Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Styles Tailwind compilés (styles.css, généré par tools/build-css.mjs).
+         Les navigateurs anciens qui ne les gèrent pas chargent à la place l'ancien CDN Tailwind. -->
+    <link rel="stylesheet" href="/styles.css?v=1" id="tw-css">
+    <script>
+        (function () {
+            var ok = window.CSS && CSS.supports && CSS.supports("color", "color-mix(in srgb, red, blue)")
+                && "CSSLayerBlockRule" in window && "registerProperty" in CSS;
+            if (!ok) {
+                document.getElementById("tw-css").disabled = true;
+                document.write('<script src="https://cdn.tailwindcss.com"><\/script>');
+            }
+        })();
+    </script>
     <!-- Polices typographiques chaleureuses et éditoriales -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <script>
-        tailwind.config = {
+        if (window.tailwind) tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: {
