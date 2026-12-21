@@ -17,6 +17,12 @@
     <meta property="og:image:height" content="630">
     <link rel="canonical" href="https://kalungoraxu.vercel.app/">
     <meta name="theme-color" content="#FAF6F0">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Kalungoraxu">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:image:alt" content="Kalungoraxu — La fraternité africaine en direct">
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Kalungoraxu","url":"https://kalungoraxu.vercel.app/","inLanguage":["fr","en","wo","ff","bm","snk"]}</script>
@@ -1503,9 +1509,12 @@
                 .on("postgres_changes", { event: "INSERT", schema: "public", table: "messages", filter: "room_id=eq." + roomId },
                     (payload) => {
                         const m = payload.new;
-                        if (m.sender_id !== myId) { if (currentPartner) currentPartner.id = m.sender_id; appendMessage("partner", cleanText(m.text)); if (document.hidden && navigator.vibrate) navigator.vibrate(80); }
+                        if (m.sender_id !== myId) { if (currentPartner) currentPartner.id = m.sender_id; hidePartnerTyping(); appendMessage("partner", cleanText(m.text)); if (document.hidden && navigator.vibrate) navigator.vibrate(80); }
                     })
                 .on("presence", { event: "sync" }, onRoomPresenceChange)
+                .on("broadcast", { event: "typing" }, ({ payload }) => {
+                    if (payload && payload.id !== myId) showPartnerTyping();
+                })
                 .subscribe(async (status) => {
                     if (status === "SUBSCRIBED") {
                         try { await roomChannel.track({ online_at: new Date().toISOString() }); } catch (e) {}
@@ -1523,6 +1532,31 @@
         function resetRoomPresenceState() {
             partnerSeen = false; partnerLeft = false;
             if (partnerGoneTimer) { clearTimeout(partnerGoneTimer); partnerGoneTimer = null; }
+            if (typingTimer) { clearTimeout(typingTimer); typingTimer = null; }
+            lastTypingSent = 0;
+        }
+
+        // ===== Indicateur « en train d'écrire » =====
+        let typingTimer = null, lastTypingSent = 0;
+        function showPartnerTyping() {
+            if (partnerLeft || !currentRoom) return;
+            const city = document.getElementById("partner-city");
+            if (city) city.textContent = "En train d'écrire…";
+            if (typingTimer) clearTimeout(typingTimer);
+            typingTimer = setTimeout(hidePartnerTyping, 3500);
+        }
+        function hidePartnerTyping() {
+            if (typingTimer) { clearTimeout(typingTimer); typingTimer = null; }
+            if (partnerLeft || !currentRoom) return;
+            const city = document.getElementById("partner-city");
+            if (city && city.textContent === "En train d'écrire…") city.textContent = "Connecté en direct";
+        }
+        function notifyTyping() {
+            if (!msgChannel || !currentRoom || partnerLeft) return;
+            const now = Date.now();
+            if (now - lastTypingSent < 2000) return;
+            lastTypingSent = now;
+            try { msgChannel.send({ type: "broadcast", event: "typing", payload: { id: myId } }); } catch (e) {}
         }
         function partnerIsPresent() {
             if (!msgChannel) return false;
@@ -1667,6 +1701,11 @@
             updateIdentityPreview();
             setLanguage("fr");
             initPresence();
+            const chatInputEl = document.getElementById("chatInput");
+            if (chatInputEl) chatInputEl.addEventListener("input", () => { if (chatInputEl.value.trim()) notifyTyping(); });
+            if ("serviceWorker" in navigator) {
+                window.addEventListener("load", () => { navigator.serviceWorker.register("/sw.js").catch(() => {}); });
+            }
         });
 Object.values(UI_STRINGS).forEach(t => t.ethCount = t.ethCount.replace(/\d+/, ETHNICITIES.length));    </script>
 </body>
