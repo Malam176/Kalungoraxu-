@@ -1,104 +1,76 @@
-# Kalungoraxu — activer le chat réel (Supabase, gratuit)
+# Kalungoraxu — configuration Supabase
 
-Le site ne contient plus aucun élément fictif : pas de faux compteur,
-pas de partenaire simulé. Le chat réel passe par Supabase (gratuit).
+Mise à jour du 21 décembre 2026. Ce document décrit la configuration **réelle**
+en production (projet `amonxnflbvdjwoffcvpx`, région Paris) et la façon de la
+recréer à l'identique sur un projet neuf.
 
-## Étapes (5 minutes)
+> ⚠️ Ne réutilisez jamais l'ancienne version de ce fichier : elle créait des règles
+> d'accès ouvertes (« queue libre », « messages libre ») qui laissaient n'importe
+> qui lire et écrire tous les messages.
 
-1. Va sur https://supabase.com et crée un compte (gratuit).
-2. Crée un nouveau projet, par exemple `kalungoraxu`.
-3. Dans le menu de gauche, ouvre **SQL Editor**, colle tout le SQL
-   ci-dessous, puis clique sur **Run**.
-4. Va dans **Settings → API** et copie :
-   - **Project URL** (ex. `https://xxxx.supabase.co`)
-   - **anon public key** (la clé publique, pas la `service_role`)
-5. Envoie ces deux valeurs à Muse, ou colle-les dans `index.html`
-   aux lignes `SUPABASE_URL` et `SUPABASE_ANON_KEY`.
+## Comment le chat est protégé
 
-C'est tout : le compteur « en direct » affichera le vrai nombre de
-visiteurs connectés, et « Lancer la discussion » mettra en relation
-de vraies personnes.
+- **Identité** : chaque visiteur reçoit une session anonyme Supabase
+  (`signInAnonymously`). Son identifiant (`auth.uid()`) sert d'identité dans le chat.
+- **Anti-robots** : la création d'une session exige un jeton Cloudflare Turnstile.
+  Sans jeton valide, Supabase refuse la connexion.
+- **Salons privés** : seules les deux personnes d'un salon peuvent lire et écrire
+  ses messages, et uniquement en leur propre nom (règles RLS du fichier B).
+- **Mise en relation** : uniquement via la fonction `find_or_queue`, qui vérifie
+  la session et exclut les personnes bloquées. Le client ne peut pas choisir
+  son salon.
+- **Signalement** : `report_partner` enregistre le signalement et bloque la
+  personne côté serveur.
+- **Nettoyage automatique** (chaque jour à 05h17, heure de Paris) :
+  messages après 7 jours, file d'attente après 24 heures, signalements et
+  blocages après 6 mois, sessions anonymes après 30 jours d'inactivité.
+  Ces durées doivent rester identiques à la politique de confidentialité du site.
 
-## SQL à exécuter
+## Fichiers SQL (dossier `supabase/`)
+
+| Fichier | Rôle |
+|---|---|
+| `0_base.sql` | Tables, compteurs et temps réel. Pour un projet **neuf** uniquement. |
+| `A_additif.sql` | Fonctions `my_room`, `find_or_queue`, `report_partner`, table `blocks`. |
+| `B_verrouillage.sql` | Règles d'accès privées (salons) et session obligatoire. |
+| `C_nettoyage_optionnel.sql` | Nettoyage automatique quotidien (extension `pg_cron`). |
+
+En production, A, B et C ont été appliqués le 21 décembre 2026 ; les tables de
+base existaient déjà.
+
+## Recréer le projet de zéro
+
+1. Créez un projet sur https://supabase.com (gratuit).
+2. **Authentication → Sign In / Providers** : activez **Allow anonymous sign-ins**.
+3. **SQL Editor** : exécutez, dans cet ordre et un par un,
+   `0_base.sql`, `A_additif.sql`, `B_verrouillage.sql`, puis `C_nettoyage_optionnel.sql`.
+4. **Settings → API** : copiez l'URL du projet et la clé **publishable / anon**
+   (jamais la clé `service_role`) dans `index.html` (`SUPABASE_URL`, `SUPABASE_ANON_KEY`).
+5. **CAPTCHA** :
+   - Cloudflare → **Turnstile** → widget pour le domaine du site, mode **Managed**.
+   - Mettez la **Site Key** (publique) dans `index.html` (`TURNSTILE_SITE_KEY`).
+   - Publiez le site **avant** l'étape suivante, sinon plus personne ne pourra se connecter.
+   - Supabase → **Authentication → Attack Protection** : activez le CAPTCHA,
+     fournisseur **Turnstile by Cloudflare**, collez la **Secret Key**.
+6. Testez avec deux appareils : mise en relation, messages en direct dans les
+   deux sens, bouton Signaler, et message quand l'autre personne part.
+
+## Secrets
+
+- La **Secret Key** Turnstile et la clé `service_role` Supabase ne doivent jamais
+  apparaître dans le code, dans GitHub ni dans une conversation.
+- La clé publishable Supabase et la Site Key Turnstile sont publiques par
+  conception : c'est normal qu'elles soient dans `index.html`.
+
+## Contrôle rapide en cas de doute
+
+Dans le SQL Editor, aucune règle ouverte ne doit exister sur les tables du chat :
 
 ```sql
-create table if not exists public.queue (
-  id uuid primary key,
-  pseudo text not null,
-  eth text not null,
-  target text not null default 'surprise',
-  room_id uuid,
-  created_at timestamptz not null default now()
-);
-
-create table if not exists public.messages (
-  id bigint generated always as identity primary key,
-  room_id uuid not null,
-  sender_id uuid not null,
-  pseudo text not null,
-  eth text not null,
-  text text not null check (char_length(text) <= 1000),
-  created_at timestamptz not null default now()
-);
-
-alter table public.queue enable row level security;
-alter table public.messages enable row level security;
-
-create policy "queue libre" on public.queue
-  for all using (true) with check (true);
-create policy "messages libre" on public.messages
-  for all using (true) with check (true);
-
-alter publication supabase_realtime add table public.messages;
-alter publication supabase_realtime add table public.queue;
-
--- Mise en relation atomique : trouve un cousin en attente ou entre en file.
-create or replace function public.find_or_queue(
-  p_id uuid, p_pseudo text, p_eth text, p_target text
-) returns table (room_id uuid, partner_pseudo text, partner_eth text)
-language plpgsql security definer as $$
-declare
-  v_partner public.queue%rowtype;
-  v_room uuid := gen_random_uuid();
-begin
-  -- Nettoyage des attentes de plus de 10 minutes
-  delete from public.queue
-   where room_id is null and created_at < now() - interval '10 minutes';
-
-  select * into v_partner from public.queue
-   where room_id is null
-     and id <> p_id
-     and eth <> p_eth
-     and (p_target = 'surprise' or eth = p_target)
-     and (target = 'surprise' or target = p_eth)
-   order by created_at
-   limit 1
-   for update skip locked;
-
-  if found then
-    update public.queue set room_id = v_room where id = v_partner.id;
-    insert into public.queue (id, pseudo, eth, target, room_id)
-    values (p_id, p_pseudo, p_eth, p_target, v_room)
-    on conflict (id) do update
-      set pseudo = excluded.pseudo, eth = excluded.eth,
-          target = excluded.target, room_id = excluded.room_id,
-          created_at = now();
-    return query select v_room, v_partner.pseudo, v_partner.eth;
-  else
-    insert into public.queue (id, pseudo, eth, target, room_id)
-    values (p_id, p_pseudo, p_eth, p_target, null)
-    on conflict (id) do update
-      set pseudo = excluded.pseudo, eth = excluded.eth,
-          target = excluded.target, room_id = null, created_at = now();
-    return query select null::uuid, null::text, null::text;
-  end if;
-end;
-$$;
+select tablename, policyname
+  from pg_policies
+ where schemaname = 'public'
+   and tablename in ('queue', 'messages', 'reports')
+   and (qual = 'true' or with_check = 'true');
+-- Résultat attendu : aucune ligne.
 ```
-
-## Notes
-
-- Les politiques ci-dessus sont ouvertes (chat public anonyme).
-  Pour durcir plus tard : comptes utilisateurs, modération,
-  signalement, suppression automatique des messages anciens.
-- Le plan gratuit de Supabase suffit largement pour démarrer.
