@@ -1,0 +1,35 @@
+# Kalungoraxu — consignes de travail
+
+Site statique (un seul `index.html`) hébergé sur Vercel, chat en direct via Supabase.
+Langue du propriétaire : français. Réponses courtes, il lit sur téléphone.
+
+## Styles (obligatoire)
+
+Les styles Tailwind sont compilés dans `styles.css`. Après **toute** modification
+de classes dans `index.html` (ajout, changement ou suppression), régénérer :
+
+```
+node tools/build-css.mjs [chemin/vers/tailwindcss v4]
+```
+
+puis vérifier qu'aucune classe utilisée n'est sans style, et committer `styles.css`
+avec `index.html`. Ne jamais modifier `styles.css` à la main.
+
+## Base de données (production)
+
+- Configuration et procédure : `SUPABASE_SETUP.md`. Schéma : `supabase/0_base.sql`, puis A, B, C.
+- Ne rien écrire en production sans l'accord explicite du propriétaire. Lire d'abord,
+  tester sur une copie, prévoir un retour arrière.
+- Ne jamais recréer de règle d'accès ouverte (`using (true)`) sur `queue`, `messages` ou `reports`.
+- Les durées de conservation (messages 7 j, file 24 h, signalements et blocages 6 mois,
+  sessions anonymes 30 j d'inactivité) doivent rester identiques à la politique
+  de confidentialité affichée sur le site.
+
+## GitHub
+
+Travailler sur une branche, ouvrir une PR, et ne fusionner qu'avec l'accord du propriétaire.
+
+## Secrets
+
+Jamais de Secret Key Turnstile ni de clé `service_role` Supabase dans le code ou en conversation.
+La clé publishable Supabase et la Site Key Turnstile sont publiques par conception.
