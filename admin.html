@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Kalungoraxu — Signalements</title>
+    <meta name="theme-color" content="#FAF6F0">
+    <style>
+        :root { color-scheme: only light; }
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #1D1611; color: #1D1611; }
+        main { max-width: 640px; margin: 0 auto; padding: 12px; }
+        .card { background: #FAF6F0; border: 2px solid #1D1611; border-radius: 16px; padding: 16px; margin-bottom: 12px; box-shadow: 0 3px 0 0 #1D1611; }
+        h1 { font-size: 20px; margin: 0 0 4px; }
+        h2 { font-size: 16px; margin: 0 0 10px; }
+        p { margin: 0 0 10px; font-size: 14px; line-height: 1.45; }
+        .muted { color: #4F4238; font-size: 13px; }
+        input[type=email] { width: 100%; padding: 12px; font-size: 16px; border: 2px solid #DFD3C3; border-radius: 12px; background: #fff; margin-bottom: 10px; }
+        button { font: inherit; font-weight: 800; font-size: 14px; border-radius: 12px; border: 2px solid #1D1611; padding: 10px 14px; cursor: pointer; background: #C85A32; color: #fff; }
+        button.light { background: #FFFDF9; color: #1D1611; }
+        button:disabled { opacity: .5; cursor: default; }
+        .row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid #DFD3C3; }
+        .row:first-of-type { border-top: 0; }
+        .who { font-size: 14px; font-weight: 700; }
+        .meta { font-size: 12px; color: #4F4238; }
+        .bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+        .hidden { display: none; }
+        #msg { font-weight: 700; }
+        #captcha-box { display: flex; justify-content: center; margin: 6px 0 10px; }
+    </style>
+</head>
+<body>
+<main>
+    <div class="card">
+        <div class="bar">
+            <div>
+                <h1>Signalements</h1>
+                <p class="muted" style="margin:0">Espace privé de l'équipe Kalungoraxu</p>
+            </div>
+            <button id="logout" class="light hidden" type="button">Déconnexion</button>
+        </div>
+    </div>
+
+    <div class="card" id="msg-card"><p id="msg">Chargement…</p></div>
+
+    <div class="card hidden" id="login">
+        <h2>Connexion</h2>
+        <p class="muted">Saisis l'adresse de l'administrateur : tu recevras un lien de connexion par e-mail. Aucun mot de passe.</p>
+        <form id="login-form">
+            <input id="email" type="email" autocomplete="email" required placeholder="adresse@exemple.com" aria-label="Adresse e-mail">
+            <div id="captcha-box"></div>
+            <button id="send" type="submit">Recevoir le lien</button>
+        </form>
+    </div>
+
+    <div class="card hidden" id="reports-card">
+        <div class="bar"><h2>Signalements</h2><button id="refresh" class="light" type="button">Actualiser</button></div>
+        <div id="reports"></div>
+    </div>
+
+    <div class="card hidden" id="blocks-card">
+        <h2>Blocages actifs</h2>
+        <p class="muted">Un blocage empêche deux personnes d'être de nouveau mises en relation. Il est supprimé automatiquement après 6 mois.</p>
+        <div id="blocks"></div>
+    </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+    const SUPABASE_URL = "https://amonxnflbvdjwoffcvpx.supabase.co";
+    const SUPABASE_ANON_KEY = "sb_publishable_Co-l7VGy7VJnTNp74TZWxA_LPrFuYyC";
+    const TURNSTILE_SITE_KEY = "0x4AAAAAAG5tyyWDjkGy54z4";
+
+    const $ = (id) => document.getElementById(id);
+    const show = (id, on) => $(id).classList.toggle("hidden", !on);
+    const say = (t) => { $("msg").textContent = t; show("msg-card", !!t); };
+    const esc = (t) => String(t ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const short = (id) => id ? String(id).slice(0, 8) : "—";
+    const when = (d) => new Date(d).toLocaleString("fr-FR", { dateStyle: "medium", timeStyle: "short" });
+
+    const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+    // CAPTCHA Turnstile (obligatoire pour toute connexion depuis son activation dans Supabase)
+    let captchaToken = null, widgetId = null;
+    function renderCaptcha() {
+        if (!window.turnstile || widgetId !== null) return;
+        widgetId = turnstile.render("#captcha-box", {
+            sitekey: TURNSTILE_SITE_KEY, language: "fr",
+            callback: (t) => { captchaToken = t; },
+            "expired-callback": () => { captchaToken = null; },
+            "error-callback": () => { captchaToken = null; }
+        });
+    }
+    window.onTurnstileLoad = renderCaptcha;
+
+    async function sendLink(e) {
+        e.preventDefault();
+        const email = $("email").value.trim();
+        if (!email) return;
+        if (!captchaToken) { say("Patiente une seconde : la vérification anti-robots n'est pas terminée."); return; }
+        $("send").disabled = true;
+        const { error } = await sb.auth.signInWithOtp({
+            email,
+            options: { emailRedirectTo: location.origin + "/admin.html", captchaToken, shouldCreateUser: true }
+        });
+        captchaToken = null;
+        if (window.turnstile && widgetId !== null) turnstile.reset(widgetId);
+        $("send").disabled = false;
+        say(error ? "Envoi impossible : " + error.message : "Lien envoyé. Ouvre ta boîte mail sur ce téléphone et touche le lien.");
+    }
+
+    async function loadData() {
+        say("");
+        const [{ data: reports, error: e1 }, { data: blocks, error: e2 }] = await Promise.all([
+            sb.from("reports").select("id, created_at, reporter_id, reported_id, reported_pseudo, reported_eth").order("created_at", { ascending: false }),
+            sb.from("blocks").select("blocker, blocked, created_at").order("created_at", { ascending: false })
+        ]);
+        if (e1 || e2) { say("Lecture impossible : " + (e1 || e2).message); return; }
+
+        $("reports").innerHTML = reports.length ? reports.map(r => `
+            <div class="row">
+                <div>
+                    <div class="who">${esc(r.reported_pseudo || "Anonyme")} • ${esc(r.reported_eth || "?")}</div>
+                    <div class="meta">${when(r.created_at)} — signalé par ${short(r.reporter_id)}, personne ${short(r.reported_id)}</div>
+                </div>
+                <button class="light" type="button" data-report="${r.id}">Supprimer</button>
+            </div>`).join("") : '<p class="muted">Aucun signalement.</p>';
+
+        $("blocks").innerHTML = blocks.length ? blocks.map(b => `
+            <div class="row">
+                <div>
+                    <div class="who">${short(b.blocker)} a bloqué ${short(b.blocked)}</div>
+                    <div class="meta">${when(b.created_at)}</div>
+                </div>
+                <button class="light" type="button" data-blocker="${b.blocker}" data-blocked="${b.blocked}">Lever</button>
+            </div>`).join("") : '<p class="muted">Aucun blocage.</p>';
+
+        show("reports-card", true); show("blocks-card", true);
+    }
+
+    document.addEventListener("click", async (e) => {
+        const t = e.target.closest("button");
+        if (!t) return;
+        if (t.dataset.report) {
+            if (!confirm("Supprimer ce signalement ? Le blocage associé reste actif.")) return;
+            const { error } = await sb.from("reports").delete().eq("id", t.dataset.report);
+            if (error) say("Suppression impossible : " + error.message); else loadData();
+        } else if (t.dataset.blocker) {
+            if (!confirm("Lever ce blocage ? Ces deux personnes pourront de nouveau être mises en relation.")) return;
+            const { error } = await sb.from("blocks").delete().eq("blocker", t.dataset.blocker).eq("blocked", t.dataset.blocked);
+            if (error) say("Opération impossible : " + error.message); else loadData();
+        }
+    });
+
+    async function start() {
+        const { data } = await sb.auth.getSession();
+        const user = data && data.session && data.session.user;
+        if (!user || user.is_anonymous) {
+            show("login", true); say(""); renderCaptcha();
+            return;
+        }
+        show("logout", true);
+        const { data: isAdmin, error } = await sb.rpc("is_admin");
+        if (error || !isAdmin) {
+            say("Ce compte (" + (user.email || "sans e-mail") + ") n'a pas accès à cet espace.");
+            return;
+        }
+        loadData();
+    }
+
+    $("login-form").addEventListener("submit", sendLink);
+    $("refresh").addEventListener("click", loadData);
+    $("logout").addEventListener("click", async () => { await sb.auth.signOut(); location.reload(); });
+    sb.auth.onAuthStateChange((event) => { if (event === "SIGNED_IN" && !$("login").classList.contains("hidden")) { show("login", false); start(); } });
+    start();
+</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onTurnstileLoad&render=explicit" async defer></script>
+</body>
+</html>

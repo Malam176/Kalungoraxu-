@@ -34,6 +34,8 @@ recréer à l'identique sur un projet neuf.
 | `A_additif.sql` | Fonctions `my_room`, `find_or_queue`, `report_partner`, table `blocks`. |
 | `B_verrouillage.sql` | Règles d'accès privées (salons) et session obligatoire. |
 | `C_nettoyage_optionnel.sql` | Nettoyage automatique quotidien (extension `pg_cron`). |
+| `D_admin.sql` | Page privée `admin.html` : accès aux signalements réservé à l'adresse inscrite dans `public.admins`. |
+| `E_alerte.sql` + `functions/alerte-signalement` | Alerte e-mail à chaque signalement (Resend), sans donnée personnelle dans l'e-mail. |
 
 En production, A, B et C ont été appliqués le 21 décembre 2026 ; les tables de
 base existaient déjà.
@@ -43,7 +45,8 @@ base existaient déjà.
 1. Créez un projet sur https://supabase.com (gratuit).
 2. **Authentication → Sign In / Providers** : activez **Allow anonymous sign-ins**.
 3. **SQL Editor** : exécutez, dans cet ordre et un par un,
-   `0_base.sql`, `A_additif.sql`, `B_verrouillage.sql`, puis `C_nettoyage_optionnel.sql`.
+   `0_base.sql`, `A_additif.sql`, `B_verrouillage.sql`, `C_nettoyage_optionnel.sql`, `D_admin.sql`
+   (puis inscrire l'adresse admin dans `public.admins`) et `E_alerte.sql`.
 4. **Settings → API** : copiez l'URL du projet et la clé **publishable / anon**
    (jamais la clé `service_role`) dans `index.html` (`SUPABASE_URL`, `SUPABASE_ANON_KEY`).
 5. **CAPTCHA** :
