@@ -1,0 +1,17 @@
+{
+  "name": "Kalungoraxu — La fraternité africaine en direct",
+  "short_name": "Kalungoraxu",
+  "description": "Discute en direct avec un frère ou une sœur d'une autre culture africaine, dans l'esprit du cousinage à plaisanterie.",
+  "lang": "fr",
+  "start_url": "/?source=appli",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1D1611",
+  "theme_color": "#FAF6F0",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
