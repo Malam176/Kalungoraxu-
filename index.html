@@ -509,9 +509,9 @@
                     <button
                         type="button"
                         onclick="startChat(false)"
-                        class="ml-auto translate-x-4 px-3 py-1.5 rounded-xl bg-ochre text-ebony text-xs font-black border border-white/30 hover:brightness-110 transition-all shrink-0 cursor-pointer"
+                        class="ml-auto px-3 py-1.5 rounded-xl bg-ochre text-ebony text-xs font-black border border-white/30 hover:brightness-110 transition-all shrink-0 cursor-pointer"
                     >
-                        🔄 <span id="ui-next-cousin">Changer de partenaire</span>
+                        🔄 <span id="ui-next-cousin">Changer</span>
                     </button>
                 </div>
 
@@ -558,8 +558,8 @@
                             id="chatInput" maxlength="1000"
                             type="text"
                             autocomplete="off"
-                            placeholder="Écris ton message à ton cousin..."
-                            class="flex-1 px-4 py-2.5 rounded-xl bg-cream border-2 border-ebony focus:bg-white focus:outline-none text-sm font-bold text-ebony"
+                            placeholder="Écris ton message…"
+                            class="flex-1 min-w-0 px-4 py-2.5 rounded-xl bg-cream border-2 border-ebony focus:bg-white focus:outline-none text-sm font-bold text-ebony"
                         />
                         <button
                             type="submit"
@@ -921,9 +921,9 @@
                 traditionTitle: "TRADITION VIVANTE — Qu'est-ce que le Kalungoraxu ?",
                 traditionDesc: "Le mot Kalungoraxu est un mot soninké qui désigne une alliance ancestrale sacrée de cousinage à plaisanterie entre peuples d'Afrique (Kalungoraxu en soninké, Sanankuya, Kal, Dendiraagal, Sinankunya). On se taquine avec bienveillance pour désamorcer les tensions, célébrer nos racines et sceller la fraternité.",
                 backBtn: "Retour",
-                nextCousin: "Changer de partenaire",
+                nextCousin: "Changer",
                 sendBtn: "Envoyer",
-                chatPlaceholder: "Écris ton message à ton cousin...",
+                chatPlaceholder: "Écris ton message…",
             },
             en: {
                 subtitle: "African Brotherhood Live Chat • rooted in joking kinship",
@@ -947,7 +947,7 @@
                 backBtn: "Back",
                 nextCousin: "Switch partner",
                 sendBtn: "Send",
-                chatPlaceholder: "Write a message to your cousin...",
+                chatPlaceholder: "Write your message…",
             },
             wo: {
                 subtitle: "Kal ak njaay-njaay ci jàmm • Live Joking-Kinship Cultural Chat",
@@ -1461,8 +1461,8 @@
                 return;
             }
 
-            document.getElementById("partner-name").textContent = "Recherche d'un frère, d'une sœur…";
-            document.getElementById("partner-city").textContent = "En attente d'une vraie personne connectée";
+            document.getElementById("partner-name").textContent = "Recherche en cours…";
+            document.getElementById("partner-city").textContent = "En attente…";
             (document.getElementById("alliance-text")||{}).textContent = "Kalungoraxu : on te met en relation avec un frère ou une sœur d'une autre culture.";
             appendSystem("On cherche un frère ou une sœur connecté en ce moment… Reste sur cette page.");
             if (!(await ensureAnonymousAuth())) { appendSystem("Connexion sécurisée impossible pour le moment. Vérifie ta connexion puis réessaie."); return; }
