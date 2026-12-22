@@ -1304,8 +1304,16 @@
         // =========================================================================
         const SUPABASE_URL = "https://amonxnflbvdjwoffcvpx.supabase.co";       // ex. https://xxxx.supabase.co
         const SUPABASE_ANON_KEY = "sb_publishable_Co-l7VGy7VJnTNp74TZWxA_LPrFuYyC";  // cle publique "anon" du projet
+        // Copie de la session en mémoire : certains navigateurs (iPhone, navigation privée)
+        // peuvent perdre le stockage en cours de visite, et le chat perdait alors sa session.
+        const memoryStore = {};
+        const sessionStore = {
+            getItem(k) { try { const v = localStorage.getItem(k); if (v !== null) return v; } catch (e) {} return k in memoryStore ? memoryStore[k] : null; },
+            setItem(k, v) { memoryStore[k] = v; try { localStorage.setItem(k, v); } catch (e) {} },
+            removeItem(k) { delete memoryStore[k]; try { localStorage.removeItem(k); } catch (e) {} }
+        };
         const sb = (SUPABASE_URL && SUPABASE_ANON_KEY && window.supabase)
-            ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+            ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { storage: sessionStore } }) : null;
         if (sb) { try { sb.from('visits').insert({}).then(()=>{},()=>{}); } catch(e){} }
         let myId = null;
         let authReady = null;
@@ -1390,7 +1398,13 @@
 
         async function ensureAnonymousAuth() {
             if (!sb) return false;
-            if (myId) return true;
+            if (myId) {
+                // La session peut avoir disparu depuis : on vérifie, et on en recrée une si besoin.
+                const pending = authReady;
+                const { data: current } = await sb.auth.getSession();
+                if (current && current.session) { myId = current.session.user.id; return true; }
+                if (authReady === pending) { myId = null; authReady = null; }
+            }
             if (!authReady) authReady = (async () => {
                 const { data: existing } = await sb.auth.getSession();
                 if (existing && existing.session) { myId = existing.session.user.id; return true; }
@@ -1415,6 +1429,8 @@
         async function initPresence() {
             if (!sb) { setLiveCount(null); return; }
             if (!(await ensureAnonymousAuth())) { setLiveCount(null); return; }
+            // Page rechargée : effacer une ancienne place restée dans la file.
+            if (!searching) sb.from("queue").delete().eq("id", myId).is("room_id", null).then(() => {}, () => {});
             presenceChannel = sb.channel("kalungoraxu-presence", { config: { presence: { key: myId } } });
             presenceChannel.on("presence", { event: "sync" }, () => {
                 const state = presenceChannel.presenceState();
@@ -1454,7 +1470,8 @@
             chatBox.innerHTML = "";
             currentPartner = null; currentRoom = null;
             // Quitter proprement l'ancien salon : le partenaire est prévenu et on ne reçoit plus ses messages.
-            if (queuePoll) { clearInterval(queuePoll); queuePoll = null; }
+            stopSearch();
+            const launch = searchSeq;
             if (sb && msgChannel) { sb.removeChannel(msgChannel); msgChannel = null; }
             resetRoomPresenceState();
 
@@ -1469,28 +1486,76 @@
             document.getElementById("partner-name").textContent = "Recherche en cours…";
             document.getElementById("partner-city").textContent = "En attente…";
             (document.getElementById("alliance-text")||{}).textContent = "Kalungoraxu : on te met en relation avec un frère ou une sœur d'une autre culture.";
-            appendSystem("On cherche un frère ou une sœur connecté en ce moment… Reste sur cette page.");
+            appendSystem("On cherche un frère ou une sœur connecté en ce moment… Garde cette page ouverte à l'écran.");
             if (!(await ensureAnonymousAuth())) { appendSystem("Connexion sécurisée impossible pour le moment. Vérifie ta connexion puis réessaie."); return; }
+            if (launch !== searchSeq) return; // retour ou nouvelle recherche entre-temps
 
             try { sb.rpc("increment_attempts").then(()=>{},()=>{}); } catch(e){}
-            const { data, error } = await sb.rpc("find_or_queue", {
-                p_id: myId, p_pseudo: myPseudo, p_eth: myEth.id, p_target: targetEthnicityId
-            });
-            if (error) { appendSystem("Oups, la recherche a échoué. Réessaie dans un instant."); return; }
-            const row = Array.isArray(data) ? data[0] : data;
-            if (row && row.room_id) { await joinRoom(row.room_id, row.partner_pseudo, row.partner_eth, sendInitialGreeting, row.partner_id); return; }
-
-            // En file d'attente : on surveille l'arrivee d'un partenaire
-            queuePoll = setInterval(async () => {
-                await sb.from("queue").update({ created_at: new Date().toISOString() }).eq("id", myId).is("room_id", null);
-                const { data: q } = await sb.from("queue").select("*").eq("id", myId).single();
-                if (q && q.room_id) {
-                    clearInterval(queuePoll); queuePoll = null;
-                    const { data: partner } = await sb.from("queue").select("*").eq("room_id", q.room_id).neq("id", myId).single();
-                    await joinRoom(q.room_id, partner ? partner.pseudo : "Cousin", partner ? partner.eth : "surprise", sendInitialGreeting, partner ? partner.id : null);
-                }
-            }, 2000);
+            const seq = ++searchSeq;
+            searching = { seq, myPseudo, ethId: myEth.id, target: targetEthnicityId, sendInitialGreeting };
+            const first = await askForPartner(searching);
+            if (seq !== searchSeq) return;
+            if (first === "error") { searching = null; appendSystem("Oups, la recherche a échoué. Réessaie dans un instant."); return; }
+            if (first === "joined") return;
+            // En file d'attente : on surveille l'arrivée d'un partenaire
+            queuePoll = setInterval(pollQueue, 2000);
         }
+
+        // ===== Recherche d'un partenaire =====
+        let searchSeq = 0, searching = null, pollBusy = false, accessToken = null;
+        if (sb) sb.auth.onAuthStateChange((event, session) => { accessToken = session ? session.access_token : null; });
+
+        async function askForPartner(search) {
+            const ask = () => sb.rpc("find_or_queue", {
+                p_id: myId, p_pseudo: search.myPseudo, p_eth: search.ethId, p_target: search.target
+            });
+            let { data, error } = await ask();
+            if (error && await ensureAnonymousAuth()) ({ data, error } = await ask());
+            if (search.seq !== searchSeq) {
+                // Retour touché pendant la demande : ne pas laisser une place vide dans la file.
+                if (!searching && !currentRoom) await sb.from("queue").delete().eq("id", myId).is("room_id", null);
+                return "stale";
+            }
+            if (error) return "error";
+            const row = Array.isArray(data) ? data[0] : data;
+            if (!row || !row.room_id) return "waiting";
+            stopSearch();
+            await joinRoom(row.room_id, row.partner_pseudo, row.partner_eth, search.sendInitialGreeting, row.partner_id);
+            return "joined";
+        }
+        function stopSearch() {
+            searchSeq++; searching = null;
+            if (queuePoll) { clearInterval(queuePoll); queuePoll = null; }
+        }
+        async function pollQueue() {
+            const search = searching;
+            if (!search || pollBusy || document.hidden) return;
+            pollBusy = true;
+            try {
+                await sb.from("queue").update({ created_at: new Date().toISOString() }).eq("id", myId).is("room_id", null);
+                const { data: q, error } = await sb.from("queue").select("*").eq("id", myId).maybeSingle();
+                if (search.seq !== searchSeq || error) return;
+                if (!q) { await askForPartner(search); return; } // plus dans la file (page quittée puis rouverte) : on s'y remet
+                if (!q.room_id) return;
+                stopSearch();
+                const { data: partner } = await sb.from("queue").select("*").eq("room_id", q.room_id).neq("id", myId).maybeSingle();
+                await joinRoom(q.room_id, partner ? partner.pseudo : "Anonyme", partner ? partner.eth : "surprise", search.sendInitialGreeting, partner ? partner.id : null);
+            } catch (e) {
+            } finally { pollBusy = false; }
+        }
+        // Page fermée, rechargée ou en arrière-plan : on sort de la file, pour que personne
+        // ne soit mis en relation avec quelqu'un qui n'est plus devant l'écran.
+        function leaveQueueWhenAway() {
+            if (!searching || !myId || !accessToken) return;
+            try {
+                fetch(`${SUPABASE_URL}/rest/v1/queue?id=eq.${myId}&room_id=is.null`, {
+                    method: "DELETE", keepalive: true,
+                    headers: { apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${accessToken}` }
+                }).catch(() => {});
+            } catch (e) {}
+        }
+        document.addEventListener("visibilitychange", () => { if (document.hidden) leaveQueueWhenAway(); else pollQueue(); });
+        window.addEventListener("pagehide", leaveQueueWhenAway);
 
         async function joinRoom(roomId, partnerPseudo, partnerEthId, sendInitialGreeting, partnerId) {
             const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
@@ -1522,6 +1587,10 @@
                 .subscribe(async (status) => {
                     if (status === "SUBSCRIBED") {
                         try { await roomChannel.track({ online_at: new Date().toISOString() }); } catch (e) {}
+                        // La personne n'est jamais arrivée dans le salon : on le dit au lieu de laisser attendre.
+                        if (!partnerNoShowTimer) partnerNoShowTimer = setTimeout(() => {
+                            if (msgChannel === roomChannel && !partnerSeen && !partnerLeft) showPartnerLeft();
+                        }, 15000);
                     }
                 });
 
@@ -1532,9 +1601,10 @@
 
 
         // ===== Presence dans le salon : prevenir quand le partenaire part =====
-        let partnerSeen = false, partnerLeft = false, partnerGoneTimer = null;
+        let partnerSeen = false, partnerLeft = false, partnerGoneTimer = null, partnerNoShowTimer = null;
         function resetRoomPresenceState() {
             partnerSeen = false; partnerLeft = false;
+            if (partnerNoShowTimer) { clearTimeout(partnerNoShowTimer); partnerNoShowTimer = null; }
             if (partnerGoneTimer) { clearTimeout(partnerGoneTimer); partnerGoneTimer = null; }
             if (typingTimer) { clearTimeout(typingTimer); typingTimer = null; }
             lastTypingSent = 0;
@@ -1583,7 +1653,7 @@
             partnerLeft = true;
             const city = document.getElementById("partner-city");
             if (city) city.textContent = "Discussion terminée";
-            appendSystem("La personne a quitté la discussion. Clique sur « Changer de partenaire » pour continuer avec quelqu'un d'autre.");
+            appendSystem("La personne a quitté la discussion. Touche « Changer » pour continuer avec quelqu'un d'autre.");
             if (navigator.vibrate) navigator.vibrate(80);
         }
 
@@ -1610,7 +1680,7 @@
 
         async function sendRealMessage(text) {
             if (!sb || !currentRoom) { appendSystem("Pas encore de partenaire connecté : ton message partira dès la mise en relation."); return; }
-            if (partnerLeft) { appendSystem("La personne a quitté la discussion. Clique sur « Changer de partenaire » pour continuer."); return; }
+            if (partnerLeft) { appendSystem("La personne a quitté la discussion. Touche « Changer » pour continuer."); return; }
             const now = Date.now();
             if (now - lastSendAt < 800) { appendSystem("Doucement, cousin ! Laisse le temps de lire."); return; }
             lastSendAt = now;
@@ -1631,7 +1701,7 @@
         }
 
         async function leaveChat() {
-            if (queuePoll) { clearInterval(queuePoll); queuePoll = null; }
+            stopSearch();
             if (sb) {
                 if (msgChannel) { sb.removeChannel(msgChannel); msgChannel = null; }
                 await sb.from("queue").delete().eq("id", myId);
