@@ -17,6 +17,12 @@
     <meta property="og:image:height" content="630">
     <link rel="canonical" href="https://kalungoraxu.vercel.app/">
     <meta name="theme-color" content="#FAF6F0">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Kalungoraxu">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:image:alt" content="Kalungoraxu — La fraternité africaine en direct">
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Kalungoraxu","url":"https://kalungoraxu.vercel.app/","inLanguage":["fr","en","wo","ff","bm","snk"]}</script>
@@ -25,15 +31,26 @@
     <meta name="twitter:title" content="Kalungoraxu — La fraternité africaine en direct 🌍">
     <meta name="twitter:description" content="La fraternité africaine en direct, enracinée dans le cousinage à plaisanterie.">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
-    <!-- Chargement de Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Styles Tailwind compilés (styles.css, généré par tools/build-css.mjs).
+         Les navigateurs anciens qui ne les gèrent pas chargent à la place l'ancien CDN Tailwind. -->
+    <link rel="stylesheet" href="/styles.css?v=1" id="tw-css">
+    <script>
+        (function () {
+            var ok = window.CSS && CSS.supports && CSS.supports("color", "color-mix(in srgb, red, blue)")
+                && "CSSLayerBlockRule" in window && "registerProperty" in CSS;
+            if (!ok) {
+                document.getElementById("tw-css").disabled = true;
+                document.write('<script src="https://cdn.tailwindcss.com"><\/script>');
+            }
+        })();
+    </script>
     <!-- Polices typographiques chaleureuses et éditoriales -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <script>
-        tailwind.config = {
+        if (window.tailwind) tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: {
@@ -425,11 +442,10 @@
                     <h3 class="font-serif text-base sm:text-lg font-black">🤝 Invite tes frères et sœurs !</h3>
                     <p class="text-xs sm:text-sm font-semibold text-ebony-soft">Plus on est nombreux, plus la fraternité grandit. Partage Kalungoraxu autour de toi.</p>
                     <div class="flex flex-wrap justify-center gap-2">
-                        <a href="https://wa.me/?text=Viens%20discuter%20en%20direct%20avec%20un%20cousin%20d%27alliance%20d%27une%20autre%20culture%20africaine%20sur%20Kalungoraxu%20%F0%9F%8C%8D%20https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#25D366] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">💬 WhatsApp</a>
+                        <a href="https://wa.me/?text=Viens%20discuter%20en%20direct%20avec%20un%20fr%C3%A8re%20ou%20une%20s%C5%93ur%20d%27une%20autre%20culture%20africaine%20sur%20Kalungoraxu%20%F0%9F%8C%8D%20https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#25D366] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">💬 WhatsApp</a>
                         <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#1877F2] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">📘 Facebook</a>
                         <a href="https://twitter.com/intent/tweet?text=Viens%20discuter%20en%20direct%20avec%20un%20fr%C3%A8re%20ou%20une%20s%C5%93ur%20d%27une%20autre%20culture%20africaine%20sur%20Kalungoraxu%20%F0%9F%8C%8D&url=https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-black text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">𝕏</a>
-                        <a href="https://www.tiktok.com" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#010101] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">🎵 TikTok</a>
-                        <a href="https://www.instagram.com" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#E1306C] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">📸 Instagram</a>
+                        <a href="https://www.tiktok.com/@kalungoraxu" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#010101] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">🎵 TikTok</a>
                         <button type="button" onclick="navigator.clipboard.writeText('https://kalungoraxu.vercel.app');this.textContent='✅ Lien copié !'" class="px-4 py-2 rounded-xl bg-ochre text-ebony text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">🔗 Copier le lien</button>
                     </div>
                 </section>
@@ -445,20 +461,20 @@
                     <details class="text-xs sm:text-sm font-semibold text-ebony-soft space-y-2">
                         <summary class="cursor-pointer font-black text-ebony">Lire les conditions d'utilisation et la politique de confidentialité</summary>
                         <div class="space-y-2 pt-2 text-left leading-relaxed">
-                            <p><strong>Conditions d'utilisation — mise à jour du 19 décembre 2026.</strong> Kalungoraxu est un service gratuit de discussion en direct qui met en relation deux personnes d'origines culturelles africaines différentes, dans l'esprit du cousinage à plaisanterie et de la fraternité. En utilisant le site, tu acceptes ces conditions.</p>
+                            <p><strong>Conditions d'utilisation — mise à jour du 21 décembre 2026.</strong> Kalungoraxu est un service gratuit de discussion en direct qui met en relation deux personnes d'origines culturelles africaines différentes, dans l'esprit du cousinage à plaisanterie et de la fraternité. En utilisant le site, tu acceptes ces conditions.</p>
                             <p><strong>Âge minimum :</strong> service réservé aux personnes de 18 ans révolus. En cochant la Charte de la fraternité et en lançant la discussion, tu confirmes avoir 18 ans ou plus.</p>
                             <p><strong>Charte de la fraternité :</strong> sont strictement interdits le harcèlement, les menaces, les propos haineux, racistes, discriminatoires ou xénophobes (y compris contre une ethnie, une religion ou un pays), les insultes réelles — la taquinerie bienveillante du cousinage reste bienvenue mais cesse dès que l'autre dit stop —, les contenus sexuels, violents ou choquants, les sollicitations d'argent, arnaques, publicités, le partage de données personnelles d'autrui sans accord, toute activité illégale et toute tentative de perturber le service.</p>
                             <p><strong>Pseudo et anonymat :</strong> tu peux utiliser le service sans donner ton nom. Ne communique jamais d'informations sensibles (adresse, téléphone, coordonnées bancaires, mots de passe) à une personne rencontrée sur le site. Nous ne vérifions pas l'identité des utilisateurs.</p>
-                            <p><strong>Signalement et modération :</strong> le bouton « Signaler » alerte l'équipe et bloque la mise en relation avec cette personne sur ton appareil. Après un signalement, nous pouvons examiner les éléments disponibles et décider d'un avertissement ou d'un blocage temporaire ou définitif. Pour contester un blocage : kalungoraxu@gmail.com.</p>
+                            <p><strong>Signalement et modération :</strong> le bouton « Signaler » alerte l'équipe et empêche une nouvelle mise en relation avec cette personne (le blocage est lié à l'identifiant anonyme de son navigateur). Après un signalement, nous pouvons examiner les éléments disponibles et décider d'un avertissement ou d'un blocage temporaire ou définitif. Pour contester un blocage : kalungoraxu@gmail.com.</p>
                             <p><strong>Responsabilité :</strong> les propos tenus sont de la seule responsabilité de leurs auteurs. Kalungoraxu met en relation des personnes, ne contrôle pas les échanges en temps réel et ne garantit ni la disponibilité continue du service ni le comportement des utilisateurs. En cas de danger immédiat, contacte les services d'urgence de ton pays.</p>
                             <p><strong>Propriété intellectuelle :</strong> le nom, le logo, les textes et le design du site appartiennent à l'éditeur de Kalungoraxu. Les proverbes et salutations traditionnels appartiennent au patrimoine commun des peuples concernés.</p>
                             <p><strong>Modification et droit applicable :</strong> ces conditions peuvent évoluer ; la date de mise à jour figure ci-dessus et continuer à utiliser le site vaut acceptation. Elles sont soumises au droit français.</p>
-                            <p><strong>Politique de confidentialité — en toute transparence.</strong> Kalungoraxu ne demande ni compte, ni nom, ni e-mail, ni numéro de téléphone, et ne vend aucune donnée. Pour te mettre en relation, le site utilise seulement ce que tu choisis de donner : un pseudo (facultatif), l'ethnie que tu sélectionnes et tes messages pendant la discussion. Des données techniques minimales (comme l'adresse IP) sont traitées par nos hébergeurs pour la sécurité. Des statistiques anonymes comptent le nombre de visites et de tentatives de discussion, sans identifier les personnes. Responsable : l'éditeur de Kalungoraxu, kalungoraxu@gmail.com.</p>
+                            <p><strong>Politique de confidentialité — en toute transparence.</strong> Kalungoraxu ne demande ni compte, ni nom, ni e-mail, ni numéro de téléphone, et ne vend aucune donnée. Pour te mettre en relation, le site utilise seulement ce que tu choisis de donner : un pseudo (facultatif), l'ethnie que tu sélectionnes, tes messages pendant la discussion et un identifiant de session anonyme généré automatiquement. Des données techniques minimales (comme l'adresse IP) sont traitées par nos hébergeurs et par la vérification anti-robots pour la sécurité. Des statistiques anonymes comptent le nombre de visites et de tentatives de discussion, sans identifier les personnes. Responsable : l'éditeur de Kalungoraxu, kalungoraxu@gmail.com.</p>
                             <p><strong>Ethnie d'origine, donnée sensible :</strong> l'origine ethnique est une catégorie particulière de données au sens du RGPD. Elle n'est traitée qu'avec ton consentement explicite (case à cocher avant la discussion), uniquement pour faire fonctionner la mise en relation, les salutations et les proverbes adaptés. Tu peux retirer ton consentement à tout moment en quittant le site ou en écrivant à kalungoraxu@gmail.com.</p>
-                            <p><strong>Conservation :</strong> les messages transitent par notre prestataire technique (Supabase) pour l'affichage en direct et ne sont pas exploités à d'autres fins ; en cas de signalement, les éléments nécessaires à son examen peuvent être conservés le temps du traitement. Les données techniques sont conservées par nos hébergeurs pour la sécurité et la prévention des abus.</p>
-                            <p><strong>Destinataires et transferts :</strong> nous ne vendons aucune donnée. Elles sont traitées par nos prestataires techniques : Vercel Inc. (hébergement du site, États-Unis) et Supabase (chat en direct). Elles peuvent être transmises aux autorités si la loi l'exige.</p>
+                            <p><strong>Conservation :</strong> les messages transitent par notre prestataire technique (Supabase) pour l'affichage en direct, ne sont pas exploités à d'autres fins et sont supprimés automatiquement après 7 jours ; pendant la discussion, seules les deux personnes concernées y ont accès. Les données de mise en relation (pseudo, ethnie choisie) sont supprimées sous 24 heures. L'identifiant de session anonyme est supprimé après 30 jours d'inactivité. En cas de signalement, l'identifiant anonyme, le pseudo et l'ethnie des deux personnes sont conservés 6 mois, sans les messages, pour examiner le signalement et empêcher une nouvelle mise en relation. Les données techniques sont conservées par nos hébergeurs pour la sécurité et la prévention des abus.</p>
+                            <p><strong>Destinataires et transferts :</strong> nous ne vendons aucune donnée. Elles sont traitées par nos prestataires techniques : Vercel Inc. (hébergement du site, États-Unis), Supabase (chat en direct) et Cloudflare (vérification anti-robots Turnstile, sans cookie publicitaire ni de suivi). Elles peuvent être transmises aux autorités si la loi l'exige.</p>
                             <p><strong>Tes droits :</strong> accès, rectification, effacement, limitation, opposition et retrait du consentement, en écrivant à kalungoraxu@gmail.com. Tu peux aussi saisir l'autorité de protection des données de ton pays (en France, la CNIL).</p>
-                            <p><strong>Cookies :</strong> Kalungoraxu n'utilise aucun cookie publicitaire ni de suivi. Seul un stockage local technique peut être conservé sur ton appareil (par exemple la liste des personnes que tu as bloquées).</p>
+                            <p><strong>Cookies :</strong> Kalungoraxu n'utilise aucun cookie publicitaire ni de suivi. Seul un stockage local technique est conservé sur ton appareil : un identifiant de session anonyme, nécessaire au fonctionnement du chat.</p>
                             <p><strong>Sécurité :</strong> connexion HTTPS et accès limité aux données. Aucun système n'étant infaillible, ne partage jamais d'informations sensibles dans le chat.</p>
                             <p><strong>Mentions légales :</strong> éditeur : Kalungoraxu (projet personnel), contact kalungoraxu@gmail.com. Hébergeur : Vercel Inc., États-Unis. Chat en direct : Supabase.</p>
                         </div>
@@ -1293,13 +1309,93 @@
         if (sb) { try { sb.from('visits').insert({}).then(()=>{},()=>{}); } catch(e){} }
         let myId = null;
         let authReady = null;
+
+        // ===== CAPTCHA anti-robots (Cloudflare Turnstile) =====
+        // Clé PUBLIQUE du site (jamais la clé secrète). Vide = CAPTCHA désactivé côté site.
+        const TURNSTILE_SITE_KEY = "0x4AAAAAAG5tyyWDjkGy54z4";
+        let turnstileLoad = null;
+        function loadTurnstile() {
+            if (turnstileLoad) return turnstileLoad;
+            turnstileLoad = new Promise((resolve, reject) => {
+                if (window.turnstile) return resolve(window.turnstile);
+                const s = document.createElement("script");
+                s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+                s.async = true; s.defer = true;
+                s.onload = () => window.turnstile ? resolve(window.turnstile) : reject(new Error("turnstile"));
+                s.onerror = () => { turnstileLoad = null; reject(new Error("turnstile")); };
+                document.head.appendChild(s);
+            });
+            return turnstileLoad;
+        }
+        // Fenetre de verification : invisible tant que Cloudflare ne demande rien,
+        // affichee au centre sur fond assombri seulement si une interaction est necessaire.
+        function buildCaptchaOverlay() {
+            const overlay = document.createElement("div");
+            overlay.id = "captcha-overlay";
+            overlay.setAttribute("role", "dialog");
+            overlay.setAttribute("aria-modal", "true");
+            overlay.setAttribute("aria-labelledby", "captcha-title");
+            overlay.style.cssText = "position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,0);pointer-events:none;transition:background .2s";
+            const card = document.createElement("div");
+            card.style.cssText = "background:#FFF8EE;color:#2B1A10;border-radius:18px;padding:20px 18px 16px;max-width:340px;width:100%;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.35);opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s";
+            const title = document.createElement("p");
+            title.id = "captcha-title";
+            title.style.cssText = "font-weight:800;font-size:16px;margin:0 0 4px";
+            title.textContent = currentLang === "en" ? "Quick anti-robot check" : "Vérification rapide anti-robots";
+            const hint = document.createElement("p");
+            hint.style.cssText = "font-size:13px;margin:0 0 14px;opacity:.75";
+            hint.textContent = currentLang === "en" ? "Tick the box to join the chat." : "Coche la case pour rejoindre le chat.";
+            const box = document.createElement("div");
+            box.id = "captcha-box";
+            box.style.cssText = "display:flex;justify-content:center;min-height:0";
+            card.appendChild(title); card.appendChild(hint); card.appendChild(box);
+            overlay.appendChild(card);
+            document.body.appendChild(overlay);
+            return {
+                overlay, box,
+                show() {
+                    overlay.style.background = "rgba(0,0,0,.55)";
+                    overlay.style.pointerEvents = "auto";
+                    card.style.opacity = "1"; card.style.transform = "none";
+                },
+                remove() { overlay.remove(); }
+            };
+        }
+        function getCaptchaToken() {
+            if (!TURNSTILE_SITE_KEY) return Promise.resolve(null);
+            return loadTurnstile().then(ts => new Promise((resolve) => {
+                const old = document.getElementById("captcha-overlay");
+                if (old) old.remove();
+                const ui = buildCaptchaOverlay();
+                let finished = false, widgetId = null;
+                const done = (token) => {
+                    if (finished) return;
+                    finished = true;
+                    setTimeout(() => { try { if (widgetId !== null) ts.remove(widgetId); } catch (e) {} ui.remove(); }, 0);
+                    resolve(token || null);
+                };
+                widgetId = ts.render(ui.box, {
+                    sitekey: TURNSTILE_SITE_KEY,
+                    appearance: "interaction-only",
+                    size: "flexible",
+                    language: currentLang === "en" ? "en" : "fr",
+                    callback: (t) => done(t),
+                    "before-interactive-callback": () => ui.show(),
+                    "error-callback": () => done(null),
+                    "expired-callback": () => done(null),
+                    "timeout-callback": () => done(null)
+                });
+            })).catch(() => null);
+        }
+
         async function ensureAnonymousAuth() {
             if (!sb) return false;
             if (myId) return true;
             if (!authReady) authReady = (async () => {
                 const { data: existing } = await sb.auth.getSession();
                 if (existing && existing.session) { myId = existing.session.user.id; return true; }
-                const { data, error } = await sb.auth.signInAnonymously();
+                const captchaToken = await getCaptchaToken();
+                const { data, error } = await sb.auth.signInAnonymously(captchaToken ? { options: { captchaToken } } : undefined);
                 if (error || !data || !data.session) { authReady = null; return false; }
                 myId = data.session.user.id;
                 return true;
@@ -1352,6 +1448,10 @@
             const chatBox = document.getElementById("chatMessages");
             chatBox.innerHTML = "";
             currentPartner = null; currentRoom = null;
+            // Quitter proprement l'ancien salon : le partenaire est prévenu et on ne reçoit plus ses messages.
+            if (queuePoll) { clearInterval(queuePoll); queuePoll = null; }
+            if (sb && msgChannel) { sb.removeChannel(msgChannel); msgChannel = null; }
+            resetRoomPresenceState();
 
             if (!sb) {
                 document.getElementById("partner-name").textContent = "Chat réel en cours d'activation";
@@ -1401,19 +1501,86 @@
             if (navigator.vibrate) navigator.vibrate([120, 60, 120]);
 
             if (msgChannel) sb.removeChannel(msgChannel);
-            msgChannel = sb.channel("room-" + roomId)
+            resetRoomPresenceState();
+            const roomChannel = sb.channel("room-" + roomId, { config: { presence: { key: myId } } });
+            msgChannel = roomChannel;
+            roomChannel
                 .on("postgres_changes", { event: "INSERT", schema: "public", table: "messages", filter: "room_id=eq." + roomId },
                     (payload) => {
                         const m = payload.new;
-                        if (m.sender_id !== myId) { if (currentPartner) currentPartner.id = m.sender_id; appendMessage("partner", cleanText(m.text)); if (document.hidden && navigator.vibrate) navigator.vibrate(80); }
+                        if (m.sender_id !== myId) { if (currentPartner) currentPartner.id = m.sender_id; hidePartnerTyping(); appendMessage("partner", cleanText(m.text)); if (document.hidden && navigator.vibrate) navigator.vibrate(80); }
                     })
-                .subscribe();
+                .on("presence", { event: "sync" }, onRoomPresenceChange)
+                .on("broadcast", { event: "typing" }, ({ payload }) => {
+                    if (payload && payload.id !== myId) showPartnerTyping();
+                })
+                .subscribe(async (status) => {
+                    if (status === "SUBSCRIBED") {
+                        try { await roomChannel.track({ online_at: new Date().toISOString() }); } catch (e) {}
+                    }
+                });
 
             if (sendInitialGreeting) {
                 await sendRealMessage(`${cleanWord} ! Salut cousin ${partnerEth.name} !`);
             }
         }
 
+
+        // ===== Presence dans le salon : prevenir quand le partenaire part =====
+        let partnerSeen = false, partnerLeft = false, partnerGoneTimer = null;
+        function resetRoomPresenceState() {
+            partnerSeen = false; partnerLeft = false;
+            if (partnerGoneTimer) { clearTimeout(partnerGoneTimer); partnerGoneTimer = null; }
+            if (typingTimer) { clearTimeout(typingTimer); typingTimer = null; }
+            lastTypingSent = 0;
+        }
+
+        // ===== Indicateur « en train d'écrire » =====
+        let typingTimer = null, lastTypingSent = 0;
+        function showPartnerTyping() {
+            if (partnerLeft || !currentRoom) return;
+            const city = document.getElementById("partner-city");
+            if (city) city.textContent = "En train d'écrire…";
+            if (typingTimer) clearTimeout(typingTimer);
+            typingTimer = setTimeout(hidePartnerTyping, 3500);
+        }
+        function hidePartnerTyping() {
+            if (typingTimer) { clearTimeout(typingTimer); typingTimer = null; }
+            if (partnerLeft || !currentRoom) return;
+            const city = document.getElementById("partner-city");
+            if (city && city.textContent === "En train d'écrire…") city.textContent = "Connecté en direct";
+        }
+        function notifyTyping() {
+            if (!msgChannel || !currentRoom || partnerLeft) return;
+            const now = Date.now();
+            if (now - lastTypingSent < 2000) return;
+            lastTypingSent = now;
+            try { msgChannel.send({ type: "broadcast", event: "typing", payload: { id: myId } }); } catch (e) {}
+        }
+        function partnerIsPresent() {
+            if (!msgChannel) return false;
+            return Object.keys(msgChannel.presenceState()).some(k => k !== myId);
+        }
+        function onRoomPresenceChange() {
+            if (partnerLeft) return;
+            if (partnerIsPresent()) {
+                partnerSeen = true;
+                if (partnerGoneTimer) { clearTimeout(partnerGoneTimer); partnerGoneTimer = null; }
+            } else if (partnerSeen && !partnerGoneTimer) {
+                // Delai de grace : une micro-coupure reseau ne doit pas afficher un faux depart.
+                partnerGoneTimer = setTimeout(() => {
+                    partnerGoneTimer = null;
+                    if (!partnerLeft && currentRoom && !partnerIsPresent()) showPartnerLeft();
+                }, 6000);
+            }
+        }
+        function showPartnerLeft() {
+            partnerLeft = true;
+            const city = document.getElementById("partner-city");
+            if (city) city.textContent = "Discussion terminée";
+            appendSystem("La personne a quitté la discussion. Clique sur « Changer de partenaire » pour continuer avec quelqu'un d'autre.");
+            if (navigator.vibrate) navigator.vibrate(80);
+        }
 
         // ===== Moderation : filtre anti-insultes, signalement, blocage =====
         const BAD_WORDS = ["connard","connasse","salope","pute","putain","encule","enculé","batard","bâtard","nique","fdp","fils de pute","merdeux","abruti","imbecile","imbécile","cretin","crétin","debile","débile","negre","nègre","bougnoule","youpin","pede","pédé","tapette","gouine","enfoire","enfoiré","ordure","salaud","pouffiasse","chienne","vermine","racaille","terroriste","sale arabe","sale noir","sale blanc","sale juif"];
@@ -1431,13 +1598,14 @@
                 if (sb) { const { error } = await sb.rpc("report_partner", { p_room: currentRoom }); if (error) reportOk = false; }
             } catch (e) { reportOk = false; }
             appendSystem(reportOk
-                ? "Merci, signalement envoyé. On te cherche un autre cousin…"
-                : "Le signalement n'a pas pu être enregistré. Écris-nous à kalungoraxu@gmail.com. On te cherche un autre cousin…");
+                ? "Merci, signalement envoyé. On te cherche quelqu'un d'autre…"
+                : "Le signalement n'a pas pu être enregistré. Écris-nous à kalungoraxu@gmail.com. On te cherche quelqu'un d'autre…");
             setTimeout(() => startChat(false), 800);
         }
 
         async function sendRealMessage(text) {
             if (!sb || !currentRoom) { appendSystem("Pas encore de partenaire connecté : ton message partira dès la mise en relation."); return; }
+            if (partnerLeft) { appendSystem("La personne a quitté la discussion. Clique sur « Changer de partenaire » pour continuer."); return; }
             const now = Date.now();
             if (now - lastSendAt < 800) { appendSystem("Doucement, cousin ! Laisse le temps de lire."); return; }
             lastSendAt = now;
@@ -1464,6 +1632,7 @@
                 await sb.from("queue").delete().eq("id", myId);
             }
             currentPartner = null; currentRoom = null;
+            resetRoomPresenceState();
             document.getElementById("view-chat").classList.add("hidden");
             document.getElementById("view-home").classList.remove("hidden");
         }
@@ -1531,6 +1700,11 @@
             updateIdentityPreview();
             setLanguage("fr");
             initPresence();
+            const chatInputEl = document.getElementById("chatInput");
+            if (chatInputEl) chatInputEl.addEventListener("input", () => { if (chatInputEl.value.trim()) notifyTyping(); });
+            if ("serviceWorker" in navigator) {
+                window.addEventListener("load", () => { navigator.serviceWorker.register("/sw.js").catch(() => {}); });
+            }
         });
 Object.values(UI_STRINGS).forEach(t => t.ethCount = t.ethCount.replace(/\d+/, ETHNICITIES.length));    </script>
 </body>
