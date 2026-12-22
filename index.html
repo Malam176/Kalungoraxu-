@@ -1255,7 +1255,6 @@
 
         function selectMyEthnicity(id) {
             myEthnicityId = id;
-            if (typeof refreshPresenceEth === "function") refreshPresenceEth();
             renderMyEthnicities();
             updateIdentityPreview();
             updateTargetWordCard();
@@ -1421,11 +1420,8 @@
                 const state = presenceChannel.presenceState();
                 setLiveCount(Object.keys(state).length);
             }).subscribe(async (status) => {
-                if (status === "SUBSCRIBED") await presenceChannel.track({ eth: myEthnicityId, online_at: new Date().toISOString() });
+                if (status === "SUBSCRIBED") await presenceChannel.track({ online_at: new Date().toISOString() });
             });
-        }
-        function refreshPresenceEth() {
-            if (presenceChannel) presenceChannel.track({ eth: myEthnicityId, online_at: new Date().toISOString() });
         }
 
         function startChatWithGreeting() { startChat(true); }
