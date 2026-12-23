@@ -7655,6 +7655,3891 @@
 "n": 60
 }
 ]
+},
+"haoussas": {
+"nom": "Hausa",
+"questions": [
+{
+"q": "In which country do most Hausa people live?",
+"bonne": "Nigeria",
+"fausses": [
+"Mali",
+"Congo",
+"Morocco"
+],
+"info": "Many also live in southern Niger.",
+"n": 1
+},
+{
+"q": "What is the religion of most Hausa people?",
+"bonne": "Islam",
+"fausses": [
+"Buddhism",
+"Christianity",
+"Hinduism"
+],
+"info": "It gradually took root in Hausaland during the Middle Ages.",
+"n": 2
+},
+{
+"q": "What occupation are the Hausa known for across West Africa?",
+"bonne": "Traders",
+"fausses": [
+"Sailors",
+"Miners",
+"Pearl divers"
+],
+"info": "Many settled in other countries to buy and sell.",
+"n": 3
+},
+{
+"q": "Which of these is a major Hausa city?",
+"bonne": "Kano",
+"fausses": [
+"Abidjan",
+"Kinshasa",
+"Dakar"
+],
+"info": "It was already a walled city in the 12th century.",
+"n": 4
+},
+{
+"q": "Which animal did Bayajidda kill, according to Hausa tradition?",
+"bonne": "A snake",
+"fausses": [
+"A lion",
+"A crocodile",
+"An elephant"
+],
+"info": "The animal kept the townspeople from drawing water at the well.",
+"n": 5
+},
+{
+"q": "What is a king or emir called in the Hausa language?",
+"bonne": "Sarki",
+"fausses": [
+"Mansa",
+"Damel",
+"Oba"
+],
+"info": "The word appears in many Hausa titles.",
+"n": 6
+},
+{
+"q": "What garment often marks out a Hausa man?",
+"bonne": "A large embroidered gown",
+"fausses": [
+"A kilt",
+"A kimono",
+"A poncho"
+],
+"info": "The embroidery is mostly around the neck.",
+"n": 7
+},
+{
+"q": "What do Hausa men often wear on their heads?",
+"bonne": "An embroidered cap",
+"fausses": [
+"A pointed straw hat",
+"A leather helmet",
+"A feather crown"
+],
+"info": "This colourful cap is called “huluna”.",
+"n": 8
+},
+{
+"q": "What are Hausa staple dishes mainly made from?",
+"bonne": "Grains such as millet and sorghum",
+"fausses": [
+"Potatoes",
+"Plantains",
+"Chestnuts"
+],
+"info": "Maize and rice are also widely used.",
+"n": 9
+},
+{
+"q": "What kind of landscape is Hausaland in?",
+"bonne": "Savanna",
+"fausses": [
+"High mountains",
+"Rainforest",
+"Islands"
+],
+"info": "The rainy season there lasts 4 to 5 months.",
+"n": 10
+},
+{
+"q": "Which traditional Hausa sport is about throwing the opponent to the ground?",
+"bonne": "Wrestling",
+"fausses": [
+"Archery",
+"Chariot racing",
+"Fencing"
+],
+"info": "It is called “kokawa” in Hausa.",
+"n": 11
+},
+{
+"q": "Which script was Hausa first written in?",
+"bonne": "Arabic script",
+"fausses": [
+"Greek script",
+"Cyrillic script",
+"Latin script"
+],
+"info": "The language has a centuries-old literary tradition.",
+"n": 12
+},
+{
+"q": "According to tradition, which city did Bayajidda come from?",
+"bonne": "Baghdad",
+"fausses": [
+"Cairo",
+"Mecca",
+"Timbuktu"
+],
+"info": "He is said to be the son of that city's king.",
+"n": 13
+},
+{
+"q": "In which town did Bayajidda free the well, according to tradition?",
+"bonne": "Daura",
+"fausses": [
+"Kano",
+"Katsina",
+"Sokoto"
+],
+"info": "It is regarded as the most senior of the seven states.",
+"n": 14
+},
+{
+"q": "What reward did Bayajidda get for his feat, according to tradition?",
+"bonne": "He married the queen",
+"fausses": [
+"He received a hundred horses",
+"He received a gold mine",
+"He received a ship"
+],
+"info": "Their descendants are said to have founded the Hausa city-states.",
+"n": 15
+},
+{
+"q": "What does “Hausa bakwai” mean?",
+"bonne": "The Hausa seven",
+"fausses": [
+"The great Hausa",
+"The river Hausa",
+"The northern Hausa"
+],
+"info": "The name refers to the city-states of the Bayajidda legend.",
+"n": 16
+},
+{
+"q": "What is the name of Bayajidda's son with the queen, according to tradition?",
+"bonne": "Bawo",
+"fausses": [
+"Rumfa",
+"Amina",
+"Gijimasu"
+],
+"info": "Six of his sons are said to have founded states.",
+"n": 17
+},
+{
+"q": "Which Hausa queen is famous for her conquests?",
+"bonne": "Amina of Zazzau",
+"fausses": [
+"Pokou of the Baoulé",
+"Ndate Yalla of Waalo",
+"Makeda of Sheba"
+],
+"info": "She ruled in the 16th century.",
+"n": 18
+},
+{
+"q": "What is the other name of Zazzau, Queen Amina's state?",
+"bonne": "Zaria",
+"fausses": [
+"Kano",
+"Sokoto",
+"Agadez"
+],
+"info": "The city still exists, in northern Nigeria.",
+"n": 19
+},
+{
+"q": "Who launched the 1804 holy war that toppled the Hausa kings?",
+"bonne": "Usman dan Fodio",
+"fausses": [
+"Samori Toure",
+"El Hadj Umar Tall",
+"Lat Dior"
+],
+"info": "This Fulani scholar lived in the state of Gobir.",
+"n": 20
+},
+{
+"q": "After 1804, which city became the capital of the new Muslim state?",
+"bonne": "Sokoto",
+"fausses": [
+"Kano",
+"Daura",
+"Lagos"
+],
+"info": "The caliphate is named after this city.",
+"n": 21
+},
+{
+"q": "Which large language family does Hausa belong to?",
+"bonne": "Afroasiatic",
+"fausses": [
+"Bantu",
+"Mande",
+"Indo-European"
+],
+"info": "It also includes Arabic and Berber.",
+"n": 22
+},
+{
+"q": "Which language does about a quarter of Hausa vocabulary come from?",
+"bonne": "Arabic",
+"fausses": [
+"Portuguese",
+"Yoruba",
+"French"
+],
+"info": "It is the result of centuries of trade and religious study.",
+"n": 23
+},
+{
+"q": "What are Hausa communities outside Hausaland called?",
+"bonne": "Zongo",
+"fausses": [
+"Medina",
+"Kasbah",
+"Favela"
+],
+"info": "They can be found in Ghana, for example.",
+"n": 24
+},
+{
+"q": "In Hausa tales, which animal is the cunning trickster?",
+"bonne": "The spider",
+"fausses": [
+"The hare",
+"The fox",
+"The monkey"
+],
+"info": "It is clever, but also very greedy.",
+"n": 25
+},
+{
+"q": "What is traditional Hausa boxing called?",
+"bonne": "Dambe",
+"fausses": [
+"Kokawa",
+"Laamb",
+"Capoeira"
+],
+"info": "Drums accompany the fights.",
+"n": 26
+},
+{
+"q": "In Hausa boxing, what serves as a glove?",
+"bonne": "A cloth wrapped around one hand",
+"fausses": [
+"A coconut",
+"A lion skin",
+"An iron chain"
+],
+"info": "Only one hand is covered this way.",
+"n": 27
+},
+{
+"q": "What is tuwo?",
+"bonne": "A thick grain porridge",
+"fausses": [
+"A ginger drink",
+"A drum",
+"A hat"
+],
+"info": "It is eaten with a soup or stew called “miya”.",
+"n": 28
+},
+{
+"q": "What are the Hausa fritters called “kosai” made of?",
+"bonne": "Beans",
+"fausses": [
+"Bananas",
+"Fish",
+"Cassava"
+],
+"info": "They are often eaten for breakfast.",
+"n": 29
+},
+{
+"q": "Which colour made Kano's dyed cloth famous?",
+"bonne": "Indigo blue",
+"fausses": [
+"Pink",
+"White",
+"Green"
+],
+"info": "The cloth was sold far beyond the city.",
+"n": 30
+},
+{
+"q": "In Argungu, what do crowds of men do during the great yearly festival?",
+"bonne": "They fish by hand",
+"fausses": [
+"They climb a mountain",
+"They run on fire",
+"They carve ice"
+],
+"info": "The festival lasts four days, between late February and March.",
+"n": 31
+},
+{
+"q": "What do the Hausa call cousins they can joke with?",
+"bonne": "Abokan wasa",
+"fausses": [
+"Sanankuya",
+"Hausa bakwai",
+"Sabon gari"
+],
+"info": "Teasing is allowed between cross-cousins.",
+"n": 32
+},
+{
+"q": "Who are the “marok'i” among the Hausa?",
+"bonne": "Praise-singers",
+"fausses": [
+"Blacksmiths",
+"Herders",
+"Healers"
+],
+"info": "Some are known across the whole country.",
+"n": 33
+},
+{
+"q": "What does “kunya”, an important Hausa value, refer to?",
+"bonne": "Modesty and a sense of shame",
+"fausses": [
+"Wealth",
+"Speed",
+"Physical strength"
+],
+"info": "It is shown above all before elders and in-laws.",
+"n": 34
+},
+{
+"q": "What was the name of Queen Amina's mother, also a ruler?",
+"bonne": "Bakwa Turunku",
+"fausses": [
+"Daurama",
+"Magira",
+"Kandake"
+],
+"info": "Her reign opened a period of expansion.",
+"n": 35
+},
+{
+"q": "How soon after taking power did Amina launch her first campaign?",
+"bonne": "Three months",
+"fausses": [
+"Ten years",
+"Twenty years",
+"One day"
+],
+"info": "She asked the warriors to resharpen their weapons.",
+"n": 36
+},
+{
+"q": "What title did Amina receive at the age of 16?",
+"bonne": "Magajiya, heir to the throne",
+"fausses": [
+"Sarki, the king",
+"Waziri, the minister",
+"Imam, the religious leader"
+],
+"info": "She became queen much later, around 1576.",
+"n": 37
+},
+{
+"q": "Which crop did Queen Amina encourage?",
+"bonne": "The kola nut",
+"fausses": [
+"Cocoa",
+"Grapes",
+"Rubber"
+],
+"info": "It was a highly prized trade good.",
+"n": 38
+},
+{
+"q": "Which old text tells the story of the kings of Kano?",
+"bonne": "The Kano Chronicle",
+"fausses": [
+"The Kebra Nagast",
+"The Epic of Sundiata",
+"The Popol Vuh"
+],
+"info": "It is a major source on Hausa history.",
+"n": 39
+},
+{
+"q": "Which hill is the place of Kano's first settlement?",
+"bonne": "Dala",
+"fausses": [
+"Entoto",
+"Soro",
+"Kulubo"
+],
+"info": "The site dates back to the 10th century.",
+"n": 40
+},
+{
+"q": "Which king built the Emir's palace in Kano in the 15th century?",
+"bonne": "Muhammadu Rumfa",
+"fausses": [
+"Usman dan Fodio",
+"Bayajidda",
+"Askia Muhammad"
+],
+"info": "He ruled from 1463 to 1499.",
+"n": 41
+},
+{
+"q": "What is Kano's very old market called?",
+"bonne": "Kurmi",
+"fausses": [
+"Sandaga",
+"Dantokpa",
+"Balogun"
+],
+"info": "Each lane is devoted to one type of goods.",
+"n": 42
+},
+{
+"q": "Who are the Maguzawa?",
+"bonne": "Hausa who did not follow Islam",
+"fausses": [
+"The sultan's soldiers",
+"Salt merchants",
+"Court musicians"
+],
+"info": "They honour nature spirits.",
+"n": 43
+},
+{
+"q": "What is the Hausa cult of spirits and possession called?",
+"bonne": "Bori",
+"fausses": [
+"Ndep",
+"Vodun",
+"Komo"
+],
+"info": "It mostly attracts women.",
+"n": 44
+},
+{
+"q": "What does “sabon gari” refer to in Hausa cities?",
+"bonne": "The strangers' quarter",
+"fausses": [
+"The king's palace",
+"The horse market",
+"The great mosque"
+],
+"info": "Yoruba and Igbo people often live there.",
+"n": 45
+},
+{
+"q": "What do the Hausa call their folk tales?",
+"bonne": "Tatsunya",
+"fausses": [
+"Huluna",
+"Tuwo",
+"Kokawa"
+],
+"info": "They usually have a moral.",
+"n": 46
+},
+{
+"q": "What was the role of Gobir among the seven states, according to historians?",
+"bonne": "Providing soldiers",
+"fausses": [
+"Dyeing cloth",
+"Raising ostriches",
+"Making paper"
+],
+"info": "It protected Hausaland in the west.",
+"n": 47
+},
+{
+"q": "In what year did the Latin spelling of Hausa become official?",
+"bonne": "1930",
+"fausses": [
+"1804",
+"1960",
+"1995"
+],
+"info": "It had spread at the start of the 20th century.",
+"n": 48
+},
+{
+"q": "What is a “gandu” among the Hausa?",
+"bonne": "A family farm",
+"fausses": [
+"A royal cloak",
+"A court of law",
+"An evening prayer"
+],
+"info": "The father works there with his sons and their families.",
+"n": 49
+},
+{
+"q": "Among the Hausa, whose name do people avoid saying out of respect?",
+"bonne": "Their spouse's",
+"fausses": [
+"Their dog's",
+"Their town's",
+"Their younger brother's"
+],
+"info": "People also avoid saying their parents' names.",
+"n": 50
+}
+]
+},
+"yorubas": {
+"nom": "Yoruba",
+"questions": [
+{
+"q": "In which country do most Yoruba people live?",
+"bonne": "Nigeria",
+"fausses": [
+"Kenya",
+"Senegal",
+"Angola"
+],
+"info": "They live mainly in the south-west of the country.",
+"n": 1
+},
+{
+"q": "Outside Nigeria, in which nearby countries do Yoruba people live?",
+"bonne": "Benin and Togo",
+"fausses": [
+"Mali and Guinea",
+"Kenya and Uganda",
+"Chad and Sudan"
+],
+"info": "The people were there long before the borders.",
+"n": 2
+},
+{
+"q": "Which city is the cradle of the Yoruba, according to tradition?",
+"bonne": "Ife",
+"fausses": [
+"Lagos",
+"Abuja",
+"Kano"
+],
+"info": "It is also called Ile-Ife.",
+"n": 3
+},
+{
+"q": "Who is the legendary ancestor and first king of the Yoruba?",
+"bonne": "Oduduwa",
+"fausses": [
+"Sundiata",
+"Bayajidda",
+"Shaka"
+],
+"info": "Yoruba kings say they descend from him.",
+"n": 4
+},
+{
+"q": "What are the Yoruba deities called?",
+"bonne": "Orishas",
+"fausses": [
+"Pharaohs",
+"Samurai",
+"Jinn"
+],
+"info": "Tradition counts 401 of them.",
+"n": 5
+},
+{
+"q": "What is Shango the Yoruba god of?",
+"bonne": "Thunder",
+"fausses": [
+"The sea",
+"Sleep",
+"Wine"
+],
+"info": "According to tradition, he was first a king of Oyo.",
+"n": 6
+},
+{
+"q": "Which metal is linked to the Yoruba god Ogun?",
+"bonne": "Iron",
+"fausses": [
+"Gold",
+"Silver",
+"Lead"
+],
+"info": "Blacksmiths, hunters and warriors honour him.",
+"n": 7
+},
+{
+"q": "Which tuber is the prestige food of the Yoruba?",
+"bonne": "Yam",
+"fausses": [
+"Beetroot",
+"Carrot",
+"Turnip"
+],
+"info": "It is served above all on special occasions.",
+"n": 8
+},
+{
+"q": "Which Yoruba instrument imitates the sounds of speech?",
+"bonne": "The talking drum",
+"fausses": [
+"The piano",
+"The harp",
+"The violin"
+],
+"info": "It is one of the best-known Yoruba instruments.",
+"n": 9
+},
+{
+"q": "Which Yoruba writer won the Nobel Prize in Literature?",
+"bonne": "Wole Soyinka",
+"fausses": [
+"Leopold Sedar Senghor",
+"Amadou Hampate Ba",
+"Aime Cesaire"
+],
+"info": "He won it in 1986.",
+"n": 10
+},
+{
+"q": "What do Yoruba women wear on their heads with their festive clothes?",
+"bonne": "A tied headscarf",
+"fausses": [
+"A helmet",
+"A white wig",
+"A straw hat"
+],
+"info": "There are several ways of tying it.",
+"n": 11
+},
+{
+"q": "What does “oba” mean in Yoruba?",
+"bonne": "King",
+"fausses": [
+"Sun",
+"House",
+"Child"
+],
+"info": "Each major Yoruba town had its own.",
+"n": 12
+},
+{
+"q": "What title does the king of Ife hold?",
+"bonne": "The ooni",
+"fausses": [
+"The alaafin",
+"The damel",
+"The mansa"
+],
+"info": "In the past he appeared in public only twice a year.",
+"n": 13
+},
+{
+"q": "In the past, what did the king of Ife wear over his face in public?",
+"bonne": "A veil of beads",
+"fausses": [
+"A gold mask",
+"A shield",
+"A feather fan"
+],
+"info": "The king was regarded as divine.",
+"n": 14
+},
+{
+"q": "What are the sacred crowns of Yoruba kings decorated with?",
+"bonne": "Beads",
+"fausses": [
+"Eggshells",
+"Ram's horns",
+"Palm leaves"
+],
+"info": "They show that the king descends from Oduduwa.",
+"n": 15
+},
+{
+"q": "In the Yoruba creation story, which animal spreads earth over the water?",
+"bonne": "A five-toed hen",
+"fausses": [
+"An elephant",
+"A turtle",
+"A fish"
+],
+"info": "It scratches the soil and scatters it everywhere.",
+"n": 16
+},
+{
+"q": "In the creation story, how does the creator come down from the sky?",
+"bonne": "On a chain",
+"fausses": [
+"On an eagle",
+"By a rainbow",
+"In a canoe"
+],
+"info": "He carries a little earth in a snail shell.",
+"n": 17
+},
+{
+"q": "In the creation story, which animal checks that the earth is firm?",
+"bonne": "The chameleon",
+"fausses": [
+"The lion",
+"The monkey",
+"The crocodile"
+],
+"info": "He tests it before anyone steps on it.",
+"n": 18
+},
+{
+"q": "Which Yoruba deity shapes the human body?",
+"bonne": "Obatala",
+"fausses": [
+"Shango",
+"Ogun",
+"Eshu"
+],
+"info": "His priests wear white crowns.",
+"n": 19
+},
+{
+"q": "Which Yoruba deity is the messenger of the gods?",
+"bonne": "Eshu",
+"fausses": [
+"Ogun",
+"Obatala",
+"Oduduwa"
+],
+"info": "He is the youngest and cleverest.",
+"n": 20
+},
+{
+"q": "What do the Yoruba call the supreme god, owner of the sky?",
+"bonne": "Olorun",
+"fausses": [
+"Roog",
+"Mawu",
+"Chukwu"
+],
+"info": "No shrine is dedicated to him.",
+"n": 21
+},
+{
+"q": "What is Ifa?",
+"bonne": "A system of divination",
+"fausses": [
+"A wedding dance",
+"A spicy dish",
+"A ball game"
+],
+"info": "UNESCO has listed it as heritage of humanity.",
+"n": 22
+},
+{
+"q": "What is the priest who interprets Ifa called?",
+"bonne": "The babalawo",
+"fausses": [
+"The griot",
+"The marabout",
+"The nganga"
+],
+"info": "He uses sacred palm nuts or a chain.",
+"n": 23
+},
+{
+"q": "Who does the Gelede masked ceremony pay tribute to?",
+"bonne": "Mothers",
+"fausses": [
+"Hunters",
+"Merchants",
+"Horses"
+],
+"info": "It celebrates the role of women in society.",
+"n": 24
+},
+{
+"q": "What do the Egungun masquerades represent?",
+"bonne": "The ancestors",
+"fausses": [
+"The stars",
+"Enemies",
+"The seasons"
+],
+"info": "The costume, made of layers of cloth, hides the dancer completely.",
+"n": 25
+},
+{
+"q": "Among the Yoruba, what is the first-born twin called?",
+"bonne": "Taiwo",
+"fausses": [
+"Kehinde",
+"Fagbemi",
+"Obokun"
+],
+"info": "His name suggests one who comes to inspect the world.",
+"n": 26
+},
+{
+"q": "Among the Yoruba, which twin is considered the elder?",
+"bonne": "The second one born",
+"fausses": [
+"The first one born",
+"The taller one",
+"The more talkative one"
+],
+"info": "He is said to have sent the other ahead.",
+"n": 27
+},
+{
+"q": "Which Yoruba empire was among the most powerful in coastal West Africa?",
+"bonne": "Oyo",
+"fausses": [
+"Mali",
+"Songhai",
+"Zimbabwe"
+],
+"info": "It was at its peak in the late 17th century.",
+"n": 28
+},
+{
+"q": "Which deity is honoured in the sacred grove of Osogbo?",
+"bonne": "Osun",
+"fausses": [
+"Ogun",
+"Shango",
+"Oduduwa"
+],
+"info": "The river that runs through the grove bears her name.",
+"n": 29
+},
+{
+"q": "In Cuba, what were descendants of the Yoruba called?",
+"bonne": "Lucumi",
+"fausses": [
+"Aku",
+"Zongo",
+"Garifuna"
+],
+"info": "Their religion gave rise to Santeria there.",
+"n": 30
+},
+{
+"q": "In which Brazilian religion are the Yoruba orishas found?",
+"bonne": "Candomble",
+"fausses": [
+"Buddhism",
+"Judaism",
+"Shinto"
+],
+"info": "It is especially present in Bahia.",
+"n": 31
+},
+{
+"q": "Among the Yoruba, who traditionally organises local markets?",
+"bonne": "Women",
+"fausses": [
+"Children",
+"Priests",
+"Soldiers"
+],
+"info": "This role gave them a voice in public affairs.",
+"n": 32
+},
+{
+"q": "In Yoruba, what changes the meaning of the same word?",
+"bonne": "The pitch of the voice",
+"fausses": [
+"The length of the word",
+"The time of day",
+"The speaker's age"
+],
+"info": "“Aro” can mean four different things.",
+"n": 33
+},
+{
+"q": "What is pounded yam often eaten with?",
+"bonne": "Okra soup",
+"fausses": [
+"Chestnut cream",
+"Chocolate sauce",
+"Maple syrup"
+],
+"info": "The yam is pounded in a mortar until it becomes elastic.",
+"n": 34
+},
+{
+"q": "What are the famous “bronze” heads of Ife really made of?",
+"bonne": "Brass",
+"fausses": [
+"Gold",
+"Iron",
+"Tin"
+],
+"info": "It is an alloy of copper and zinc.",
+"n": 35
+},
+{
+"q": "In which year were thirteen metal heads found in Ife?",
+"bonne": "1938",
+"fausses": [
+"1804",
+"1960",
+"1999"
+],
+"info": "They were buried near the king's palace.",
+"n": 36
+},
+{
+"q": "Which technique did Ife artists use for their metal heads?",
+"bonne": "Lost-wax casting",
+"fausses": [
+"Woodcut",
+"Glass blowing",
+"Weaving"
+],
+"info": "The metal is only a few millimetres thick.",
+"n": 37
+},
+{
+"q": "Which shiny material, besides metal, was produced in Ife?",
+"bonne": "Glass",
+"fausses": [
+"Diamond",
+"Porcelain",
+"Coral"
+],
+"info": "The city was an important centre for it about 1,000 years ago.",
+"n": 38
+},
+{
+"q": "Into how many parts are the sacred texts of Ifa divided?",
+"bonne": "256",
+"fausses": [
+"12",
+"40",
+"1,000"
+],
+"info": "These parts are called “odu”.",
+"n": 39
+},
+{
+"q": "According to tradition, how many sons of Oduduwa founded kingdoms?",
+"bonne": "Sixteen",
+"fausses": [
+"Two",
+"Seven",
+"A hundred"
+],
+"info": "More than fifty kings claim descent from them.",
+"n": 40
+},
+{
+"q": "According to tradition, how did Oduduwa regain his sight?",
+"bonne": "Thanks to sea water",
+"fausses": [
+"Thanks to a pearl",
+"Thanks to honey",
+"Thanks to dew"
+],
+"info": "His youngest son, Obokun, managed to bring him some.",
+"n": 41
+},
+{
+"q": "Which son of Oduduwa became king of Ilesha, according to tradition?",
+"bonne": "Obokun",
+"fausses": [
+"Shango",
+"Taiwo",
+"Eshu"
+],
+"info": "He may not wear a crown that covers his face.",
+"n": 42
+},
+{
+"q": "Why did the first envoy from the sky fail to create the earth, in the Yoruba story?",
+"bonne": "He fell asleep after drinking",
+"fausses": [
+"He got lost",
+"He feared the water",
+"He was bitten"
+],
+"info": "His brother Oduduwa took his place.",
+"n": 43
+},
+{
+"q": "Which animal is the symbol of Agemo, a deity of the Ijebu?",
+"bonne": "The chameleon",
+"fausses": [
+"The leopard",
+"The ram",
+"The tortoise"
+],
+"info": "Sixteen priests gather every year for his festival.",
+"n": 44
+},
+{
+"q": "Which animal was offered to Ogun, god of hunters?",
+"bonne": "The dog",
+"fausses": [
+"The cat",
+"The horse",
+"The duck"
+],
+"info": "It is the companion of the hunter and the warrior.",
+"n": 45
+},
+{
+"q": "What is the community of Yoruba origin called in Sierra Leone?",
+"bonne": "Aku",
+"fausses": [
+"Lucumi",
+"Nago",
+"Quilombo"
+],
+"info": "In Brazil, the name used was Nago.",
+"n": 46
+},
+{
+"q": "In which Yoruba city was Wole Soyinka born?",
+"bonne": "Abeokuta",
+"fausses": [
+"Ife",
+"Oyo",
+"Osogbo"
+],
+"info": "His father was a school principal there.",
+"n": 47
+},
+{
+"q": "What shape were most old Yoruba capitals?",
+"bonne": "Round",
+"fausses": [
+"Square",
+"Triangular",
+"Star-shaped"
+],
+"info": "The palace and the market were in the centre.",
+"n": 48
+},
+{
+"q": "What does the Yoruba name Fagbemi mean?",
+"bonne": "Ifa helps me",
+"fausses": [
+"I am the king",
+"Born on Monday",
+"Son of the smith"
+],
+"info": "Many names begin with that of a deity.",
+"n": 49
+},
+{
+"q": "At what time of day is Gelede usually performed?",
+"bonne": "At night",
+"fausses": [
+"At noon",
+"At sunrise",
+"At teatime"
+],
+"info": "It takes place on a square, with singers and drummers.",
+"n": 50
+}
+]
+},
+"igbos": {
+"nom": "Igbo",
+"questions": [
+{
+"q": "In which country is Igboland?",
+"bonne": "Nigeria",
+"fausses": [
+"Ghana",
+"Senegal",
+"Kenya"
+],
+"info": "The Igbo are one of its three largest peoples.",
+"n": 1
+},
+{
+"q": "In which part of Nigeria is Igboland?",
+"bonne": "The south-east",
+"fausses": [
+"The north-west",
+"The north-east",
+"The far north"
+],
+"info": "Enugu, Onitsha and Owerri are part of it.",
+"n": 2
+},
+{
+"q": "Which great river runs through Igboland?",
+"bonne": "The Niger",
+"fausses": [
+"The Nile",
+"The Congo",
+"The Zambezi"
+],
+"info": "It separates the eastern Igbo from the western Igbo.",
+"n": 3
+},
+{
+"q": "Which food matters most in Igbo tradition?",
+"bonne": "Yam",
+"fausses": [
+"Wheat",
+"Potatoes",
+"Dates"
+],
+"info": "It has its own deity and its own festival.",
+"n": 4
+},
+{
+"q": "What does the Igbo festival Iri Ji celebrate?",
+"bonne": "The first yam harvest",
+"fausses": [
+"The end of winter",
+"The arrival of ships",
+"The birth of a king"
+],
+"info": "People give thanks before eating the new crop.",
+"n": 5
+},
+{
+"q": "Which religion had most Igbo people adopted by the mid-20th century?",
+"bonne": "Christianity",
+"fausses": [
+"Buddhism",
+"Hinduism",
+"Judaism"
+],
+"info": "Some Igbo people also keep the old religion.",
+"n": 6
+},
+{
+"q": "Which Igbo novelist wrote “Things Fall Apart”?",
+"bonne": "Chinua Achebe",
+"fausses": [
+"Wole Soyinka",
+"Camara Laye",
+"Ousmane Sembene"
+],
+"info": "The novel came out in 1958.",
+"n": 7
+},
+{
+"q": "How many days are there in the traditional Igbo week?",
+"bonne": "Four",
+"fausses": [
+"Seven",
+"Ten",
+"Twelve"
+],
+"info": "Each day has its own name and spirit.",
+"n": 8
+},
+{
+"q": "Which traditional sport is the most popular among young Igbo men?",
+"bonne": "Wrestling",
+"fausses": [
+"Skiing",
+"Tennis",
+"Polo"
+],
+"info": "Great contests take place every year.",
+"n": 9
+},
+{
+"q": "Which drink is tapped from palm trees in Igboland?",
+"bonne": "Palm wine",
+"fausses": [
+"Green tea",
+"Cider",
+"Coffee"
+],
+"info": "It is usually men who tap it.",
+"n": 10
+},
+{
+"q": "Which novel made Igbo writer Chimamanda Ngozi Adichie famous?",
+"bonne": "Purple Hibiscus",
+"fausses": [
+"So Long a Letter",
+"The Dark Child",
+"The Money Order"
+],
+"info": "It was her first novel, published in 2003.",
+"n": 11
+},
+{
+"q": "How was Igbo society organised in most areas?",
+"bonne": "In villages, without a king",
+"fausses": [
+"In one great empire",
+"In warrior castes",
+"In cities under a pharaoh"
+],
+"info": "Decisions were made in assemblies.",
+"n": 12
+},
+{
+"q": "Which of these is a day of the Igbo week?",
+"bonne": "Nkwo",
+"fausses": [
+"Kwanza",
+"Bakwai",
+"Taiwo"
+],
+"info": "The other three days are Eke, Orie and Afor.",
+"n": 13
+},
+{
+"q": "What do the Igbo call the supreme god?",
+"bonne": "Chukwu",
+"fausses": [
+"Olorun",
+"Roog",
+"Nzambi"
+],
+"info": "He is also called Chineke in some areas.",
+"n": 14
+},
+{
+"q": "Who is Ala, or Ani, in Igbo religion?",
+"bonne": "The earth goddess",
+"fausses": [
+"The god of war",
+"The goddess of snow",
+"The god of iron"
+],
+"info": "She is the deity closest to people.",
+"n": 15
+},
+{
+"q": "In Igbo religion, what is the “chi”?",
+"bonne": "Each person's own spirit",
+"fausses": [
+"The desert wind",
+"A sacred fruit",
+"The chief's mask"
+],
+"info": "It determines a person's destiny.",
+"n": 16
+},
+{
+"q": "What does the Igbo name Ngozichukwu mean?",
+"bonne": "Blessing of God",
+"fausses": [
+"Son of the king",
+"Born at the market",
+"The great hunter"
+],
+"info": "It is often shortened to Ngozi.",
+"n": 17
+},
+{
+"q": "In the Igbo name Chukwuemeka, what does “Chukwu” mean?",
+"bonne": "God",
+"fausses": [
+"Lion",
+"Moon",
+"Village"
+],
+"info": "The name gives thanks for a blessing received.",
+"n": 18
+},
+{
+"q": "What is the Ijele among the Igbo?",
+"bonne": "A giant mask",
+"fausses": [
+"A festive dish",
+"A prince",
+"A canoe"
+],
+"info": "UNESCO has listed it as intangible heritage.",
+"n": 19
+},
+{
+"q": "How tall is the Ijele mask?",
+"bonne": "About 4 metres",
+"fausses": [
+"About 50 centimetres",
+"About 1 metre",
+"About 30 metres"
+],
+"info": "It is made of colourful fabric on a bamboo frame.",
+"n": 20
+},
+{
+"q": "In which year did the “Women's War” take place in Igboland?",
+"bonne": "1929",
+"fausses": [
+"1804",
+"1884",
+"1999"
+],
+"info": "Thousands of women stood up to colonial rule.",
+"n": 21
+},
+{
+"q": "What did Igbo women fear when they rose up against the British?",
+"bonne": "Having to pay a tax",
+"fausses": [
+"Losing a match",
+"Running out of salt",
+"Having to learn English"
+],
+"info": "A head count had aroused their suspicions.",
+"n": 22
+},
+{
+"q": "What is the hero of “Things Fall Apart” called?",
+"bonne": "Okonkwo",
+"fausses": [
+"Obi",
+"Ezeulu",
+"Sundiata"
+],
+"info": "He resists the changes brought by colonisation.",
+"n": 23
+},
+{
+"q": "What is the Igbo yam deity called?",
+"bonne": "Ahiajoku",
+"fausses": [
+"Shango",
+"Mami Wata",
+"Anyanwu"
+],
+"info": "It is also called Njoku.",
+"n": 24
+},
+{
+"q": "Among the Igbo, who dominates retail trade in the markets?",
+"bonne": "Women",
+"fausses": [
+"Soldiers",
+"Priests",
+"Children"
+],
+"info": "They manage their own profits.",
+"n": 25
+},
+{
+"q": "What are ogbanje in Igbo belief?",
+"bonne": "Spirit children",
+"fausses": [
+"Yam traders",
+"War masks",
+"Village chiefs"
+],
+"info": "They are said to come among humans and then leave again.",
+"n": 26
+},
+{
+"q": "What is the role of a “dibia” among the Igbo?",
+"bonne": "Healer and diviner",
+"fausses": [
+"Blacksmith",
+"Dancer",
+"Wrestling referee"
+],
+"info": "Some specialise in herbs.",
+"n": 27
+},
+{
+"q": "Who is Anyanwu in Igbo religion?",
+"bonne": "The sun god",
+"fausses": [
+"The goddess of rain",
+"The god of thieves",
+"The queen of bees"
+],
+"info": "He makes trees and crops grow.",
+"n": 28
+},
+{
+"q": "What is the kin group descended from one father called among the Igbo?",
+"bonne": "Umunna",
+"fausses": [
+"Umuada",
+"Ogbanje",
+"Obi"
+],
+"info": "It plays a major role in village life.",
+"n": 29
+},
+{
+"q": "Which war struck Igboland from 1967 to 1970?",
+"bonne": "The Biafran War",
+"fausses": [
+"The Boer War",
+"The Algerian War",
+"The Six-Day War"
+],
+"info": "Chinua Achebe sought support abroad for his people.",
+"n": 30
+},
+{
+"q": "Which craftsmen made the Igbo town of Awka famous?",
+"bonne": "Blacksmiths",
+"fausses": [
+"Glassmakers",
+"Bakers",
+"Tanners"
+],
+"info": "They travelled very far to work.",
+"n": 31
+},
+{
+"q": "Among the Igbo, how do people traditionally gain prestige?",
+"bonne": "By taking titles",
+"fausses": [
+"By staying silent",
+"By going to sea",
+"By changing names"
+],
+"info": "The Ozo title is one of the best known.",
+"n": 32
+},
+{
+"q": "What is roasted new yam eaten with during the festival?",
+"bonne": "Red palm oil",
+"fausses": [
+"Salted butter",
+"Honey",
+"Vinegar"
+],
+"info": "It is also served in pepper soup.",
+"n": 33
+},
+{
+"q": "Which university is in the Igbo town of Nsukka?",
+"bonne": "The University of Nigeria",
+"fausses": [
+"Cheikh Anta Diop University",
+"Makerere University",
+"The Sorbonne"
+],
+"info": "Chinua Achebe taught there.",
+"n": 34
+},
+{
+"q": "How many men does it take to prepare an Ijele mask?",
+"bonne": "A hundred",
+"fausses": [
+"Two",
+"Ten",
+"A thousand"
+],
+"info": "The work takes six months.",
+"n": 35
+},
+{
+"q": "Which animal separates the top and bottom of the Ijele mask?",
+"bonne": "A python",
+"fausses": [
+"A lion",
+"An eagle",
+"An elephant"
+],
+"info": "The mask is also covered with figurines.",
+"n": 36
+},
+{
+"q": "Which object on the Ijele mask is said to draw in and punish evildoers?",
+"bonne": "A mirror",
+"fausses": [
+"A bell",
+"A sword",
+"A rope"
+],
+"info": "Six “police” also escort the mask.",
+"n": 37
+},
+{
+"q": "What did Igbo women do when they “sat on a man”?",
+"bonne": "They sang and danced around him to punish him",
+"fausses": [
+"They offered him a throne",
+"They healed him",
+"They carried him to market"
+],
+"info": "It went on until he gave in.",
+"n": 38
+},
+{
+"q": "What did women send each other to call for the 1929 uprising?",
+"bonne": "Palm fronds",
+"fausses": [
+"Sealed letters",
+"Blue shells",
+"Arrows"
+],
+"info": "It was forbidden to harm those who carried them.",
+"n": 39
+},
+{
+"q": "According to tradition, who is the ancestor sent from the sky, father of Nri?",
+"bonne": "Eri",
+"fausses": [
+"Oduduwa",
+"Bayajidda",
+"Lukeni"
+],
+"info": "He stood on an anthill because the land was a swamp.",
+"n": 40
+},
+{
+"q": "According to legend, who dried the land for the ancestor Eri?",
+"bonne": "A blacksmith",
+"fausses": [
+"An elephant",
+"A fisherman",
+"A queen"
+],
+"info": "He came from Awka.",
+"n": 41
+},
+{
+"q": "In which Igbo town were more than 165,000 ancient beads discovered?",
+"bonne": "Igbo-Ukwu",
+"fausses": [
+"Nok",
+"Djenne-Djeno",
+"Daura"
+],
+"info": "Finely decorated bronzes were also found there.",
+"n": 42
+},
+{
+"q": "In the Igbo town of Onitsha, who is the “omu”?",
+"bonne": "The female monarch",
+"fausses": [
+"The head fisherman",
+"The prime minister",
+"The children's judge"
+],
+"info": "She ruled alongside the obi, the king.",
+"n": 43
+},
+{
+"q": "What does the “ofo” symbolise among the Igbo?",
+"bonne": "Truth and justice",
+"fausses": [
+"Wealth and gold",
+"War and strength",
+"Rain and wind"
+],
+"info": "Priests and diviners hold it.",
+"n": 44
+},
+{
+"q": "At the foot of which tree is an Igbo child's umbilical cord buried?",
+"bonne": "An oil palm",
+"fausses": [
+"A baobab",
+"An olive tree",
+"A lemon tree"
+],
+"info": "The mother picks the most fruitful one.",
+"n": 45
+},
+{
+"q": "What were the large Igbo wooden drums mainly used for?",
+"bonne": "Sending messages",
+"fausses": [
+"Grinding grain",
+"Carrying water",
+"Decorating graves"
+],
+"info": "They announced festivals, ceremonies and meetings.",
+"n": 46
+},
+{
+"q": "What is the ubaw-akwala played by Igbo singers?",
+"bonne": "A kind of guitar",
+"fausses": [
+"A flute",
+"A gong",
+"A pair of rattles"
+],
+"info": "Its triangular body is made of three pieces of wood sewn together.",
+"n": 47
+},
+{
+"q": "In 1803, on which coast did Igbo captives rise up?",
+"bonne": "Georgia (United States)",
+"fausses": [
+"Brittany (France)",
+"Yucatan (Mexico)",
+"Quebec (Canada)"
+],
+"info": "Legend says they flew back to Africa.",
+"n": 48
+},
+{
+"q": "In “Things Fall Apart”, what does the hero ask a rich neighbour for?",
+"bonne": "Yams to plant",
+"fausses": [
+"A horse",
+"A gun",
+"A canoe"
+],
+"info": "He wants to succeed through hard work.",
+"n": 49
+},
+{
+"q": "Where did Igbo women paint large designs?",
+"bonne": "On the walls of houses",
+"fausses": [
+"On canoes",
+"On drums",
+"On cows' horns"
+],
+"info": "This art was mostly practised in northern Igboland.",
+"n": 50
+}
+]
+},
+"kongos": {
+"nom": "Kongo",
+"questions": [
+{
+"q": "In which part of Africa do the Kongo people live?",
+"bonne": "Central Africa",
+"fausses": [
+"North Africa",
+"The Horn of Africa",
+"Southern Africa"
+],
+"info": "Their homeland touches the Atlantic Ocean.",
+"n": 1
+},
+{
+"q": "In which countries do most Kongo people live?",
+"bonne": "Angola, DR Congo and Congo-Brazzaville",
+"fausses": [
+"Mali, Niger and Chad",
+"Kenya, Uganda and Rwanda",
+"Ghana, Togo and Benin"
+],
+"info": "The old kingdom stretched across these three countries.",
+"n": 2
+},
+{
+"q": "What is the language of the Kongo people?",
+"bonne": "Kikongo",
+"fausses": [
+"Swahili",
+"Zulu",
+"Fula"
+],
+"info": "It is a Bantu language with many varieties.",
+"n": 3
+},
+{
+"q": "Which great river has a name that recalls the Kongo people?",
+"bonne": "The Congo",
+"fausses": [
+"The Nile",
+"The Niger",
+"The Senegal"
+],
+"info": "The kingdom lay near its mouth.",
+"n": 4
+},
+{
+"q": "What was the capital of the Kingdom of Kongo?",
+"bonne": "Mbanza Kongo",
+"fausses": [
+"Timbuktu",
+"Gondar",
+"Kumasi"
+],
+"info": "It is in Angola today.",
+"n": 5
+},
+{
+"q": "Which European people first reached the Kingdom of Kongo?",
+"bonne": "The Portuguese",
+"fausses": [
+"The Russians",
+"The Swedes",
+"The Greeks"
+],
+"info": "It was in the late 15th century.",
+"n": 6
+},
+{
+"q": "Which dance comes from the old Kongo dance “nkumba”?",
+"bonne": "Rumba",
+"fausses": [
+"Tango",
+"Waltz",
+"Flamenco"
+],
+"info": "Congolese rumba has been listed by UNESCO since 2021.",
+"n": 7
+},
+{
+"q": "What is saka-saka made with?",
+"bonne": "Cassava leaves",
+"fausses": [
+"Tea leaves",
+"Seaweed",
+"Vine leaves"
+],
+"info": "The leaves are pounded and then cooked.",
+"n": 8
+},
+{
+"q": "What does “Mbote” mean in Kikongo?",
+"bonne": "Hello",
+"fausses": [
+"Thank you",
+"Goodbye",
+"Sorry"
+],
+"info": "“Tata” or “Mama” can be added out of respect.",
+"n": 9
+},
+{
+"q": "Who held the title of “manikongo”?",
+"bonne": "The king of Kongo",
+"fausses": [
+"The head fisherman",
+"The dance master",
+"The Portuguese ambassador"
+],
+"info": "Provincial chiefs paid him tribute.",
+"n": 10
+},
+{
+"q": "Which religion did Kongo kings adopt in the late 15th century?",
+"bonne": "Christianity",
+"fausses": [
+"Islam",
+"Buddhism",
+"Hinduism"
+],
+"info": "The older beliefs continued alongside it.",
+"n": 11
+},
+{
+"q": "Which root is chikwangue made from?",
+"bonne": "Cassava",
+"fausses": [
+"Carrot",
+"Beetroot",
+"Ginger"
+],
+"info": "This loaf is prepared in banana leaves.",
+"n": 12
+},
+{
+"q": "Who is regarded as the first king of Kongo?",
+"bonne": "Lukeni lua Nimi",
+"fausses": [
+"Afonso I",
+"Simon Kimbangu",
+"Shaka"
+],
+"info": "According to tradition, he chose the capital.",
+"n": 13
+},
+{
+"q": "Around when was the Kingdom of Kongo founded?",
+"bonne": "In the late 14th century",
+"fausses": [
+"In the 1st century",
+"In the 19th century",
+"In the 20th century"
+],
+"info": "It was born from an alliance between two leaders.",
+"n": 14
+},
+{
+"q": "Which Portuguese name did King Nzinga a Nkuwu take after his baptism?",
+"bonne": "Joao I",
+"fausses": [
+"Pedro II",
+"Henrique",
+"Vasco"
+],
+"info": "It was the name of the king of Portugal.",
+"n": 15
+},
+{
+"q": "Which Kongo king sent students to Europe and developed the Church?",
+"bonne": "Afonso I",
+"fausses": [
+"Lukeni lua Nimi",
+"Pedro IV",
+"Antonio I"
+],
+"info": "His Kongo name was Mvemba a Nzinga.",
+"n": 16
+},
+{
+"q": "Which young Kongo woman founded the Antonian movement?",
+"bonne": "Kimpa Vita",
+"fausses": [
+"Amina of Zazzau",
+"Yennenga",
+"Aline Sitoe Diatta"
+],
+"info": "She is also called Dona Beatriz.",
+"n": 17
+},
+{
+"q": "Which saint did Kimpa Vita look to?",
+"bonne": "Saint Anthony",
+"fausses": [
+"Saint Nicholas",
+"Saint Patrick",
+"Saint Valentine"
+],
+"info": "Her followers' name comes from this.",
+"n": 18
+},
+{
+"q": "What did Kimpa Vita want for the kingdom's abandoned capital?",
+"bonne": "To have it lived in again",
+"fausses": [
+"To sell it to the Portuguese",
+"To destroy it",
+"To move it to the coast"
+],
+"info": "The city had been in ruins since 1678.",
+"n": 19
+},
+{
+"q": "Which 20th-century Kongo prophet founded a major Church?",
+"bonne": "Simon Kimbangu",
+"fausses": [
+"Nelson Mandela",
+"Kwame Nkrumah",
+"Joseph Kasavubu"
+],
+"info": "The Belgian authorities jailed him for life.",
+"n": 20
+},
+{
+"q": "Which man of Kongo origin was the first president of Congo-Kinshasa?",
+"bonne": "Joseph Kasavubu",
+"fausses": [
+"Mobutu Sese Seko",
+"Leopold Sedar Senghor",
+"Sekou Toure"
+],
+"info": "He was in office at independence, in 1960.",
+"n": 21
+},
+{
+"q": "Among the Kongo, whose lineage does a child belong to?",
+"bonne": "The mother's",
+"fausses": [
+"The father's",
+"The king's",
+"The godfather's"
+],
+"info": "The maternal uncle therefore plays a major role.",
+"n": 22
+},
+{
+"q": "Who traditionally decides on a Kongo child's schooling?",
+"bonne": "The mother's brother",
+"fausses": [
+"A neighbour",
+"A younger brother",
+"The chief hunter"
+],
+"info": "He may also scold those who do not help the family.",
+"n": 23
+},
+{
+"q": "What are Kongo objects filled with spiritual power called?",
+"bonne": "Nkisi",
+"fausses": [
+"Totems",
+"Amphorae",
+"Kachinas"
+],
+"info": "They hold ingredients with medicinal and magical power.",
+"n": 24
+},
+{
+"q": "What is driven into some Kongo statues to wake their spirit?",
+"bonne": "Nails and blades",
+"fausses": [
+"Seeds",
+"Feathers",
+"Candles"
+],
+"info": "It was done at every consultation.",
+"n": 25
+},
+{
+"q": "Who is the “nganga” among the Kongo?",
+"bonne": "The healer and diviner",
+"fausses": [
+"The king's cook",
+"The army chief",
+"The weaver"
+],
+"info": "People consult him in times of misfortune or conflict.",
+"n": 26
+},
+{
+"q": "What do the Kongo call the creator god?",
+"bonne": "Nzambi",
+"fausses": [
+"Chukwu",
+"Olorun",
+"Amma"
+],
+"info": "The ancestors are a link between him and the living.",
+"n": 27
+},
+{
+"q": "In a Kongo handshake, how do you show respect?",
+"bonne": "The left hand holds the right wrist",
+"fausses": [
+"You close your eyes and blow",
+"You lift one foot very high",
+"You cross your arms on your chest"
+],
+"info": "Elders are greeted this way.",
+"n": 28
+},
+{
+"q": "What do Kongo people often do before drinking palm wine?",
+"bonne": "Pour a little on the ground",
+"fausses": [
+"Blow on it",
+"Add salt",
+"Boil it"
+],
+"info": "It is the ancestors' share.",
+"n": 29
+},
+{
+"q": "Which animal is a favourite character in Kongo tales?",
+"bonne": "The leopard",
+"fausses": [
+"The fox",
+"The bear",
+"The camel"
+],
+"info": "It is also a symbol of power.",
+"n": 30
+},
+{
+"q": "What is makayabu, a Kongo favourite?",
+"bonne": "Dried salted fish",
+"fausses": [
+"A fruit juice",
+"A rice cake",
+"Smoked meat"
+],
+"info": "It is often added to saka-saka.",
+"n": 31
+},
+{
+"q": "What name was given to Mbanza Kongo in the Portuguese era?",
+"bonne": "Sao Salvador",
+"fausses": [
+"Sao Paulo",
+"Porto-Novo",
+"Lagos"
+],
+"info": "The city later got its old name back.",
+"n": 32
+},
+{
+"q": "In which year was Mbanza Kongo made a World Heritage site?",
+"bonne": "2017",
+"fausses": [
+"1960",
+"1975",
+"1999"
+],
+"info": "UNESCO protects the remains of the old capital there.",
+"n": 33
+},
+{
+"q": "From which river do followers of Simon Kimbangu take holy water?",
+"bonne": "The Kamba",
+"fausses": [
+"The Jordan",
+"The Volta",
+"The Kwanza"
+],
+"info": "They go there on a yearly pilgrimage.",
+"n": 34
+},
+{
+"q": "What currency was used in the old Kingdom of Kongo?",
+"bonne": "Nzimbu shells",
+"fausses": [
+"Gold coins",
+"Cocoa beans",
+"Slabs of salt"
+],
+"info": "Many of them came from the island of Luanda.",
+"n": 35
+},
+{
+"q": "How many main provinces made up the Kingdom of Kongo?",
+"bonne": "Six",
+"fausses": [
+"Two",
+"Twelve",
+"Thirty"
+],
+"info": "Soyo, Mbata and Nsundi were among them.",
+"n": 36
+},
+{
+"q": "Which son of King Afonso I became a bishop in 1518?",
+"bonne": "Henrique",
+"fausses": [
+"Pedro",
+"Garcia",
+"Alvaro"
+],
+"info": "His father had sent him to Europe.",
+"n": 37
+},
+{
+"q": "In which city did the Kongo ambassador Antonio Manuel die in 1608?",
+"bonne": "Rome",
+"fausses": [
+"Paris",
+"London",
+"Amsterdam"
+],
+"info": "He received the last rites from Pope Paul V.",
+"n": 38
+},
+{
+"q": "Which country did Antonio Manuel pass through before reaching Europe?",
+"bonne": "Brazil",
+"fausses": [
+"China",
+"Egypt",
+"Canada"
+],
+"info": "There he freed a Kongo noble who had been enslaved.",
+"n": 39
+},
+{
+"q": "Which Kongo king secured the return of over 1,000 captives from Brazil?",
+"bonne": "Pedro II",
+"fausses": [
+"Joao I",
+"Lukeni lua Nimi",
+"Pedro IV"
+],
+"info": "He had written to the pope and the king of Spain.",
+"n": 40
+},
+{
+"q": "With which European country did Kongo ally to drive out the Portuguese?",
+"bonne": "The Netherlands",
+"fausses": [
+"Austria",
+"Poland",
+"Greece"
+],
+"info": "They acted together around Luanda in 1641.",
+"n": 41
+},
+{
+"q": "In which battle did King Antonio I of Kongo die in 1665?",
+"bonne": "Mbwila",
+"fausses": [
+"Adwa",
+"Isandlwana",
+"Medine"
+],
+"info": "He was fighting the Portuguese.",
+"n": 42
+},
+{
+"q": "According to legend, how many children did the ancestor Ne Kongo Nimi have?",
+"bonne": "Three",
+"fausses": [
+"One",
+"Seven",
+"Twelve"
+],
+"info": "Their descendants are said to form the clans of the Kongo people.",
+"n": 43
+},
+{
+"q": "What were the Kongo statues called “mintadi” for?",
+"bonne": "Standing in for an absent chief",
+"fausses": [
+"Scaring birds away",
+"Guarding grain",
+"Measuring time"
+],
+"info": "They were made of stone or wood.",
+"n": 44
+},
+{
+"q": "What were very old Kongo clothes made of?",
+"bonne": "Beaten bark",
+"fausses": [
+"Silk",
+"Wool",
+"Paper"
+],
+"info": "The material was pounded to soften it.",
+"n": 45
+},
+{
+"q": "Who is Monimambu in Kongo stories?",
+"bonne": "A character who makes mistakes",
+"fausses": [
+"A god who rules the sea",
+"The very first Kongo bishop",
+"A general from Portugal"
+],
+"info": "His adventures entertain and teach lessons.",
+"n": 46
+},
+{
+"q": "What grew in the heart of Mbanza Kongo, near the king's residence?",
+"bonne": "A holy tree",
+"fausses": [
+"A giant vine",
+"A wheat field",
+"A bamboo forest"
+],
+"info": "The customary court was in the same area.",
+"n": 47
+},
+{
+"q": "What is wangila in Kongo cooking?",
+"bonne": "Pounded sesame",
+"fausses": [
+"Curdled milk",
+"Wild honey",
+"Toasted rice"
+],
+"info": "Small dried shrimps are often added.",
+"n": 48
+},
+{
+"q": "What was taught during “longo”, the old Kongo initiation?",
+"bonne": "Tradition and self-control",
+"fausses": [
+"Sailing on the high seas",
+"Reading and writing Arabic",
+"Making blown glass"
+],
+"info": "It could last up to two months.",
+"n": 49
+},
+{
+"q": "Which object seals the magic pack of the nkisi statue in the Chicago museum?",
+"bonne": "A mirror",
+"fausses": [
+"A padlock",
+"A watch",
+"A blue bead"
+],
+"info": "The pack is on the statue's abdomen.",
+"n": 50
+}
+]
+},
+"amharas": {
+"nom": "Amhara",
+"questions": [
+{
+"q": "In which country do the Amhara live?",
+"bonne": "Ethiopia",
+"fausses": [
+"Egypt",
+"Kenya",
+"Madagascar"
+],
+"info": "They live mainly in the central and northern highlands.",
+"n": 1
+},
+{
+"q": "What is the language of the Amhara?",
+"bonne": "Amharic",
+"fausses": [
+"Arabic",
+"Swahili",
+"Somali"
+],
+"info": "It is also a working language of the Ethiopian state.",
+"n": 2
+},
+{
+"q": "What is the religion of most Amhara people?",
+"bonne": "Orthodox Christianity",
+"fausses": [
+"Buddhism",
+"Hinduism",
+"Judaism"
+],
+"info": "It has been in the region since the 4th century.",
+"n": 3
+},
+{
+"q": "Which large flatbread comes with almost every Amhara meal?",
+"bonne": "Injera",
+"fausses": [
+"Tortilla",
+"Breton crepe",
+"Naan"
+],
+"info": "People use it to scoop up the stew with their fingers.",
+"n": 4
+},
+{
+"q": "What kind of landscape is the Amhara homeland?",
+"bonne": "High mountains",
+"fausses": [
+"A sand desert",
+"Islands",
+"Mangrove forest"
+],
+"info": "People live there between 2,100 and 4,300 metres up.",
+"n": 5
+},
+{
+"q": "Which hot drink is prepared in front of guests in Amhara homes?",
+"bonne": "Coffee",
+"fausses": [
+"Chocolate",
+"Mate",
+"Chicken broth"
+],
+"info": "The beans are roasted and crushed on the spot.",
+"n": 6
+},
+{
+"q": "Which European army was defeated at Adwa in 1896?",
+"bonne": "The Italian army",
+"fausses": [
+"The Spanish army",
+"The Russian army",
+"The Greek army"
+],
+"info": "This victory protected Ethiopia's independence.",
+"n": 7
+},
+{
+"q": "Which emperor won the Battle of Adwa?",
+"bonne": "Menelik II",
+"fausses": [
+"Sundiata Keita",
+"Shaka",
+"Ramses II"
+],
+"info": "He came from Shewa, an Amhara heartland.",
+"n": 8
+},
+{
+"q": "What do Amhara people often wrap themselves in over their clothes?",
+"bonne": "A large cotton cloth",
+"fausses": [
+"A bearskin",
+"A raincoat",
+"A fishing net"
+],
+"info": "It is called a “gabi” and protects against the mountain cold.",
+"n": 9
+},
+{
+"q": "Which sport made athletes from the Ethiopian highlands famous?",
+"bonne": "Running",
+"fausses": [
+"Skiing",
+"Swimming",
+"Golf"
+],
+"info": "Living at high altitude prepares them well.",
+"n": 10
+},
+{
+"q": "Which animal pulls the plough for Amhara farmers?",
+"bonne": "The ox",
+"fausses": [
+"The elephant",
+"The camel",
+"The dog"
+],
+"info": "The plough is made of wood, with an iron tip.",
+"n": 11
+},
+{
+"q": "Which famous queen is linked to the legend of Ethiopia's kings?",
+"bonne": "The Queen of Sheba",
+"fausses": [
+"Cleopatra",
+"Queen Pokou",
+"Queen Victoria"
+],
+"info": "In Ethiopia she is called Makeda.",
+"n": 12
+},
+{
+"q": "Which family does Amharic belong to?",
+"bonne": "Semitic languages",
+"fausses": [
+"Bantu languages",
+"Mande languages",
+"Romance languages"
+],
+"info": "It is related to Arabic and Hebrew.",
+"n": 13
+},
+{
+"q": "What is the old sacred language of the Ethiopian Church called?",
+"bonne": "Ge'ez",
+"fausses": [
+"Latin",
+"Coptic",
+"Berber"
+],
+"info": "It is no longer spoken in daily life, a bit like Latin.",
+"n": 14
+},
+{
+"q": "Which tiny-grained cereal is injera made from?",
+"bonne": "Teff",
+"fausses": [
+"Rice",
+"Oats",
+"Rye"
+],
+"info": "Its grains are rich in iron.",
+"n": 15
+},
+{
+"q": "What is wot, which is eaten with injera?",
+"bonne": "A spicy stew",
+"fausses": [
+"A cheese",
+"A fruit salad",
+"A jam"
+],
+"info": "It always features hot red pepper.",
+"n": 16
+},
+{
+"q": "What is tej made from?",
+"bonne": "Honey",
+"fausses": [
+"Milk",
+"Grapes",
+"Maize"
+],
+"info": "It is a very old alcoholic drink.",
+"n": 17
+},
+{
+"q": "What does the Timkat festival celebrate in January?",
+"bonne": "The baptism of Jesus",
+"fausses": [
+"The end of the harvest",
+"The emperor's birth",
+"The new moon"
+],
+"info": "The crowd is sprinkled with blessed water.",
+"n": 18
+},
+{
+"q": "During the Meskel festival in September, what is burned?",
+"bonne": "A great bonfire",
+"fausses": [
+"Boats",
+"Masks",
+"Letters"
+],
+"info": "It is called the “Damera”.",
+"n": 19
+},
+{
+"q": "What does the Meskel festival commemorate?",
+"bonne": "The finding of the True Cross",
+"fausses": [
+"The victory of Adwa",
+"The founding of Addis Ababa",
+"The teff harvest"
+],
+"info": "Quarrels must be settled before the festival.",
+"n": 20
+},
+{
+"q": "Which city was the emperors' capital from 1632 to 1855?",
+"bonne": "Gondar",
+"fausses": [
+"Harar",
+"Massawa",
+"Mogadishu"
+],
+"info": "Their stone castles can still be seen there.",
+"n": 21
+},
+{
+"q": "Which emperor made Gondar his capital?",
+"bonne": "Fasilides",
+"fausses": [
+"Menelik II",
+"Haile Selassie",
+"Tewodros II"
+],
+"info": "He ruled from 1632 to 1667.",
+"n": 22
+},
+{
+"q": "Which large lake lies near Gondar?",
+"bonne": "Lake Tana",
+"fausses": [
+"Lake Chad",
+"Lake Victoria",
+"Lake Malawi"
+],
+"info": "Manuscripts were hidden on its islands.",
+"n": 23
+},
+{
+"q": "What does “Addis Ababa” mean in Amharic?",
+"bonne": "New flower",
+"fausses": [
+"Great mountain",
+"City of the king",
+"Hot spring"
+],
+"info": "It is the capital of Ethiopia.",
+"n": 24
+},
+{
+"q": "Who persuaded Menelik II to settle in Addis Ababa?",
+"bonne": "Empress Taytu",
+"fausses": [
+"An Italian general",
+"Queen Victoria",
+"An Arab merchant"
+],
+"info": "She liked the hot springs there.",
+"n": 25
+},
+{
+"q": "According to legend, who was the father of the first King Menelik?",
+"bonne": "King Solomon",
+"fausses": [
+"Alexander the Great",
+"Julius Caesar",
+"The prophet Noah"
+],
+"info": "His mother is said to be the Queen of Sheba.",
+"n": 26
+},
+{
+"q": "In which month does the year begin in the Ethiopian calendar?",
+"bonne": "September",
+"fausses": [
+"January",
+"March",
+"June"
+],
+"info": "New Year usually falls on the 11th.",
+"n": 27
+},
+{
+"q": "Which sport does “genna”, played at Christmas, resemble?",
+"bonne": "Hockey",
+"fausses": [
+"Tennis",
+"Boxing",
+"Skiing"
+],
+"info": "Young men compete in teams.",
+"n": 28
+},
+{
+"q": "Roughly how many fasting days are there in a devout Amhara's year?",
+"bonne": "Over 200",
+"fausses": [
+"About 10",
+"About 40",
+"None"
+],
+"info": "Lentils then replace meat.",
+"n": 29
+},
+{
+"q": "Which meat is forbidden among Amhara Christians?",
+"bonne": "Pork",
+"fausses": [
+"Chicken",
+"Mutton",
+"Beef"
+],
+"info": "The rule comes from the Old Testament.",
+"n": 30
+},
+{
+"q": "What does the Amhara name Desta mean?",
+"bonne": "Joy",
+"fausses": [
+"Moon",
+"Strength",
+"Journey"
+],
+"info": "It is often the mother who chooses the name.",
+"n": 31
+},
+{
+"q": "What does the Amhara name Almaz mean?",
+"bonne": "Diamond",
+"fausses": [
+"Star",
+"River",
+"Princess"
+],
+"info": "The name often reflects what the mother felt.",
+"n": 32
+},
+{
+"q": "What do priests carry during the Timkat procession?",
+"bonne": "The tabot, a replica of the Ark of the Covenant",
+"fausses": [
+"A statue of the emperor",
+"A basket of bread",
+"A golden vase"
+],
+"info": "Each church has its own.",
+"n": 33
+},
+{
+"q": "Which country do the eucalyptus trees around Addis Ababa come from?",
+"bonne": "Australia",
+"fausses": [
+"Norway",
+"Canada",
+"Japan"
+],
+"info": "Menelik II had them brought in for firewood.",
+"n": 34
+},
+{
+"q": "What was Menelik II's real name?",
+"bonne": "Sahle Maryam",
+"fausses": [
+"Tafari",
+"Kassa",
+"Fasilides"
+],
+"info": "He chose “Menelik” in memory of Solomon's son.",
+"n": 35
+},
+{
+"q": "Where was Menelik II held captive in his youth?",
+"bonne": "Magdala",
+"fausses": [
+"Rome",
+"Harar",
+"Zanzibar"
+],
+"info": "He escaped in 1865, after almost ten years.",
+"n": 36
+},
+{
+"q": "Which emperor, born Kassa, was crowned in 1855?",
+"bonne": "Tewodros II",
+"fausses": [
+"Menelik II",
+"Fasilides",
+"Haile Selassie"
+],
+"info": "He wanted to unite the whole country.",
+"n": 37
+},
+{
+"q": "How many characters are in the old script behind Amharic writing?",
+"bonne": "256",
+"fausses": [
+"26",
+"50",
+"1,000"
+],
+"info": "Each sign stands for a syllable.",
+"n": 38
+},
+{
+"q": "Which Ge'ez book tells the legend of Solomon and the Queen of Sheba?",
+"bonne": "The Kebra Nagast",
+"fausses": [
+"The Kano Chronicle",
+"The Utendi wa Tambuka",
+"The Tarikh al-Sudan"
+],
+"info": "Its title means “Glory of the Kings”.",
+"n": 39
+},
+{
+"q": "What does “wax and gold” refer to in the Amhara art of speech?",
+"bonne": "A phrase with a double meaning",
+"fausses": [
+"A church candle",
+"A wedding jewel",
+"A tax"
+],
+"info": "In Amharic it is called “semmena-worq”.",
+"n": 40
+},
+{
+"q": "What is “guks”, played around Timkat?",
+"bonne": "A horseback tournament",
+"fausses": [
+"A canoe race",
+"A cockfight",
+"A singing contest"
+],
+"info": "The lances are made of wood and players use leather shields.",
+"n": 41
+},
+{
+"q": "How long is the wall around the royal city of Gondar?",
+"bonne": "900 metres",
+"fausses": [
+"50 metres",
+"10 kilometres",
+"100 kilometres"
+],
+"info": "It surrounds palaces, churches and monasteries.",
+"n": 42
+},
+{
+"q": "What does “gobez”, said of a young Amhara man, mean?",
+"bonne": "Strong and handsome, like a warrior",
+"fausses": [
+"Shy and quiet",
+"Rich merchant",
+"Future priest"
+],
+"info": "He is called this from about the age of 18.",
+"n": 43
+},
+{
+"q": "Who are the “buda” in Amhara folk belief?",
+"bonne": "People with the evil eye",
+"fausses": [
+"Guardian angels",
+"Judges",
+"Poets"
+],
+"info": "Their gaze is feared.",
+"n": 44
+},
+{
+"q": "What is traditional Amhara soap made from?",
+"bonne": "The fruit of a bush called endod",
+"fausses": [
+"Volcanic ash",
+"Beeswax",
+"Fish oil"
+],
+"info": "The fruit is crushed.",
+"n": 45
+},
+{
+"q": "Where are Amhara hamlets usually built?",
+"bonne": "Near hilltops",
+"fausses": [
+"In valley bottoms",
+"In the middle of lakes",
+"In caves"
+],
+"info": "This avoids flooding in the rainy season.",
+"n": 46
+},
+{
+"q": "Which seasoning is sometimes added to Amhara coffee instead of sugar?",
+"bonne": "Salt",
+"fausses": [
+"Pepper",
+"Garlic",
+"Mustard"
+],
+"info": "It is a rural custom.",
+"n": 47
+},
+{
+"q": "Which favourite animal of the emperor was given a tomb in Gondar?",
+"bonne": "His horse",
+"fausses": [
+"His lion",
+"His dog",
+"His falcon"
+],
+"info": "The monument still exists.",
+"n": 48
+},
+{
+"q": "What is the eve of Timkat called?",
+"bonne": "Ketera",
+"fausses": [
+"Fasika",
+"Damera",
+"Genna"
+],
+"info": "The word refers to blocking the flow of water.",
+"n": 49
+},
+{
+"q": "What is the great Easter festival called in Ethiopia?",
+"bonne": "Fasika",
+"fausses": [
+"Meskel",
+"Ketera",
+"Genna"
+],
+"info": "It comes after a very long fast.",
+"n": 50
+}
+]
+},
+"swahilis": {
+"nom": "Swahili",
+"questions": [
+{
+"q": "On which coast of Africa do the Swahili live?",
+"bonne": "The east coast",
+"fausses": [
+"The north coast",
+"The west coast",
+"The south coast"
+],
+"info": "Their homeland stretches along the Indian Ocean.",
+"n": 1
+},
+{
+"q": "Which ocean borders the Swahili homeland?",
+"bonne": "The Indian Ocean",
+"fausses": [
+"The Atlantic Ocean",
+"The Pacific Ocean",
+"The Arctic Ocean"
+],
+"info": "Swahili merchants traded with much of Asia.",
+"n": 2
+},
+{
+"q": "What is the religion of the Swahili?",
+"bonne": "Islam",
+"fausses": [
+"Buddhism",
+"Hinduism",
+"Judaism"
+],
+"info": "It has been on the coast for about a thousand years.",
+"n": 3
+},
+{
+"q": "In which countries do most Swahili people live?",
+"bonne": "Tanzania and Kenya",
+"fausses": [
+"Mali and Niger",
+"Angola and Namibia",
+"Morocco and Algeria"
+],
+"info": "Mombasa and Dar es Salaam are large cities on the coast.",
+"n": 4
+},
+{
+"q": "Which of these islands is a centre of Swahili culture?",
+"bonne": "Zanzibar",
+"fausses": [
+"Goree",
+"Madeira",
+"Corsica"
+],
+"info": "Its Stone Town is a World Heritage site.",
+"n": 5
+},
+{
+"q": "What does “Karibu” mean in Swahili?",
+"bonne": "Welcome",
+"fausses": [
+"Goodbye",
+"Thank you",
+"Sorry"
+],
+"info": "It is the reply to a visitor who announces themselves.",
+"n": 6
+},
+{
+"q": "Which Swahili word is used to say hello across East Africa?",
+"bonne": "Jambo",
+"fausses": [
+"Hakuna",
+"Safari",
+"Simba"
+],
+"info": "“Asalaam Aleikhum” is used just as often.",
+"n": 7
+},
+{
+"q": "Which grain is the staple of Swahili cooking?",
+"bonne": "Rice",
+"fausses": [
+"Wheat",
+"Oats",
+"Rye"
+],
+"info": "It is often cooked in coconut milk.",
+"n": 8
+},
+{
+"q": "Which fruit flavours many Swahili dishes?",
+"bonne": "Coconut",
+"fausses": [
+"Apple",
+"Cherry",
+"Grape"
+],
+"info": "Its flesh is grated to make a thick milk.",
+"n": 9
+},
+{
+"q": "What did the old Swahili towns mainly live on?",
+"bonne": "Trade",
+"fausses": [
+"Seal hunting",
+"Vineyards",
+"Coal mining"
+],
+"info": "They linked inland Africa with Asia.",
+"n": 10
+},
+{
+"q": "Which writer raised in Zanzibar won the Nobel Prize in 2021?",
+"bonne": "Abdulrazak Gurnah",
+"fausses": [
+"Wole Soyinka",
+"Naguib Mahfouz",
+"Nadine Gordimer"
+],
+"info": "His novels often deal with exile.",
+"n": 11
+},
+{
+"q": "Which building stands at the centre of every Swahili town?",
+"bonne": "The mosque",
+"fausses": [
+"The lighthouse",
+"The theatre",
+"The station"
+],
+"info": "Men gather there on Fridays.",
+"n": 12
+},
+{
+"q": "Where does the name “Swahili” come from?",
+"bonne": "An Arabic word meaning “coast”",
+"fausses": [
+"A Portuguese word meaning “ship”",
+"A Persian word meaning “gold”",
+"An English word meaning “island”"
+],
+"info": "The Arabic word is “sahil”.",
+"n": 13
+},
+{
+"q": "Which family does the Swahili language belong to?",
+"bonne": "Bantu languages",
+"fausses": [
+"Semitic languages",
+"Romance languages",
+"Mande languages"
+],
+"info": "Yet it has borrowed many words from Arabic.",
+"n": 14
+},
+{
+"q": "What are the old houses of Lamu built from?",
+"bonne": "Coral stone",
+"fausses": [
+"Ice",
+"Marble",
+"Red brick"
+],
+"info": "Mangrove timber was also used.",
+"n": 15
+},
+{
+"q": "Which part of Swahili houses is famous for its carvings?",
+"bonne": "The wooden door",
+"fausses": [
+"The roof",
+"The chimney",
+"The well"
+],
+"info": "Lamu's craftsmen are renowned for this art.",
+"n": 16
+},
+{
+"q": "Which is the oldest and best-preserved Swahili town still lived in?",
+"bonne": "Lamu",
+"fausses": [
+"Nairobi",
+"Djibouti",
+"Kampala"
+],
+"info": "People have lived there continuously for over 700 years.",
+"n": 17
+},
+{
+"q": "In which country is the Swahili town of Lamu?",
+"bonne": "Kenya",
+"fausses": [
+"Tanzania",
+"Somalia",
+"Mozambique"
+],
+"info": "The town is on an island.",
+"n": 18
+},
+{
+"q": "What does a Swahili visitor call out before entering a house?",
+"bonne": "Hodi!",
+"fausses": [
+"Pole!",
+"Asante!",
+"Simba!"
+],
+"info": "You wait for the reply before going in.",
+"n": 19
+},
+{
+"q": "Which hand do the Swahili use to greet, eat and give?",
+"bonne": "The right hand",
+"fausses": [
+"The left hand",
+"Both together",
+"Either one"
+],
+"info": "The other hand is considered unclean.",
+"n": 20
+},
+{
+"q": "How does a Swahili child greet an elder with respect?",
+"bonne": "By kissing their hand",
+"fausses": [
+"By touching their feet",
+"By closing their eyes",
+"By clapping"
+],
+"info": "It is taught from a very young age.",
+"n": 21
+},
+{
+"q": "What is the colourful cloth worn by Swahili women called?",
+"bonne": "Kanga",
+"fausses": [
+"Kente",
+"Bogolan",
+"Sari"
+],
+"info": "It is wrapped around the waist or over the shoulders.",
+"n": 22
+},
+{
+"q": "What is taarab?",
+"bonne": "A style of sung music",
+"fausses": [
+"A cake",
+"A boat",
+"A veil"
+],
+"info": "It is mostly heard at weddings and concerts.",
+"n": 23
+},
+{
+"q": "Which art is most admired among the Swahili?",
+"bonne": "Poetry",
+"fausses": [
+"Oil painting",
+"Mime",
+"Ballet"
+],
+"info": "Rival halves of a town would compete in verse.",
+"n": 24
+},
+{
+"q": "What do Swahili women paint their hands with before a wedding?",
+"bonne": "Henna",
+"fausses": [
+"Blue clay",
+"Charcoal",
+"Chalk"
+],
+"info": "The floral designs last several weeks.",
+"n": 25
+},
+{
+"q": "Which island became the Sultan of Oman's capital in the 19th century?",
+"bonne": "Zanzibar",
+"fausses": [
+"Madagascar",
+"Mauritius",
+"Socotra"
+],
+"info": "He had a palace built there in 1832.",
+"n": 26
+},
+{
+"q": "Which great Swahili port did the Portuguese capture in the 16th century?",
+"bonne": "Mombasa",
+"fausses": [
+"Cape Town",
+"Dakar",
+"Tunis"
+],
+"info": "The city is in Kenya today.",
+"n": 27
+},
+{
+"q": "What does “umoja” mean in Swahili?",
+"bonne": "Unity",
+"fausses": [
+"Wealth",
+"Journey",
+"Ocean"
+],
+"info": "The word is used in the African American holiday Kwanzaa.",
+"n": 28
+},
+{
+"q": "Which script was Swahili traditionally written in?",
+"bonne": "Arabic script",
+"fausses": [
+"Greek script",
+"Chinese script",
+"Russian script"
+],
+"info": "Today the Latin alphabet is mostly used.",
+"n": 29
+},
+{
+"q": "Which great religious festival draws thousands of visitors to Lamu?",
+"bonne": "Maulidi",
+"fausses": [
+"Timkat",
+"Durbar",
+"Gelede"
+],
+"info": "It celebrates the birth of the Prophet.",
+"n": 30
+},
+{
+"q": "What did Kilwa's merchants trade for Chinese porcelain?",
+"bonne": "Gold and ivory",
+"fausses": [
+"Coal and iron",
+"Wheat and wine",
+"Furs"
+],
+"info": "These riches came from inland Africa.",
+"n": 31
+},
+{
+"q": "What is a “dhow”, often seen on the Swahili coast?",
+"bonne": "A sailing boat",
+"fausses": [
+"A market",
+"A drum",
+"A cheese"
+],
+"info": "In Lamu, miniature models are also made.",
+"n": 32
+},
+{
+"q": "What is pilau, served on special occasions?",
+"bonne": "Rice with meat and spices",
+"fausses": [
+"A fish soup",
+"A honey cake",
+"A mango salad"
+],
+"info": "It comes with a tomato and onion salad.",
+"n": 33
+},
+{
+"q": "What do the Swahili traditionally break the Ramadan fast with?",
+"bonne": "A date and strong coffee",
+"fausses": [
+"An egg and milk",
+"A glass of sea water",
+"A banana and green tea"
+],
+"info": "A large family meal follows.",
+"n": 34
+},
+{
+"q": "What year is the Utendi wa Tambuka, one of the oldest Swahili texts, from?",
+"bonne": "1728",
+"fausses": [
+"1066",
+"1492",
+"1960"
+],
+"info": "It is a long epic poem.",
+"n": 35
+},
+{
+"q": "Which dance do Lamu's older men perform during Maulidi?",
+"bonne": "The cane dance",
+"fausses": [
+"The sabre dance",
+"The mask dance",
+"The fire dance"
+],
+"info": "They sway slowly from side to side.",
+"n": 36
+},
+{
+"q": "Which Swahili city minted its own coins from the 11th century?",
+"bonne": "Kilwa",
+"fausses": [
+"Lamu",
+"Dar es Salaam",
+"Nairobi"
+],
+"info": "Its ruins are on an island in Tanzania.",
+"n": 37
+},
+{
+"q": "What shape was the large pool of the Husuni Kubwa palace in Kilwa?",
+"bonne": "An octagon",
+"fausses": [
+"A circle",
+"A triangle",
+"A star"
+],
+"info": "The palace was probably built between 1310 and 1333.",
+"n": 38
+},
+{
+"q": "What did Kilwa's builders decorate some vaults with?",
+"bonne": "Chinese porcelain",
+"fausses": [
+"Shark teeth",
+"Ostrich feathers",
+"Gold coins"
+],
+"info": "The pieces were set into the masonry.",
+"n": 39
+},
+{
+"q": "What is the Swahili name of Mombasa's dialect?",
+"bonne": "Kimvita",
+"fausses": [
+"Kiamu",
+"Kiunguja",
+"Kikongo"
+],
+"info": "Lamu's dialect is called Kiamu.",
+"n": 40
+},
+{
+"q": "Which dialect was the basis of standard Swahili in 1930?",
+"bonne": "Zanzibar's",
+"fausses": [
+"Lamu's",
+"Mombasa's",
+"Kilwa's"
+],
+"info": "It is called “Kiunguja”.",
+"n": 41
+},
+{
+"q": "What does “mji” mean in Swahili?",
+"bonne": "Town",
+"fausses": [
+"Boat",
+"Poem",
+"Tide"
+],
+"info": "It refers to a large village as well as a stone town.",
+"n": 42
+},
+{
+"q": "What happens during Mwaka, the Swahili New Year?",
+"bonne": "The town is purified",
+"fausses": [
+"Boats are burned",
+"A king is elected",
+"Wheat is planted"
+],
+"info": "The festival is older than Islam on the coast.",
+"n": 43
+},
+{
+"q": "What is chakacha?",
+"bonne": "A women's dance",
+"fausses": [
+"A crab dish",
+"A tax",
+"A fishing net"
+],
+"info": "It is danced at weddings, among women.",
+"n": 44
+},
+{
+"q": "What do Swahili babies wear around the waist against bad spirits?",
+"bonne": "A string with charms",
+"fausses": [
+"A silver bell",
+"A leather belt",
+"A chain of shells"
+],
+"info": "Black ink is also painted on their foreheads.",
+"n": 45
+},
+{
+"q": "How do the Swahili show by gesture that a place is full?",
+"bonne": "They clap the left fist on the right palm",
+"fausses": [
+"They raise both arms above the head",
+"They touch their nose with a little finger",
+"They close their eyes and spin round"
+],
+"info": "The gesture is repeated several times, quickly.",
+"n": 46
+},
+{
+"q": "What does “binti” mean in a Swahili name?",
+"bonne": "Daughter of",
+"fausses": [
+"Mother of",
+"Wife of",
+"Queen of"
+],
+"info": "For a boy, the word is “bin”.",
+"n": 47
+},
+{
+"q": "Which country opened the first consulate in Zanzibar, in 1836?",
+"bonne": "The United States",
+"fausses": [
+"France",
+"Germany",
+"Japan"
+],
+"info": "The island was a great trading hub at the time.",
+"n": 48
+},
+{
+"q": "What does “mila”, as opposed to “dini”, refer to among the Swahili?",
+"bonne": "Local customs",
+"fausses": [
+"Taxes",
+"Fishing boats",
+"Holy books"
+],
+"info": "“Dini” refers to the Muslim religion.",
+"n": 49
+},
+{
+"q": "What are the Swahili doughnuts called “kaimati” soaked in?",
+"bonne": "Rose water syrup",
+"fausses": [
+"Vinegar",
+"Hot sauce",
+"Lemon juice"
+],
+"info": "Kenya's first president loved them.",
+"n": 50
+}
+]
+},
+"somalis": {
+"nom": "Somali",
+"questions": [
+{
+"q": "In which region of the continent do the Somali live?",
+"bonne": "The Horn of Africa",
+"fausses": [
+"The Gulf of Guinea",
+"The Maghreb",
+"The Congo Basin"
+],
+"info": "It is the eastern tip of the continent.",
+"n": 1
+},
+{
+"q": "What is the religion of the Somali?",
+"bonne": "Islam",
+"fausses": [
+"Buddhism",
+"Hinduism",
+"Judaism"
+],
+"info": "Most are Sunni.",
+"n": 2
+},
+{
+"q": "Which animal is most precious to Somali nomads?",
+"bonne": "The camel",
+"fausses": [
+"The dog",
+"The pig",
+"The elephant"
+],
+"info": "It represents wealth and health.",
+"n": 3
+},
+{
+"q": "In which country besides Somalia do many Somali people live?",
+"bonne": "Djibouti",
+"fausses": [
+"Senegal",
+"Namibia",
+"Gabon"
+],
+"info": "They also live in Ethiopia and Kenya.",
+"n": 4
+},
+{
+"q": "Which is the great historic city on the Somali coast?",
+"bonne": "Mogadishu",
+"fausses": [
+"Nairobi",
+"Khartoum",
+"Kampala"
+],
+"info": "It is also the capital of Somalia.",
+"n": 5
+},
+{
+"q": "Which milk do Somali nomads value highly?",
+"bonne": "Camel's milk",
+"fausses": [
+"Almond milk",
+"Soy milk",
+"Mare's milk"
+],
+"info": "It is believed to have great benefits.",
+"n": 6
+},
+{
+"q": "Which art has made many Somali people famous nationwide?",
+"bonne": "Poetry",
+"fausses": [
+"Ice sculpture",
+"Opera",
+"Oil painting"
+],
+"info": "Verses are mostly passed on by word of mouth.",
+"n": 7
+},
+{
+"q": "How did many Somali people traditionally live?",
+"bonne": "As nomads, with their herds",
+"fausses": [
+"As whale hunters",
+"As coal miners",
+"As winegrowers"
+],
+"info": "They move according to water and pasture.",
+"n": 8
+},
+{
+"q": "What is the fermented Somali breakfast pancake called?",
+"bonne": "Canjeero or laxoox",
+"fausses": [
+"Tortilla or taco",
+"Chikwangue",
+"Kosai"
+],
+"info": "It is often served with sweet tea.",
+"n": 9
+},
+{
+"q": "Which drink often goes with visits and breakfast in Somali homes?",
+"bonne": "Sweet tea",
+"fausses": [
+"Palm wine",
+"Cider",
+"Tomato juice"
+],
+"info": "Tea shops are places for conversation.",
+"n": 10
+},
+{
+"q": "Which quality is a core value among the Somali?",
+"bonne": "Generosity",
+"fausses": [
+"Stinginess",
+"Distrust",
+"Laziness"
+],
+"info": "A traveller can count on strangers' hospitality.",
+"n": 11
+},
+{
+"q": "How many points does the star on Somalia's flag have?",
+"bonne": "Five",
+"fausses": [
+"Three",
+"Six",
+"Eight"
+],
+"info": "They stand for the five territories of the Somali people.",
+"n": 12
+},
+{
+"q": "According to a popular explanation, what does “so maal” mean?",
+"bonne": "Come and milk",
+"fausses": [
+"People of the sea",
+"Son of the lion",
+"Land of the sun"
+],
+"info": "It is a way of offering milk to a visitor.",
+"n": 13
+},
+{
+"q": "Which group of languages does Somali belong to?",
+"bonne": "Cushitic languages",
+"fausses": [
+"Bantu languages",
+"Mande languages",
+"Romance languages"
+],
+"info": "Oromo and Afar also belong to it.",
+"n": 14
+},
+{
+"q": "In which year did Somali officially adopt the Latin alphabet?",
+"bonne": "1972",
+"fausses": [
+"1804",
+"1930",
+"2001"
+],
+"info": "Several scripts were used before.",
+"n": 15
+},
+{
+"q": "What is the portable house of Somali nomads called?",
+"bonne": "The aqal",
+"fausses": [
+"The yurt",
+"The tipi",
+"The igloo"
+],
+"info": "It is made of branches and woven mats.",
+"n": 16
+},
+{
+"q": "What covers the hut of Somali nomads?",
+"bonne": "Hand-woven mats",
+"fausses": [
+"Roof tiles",
+"Metal sheets",
+"Blocks of salt"
+],
+"info": "These mats are called “kabad”.",
+"n": 17
+},
+{
+"q": "Among Somali nomads, who milks the camels?",
+"bonne": "The men",
+"fausses": [
+"The women",
+"Young girls",
+"Visitors"
+],
+"info": "Women and children usually look after the goats and sheep.",
+"n": 18
+},
+{
+"q": "What is the Somali name of Mogadishu?",
+"bonne": "Xamaar",
+"fausses": [
+"Hargeisa",
+"Berbera",
+"Zeila"
+],
+"info": "In Somali, X is pronounced like a strong breathy h.",
+"n": 19
+},
+{
+"q": "What do Somali people do during the Dab-shiid festival?",
+"bonne": "They jump over a fire",
+"fausses": [
+"They dive into the sea",
+"They shoot arrows",
+"They build a tower"
+],
+"info": "“Dab-shiid” means “lighting the fire”.",
+"n": 20
+},
+{
+"q": "Which rule does traditional Somali poetry follow?",
+"bonne": "Repeating the same sound at the start of words",
+"fausses": [
+"Using only numbers",
+"Switching language every line",
+"Never naming an animal"
+],
+"info": "This is called alliteration.",
+"n": 21
+},
+{
+"q": "Which Somali leader and poet resisted the British for twenty years?",
+"bonne": "Muhammad Abdille Hassan",
+"fausses": [
+"Usman dan Fodio",
+"Samori Toure",
+"Abd el-Kader"
+],
+"info": "He is seen as a father of Somali nationalism.",
+"n": 22
+},
+{
+"q": "What were Muhammad Abdille Hassan's fighters called?",
+"bonne": "Dervishes",
+"fausses": [
+"Mamluks",
+"Amazons",
+"Mau Mau"
+],
+"info": "There were about 3,000 of them by 1899.",
+"n": 23
+},
+{
+"q": "What was found at Laas Geel, near Hargeisa?",
+"bonne": "Rock paintings",
+"fausses": [
+"A Roman temple",
+"A shipwreck",
+"A diamond mine"
+],
+"info": "They are thought to be about 5,000 years old.",
+"n": 24
+},
+{
+"q": "Which animal dominates the oldest Laas Geel paintings?",
+"bonne": "The cow",
+"fausses": [
+"The shark",
+"The horse",
+"The penguin"
+],
+"info": "These images are the work of the first herders.",
+"n": 25
+},
+{
+"q": "What are the two great rivers of the Somali lands?",
+"bonne": "The Jubba and the Shabelle",
+"fausses": [
+"The Tigris and the Euphrates",
+"The Niger and the Benue",
+"The Nile and the Congo"
+],
+"info": "They flow all year round, which is rare in the region.",
+"n": 26
+},
+{
+"q": "Which fruit do Somali people eat with their rice?",
+"bonne": "Banana",
+"fausses": [
+"Strawberry",
+"Melon",
+"Cherry"
+],
+"info": "It is eaten in small pieces along with the savoury dish.",
+"n": 27
+},
+{
+"q": "What is a “sambusa”, a Somali favourite?",
+"bonne": "A stuffed triangular pastry",
+"fausses": [
+"A cold soup",
+"A round loaf",
+"A millet pancake"
+],
+"info": "It is often filled with spiced meat or fish.",
+"n": 28
+},
+{
+"q": "What is the April-to-June rainy season called in Somali?",
+"bonne": "Gu'",
+"fausses": [
+"Dayr",
+"Xeer",
+"Reer"
+],
+"info": "It is one of the two rainy seasons.",
+"n": 29
+},
+{
+"q": "What does the Somali word “xeer” refer to?",
+"bonne": "Customary law",
+"fausses": [
+"The wedding dance",
+"The price of salt",
+"Curdled milk"
+],
+"info": "That of the Issa is listed by UNESCO.",
+"n": 30
+},
+{
+"q": "What do Somali elders sometimes sit under to reach a decision?",
+"bonne": "A tree",
+"fausses": [
+"A red tent",
+"A bridge",
+"A cave"
+],
+"info": "Their decision can carry the strength of law.",
+"n": 31
+},
+{
+"q": "What is used to pour and spread canjeero batter?",
+"bonne": "A flat-bottomed cup",
+"fausses": [
+"A fork",
+"A rolling pin",
+"A feather"
+],
+"info": "The movement draws a spiral.",
+"n": 32
+},
+{
+"q": "Which Somali port exports a lot of livestock on the Gulf of Aden?",
+"bonne": "Berbera",
+"fausses": [
+"Mombasa",
+"Massawa",
+"Lagos"
+],
+"info": "It already existed about 2,000 years ago.",
+"n": 33
+},
+{
+"q": "Which fragrant product used to be shipped from Mogadishu?",
+"bonne": "Frankincense",
+"fausses": [
+"Lavender",
+"Soap",
+"Vanilla"
+],
+"info": "Merchants traded it with Arabia.",
+"n": 34
+},
+{
+"q": "In which year did researchers bring the Laas Geel paintings to light?",
+"bonne": "2002",
+"fausses": [
+"1896",
+"1960",
+"1978"
+],
+"info": "The site had kept very vivid colours.",
+"n": 35
+},
+{
+"q": "Which letters of the Latin alphabet does Somali not use?",
+"bonne": "P, V and Z",
+"fausses": [
+"A, E and I",
+"B, D and G",
+"M, N and R"
+],
+"info": "It has almost no other special signs.",
+"n": 36
+},
+{
+"q": "What was the great fortress of the Somali dervishes called?",
+"bonne": "Taleh",
+"fausses": [
+"Magdala",
+"Gondar",
+"Kilwa"
+],
+"info": "British planes bombed it in 1920.",
+"n": 37
+},
+{
+"q": "What did Muhammad Abdille Hassan die of in December 1920?",
+"bonne": "Influenza",
+"fausses": [
+"A snake bite",
+"Drowning",
+"A fall from a horse"
+],
+"info": "He had withdrawn to eastern Ethiopia.",
+"n": 38
+},
+{
+"q": "What did certain Somali dervishes do to preserve their leader's poems?",
+"bonne": "They learned them by heart",
+"fausses": [
+"They carved them on bones",
+"They embroidered them",
+"They hid them in wells"
+],
+"info": "It was their only task.",
+"n": 39
+},
+{
+"q": "Which two Somali ports were already thriving in 100 BC?",
+"bonne": "Zeila and Berbera",
+"fausses": [
+"Lagos and Accra",
+"Dakar and Banjul",
+"Tunis and Algiers"
+],
+"info": "They are in the north of the Somali lands.",
+"n": 40
+},
+{
+"q": "What role had Somali nomads understood before scientists did?",
+"bonne": "That of mosquitoes in malaria",
+"fausses": [
+"That of the moon in tides",
+"That of salt in the sea",
+"That of bees in flowers"
+],
+"info": "Scientists only proved it later.",
+"n": 41
+},
+{
+"q": "What does the Somali word “siyaaro” refer to?",
+"bonne": "A pilgrimage to a saint's tomb",
+"fausses": [
+"A camel race",
+"A wedding necklace",
+"A desert wind"
+],
+"info": "It is a major event in religious life.",
+"n": 42
+},
+{
+"q": "What title does a clan chief hold among the Somali?",
+"bonne": "Suldaan or ugas",
+"fausses": [
+"Oba or ooni",
+"Damel or buur",
+"Mansa or faama"
+],
+"info": "He supervises the committee of elders.",
+"n": 43
+},
+{
+"q": "What does the Somali word “reer”, often used for families, mean?",
+"bonne": "People",
+"fausses": [
+"Well",
+"Empty camp",
+"Rain"
+],
+"info": "It refers to the descendants of one man.",
+"n": 44
+},
+{
+"q": "What is a “barkin” used for in traditional Somali life?",
+"bonne": "Resting your head to sleep",
+"fausses": [
+"Drawing water",
+"Grinding coffee",
+"Tying up goats"
+],
+"info": "It is a small headrest.",
+"n": 45
+},
+{
+"q": "What is kept in a Somali “dhiil”?",
+"bonne": "Milk",
+"fausses": [
+"Arrows",
+"Sand",
+"Letters"
+],
+"info": "It can be carved from wood or woven.",
+"n": 46
+},
+{
+"q": "What is canjeero called in the northern Somali lands?",
+"bonne": "Laxoox",
+"fausses": [
+"Muufo",
+"Suqaar",
+"Maraq"
+],
+"info": "Both names refer to the same flatbread.",
+"n": 47
+},
+{
+"q": "Which evening sound evokes home in Somali popular culture?",
+"bonne": "Batter being mixed by hand",
+"fausses": [
+"Bells",
+"A water mill",
+"Waves"
+],
+"info": "The batter rests overnight before cooking.",
+"n": 48
+},
+{
+"q": "In which American city is there a major Somali museum?",
+"bonne": "Minneapolis",
+"fausses": [
+"Las Vegas",
+"Miami",
+"Honolulu"
+],
+"info": "It was founded in 2013 and holds over 700 objects.",
+"n": 49
+},
+{
+"q": "Which European language does the Somali word “baasto” come from?",
+"bonne": "Italian",
+"fausses": [
+"Russian",
+"Swedish",
+"German"
+],
+"info": "It means pasta, which came with colonisation.",
+"n": 50
+}
+]
 }
 }
 }

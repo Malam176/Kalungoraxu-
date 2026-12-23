@@ -11041,6 +11041,5530 @@
      ]
     }
    ]
+  },
+  {
+   "id": "haoussas",
+   "nom": "Haoussas",
+   "drapeaux": [
+    "NG",
+    "NE",
+    "CM"
+   ],
+   "video": null,
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Dans quel pays vivent la majorité des Haoussas ?",
+     "bonne": "Au Nigeria",
+     "fausses": [
+      "Au Mali",
+      "Au Congo",
+      "Au Maroc"
+     ],
+     "info": "Beaucoup vivent aussi dans le sud du Niger.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Quelle est la religion de la plupart des Haoussas ?",
+     "bonne": "L'islam",
+     "fausses": [
+      "Le bouddhisme",
+      "Le christianisme",
+      "L'hindouisme"
+     ],
+     "info": "Elle s'est installée peu à peu dans le pays haoussa au Moyen Âge.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": [
+      43
+     ]
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Pour quel métier les Haoussas sont-ils connus dans toute l'Afrique de l'Ouest ?",
+     "bonne": "Commerçants",
+     "fausses": [
+      "Marins",
+      "Mineurs",
+      "Pêcheurs de perles"
+     ],
+     "info": "Beaucoup se sont installés dans d'autres pays pour vendre et acheter.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Laquelle de ces villes est une grande ville haoussa ?",
+     "bonne": "Kano",
+     "fausses": [
+      "Abidjan",
+      "Kinshasa",
+      "Dakar"
+     ],
+     "info": "C'était déjà une ville fortifiée au XIIe siècle.",
+     "source": "https://www.universalis.fr/encyclopedie/kano/",
+     "pas_avec": [
+      30,
+      39,
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "Quel animal Bayajidda a-t-il tué, selon la tradition haoussa ?",
+     "bonne": "Un serpent",
+     "fausses": [
+      "Un lion",
+      "Un crocodile",
+      "Un éléphant"
+     ],
+     "info": "L'animal empêchait les habitants de prendre l'eau du puits.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa",
+     "pas_avec": []
+    },
+    {
+     "n": 6,
+     "niveau": "Facile",
+     "q": "En langue haoussa, comment appelle-t-on un roi ou un émir ?",
+     "bonne": "Sarki",
+     "fausses": [
+      "Mansa",
+      "Damel",
+      "Oba"
+     ],
+     "info": "Le mot se retrouve dans beaucoup de titres haoussas.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "Quel vêtement distingue souvent un homme haoussa ?",
+     "bonne": "Un grand boubou brodé",
+     "fausses": [
+      "Un kilt",
+      "Un kimono",
+      "Un poncho"
+     ],
+     "info": "La broderie se trouve surtout autour du cou.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 8,
+     "niveau": "Facile",
+     "q": "Que portent souvent les hommes haoussas sur la tête ?",
+     "bonne": "Un bonnet brodé",
+     "fausses": [
+      "Un chapeau de paille pointu",
+      "Un casque en cuir",
+      "Une couronne de plumes"
+     ],
+     "info": "Ce bonnet coloré s'appelle « huluna ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 9,
+     "niveau": "Facile",
+     "q": "Avec quoi prépare-t-on surtout les plats de base haoussas ?",
+     "bonne": "Des céréales comme le mil et le sorgho",
+     "fausses": [
+      "Des pommes de terre",
+      "Des bananes plantains",
+      "Des châtaignes"
+     ],
+     "info": "Le maïs et le riz sont aussi très utilisés.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 10,
+     "niveau": "Facile",
+     "q": "Dans quel type de paysage se trouve le pays haoussa ?",
+     "bonne": "La savane",
+     "fausses": [
+      "La haute montagne",
+      "La forêt équatoriale",
+      "Les îles"
+     ],
+     "info": "La saison des pluies y dure 4 à 5 mois.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 11,
+     "niveau": "Facile",
+     "q": "Quel sport traditionnel haoussa consiste à faire tomber l'adversaire au sol ?",
+     "bonne": "La lutte",
+     "fausses": [
+      "Le tir à l'arc",
+      "La course de chars",
+      "L'escrime"
+     ],
+     "info": "On l'appelle « kokawa » en haoussa.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": [
+      26
+     ]
+    },
+    {
+     "n": 12,
+     "niveau": "Facile",
+     "q": "Avec quel alphabet le haoussa a-t-il d'abord été écrit ?",
+     "bonne": "L'alphabet arabe",
+     "fausses": [
+      "L'alphabet grec",
+      "L'alphabet cyrillique",
+      "L'alphabet latin"
+     ],
+     "info": "La langue a une tradition écrite vieille de plusieurs siècles.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa",
+     "pas_avec": [
+      48
+     ]
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "Selon la tradition, de quelle ville venait Bayajidda ?",
+     "bonne": "Bagdad",
+     "fausses": [
+      "Le Caire",
+      "La Mecque",
+      "Tombouctou"
+     ],
+     "info": "Il est présenté comme le fils du roi de cette ville.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa",
+     "pas_avec": []
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "Dans quelle ville Bayajidda a-t-il libéré le puits, selon la tradition ?",
+     "bonne": "Daura",
+     "fausses": [
+      "Kano",
+      "Katsina",
+      "Sokoto"
+     ],
+     "info": "Elle est considérée comme la plus ancienne des sept cités.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa",
+     "pas_avec": []
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "Quelle récompense Bayajidda a-t-il reçue après son exploit, selon la tradition ?",
+     "bonne": "Il a épousé la reine",
+     "fausses": [
+      "Il a reçu cent chevaux",
+      "Il a reçu une mine d'or",
+      "Il a reçu un bateau"
+     ],
+     "info": "Leurs descendants auraient fondé les cités haoussas.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa",
+     "pas_avec": []
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Que veut dire « Hausa bakwai » ?",
+     "bonne": "Les sept Haoussas",
+     "fausses": [
+      "Les grands Haoussas",
+      "Les Haoussas du fleuve",
+      "Les Haoussas du nord"
+     ],
+     "info": "Ce nom désigne les cités nées de la légende de Bayajidda.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 17,
+     "niveau": "Moyen",
+     "q": "Comment s'appelle le fils que Bayajidda a eu avec la reine, selon la tradition ?",
+     "bonne": "Bawo",
+     "fausses": [
+      "Rumfa",
+      "Amina",
+      "Gijimasu"
+     ],
+     "info": "Six de ses fils auraient fondé des cités.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa",
+     "pas_avec": []
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Quelle reine haoussa est célèbre pour ses conquêtes ?",
+     "bonne": "Amina de Zazzau",
+     "fausses": [
+      "Pokou des Baoulés",
+      "Ndaté Yalla du Walo",
+      "Makeda de Saba"
+     ],
+     "info": "Elle a régné au XVIe siècle.",
+     "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/amina-c-1533-c-1598",
+     "pas_avec": []
+    },
+    {
+     "n": 19,
+     "niveau": "Moyen",
+     "q": "Quel est l'autre nom de Zazzau, la cité de la reine Amina ?",
+     "bonne": "Zaria",
+     "fausses": [
+      "Kano",
+      "Sokoto",
+      "Agadez"
+     ],
+     "info": "La ville existe toujours, dans le nord du Nigeria.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "Qui a lancé en 1804 la guerre sainte qui a renversé les rois haoussas ?",
+     "bonne": "Ousmane dan Fodio",
+     "fausses": [
+      "Samory Touré",
+      "El Hadj Oumar Tall",
+      "Lat Dior"
+     ],
+     "info": "Ce savant peul vivait dans l'État de Gobir.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa",
+     "pas_avec": [
+      21
+     ]
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Après 1804, quelle ville est devenue la capitale du nouvel État musulman ?",
+     "bonne": "Sokoto",
+     "fausses": [
+      "Kano",
+      "Daura",
+      "Lagos"
+     ],
+     "info": "On parle du « califat » qui porte le nom de cette ville.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": [
+      20
+     ]
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "À quelle grande famille de langues appartient le haoussa ?",
+     "bonne": "Afro-asiatique",
+     "fausses": [
+      "Bantoue",
+      "Mandé",
+      "Indo-européenne"
+     ],
+     "info": "Elle comprend aussi l'arabe et le berbère.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa",
+     "pas_avec": [
+      23
+     ]
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "De quelle langue vient environ un quart du vocabulaire haoussa ?",
+     "bonne": "De l'arabe",
+     "fausses": [
+      "Du portugais",
+      "Du yoruba",
+      "Du français"
+     ],
+     "info": "C'est le résultat de siècles de commerce et d'études religieuses.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": [
+      22
+     ]
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Comment appelle-t-on les quartiers haoussas installés hors du pays haoussa ?",
+     "bonne": "Zongo",
+     "fausses": [
+      "Médina",
+      "Casbah",
+      "Favela"
+     ],
+     "info": "On en trouve par exemple au Ghana.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "Dans les contes haoussas, quel animal est le héros rusé ?",
+     "bonne": "L'araignée",
+     "fausses": [
+      "Le lièvre",
+      "Le renard",
+      "Le singe"
+     ],
+     "info": "Elle est maligne, mais aussi très gourmande.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "Comment s'appelle la boxe traditionnelle haoussa ?",
+     "bonne": "Dambe",
+     "fausses": [
+      "Kokawa",
+      "Laamb",
+      "Capoeira"
+     ],
+     "info": "Les tambours accompagnent les combats.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": [
+      11,
+      27
+     ]
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "Dans la boxe haoussa, qu'est-ce qui sert de gant ?",
+     "bonne": "Un tissu enroulé sur une main",
+     "fausses": [
+      "Une noix de coco",
+      "Une peau de lion",
+      "Une chaîne en fer"
+     ],
+     "info": "Une seule main est protégée ainsi.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": [
+      26
+     ]
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le tuwo ?",
+     "bonne": "Une pâte épaisse de céréales",
+     "fausses": [
+      "Une boisson au gingembre",
+      "Un tambour",
+      "Un chapeau"
+     ],
+     "info": "On le mange avec une sauce appelée « miya ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "De quoi sont faits les beignets haoussas appelés « kosai » ?",
+     "bonne": "De haricots",
+     "fausses": [
+      "De bananes",
+      "De poisson",
+      "De manioc"
+     ],
+     "info": "On les mange souvent au petit déjeuner.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "Quelle couleur a rendu célèbres les tissus teints de Kano ?",
+     "bonne": "Le bleu indigo",
+     "fausses": [
+      "Le rose",
+      "Le blanc",
+      "Le vert"
+     ],
+     "info": "Ces tissus se vendaient très loin de la ville.",
+     "source": "https://resources.saylor.org/wwwresources/archived/site/wp-content/uploads/2012/07/HIST101-10.2.2-HausaKingdom-FINAL.pdf",
+     "pas_avec": [
+      4
+     ]
+    },
+    {
+     "n": 31,
+     "niveau": "Moyen",
+     "q": "À Argungu, que font des foules d'hommes pendant la grande fête annuelle ?",
+     "bonne": "Ils pêchent à la main",
+     "fausses": [
+      "Ils escaladent une montagne",
+      "Ils courent sur du feu",
+      "Ils sculptent la glace"
+     ],
+     "info": "La fête dure quatre jours, entre fin février et mars.",
+     "source": "https://ich.unesco.org/fr/RL/l-argungu-festival-international-de-peche-et-de-culture-00901",
+     "pas_avec": []
+    },
+    {
+     "n": 32,
+     "niveau": "Moyen",
+     "q": "Comment les Haoussas appellent-ils les cousins avec qui on peut plaisanter ?",
+     "bonne": "Abokan wasa",
+     "fausses": [
+      "Sanankouya",
+      "Hausa bakwai",
+      "Sabon gari"
+     ],
+     "info": "Entre cousins croisés, la moquerie est permise.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa",
+     "pas_avec": []
+    },
+    {
+     "n": 33,
+     "niveau": "Moyen",
+     "q": "Qui sont les « marok'i » chez les Haoussas ?",
+     "bonne": "Des chanteurs de louanges",
+     "fausses": [
+      "Des forgerons",
+      "Des gardiens de troupeaux",
+      "Des guérisseurs"
+     ],
+     "info": "Certains sont connus dans tout le pays.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 34,
+     "niveau": "Moyen",
+     "q": "Que désigne « kunya », une valeur importante chez les Haoussas ?",
+     "bonne": "La pudeur et la retenue",
+     "fausses": [
+      "La richesse",
+      "La vitesse",
+      "La force physique"
+     ],
+     "info": "Elle se montre surtout devant les aînés et la belle-famille.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 35,
+     "niveau": "Rare",
+     "q": "Quel nom porte la mère de la reine Amina, elle aussi souveraine ?",
+     "bonne": "Bakwa Turunku",
+     "fausses": [
+      "Daurama",
+      "Magira",
+      "Kandaké"
+     ],
+     "info": "Son règne a ouvert une période d'expansion.",
+     "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/amina-c-1533-c-1598",
+     "pas_avec": []
+    },
+    {
+     "n": 36,
+     "niveau": "Rare",
+     "q": "Combien de temps après son arrivée au pouvoir Amina a-t-elle lancé sa 1re guerre ?",
+     "bonne": "Trois mois",
+     "fausses": [
+      "Dix ans",
+      "Vingt ans",
+      "Un jour"
+     ],
+     "info": "Elle a demandé aux guerriers d'aiguiser leurs armes.",
+     "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/amina-c-1533-c-1598",
+     "pas_avec": []
+    },
+    {
+     "n": 37,
+     "niveau": "Rare",
+     "q": "Quel titre Amina a-t-elle reçu à 16 ans ?",
+     "bonne": "Magajiya, l'héritière du trône",
+     "fausses": [
+      "Sarki, le roi",
+      "Waziri, le ministre",
+      "Imam, le guide religieux"
+     ],
+     "info": "Elle est devenue reine bien plus tard, vers 1576.",
+     "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/amina-c-1533-c-1598",
+     "pas_avec": []
+    },
+    {
+     "n": 38,
+     "niveau": "Rare",
+     "q": "Quelle culture la reine Amina a-t-elle encouragée ?",
+     "bonne": "La noix de cola",
+     "fausses": [
+      "Le cacao",
+      "La vigne",
+      "Le caoutchouc"
+     ],
+     "info": "C'était un produit de commerce très recherché.",
+     "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/amina-c-1533-c-1598",
+     "pas_avec": []
+    },
+    {
+     "n": 39,
+     "niveau": "Rare",
+     "q": "Quel texte ancien raconte l'histoire des rois de Kano ?",
+     "bonne": "La Chronique de Kano",
+     "fausses": [
+      "Le Kebra Nagast",
+      "L'Épopée de Soundiata",
+      "Le Popol Vuh"
+     ],
+     "info": "C'est une source majeure sur l'histoire haoussa.",
+     "source": "https://resources.saylor.org/wwwresources/archived/site/wp-content/uploads/2012/07/HIST101-10.2.2-HausaKingdom-FINAL.pdf",
+     "pas_avec": [
+      4
+     ]
+    },
+    {
+     "n": 40,
+     "niveau": "Rare",
+     "q": "Quelle colline est le lieu du premier peuplement de Kano ?",
+     "bonne": "Dala",
+     "fausses": [
+      "Entotto",
+      "Soro",
+      "Kouloubo"
+     ],
+     "info": "Le site remonte au Xe siècle.",
+     "source": "https://whc.unesco.org/fr/listesindicatives/5171/",
+     "pas_avec": [
+      4
+     ]
+    },
+    {
+     "n": 41,
+     "niveau": "Rare",
+     "q": "Quel roi a construit le palais de l'émir de Kano au XVe siècle ?",
+     "bonne": "Muhammadu Rumfa",
+     "fausses": [
+      "Ousmane dan Fodio",
+      "Bayajidda",
+      "Askia Mohammed"
+     ],
+     "info": "Il a régné de 1463 à 1499.",
+     "source": "https://whc.unesco.org/fr/listesindicatives/5171/",
+     "pas_avec": [
+      4
+     ]
+    },
+    {
+     "n": 42,
+     "niveau": "Rare",
+     "q": "Comment s'appelle le très ancien marché de Kano ?",
+     "bonne": "Kurmi",
+     "fausses": [
+      "Sandaga",
+      "Dantokpa",
+      "Balogun"
+     ],
+     "info": "Chaque allée y est réservée à un type de produit.",
+     "source": "https://whc.unesco.org/fr/listesindicatives/5171/",
+     "pas_avec": [
+      4
+     ]
+    },
+    {
+     "n": 43,
+     "niveau": "Rare",
+     "q": "Qui sont les Maguzawa ?",
+     "bonne": "Des Haoussas restés hors de l'islam",
+     "fausses": [
+      "Des soldats du sultan",
+      "Des marchands de sel",
+      "Des musiciens de cour"
+     ],
+     "info": "Ils honorent des esprits de la nature.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 44,
+     "niveau": "Rare",
+     "q": "Comment appelle-t-on le culte haoussa des esprits et de la possession ?",
+     "bonne": "Bori",
+     "fausses": [
+      "Ndëp",
+      "Vaudou",
+      "Komo"
+     ],
+     "info": "Il attire surtout des femmes.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 45,
+     "niveau": "Rare",
+     "q": "Que veut dire « sabon gari » dans les villes haoussas ?",
+     "bonne": "Le quartier des étrangers",
+     "fausses": [
+      "Le palais du roi",
+      "Le marché aux chevaux",
+      "La grande mosquée"
+     ],
+     "info": "Des Yorubas et des Igbos y habitent souvent.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 46,
+     "niveau": "Rare",
+     "q": "Comment les Haoussas appellent-ils leurs contes ?",
+     "bonne": "Tatsunya",
+     "fausses": [
+      "Huluna",
+      "Tuwo",
+      "Kokawa"
+     ],
+     "info": "Ils ont en général une morale.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 47,
+     "niveau": "Rare",
+     "q": "Quel était le rôle de la cité de Gobir parmi les sept, selon les historiens ?",
+     "bonne": "Fournir des soldats",
+     "fausses": [
+      "Teindre les tissus",
+      "Élever des autruches",
+      "Fabriquer du papier"
+     ],
+     "info": "Elle protégeait le pays haoussa à l'ouest.",
+     "source": "https://resources.saylor.org/wwwresources/archived/site/wp-content/uploads/2012/07/HIST101-10.2.2-HausaKingdom-FINAL.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "En quelle année l'écriture latine du haoussa est-elle devenue officielle ?",
+     "bonne": "1930",
+     "fausses": [
+      "1804",
+      "1960",
+      "1995"
+     ],
+     "info": "Elle s'était répandue au début du XXe siècle.",
+     "source": "https://www.sorosoro.org/en/hausa/",
+     "pas_avec": [
+      12
+     ]
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "Qu'est-ce qu'un « gandu » chez les Haoussas ?",
+     "bonne": "Une ferme familiale",
+     "fausses": [
+      "Un manteau royal",
+      "Un tribunal",
+      "Une prière du soir"
+     ],
+     "info": "Le père y travaille avec ses fils et leurs familles.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa",
+     "pas_avec": []
+    },
+    {
+     "n": 50,
+     "niveau": "Rare",
+     "q": "Chez les Haoussas, quel nom évite-t-on de prononcer par respect ?",
+     "bonne": "Celui de son époux ou de son épouse",
+     "fausses": [
+      "Celui de son chien",
+      "Celui de sa ville",
+      "Celui de son petit frère"
+     ],
+     "info": "On évite aussi de dire celui de ses parents.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    }
+   ]
+  },
+  {
+   "id": "yorubas",
+   "nom": "Yorubas",
+   "drapeaux": [
+    "NG",
+    "BJ",
+    "TG"
+   ],
+   "video": null,
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Dans quel pays vivent la majorité des Yorubas ?",
+     "bonne": "Au Nigeria",
+     "fausses": [
+      "Au Kenya",
+      "Au Sénégal",
+      "En Angola"
+     ],
+     "info": "Ils habitent surtout le sud-ouest du pays.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/yoruba",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "En dehors du Nigeria, dans quels pays voisins vivent des Yorubas ?",
+     "bonne": "Au Bénin et au Togo",
+     "fausses": [
+      "Au Mali et en Guinée",
+      "Au Kenya et en Ouganda",
+      "Au Tchad et au Soudan"
+     ],
+     "info": "Le peuple était là bien avant les frontières.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/yoruba",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Quelle ville est le berceau des Yorubas, selon la tradition ?",
+     "bonne": "Ifè",
+     "fausses": [
+      "Lagos",
+      "Abuja",
+      "Kano"
+     ],
+     "info": "On l'appelle aussi Ilé-Ifè.",
+     "source": "https://www.universalis.fr/encyclopedie/ife/",
+     "pas_avec": []
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Quel est l'ancêtre légendaire et premier roi des Yorubas ?",
+     "bonne": "Oduduwa",
+     "fausses": [
+      "Soundiata",
+      "Bayajidda",
+      "Chaka"
+     ],
+     "info": "Les rois yorubas disent descendre de lui.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/yoruba-religion",
+     "pas_avec": [
+      15,
+      40,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "Comment appelle-t-on les divinités des Yorubas ?",
+     "bonne": "Les orishas",
+     "fausses": [
+      "Les pharaons",
+      "Les samouraïs",
+      "Les djinns"
+     ],
+     "info": "La tradition en compte 401.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/yoruba-religion",
+     "pas_avec": [
+      31
+     ]
+    },
+    {
+     "n": 6,
+     "niveau": "Facile",
+     "q": "De quoi Shango est-il le dieu chez les Yorubas ?",
+     "bonne": "Du tonnerre",
+     "fausses": [
+      "De la mer",
+      "Du sommeil",
+      "Du vin"
+     ],
+     "info": "Selon la tradition, il fut d'abord un roi d'Oyo.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/yoruba-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "Quel métal est lié au dieu yoruba Ogun ?",
+     "bonne": "Le fer",
+     "fausses": [
+      "L'or",
+      "L'argent",
+      "Le plomb"
+     ],
+     "info": "Forgerons, chasseurs et guerriers l'honorent.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/yoruba-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 8,
+     "niveau": "Facile",
+     "q": "Quel tubercule est l'aliment de prestige des Yorubas ?",
+     "bonne": "L'igname",
+     "fausses": [
+      "La betterave",
+      "La carotte",
+      "Le navet"
+     ],
+     "info": "On la sert surtout lors des grandes occasions.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      34
+     ]
+    },
+    {
+     "n": 9,
+     "niveau": "Facile",
+     "q": "Quel instrument yoruba imite les sons de la langue ?",
+     "bonne": "Le tambour parlant",
+     "fausses": [
+      "Le piano",
+      "La harpe",
+      "Le violon"
+     ],
+     "info": "C'est l'un des instruments les plus connus des Yorubas.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": []
+    },
+    {
+     "n": 10,
+     "niveau": "Facile",
+     "q": "Quel écrivain yoruba a reçu le prix Nobel de littérature ?",
+     "bonne": "Wole Soyinka",
+     "fausses": [
+      "Léopold Sédar Senghor",
+      "Amadou Hampâté Bâ",
+      "Aimé Césaire"
+     ],
+     "info": "Il l'a reçu en 1986.",
+     "source": "https://www.nobelprize.org/prizes/literature/1986/soyinka/facts/",
+     "pas_avec": [
+      47
+     ]
+    },
+    {
+     "n": 11,
+     "niveau": "Facile",
+     "q": "Que portent les femmes yorubas sur la tête avec leurs habits de fête ?",
+     "bonne": "Un foulard noué",
+     "fausses": [
+      "Un casque",
+      "Une perruque blanche",
+      "Un chapeau de paille"
+     ],
+     "info": "Il existe plusieurs façons de le nouer.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      32
+     ]
+    },
+    {
+     "n": 12,
+     "niveau": "Facile",
+     "q": "Que veut dire « oba » en yoruba ?",
+     "bonne": "Roi",
+     "fausses": [
+      "Soleil",
+      "Maison",
+      "Enfant"
+     ],
+     "info": "Chaque grande ville yoruba avait le sien.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/yoruba-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "Quel titre porte le roi d'Ifè ?",
+     "bonne": "L'oni",
+     "fausses": [
+      "L'alafin",
+      "Le damel",
+      "Le mansa"
+     ],
+     "info": "Autrefois, il n'apparaissait en public que deux fois par an.",
+     "source": "https://www.universalis.fr/encyclopedie/ife/",
+     "pas_avec": [
+      14
+     ]
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "Autrefois, que portait le roi d'Ifè devant son visage en public ?",
+     "bonne": "Un voile de perles",
+     "fausses": [
+      "Un masque en or",
+      "Un bouclier",
+      "Un éventail de plumes"
+     ],
+     "info": "Le roi était considéré comme divin.",
+     "source": "https://www.universalis.fr/encyclopedie/ife/",
+     "pas_avec": [
+      13,
+      15
+     ]
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "De quoi sont ornées les couronnes sacrées des rois yorubas ?",
+     "bonne": "De perles",
+     "fausses": [
+      "De coquilles d'œuf",
+      "De cornes de bélier",
+      "De feuilles de palmier"
+     ],
+     "info": "Elles montrent que le roi descend d'Oduduwa.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/yoruba-religion",
+     "pas_avec": [
+      4,
+      14
+     ]
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Dans le récit yoruba de la création, quel animal étale la terre sur l'eau ?",
+     "bonne": "Une poule à cinq doigts",
+     "fausses": [
+      "Un éléphant",
+      "Une tortue",
+      "Un poisson"
+     ],
+     "info": "Elle gratte la terre et la répand partout.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      17,
+      18
+     ]
+    },
+    {
+     "n": 17,
+     "niveau": "Moyen",
+     "q": "Dans le récit de la création, comment le créateur descend-il du ciel ?",
+     "bonne": "Par une chaîne",
+     "fausses": [
+      "Sur un aigle",
+      "Par un arc-en-ciel",
+      "Dans une pirogue"
+     ],
+     "info": "Il emporte un peu de terre dans une coquille d'escargot.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      16,
+      18,
+      43
+     ]
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Dans le récit de la création, quel animal vérifie que la terre est solide ?",
+     "bonne": "Le caméléon",
+     "fausses": [
+      "Le lion",
+      "Le singe",
+      "Le crocodile"
+     ],
+     "info": "Il marche lentement pour la tester.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      16,
+      17,
+      44
+     ]
+    },
+    {
+     "n": 19,
+     "niveau": "Moyen",
+     "q": "Quelle divinité yoruba façonne le corps des humains ?",
+     "bonne": "Obatala",
+     "fausses": [
+      "Shango",
+      "Ogun",
+      "Eshu"
+     ],
+     "info": "Ses prêtres portent des couronnes blanches.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/yoruba-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "Quelle divinité yoruba est la messagère des autres dieux ?",
+     "bonne": "Eshu",
+     "fausses": [
+      "Ogun",
+      "Obatala",
+      "Oduduwa"
+     ],
+     "info": "C'est la plus jeune et la plus maligne.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": []
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Comment les Yorubas appellent-ils le dieu suprême, maître du ciel ?",
+     "bonne": "Olorun",
+     "fausses": [
+      "Roog",
+      "Mawu",
+      "Chukwu"
+     ],
+     "info": "Aucun temple ne lui est consacré.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": []
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que l'Ifa ?",
+     "bonne": "Un art de la divination",
+     "fausses": [
+      "Une danse de mariage",
+      "Un plat épicé",
+      "Un jeu de balle"
+     ],
+     "info": "L'UNESCO l'a inscrit au patrimoine de l'humanité.",
+     "source": "https://ich.unesco.org/fr/RL/le-systeme-de-divination-ifa-00146",
+     "pas_avec": [
+      23
+     ]
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "Comment appelle-t-on le prêtre qui interprète l'Ifa ?",
+     "bonne": "Le babalawo",
+     "fausses": [
+      "Le griot",
+      "Le marabout",
+      "Le nganga"
+     ],
+     "info": "Il utilise des noix de palme sacrées ou une chaîne.",
+     "source": "https://ich.unesco.org/fr/RL/le-systeme-de-divination-ifa-00146",
+     "pas_avec": [
+      22
+     ]
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "À qui la cérémonie masquée du Gèlèdè rend-elle hommage ?",
+     "bonne": "Aux mères",
+     "fausses": [
+      "Aux chasseurs",
+      "Aux marchands",
+      "Aux chevaux"
+     ],
+     "info": "Elle célèbre le rôle des femmes dans la société.",
+     "source": "https://ich.unesco.org/fr/RL/le-patrimoine-oral-gelede-00002",
+     "pas_avec": [
+      32
+     ]
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "Que représentent les masques Egungun ?",
+     "bonne": "Les ancêtres",
+     "fausses": [
+      "Les étoiles",
+      "Les ennemis",
+      "Les saisons"
+     ],
+     "info": "Le costume, fait de couches de tissu, cache tout le danseur.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/yoruba-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "Comment s'appelle, chez les Yorubas, le premier-né des jumeaux ?",
+     "bonne": "Taiwo",
+     "fausses": [
+      "Kehinde",
+      "Fagbemi",
+      "Obokun"
+     ],
+     "info": "Son nom évoque celui qui vient inspecter le monde.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      27
+     ]
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "Chez les Yorubas, quel jumeau est considéré comme l'aîné ?",
+     "bonne": "Le second à naître",
+     "fausses": [
+      "Le premier à naître",
+      "Le plus grand",
+      "Le plus bavard"
+     ],
+     "info": "Il aurait envoyé l'autre en éclaireur.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      26
+     ]
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "Quel empire yoruba fut l'un des plus puissants de la côte ouest-africaine ?",
+     "bonne": "Oyo",
+     "fausses": [
+      "Mali",
+      "Songhaï",
+      "Zimbabwe"
+     ],
+     "info": "Il était au sommet à la fin du XVIIe siècle.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/yoruba",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Quelle divinité est honorée dans la forêt sacrée d'Osogbo ?",
+     "bonne": "Oshun",
+     "fausses": [
+      "Ogun",
+      "Shango",
+      "Oduduwa"
+     ],
+     "info": "La rivière qui traverse la forêt porte son nom.",
+     "source": "https://whc.unesco.org/fr/list/1118/",
+     "pas_avec": []
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "À Cuba, quel nom a-t-on donné aux descendants des Yorubas ?",
+     "bonne": "Lucumi",
+     "fausses": [
+      "Aku",
+      "Zongo",
+      "Garifuna"
+     ],
+     "info": "Leur religion y a donné naissance à la santería.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      46
+     ]
+    },
+    {
+     "n": 31,
+     "niveau": "Moyen",
+     "q": "Dans quelle religion du Brésil retrouve-t-on les orishas yorubas ?",
+     "bonne": "Le candomblé",
+     "fausses": [
+      "Le bouddhisme",
+      "Le judaïsme",
+      "Le shinto"
+     ],
+     "info": "Elle est surtout présente à Bahia.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/yoruba-0",
+     "pas_avec": [
+      5
+     ]
+    },
+    {
+     "n": 32,
+     "niveau": "Moyen",
+     "q": "Chez les Yorubas, qui organise traditionnellement les marchés locaux ?",
+     "bonne": "Les femmes",
+     "fausses": [
+      "Les enfants",
+      "Les prêtres",
+      "Les soldats"
+     ],
+     "info": "Ce rôle leur a donné du poids dans la vie publique.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/yoruba",
+     "pas_avec": [
+      11,
+      24
+     ]
+    },
+    {
+     "n": 33,
+     "niveau": "Moyen",
+     "q": "En yoruba, qu'est-ce qui change le sens d'un même mot ?",
+     "bonne": "Le ton de la voix",
+     "fausses": [
+      "La longueur du mot",
+      "L'heure du jour",
+      "L'âge de celui qui parle"
+     ],
+     "info": "« Aro » peut vouloir dire quatre choses différentes.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": []
+    },
+    {
+     "n": 34,
+     "niveau": "Moyen",
+     "q": "Avec quelle sauce mange-t-on souvent l'igname pilée ?",
+     "bonne": "Une soupe au gombo",
+     "fausses": [
+      "Une crème de marrons",
+      "Une sauce au chocolat",
+      "Un sirop d'érable"
+     ],
+     "info": "L'igname est écrasée au mortier jusqu'à devenir élastique.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      8
+     ]
+    },
+    {
+     "n": 35,
+     "niveau": "Rare",
+     "q": "De quel métal sont vraiment faites les célèbres têtes « en bronze » d'Ifè ?",
+     "bonne": "De laiton",
+     "fausses": [
+      "D'or",
+      "De fer",
+      "D'étain"
+     ],
+     "info": "C'est un alliage de cuivre et de zinc.",
+     "source": "https://www.universalis.fr/encyclopedie/ife/",
+     "pas_avec": []
+    },
+    {
+     "n": 36,
+     "niveau": "Rare",
+     "q": "En quelle année treize têtes en métal ont-elles été découvertes à Ifè ?",
+     "bonne": "1938",
+     "fausses": [
+      "1804",
+      "1960",
+      "1999"
+     ],
+     "info": "Elles étaient enterrées près du palais du roi.",
+     "source": "https://www.universalis.fr/encyclopedie/ife/",
+     "pas_avec": []
+    },
+    {
+     "n": 37,
+     "niveau": "Rare",
+     "q": "Quelle technique les artistes d'Ifè utilisaient-ils pour leurs têtes en métal ?",
+     "bonne": "La cire perdue",
+     "fausses": [
+      "La gravure sur bois",
+      "Le soufflage du verre",
+      "Le tissage"
+     ],
+     "info": "Le métal n'a que quelques millimètres d'épaisseur.",
+     "source": "https://www.universalis.fr/encyclopedie/ife/",
+     "pas_avec": []
+    },
+    {
+     "n": 38,
+     "niveau": "Rare",
+     "q": "Quelle matière brillante, à part le métal, était produite à Ifè ?",
+     "bonne": "Le verre",
+     "fausses": [
+      "Le diamant",
+      "La porcelaine",
+      "Le corail"
+     ],
+     "info": "La ville en fut un centre important il y a environ 1 000 ans.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": []
+    },
+    {
+     "n": 39,
+     "niveau": "Rare",
+     "q": "En combien de parties les textes sacrés de l'Ifa sont-ils divisés ?",
+     "bonne": "256",
+     "fausses": [
+      "12",
+      "40",
+      "1 000"
+     ],
+     "info": "Ces parties s'appellent les « odu ».",
+     "source": "https://ich.unesco.org/fr/RL/le-systeme-de-divination-ifa-00146",
+     "pas_avec": []
+    },
+    {
+     "n": 40,
+     "niveau": "Rare",
+     "q": "Selon la tradition, combien de fils d'Oduduwa ont fondé des royaumes ?",
+     "bonne": "Seize",
+     "fausses": [
+      "Deux",
+      "Sept",
+      "Cent"
+     ],
+     "info": "Plus de cinquante rois disent descendre d'eux.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      4,
+      44
+     ]
+    },
+    {
+     "n": 41,
+     "niveau": "Rare",
+     "q": "Selon la tradition, comment Oduduwa a-t-il retrouvé la vue ?",
+     "bonne": "Grâce à de l'eau de mer",
+     "fausses": [
+      "Grâce à une perle",
+      "Grâce à du miel",
+      "Grâce à la rosée"
+     ],
+     "info": "Son plus jeune fils, Obokun, a réussi à lui en rapporter.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      4,
+      42
+     ]
+    },
+    {
+     "n": 42,
+     "niveau": "Rare",
+     "q": "Quel fils d'Oduduwa est devenu roi d'Ilesha, selon la tradition ?",
+     "bonne": "Obokun",
+     "fausses": [
+      "Shango",
+      "Taiwo",
+      "Eshu"
+     ],
+     "info": "Il n'a pas droit à une couronne qui cache le visage.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      4,
+      41
+     ]
+    },
+    {
+     "n": 43,
+     "niveau": "Rare",
+     "q": "Pourquoi le premier envoyé du ciel n'a-t-il pas créé la terre, selon le récit yoruba ?",
+     "bonne": "Il s'est endormi après avoir bu",
+     "fausses": [
+      "Il s'est perdu",
+      "Il avait peur de l'eau",
+      "Il a été mordu"
+     ],
+     "info": "Son frère Oduduwa a pris sa place.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      4,
+      17
+     ]
+    },
+    {
+     "n": 44,
+     "niveau": "Rare",
+     "q": "Quel animal est le symbole d'Agemo, divinité des Ijebus ?",
+     "bonne": "Le caméléon",
+     "fausses": [
+      "Le léopard",
+      "Le bélier",
+      "La tortue"
+     ],
+     "info": "Seize prêtres se réunissent chaque année pour sa fête.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/yoruba-religion",
+     "pas_avec": [
+      18,
+      40
+     ]
+    },
+    {
+     "n": 45,
+     "niveau": "Rare",
+     "q": "Quel animal était offert à Ogun, le dieu des chasseurs ?",
+     "bonne": "Le chien",
+     "fausses": [
+      "Le chat",
+      "Le cheval",
+      "Le canard"
+     ],
+     "info": "C'est le compagnon du chasseur et du guerrier.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/yoruba-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 46,
+     "niveau": "Rare",
+     "q": "Quel nom porte en Sierra Leone la communauté venue des Yorubas ?",
+     "bonne": "Aku",
+     "fausses": [
+      "Lucumi",
+      "Nago",
+      "Quilombo"
+     ],
+     "info": "Au Brésil, on parlait plutôt de Nago.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      30
+     ]
+    },
+    {
+     "n": 47,
+     "niveau": "Rare",
+     "q": "Dans quelle ville yoruba est né Wole Soyinka ?",
+     "bonne": "Abeokuta",
+     "fausses": [
+      "Ifè",
+      "Oyo",
+      "Osogbo"
+     ],
+     "info": "Son père y était directeur d'école.",
+     "source": "https://www.nobelprize.org/prizes/literature/1986/soyinka/facts/",
+     "pas_avec": [
+      10
+     ]
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "Quelle forme avaient la plupart des anciennes capitales yorubas ?",
+     "bonne": "Ronde",
+     "fausses": [
+      "Carrée",
+      "Triangulaire",
+      "En forme d'étoile"
+     ],
+     "info": "Le palais et le marché étaient au centre.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/yoruba",
+     "pas_avec": []
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "Que veut dire le prénom yoruba Fagbemi ?",
+     "bonne": "Ifa m'aide",
+     "fausses": [
+      "Je suis le roi",
+      "Né un lundi",
+      "Fils du forgeron"
+     ],
+     "info": "Beaucoup de noms commencent par celui d'une divinité.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": []
+    },
+    {
+     "n": 50,
+     "niveau": "Rare",
+     "q": "À quel moment de la journée le Gèlèdè est-il en général dansé ?",
+     "bonne": "La nuit",
+     "fausses": [
+      "À midi",
+      "Au lever du soleil",
+      "À l'heure du goûter"
+     ],
+     "info": "Il a lieu sur une place, avec chanteurs et tambours.",
+     "source": "https://ich.unesco.org/fr/RL/le-patrimoine-oral-gelede-00002",
+     "pas_avec": []
+    }
+   ]
+  },
+  {
+   "id": "igbos",
+   "nom": "Igbos",
+   "drapeaux": [
+    "NG"
+   ],
+   "video": null,
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Dans quel pays se trouve le pays igbo ?",
+     "bonne": "Au Nigeria",
+     "fausses": [
+      "Au Ghana",
+      "Au Sénégal",
+      "Au Kenya"
+     ],
+     "info": "Les Igbos y sont l'un des trois plus grands peuples.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo",
+     "pas_avec": [
+      2,
+      34
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Dans quelle partie du Nigeria se trouve le pays igbo ?",
+     "bonne": "Le sud-est",
+     "fausses": [
+      "Le nord-ouest",
+      "Le nord-est",
+      "L'extrême nord"
+     ],
+     "info": "Enugu, Onitsha et Owerri en font partie.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/igbo",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Quel grand fleuve traverse le pays igbo ?",
+     "bonne": "Le Niger",
+     "fausses": [
+      "Le Nil",
+      "Le Congo",
+      "Le Zambèze"
+     ],
+     "info": "Il sépare les Igbos de l'est et ceux de l'ouest.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo",
+     "pas_avec": []
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Quel aliment est le plus important dans la tradition igbo ?",
+     "bonne": "L'igname",
+     "fausses": [
+      "Le blé",
+      "La pomme de terre",
+      "La datte"
+     ],
+     "info": "Il a sa propre divinité et sa propre fête.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo",
+     "pas_avec": [
+      24,
+      33
+     ]
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "Que célèbre la fête igbo Iri Ji ?",
+     "bonne": "La première récolte d'ignames",
+     "fausses": [
+      "La fin de l'hiver",
+      "L'arrivée des bateaux",
+      "La naissance d'un roi"
+     ],
+     "info": "On remercie avant de manger la nouvelle récolte.",
+     "source": "https://www.njas.fi/njas/article/download/69/62/127",
+     "pas_avec": []
+    },
+    {
+     "n": 6,
+     "niveau": "Facile",
+     "q": "Quelle religion la plupart des Igbos ont-ils adoptée au XXe siècle ?",
+     "bonne": "Le christianisme",
+     "fausses": [
+      "Le bouddhisme",
+      "L'hindouisme",
+      "Le judaïsme"
+     ],
+     "info": "Une partie des Igbos garde aussi la religion ancienne.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "Quel romancier igbo a écrit « Le monde s'effondre » ?",
+     "bonne": "Chinua Achebe",
+     "fausses": [
+      "Wole Soyinka",
+      "Camara Laye",
+      "Ousmane Sembène"
+     ],
+     "info": "Le roman est paru en 1958.",
+     "source": "https://www.universalis.fr/encyclopedie/chinua-achebe/",
+     "pas_avec": [
+      23,
+      30,
+      34,
+      49
+     ]
+    },
+    {
+     "n": 8,
+     "niveau": "Facile",
+     "q": "Combien de jours compte la semaine traditionnelle igbo ?",
+     "bonne": "Quatre",
+     "fausses": [
+      "Sept",
+      "Dix",
+      "Douze"
+     ],
+     "info": "Chaque jour a son nom et son esprit.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion",
+     "pas_avec": [
+      13
+     ]
+    },
+    {
+     "n": 9,
+     "niveau": "Facile",
+     "q": "Quel sport traditionnel est le plus populaire chez les jeunes Igbos ?",
+     "bonne": "La lutte",
+     "fausses": [
+      "Le ski",
+      "Le tennis",
+      "Le polo"
+     ],
+     "info": "De grands tournois ont lieu chaque année.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo",
+     "pas_avec": []
+    },
+    {
+     "n": 10,
+     "niveau": "Facile",
+     "q": "Quelle boisson tire-t-on des palmiers en pays igbo ?",
+     "bonne": "Le vin de palme",
+     "fausses": [
+      "Le thé vert",
+      "Le cidre",
+      "Le café"
+     ],
+     "info": "Ce sont en général les hommes qui le récoltent.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/igbo",
+     "pas_avec": []
+    },
+    {
+     "n": 11,
+     "niveau": "Facile",
+     "q": "Quel roman a rendu célèbre l'écrivaine igbo Chimamanda Ngozi Adichie ?",
+     "bonne": "L'Hibiscus pourpre",
+     "fausses": [
+      "Une si longue lettre",
+      "L'Enfant noir",
+      "Le Mandat"
+     ],
+     "info": "C'était son premier roman, paru en 2003.",
+     "source": "https://www.encyclopedia.com/arts/educational-magazines/adichie-chimamanda-ngozi-1977",
+     "pas_avec": []
+    },
+    {
+     "n": 12,
+     "niveau": "Facile",
+     "q": "Comment était organisée la société igbo dans la plupart des régions ?",
+     "bonne": "En villages, sans roi",
+     "fausses": [
+      "En un seul grand empire",
+      "En castes de guerriers",
+      "En cités sous un pharaon"
+     ],
+     "info": "Les décisions se prenaient lors d'assemblées.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "Lequel de ces mots est un jour de la semaine igbo ?",
+     "bonne": "Nkwo",
+     "fausses": [
+      "Kwanza",
+      "Bakwai",
+      "Taiwo"
+     ],
+     "info": "Les trois autres jours sont Eke, Orie et Afor.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion",
+     "pas_avec": [
+      8
+     ]
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "Comment les Igbos appellent-ils le dieu suprême ?",
+     "bonne": "Chukwu",
+     "fausses": [
+      "Olorun",
+      "Roog",
+      "Nzambi"
+     ],
+     "info": "On l'appelle aussi Chineke selon les régions.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion",
+     "pas_avec": [
+      18
+     ]
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "Qui est Ala, ou Ani, dans la religion igbo ?",
+     "bonne": "La déesse de la terre",
+     "fausses": [
+      "Le dieu de la guerre",
+      "La déesse de la neige",
+      "Le dieu du fer"
+     ],
+     "info": "C'est la divinité la plus proche des humains.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo",
+     "pas_avec": []
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Dans la religion igbo, qu'est-ce que le « chi » ?",
+     "bonne": "L'esprit personnel de chacun",
+     "fausses": [
+      "Le vent du désert",
+      "Un fruit sacré",
+      "Le masque du chef"
+     ],
+     "info": "C'est lui qui détermine le destin.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 17,
+     "niveau": "Moyen",
+     "q": "Que veut dire le prénom igbo Ngozichukwu ?",
+     "bonne": "Bénédiction de Dieu",
+     "fausses": [
+      "Fils du roi",
+      "Né au marché",
+      "Le grand chasseur"
+     ],
+     "info": "On le raccourcit souvent en Ngozi.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion",
+     "pas_avec": [
+      18
+     ]
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Dans le prénom igbo Chukwuemeka, que veut dire « Chukwu » ?",
+     "bonne": "Dieu",
+     "fausses": [
+      "Lion",
+      "Lune",
+      "Village"
+     ],
+     "info": "Le prénom remercie pour un bienfait reçu.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion",
+     "pas_avec": [
+      14,
+      17,
+      28
+     ]
+    },
+    {
+     "n": 19,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que l'Ijele chez les Igbos ?",
+     "bonne": "Un masque géant",
+     "fausses": [
+      "Un plat de fête",
+      "Un prince",
+      "Une pirogue"
+     ],
+     "info": "L'UNESCO l'a inscrit au patrimoine immatériel.",
+     "source": "https://ich.unesco.org/fr/RL/la-mascarade-ijele-00194",
+     "pas_avec": [
+      20,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "Quelle est la hauteur du masque Ijele ?",
+     "bonne": "Environ 4 mètres",
+     "fausses": [
+      "Environ 50 centimètres",
+      "Environ 1 mètre",
+      "Environ 30 mètres"
+     ],
+     "info": "Il est fait de tissus colorés sur une armature de bambou.",
+     "source": "https://ich.unesco.org/fr/RL/la-mascarade-ijele-00194",
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "En quelle année a eu lieu la « Guerre des femmes » en pays igbo ?",
+     "bonne": "1929",
+     "fausses": [
+      "1804",
+      "1884",
+      "1999"
+     ],
+     "info": "Elles étaient des milliers face au pouvoir colonial.",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/igbo-womens-war",
+     "pas_avec": [
+      22,
+      25,
+      39
+     ]
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "Que craignaient les femmes igbos lors de leur révolte contre les Anglais ?",
+     "bonne": "De devoir payer un impôt",
+     "fausses": [
+      "De perdre un match",
+      "De manquer de sel",
+      "De devoir apprendre l'anglais"
+     ],
+     "info": "Un recensement avait éveillé leurs soupçons.",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/igbo-womens-war",
+     "pas_avec": [
+      21,
+      25,
+      38
+     ]
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "Comment s'appelle le héros du roman « Le monde s'effondre » ?",
+     "bonne": "Okonkwo",
+     "fausses": [
+      "Obi",
+      "Ezeulu",
+      "Soundiata"
+     ],
+     "info": "Il refuse les changements apportés par la colonisation.",
+     "source": "https://www.universalis.fr/encyclopedie/chinua-achebe/",
+     "pas_avec": [
+      7,
+      49
+     ]
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Comment s'appelle la divinité igbo de l'igname ?",
+     "bonne": "Ahiajoku",
+     "fausses": [
+      "Shango",
+      "Mami Wata",
+      "Anyanwu"
+     ],
+     "info": "On l'appelle aussi Njoku.",
+     "source": "https://www.njas.fi/njas/article/download/69/62/127",
+     "pas_avec": [
+      4
+     ]
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "Chez les Igbos, qui domine le petit commerce sur les marchés ?",
+     "bonne": "Les femmes",
+     "fausses": [
+      "Les soldats",
+      "Les prêtres",
+      "Les enfants"
+     ],
+     "info": "Leurs gains leur appartiennent.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/igbo",
+     "pas_avec": [
+      21,
+      22,
+      38,
+      39,
+      43,
+      50
+     ]
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "Que sont les ogbanje dans les croyances igbos ?",
+     "bonne": "Des enfants esprits",
+     "fausses": [
+      "Des marchands d'ignames",
+      "Des masques de guerre",
+      "Des chefs de village"
+     ],
+     "info": "On dit qu'ils viennent parmi les humains puis repartent.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "Quel est le rôle d'un « dibia » chez les Igbos ?",
+     "bonne": "Guérisseur et devin",
+     "fausses": [
+      "Forgeron",
+      "Danseur",
+      "Juge de lutte"
+     ],
+     "info": "Certains sont spécialistes des plantes.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "Qui est Anyanwu dans la religion igbo ?",
+     "bonne": "Le dieu du soleil",
+     "fausses": [
+      "La déesse de la pluie",
+      "Le dieu des voleurs",
+      "La reine des abeilles"
+     ],
+     "info": "Il fait pousser les arbres et les récoltes.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo",
+     "pas_avec": [
+      18
+     ]
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Quel nom porte le groupe familial des descendants d'un même père, chez les Igbos ?",
+     "bonne": "Umunna",
+     "fausses": [
+      "Umuada",
+      "Ogbanje",
+      "Obi"
+     ],
+     "info": "Il joue un grand rôle dans la vie du village.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/igbo",
+     "pas_avec": []
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "Quelle guerre a touché le pays igbo de 1967 à 1970 ?",
+     "bonne": "La guerre du Biafra",
+     "fausses": [
+      "La guerre des Boers",
+      "La guerre d'Algérie",
+      "La guerre des Six Jours"
+     ],
+     "info": "Chinua Achebe a cherché du soutien pour les siens à l'étranger.",
+     "source": "https://www.universalis.fr/encyclopedie/biafra/",
+     "pas_avec": [
+      7
+     ]
+    },
+    {
+     "n": 31,
+     "niveau": "Moyen",
+     "q": "Quels artisans ont rendu célèbre la ville igbo d'Awka ?",
+     "bonne": "Les forgerons",
+     "fausses": [
+      "Les verriers",
+      "Les boulangers",
+      "Les tanneurs"
+     ],
+     "info": "Ils voyageaient très loin pour travailler.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo",
+     "pas_avec": [
+      41
+     ]
+    },
+    {
+     "n": 32,
+     "niveau": "Moyen",
+     "q": "Chez les Igbos, comment gagne-t-on traditionnellement du prestige ?",
+     "bonne": "En prenant des titres",
+     "fausses": [
+      "En restant silencieux",
+      "En partant en mer",
+      "En changeant de nom"
+     ],
+     "info": "Le titre d'Ozo est l'un des plus connus.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/igbo",
+     "pas_avec": []
+    },
+    {
+     "n": 33,
+     "niveau": "Moyen",
+     "q": "Avec quoi mange-t-on l'igname nouvelle rôtie pendant la fête ?",
+     "bonne": "De l'huile de palme rouge",
+     "fausses": [
+      "Du beurre salé",
+      "Du miel",
+      "Du vinaigre"
+     ],
+     "info": "Elle est aussi servie en soupe pimentée.",
+     "source": "https://www.njas.fi/njas/article/download/69/62/127",
+     "pas_avec": [
+      4
+     ]
+    },
+    {
+     "n": 34,
+     "niveau": "Moyen",
+     "q": "Quelle université se trouve dans la ville igbo de Nsukka ?",
+     "bonne": "L'université du Nigeria",
+     "fausses": [
+      "L'université Cheikh Anta Diop",
+      "L'université de Makerere",
+      "La Sorbonne"
+     ],
+     "info": "Chinua Achebe y a enseigné.",
+     "source": "https://www.encyclopedia.com/arts/culture-magazines/things-fall-apart",
+     "pas_avec": [
+      1,
+      7
+     ]
+    },
+    {
+     "n": 35,
+     "niveau": "Rare",
+     "q": "Combien d'hommes faut-il pour préparer un masque Ijele ?",
+     "bonne": "Cent",
+     "fausses": [
+      "Deux",
+      "Dix",
+      "Mille"
+     ],
+     "info": "Le travail dure six mois.",
+     "source": "https://ich.unesco.org/fr/RL/la-mascarade-ijele-00194",
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 36,
+     "niveau": "Rare",
+     "q": "Quel animal sépare le haut et le bas du masque Ijele ?",
+     "bonne": "Un python",
+     "fausses": [
+      "Un lion",
+      "Un aigle",
+      "Un éléphant"
+     ],
+     "info": "Le masque porte aussi des dizaines de figurines.",
+     "source": "https://ich.unesco.org/fr/RL/la-mascarade-ijele-00194",
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 37,
+     "niveau": "Rare",
+     "q": "Quel objet du masque Ijele attire et punit les malfaiteurs, dit-on ?",
+     "bonne": "Un miroir",
+     "fausses": [
+      "Une cloche",
+      "Une épée",
+      "Une corde"
+     ],
+     "info": "Six « policiers » accompagnent aussi le masque.",
+     "source": "https://ich.unesco.org/fr/RL/la-mascarade-ijele-00194",
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 38,
+     "niveau": "Rare",
+     "q": "Que faisaient les femmes igbos quand elles « s'asseyaient sur un homme » ?",
+     "bonne": "Elles chantaient et dansaient chez lui pour le punir",
+     "fausses": [
+      "Elles lui offraient un trône",
+      "Elles le soignaient",
+      "Elles le portaient au marché"
+     ],
+     "info": "Cela durait jusqu'à ce qu'il cède.",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/igbo-womens-war",
+     "pas_avec": [
+      22,
+      25
+     ]
+    },
+    {
+     "n": 39,
+     "niveau": "Rare",
+     "q": "Quel objet les femmes s'envoyaient-elles pour appeler à la révolte de 1929 ?",
+     "bonne": "Des feuilles de palmier",
+     "fausses": [
+      "Des lettres cachetées",
+      "Des coquillages bleus",
+      "Des flèches"
+     ],
+     "info": "Il était interdit de s'en prendre à celles qui les portaient.",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/igbo-womens-war",
+     "pas_avec": [
+      21,
+      25
+     ]
+    },
+    {
+     "n": 40,
+     "niveau": "Rare",
+     "q": "Selon la tradition, qui est l'ancêtre envoyé du ciel, père de Nri ?",
+     "bonne": "Eri",
+     "fausses": [
+      "Oduduwa",
+      "Bayajidda",
+      "Lukeni"
+     ],
+     "info": "Il se tenait sur une fourmilière car la terre était un marécage.",
+     "source": "https://www.njas.fi/njas/article/download/69/62/127",
+     "pas_avec": [
+      41
+     ]
+    },
+    {
+     "n": 41,
+     "niveau": "Rare",
+     "q": "Selon la légende, qui a asséché la terre pour l'ancêtre Eri ?",
+     "bonne": "Un forgeron",
+     "fausses": [
+      "Un éléphant",
+      "Un pêcheur",
+      "Une reine"
+     ],
+     "info": "Il venait d'Awka.",
+     "source": "https://www.njas.fi/njas/article/download/69/62/127",
+     "pas_avec": [
+      31,
+      40
+     ]
+    },
+    {
+     "n": 42,
+     "niveau": "Rare",
+     "q": "Dans quelle ville igbo a-t-on découvert plus de 165 000 perles anciennes ?",
+     "bonne": "Igbo-Ukwu",
+     "fausses": [
+      "Nok",
+      "Djenné-Djeno",
+      "Daura"
+     ],
+     "info": "On y a aussi trouvé des bronzes très finement décorés.",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9640786/",
+     "pas_avec": []
+    },
+    {
+     "n": 43,
+     "niveau": "Rare",
+     "q": "Dans la ville igbo d'Onitsha, qui est l'« omu » ?",
+     "bonne": "La souveraine des femmes",
+     "fausses": [
+      "Le chef des pêcheurs",
+      "Le premier ministre",
+      "Le juge des enfants"
+     ],
+     "info": "Elle régnait à côté de l'obi, le roi.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/igbo",
+     "pas_avec": [
+      25
+     ]
+    },
+    {
+     "n": 44,
+     "niveau": "Rare",
+     "q": "Que symbolise l'« ofo » chez les Igbos ?",
+     "bonne": "La vérité et la justice",
+     "fausses": [
+      "La richesse et l'or",
+      "La guerre et la force",
+      "La pluie et le vent"
+     ],
+     "info": "Les prêtres et les devins le portent.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/igbo",
+     "pas_avec": []
+    },
+    {
+     "n": 45,
+     "niveau": "Rare",
+     "q": "Au pied de quel arbre enterre-t-on le cordon ombilical d'un enfant igbo ?",
+     "bonne": "Un palmier à huile",
+     "fausses": [
+      "Un baobab",
+      "Un olivier",
+      "Un citronnier"
+     ],
+     "info": "La mère choisit le plus productif.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo",
+     "pas_avec": []
+    },
+    {
+     "n": 46,
+     "niveau": "Rare",
+     "q": "À quoi servaient surtout les gros tambours de bois igbos ?",
+     "bonne": "À transmettre des messages",
+     "fausses": [
+      "À moudre le grain",
+      "À transporter l'eau",
+      "À décorer les tombes"
+     ],
+     "info": "Ils annonçaient fêtes, cérémonies et réunions.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo",
+     "pas_avec": []
+    },
+    {
+     "n": 47,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que l'ubaw-akwala des chanteurs igbos ?",
+     "bonne": "Une sorte de guitare",
+     "fausses": [
+      "Une flûte",
+      "Un gong",
+      "Une paire de sonnailles"
+     ],
+     "info": "Son corps est fait de trois pièces de bois cousues.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo",
+     "pas_avec": []
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "En 1803, sur quelle côte des captifs igbos se sont-ils révoltés ?",
+     "bonne": "La Géorgie (États-Unis)",
+     "fausses": [
+      "La Bretagne (France)",
+      "Le Yucatán (Mexique)",
+      "Le Québec (Canada)"
+     ],
+     "info": "Selon la légende, ils se sont envolés vers l'Afrique.",
+     "source": "https://www.georgiaencyclopedia.org/articles/history-archaeology/ebos-landing/",
+     "pas_avec": []
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "Dans « Le monde s'effondre », que demande le héros à un riche voisin ?",
+     "bonne": "Des ignames à planter",
+     "fausses": [
+      "Un cheval",
+      "Un fusil",
+      "Une pirogue"
+     ],
+     "info": "Il veut réussir par son travail.",
+     "source": "https://www.njas.fi/njas/article/download/69/62/127",
+     "pas_avec": [
+      7,
+      23
+     ]
+    },
+    {
+     "n": 50,
+     "niveau": "Rare",
+     "q": "Où des femmes igbos peignaient-elles de grands décors ?",
+     "bonne": "Sur les murs des maisons",
+     "fausses": [
+      "Sur les pirogues",
+      "Sur les tambours",
+      "Sur les cornes des vaches"
+     ],
+     "info": "Cet art était surtout pratiqué dans le nord du pays igbo.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/igbo",
+     "pas_avec": [
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kongos",
+   "nom": "Kongos",
+   "drapeaux": [
+    "CG",
+    "CD",
+    "AO"
+   ],
+   "video": null,
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Dans quelle partie de l'Afrique vivent les Kongos ?",
+     "bonne": "L'Afrique centrale",
+     "fausses": [
+      "L'Afrique du Nord",
+      "La Corne de l'Afrique",
+      "L'Afrique australe"
+     ],
+     "info": "Leur pays touche l'océan Atlantique.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/kongo",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Dans quels pays vivent surtout les Kongos ?",
+     "bonne": "Angola, RD Congo et Congo-Brazzaville",
+     "fausses": [
+      "Mali, Niger et Tchad",
+      "Kenya, Ouganda et Rwanda",
+      "Ghana, Togo et Bénin"
+     ],
+     "info": "L'ancien royaume s'étendait sur ces trois pays.",
+     "source": "https://www.africamuseum.be/fr/discover/history_articles/kongo-kingdom",
+     "pas_avec": [
+      1,
+      4,
+      43
+     ]
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Quelle est la langue des Kongos ?",
+     "bonne": "Le kikongo",
+     "fausses": [
+      "Le swahili",
+      "Le zoulou",
+      "Le peul"
+     ],
+     "info": "C'est une langue bantoue aux nombreuses variantes.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Quel grand fleuve porte un nom qui rappelle celui des Kongos ?",
+     "bonne": "Le Congo",
+     "fausses": [
+      "Le Nil",
+      "Le Niger",
+      "Le Sénégal"
+     ],
+     "info": "Le royaume se trouvait près de son embouchure.",
+     "source": "https://www.ebsco.com/research-starters/history/kongo-historical-kingdom",
+     "pas_avec": [
+      2,
+      21
+     ]
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "Quelle était la capitale du royaume du Kongo ?",
+     "bonne": "Mbanza Kongo",
+     "fausses": [
+      "Tombouctou",
+      "Gondar",
+      "Kumasi"
+     ],
+     "info": "Elle se trouve aujourd'hui en Angola.",
+     "source": "https://whc.unesco.org/fr/list/1511/",
+     "pas_avec": [
+      32,
+      33,
+      47
+     ]
+    },
+    {
+     "n": 6,
+     "niveau": "Facile",
+     "q": "Quel peuple d'Europe est arrivé en premier au royaume du Kongo ?",
+     "bonne": "Les Portugais",
+     "fausses": [
+      "Les Russes",
+      "Les Suédois",
+      "Les Grecs"
+     ],
+     "info": "C'était à la fin du XVe siècle.",
+     "source": "https://www.africamuseum.be/fr/discover/history_articles/kongo-kingdom",
+     "pas_avec": [
+      15,
+      32,
+      41,
+      42
+     ]
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "Quelle danse vient de l'ancienne danse kongo « nkumba » ?",
+     "bonne": "La rumba",
+     "fausses": [
+      "Le tango",
+      "La valse",
+      "Le flamenco"
+     ],
+     "info": "La rumba congolaise est inscrite à l'UNESCO depuis 2021.",
+     "source": "https://ich.unesco.org/fr/listes?RL=01711",
+     "pas_avec": []
+    },
+    {
+     "n": 8,
+     "niveau": "Facile",
+     "q": "Avec quoi prépare-t-on le saka-saka ?",
+     "bonne": "Des feuilles de manioc",
+     "fausses": [
+      "Des feuilles de thé",
+      "Des algues",
+      "Des feuilles de vigne"
+     ],
+     "info": "Les feuilles sont pilées puis cuites.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": [
+      12
+     ]
+    },
+    {
+     "n": 9,
+     "niveau": "Facile",
+     "q": "Que veut dire « Mbote » en kikongo ?",
+     "bonne": "Bonjour",
+     "fausses": [
+      "Merci",
+      "Au revoir",
+      "Pardon"
+     ],
+     "info": "On peut ajouter « Tata » ou « Mama » par respect.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": [
+      3
+     ]
+    },
+    {
+     "n": 10,
+     "niveau": "Facile",
+     "q": "Qui portait le titre de « manikongo » ?",
+     "bonne": "Le roi du Kongo",
+     "fausses": [
+      "Le chef des pêcheurs",
+      "Le maître de danse",
+      "L'ambassadeur du Portugal"
+     ],
+     "info": "Les chefs des provinces lui versaient un tribut.",
+     "source": "https://www.ebsco.com/research-starters/history/kongo-historical-kingdom",
+     "pas_avec": [
+      13
+     ]
+    },
+    {
+     "n": 11,
+     "niveau": "Facile",
+     "q": "Quelle religion les rois kongos ont-ils adoptée à la fin du XVe siècle ?",
+     "bonne": "Le christianisme",
+     "fausses": [
+      "L'islam",
+      "Le bouddhisme",
+      "L'hindouisme"
+     ],
+     "info": "Les anciennes croyances ont continué à côté.",
+     "source": "https://www.africamuseum.be/fr/discover/history_articles/kongo-kingdom",
+     "pas_avec": []
+    },
+    {
+     "n": 12,
+     "niveau": "Facile",
+     "q": "Quelle racine sert à faire la chikwangue ?",
+     "bonne": "Le manioc",
+     "fausses": [
+      "La carotte",
+      "La betterave",
+      "Le gingembre"
+     ],
+     "info": "Ce pain est cuit dans des feuilles de bananier.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": [
+      8
+     ]
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "Qui est considéré comme le premier roi du Kongo ?",
+     "bonne": "Lukeni lua Nimi",
+     "fausses": [
+      "Afonso Ier",
+      "Simon Kimbangu",
+      "Chaka"
+     ],
+     "info": "C'est lui qui a choisi la capitale, selon la tradition.",
+     "source": "https://www.africamuseum.be/fr/discover/history_articles/kongo-kingdom",
+     "pas_avec": [
+      10
+     ]
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "Vers quelle époque le royaume du Kongo a-t-il été fondé ?",
+     "bonne": "À la fin du XIVe siècle",
+     "fausses": [
+      "Au Ier siècle",
+      "Au XIXe siècle",
+      "Au XXe siècle"
+     ],
+     "info": "Il est né de l'alliance de deux chefs.",
+     "source": "https://www.africamuseum.be/fr/discover/history_articles/kongo-kingdom",
+     "pas_avec": []
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "Quel nom portugais a pris le roi Nzinga a Nkuwu après son baptême ?",
+     "bonne": "João Ier",
+     "fausses": [
+      "Pedro II",
+      "Henrique",
+      "Vasco"
+     ],
+     "info": "C'était le nom du roi du Portugal.",
+     "source": "https://www.africamuseum.be/fr/discover/history_articles/kongo-kingdom",
+     "pas_avec": [
+      6
+     ]
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Quel roi kongo a envoyé des étudiants en Europe et développé l'Église ?",
+     "bonne": "Afonso Ier",
+     "fausses": [
+      "Lukeni lua Nimi",
+      "Pedro IV",
+      "António Ier"
+     ],
+     "info": "Son nom kongo était Mvemba a Nzinga.",
+     "source": "https://www.africamuseum.be/fr/discover/history_articles/kongo-kingdom",
+     "pas_avec": [
+      37
+     ]
+    },
+    {
+     "n": 17,
+     "niveau": "Moyen",
+     "q": "Quelle jeune femme kongo a fondé le mouvement des Antonins ?",
+     "bonne": "Kimpa Vita",
+     "fausses": [
+      "Amina de Zazzau",
+      "Yennenga",
+      "Aline Sitoé Diatta"
+     ],
+     "info": "On l'appelle aussi Dona Beatriz.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/kongo-religion",
+     "pas_avec": [
+      18,
+      19
+     ]
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "De quel saint se réclamait Kimpa Vita ?",
+     "bonne": "Saint Antoine",
+     "fausses": [
+      "Saint Nicolas",
+      "Saint Patrick",
+      "Saint Valentin"
+     ],
+     "info": "Le nom de ses fidèles vient de là.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/kongo-religion",
+     "pas_avec": [
+      17
+     ]
+    },
+    {
+     "n": 19,
+     "niveau": "Moyen",
+     "q": "Que voulait Kimpa Vita pour la capitale abandonnée du royaume ?",
+     "bonne": "La faire habiter de nouveau",
+     "fausses": [
+      "La vendre aux Portugais",
+      "La détruire",
+      "La déplacer en bord de mer"
+     ],
+     "info": "La ville était en ruine depuis 1678.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": [
+      17
+     ]
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "Quel prophète kongo du XXe siècle a fondé une grande Église ?",
+     "bonne": "Simon Kimbangu",
+     "fausses": [
+      "Nelson Mandela",
+      "Kwame Nkrumah",
+      "Joseph Kasavubu"
+     ],
+     "info": "Les autorités belges l'ont emprisonné à vie.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": [
+      34
+     ]
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Quel homme d'origine kongo fut le premier président du Congo-Kinshasa ?",
+     "bonne": "Joseph Kasavubu",
+     "fausses": [
+      "Mobutu Sese Seko",
+      "Léopold Sédar Senghor",
+      "Sékou Touré"
+     ],
+     "info": "Il était en fonction à l'indépendance, en 1960.",
+     "source": "https://www.encyclopedia.com/people/history/african-history-biographies/joseph-kasavubu",
+     "pas_avec": [
+      4
+     ]
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "Chez les Kongos, à quel lignage appartient un enfant ?",
+     "bonne": "Celui de sa mère",
+     "fausses": [
+      "Celui de son père",
+      "Celui du roi",
+      "Celui de son parrain"
+     ],
+     "info": "L'oncle maternel a donc un grand rôle.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": [
+      23
+     ]
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "Qui décide traditionnellement des études d'un enfant kongo ?",
+     "bonne": "Son oncle maternel",
+     "fausses": [
+      "Son voisin",
+      "Son frère cadet",
+      "Le chef des chasseurs"
+     ],
+     "info": "Il peut aussi réprimander celui qui n'aide pas la famille.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": [
+      22
+     ]
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Comment appelle-t-on les objets kongos chargés d'une force spirituelle ?",
+     "bonne": "Les nkisi",
+     "fausses": [
+      "Les totems",
+      "Les amphores",
+      "Les kachinas"
+     ],
+     "info": "Ils contiennent des ingrédients choisis par un spécialiste.",
+     "source": "https://www.artic.edu/artworks/151358/power-figure-nkisi-nkondi",
+     "pas_avec": [
+      25,
+      50
+     ]
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "Que plante-t-on dans certaines statues kongos pour réveiller leur esprit ?",
+     "bonne": "Des clous et des lames",
+     "fausses": [
+      "Des graines",
+      "Des plumes",
+      "Des bougies"
+     ],
+     "info": "On le faisait à chaque consultation.",
+     "source": "https://www.artic.edu/artworks/151358/power-figure-nkisi-nkondi",
+     "pas_avec": [
+      24
+     ]
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "Qui est le « nganga » chez les Kongos ?",
+     "bonne": "Le guérisseur et devin",
+     "fausses": [
+      "Le cuisinier du roi",
+      "Le chef de l'armée",
+      "Le tisserand"
+     ],
+     "info": "On le consulte en cas de malheur ou de conflit.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/kongo-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "Comment les Kongos appellent-ils le dieu créateur ?",
+     "bonne": "Nzambi",
+     "fausses": [
+      "Chukwu",
+      "Olorun",
+      "Amma"
+     ],
+     "info": "Les ancêtres font le lien entre lui et les vivants.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/kongo-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "Dans une poignée de main kongo, comment montre-t-on du respect ?",
+     "bonne": "La main gauche tient le poignet droit",
+     "fausses": [
+      "On ferme les yeux et on souffle",
+      "On lève un pied très haut",
+      "On croise les bras sur la poitrine"
+     ],
+     "info": "On salue ainsi les aînés.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Que fait-on souvent avant de boire du vin de palme, chez les Kongos ?",
+     "bonne": "On en verse un peu au sol",
+     "fausses": [
+      "On souffle dessus",
+      "On y met du sel",
+      "On le fait bouillir"
+     ],
+     "info": "C'est la part des ancêtres.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": []
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "Quel animal est un personnage favori des contes kongos ?",
+     "bonne": "Le léopard",
+     "fausses": [
+      "Le renard",
+      "L'ours",
+      "Le chameau"
+     ],
+     "info": "C'est aussi un symbole de pouvoir.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": []
+    },
+    {
+     "n": 31,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le makayabu, très aimé des Kongos ?",
+     "bonne": "Du poisson salé séché",
+     "fausses": [
+      "Un jus de fruit",
+      "Un gâteau de riz",
+      "Une viande fumée"
+     ],
+     "info": "On l'ajoute souvent au saka-saka.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": []
+    },
+    {
+     "n": 32,
+     "niveau": "Moyen",
+     "q": "Quel nom les Portugais ont-ils donné à la capitale Mbanza Kongo ?",
+     "bonne": "São Salvador",
+     "fausses": [
+      "São Paulo",
+      "Porto Novo",
+      "Lagos"
+     ],
+     "info": "La ville a ensuite retrouvé son nom.",
+     "source": "https://sahistory.org.za/node/120968",
+     "pas_avec": [
+      5,
+      6
+     ]
+    },
+    {
+     "n": 33,
+     "niveau": "Moyen",
+     "q": "En quelle année Mbanza Kongo est-elle entrée au patrimoine mondial ?",
+     "bonne": "2017",
+     "fausses": [
+      "1960",
+      "1975",
+      "1999"
+     ],
+     "info": "L'UNESCO y protège les vestiges de l'ancienne capitale.",
+     "source": "https://whc.unesco.org/fr/list/1511/",
+     "pas_avec": [
+      5
+     ]
+    },
+    {
+     "n": 34,
+     "niveau": "Moyen",
+     "q": "Dans quelle rivière les fidèles de Simon Kimbangu prennent-ils de l'eau sacrée ?",
+     "bonne": "La Kamba",
+     "fausses": [
+      "Le Jourdain",
+      "La Volta",
+      "Le Kwanza"
+     ],
+     "info": "Ils s'y rendent chaque année en pèlerinage.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": [
+      20
+     ]
+    },
+    {
+     "n": 35,
+     "niveau": "Rare",
+     "q": "Quelle monnaie utilisait-on dans l'ancien royaume du Kongo ?",
+     "bonne": "Des coquillages nzimbu",
+     "fausses": [
+      "Des pièces d'or",
+      "Des fèves de cacao",
+      "Des plaques de sel"
+     ],
+     "info": "Une grande partie venait de l'île de Luanda.",
+     "source": "https://sahistory.org.za/node/120968",
+     "pas_avec": []
+    },
+    {
+     "n": 36,
+     "niveau": "Rare",
+     "q": "Combien de provinces principales formaient le royaume du Kongo ?",
+     "bonne": "Six",
+     "fausses": [
+      "Deux",
+      "Douze",
+      "Trente"
+     ],
+     "info": "Soyo, Mbata et Nsundi en faisaient partie.",
+     "source": "https://www.universalis.fr/encyclopedie/royaume-du-kongo/",
+     "pas_avec": []
+    },
+    {
+     "n": 37,
+     "niveau": "Rare",
+     "q": "Quel fils du roi Afonso Ier est devenu évêque en 1518 ?",
+     "bonne": "Henrique",
+     "fausses": [
+      "Pedro",
+      "Garcia",
+      "Álvaro"
+     ],
+     "info": "Son père l'avait envoyé étudier en Europe.",
+     "source": "https://www.africamuseum.be/fr/discover/history_articles/kongo-kingdom",
+     "pas_avec": [
+      16
+     ]
+    },
+    {
+     "n": 38,
+     "niveau": "Rare",
+     "q": "Dans quelle ville est mort l'ambassadeur kongo Antonio Manuel, en 1608 ?",
+     "bonne": "Rome",
+     "fausses": [
+      "Paris",
+      "Londres",
+      "Amsterdam"
+     ],
+     "info": "Il a reçu les derniers sacrements du pape Paul V.",
+     "source": "https://www.africamuseum.be/fr/discover/history_articles/kongo-kingdom",
+     "pas_avec": [
+      39
+     ]
+    },
+    {
+     "n": 39,
+     "niveau": "Rare",
+     "q": "Par quel pays Antonio Manuel est-il passé avant d'arriver en Europe ?",
+     "bonne": "Le Brésil",
+     "fausses": [
+      "La Chine",
+      "L'Égypte",
+      "Le Canada"
+     ],
+     "info": "Il y a fait libérer un noble kongo réduit en esclavage.",
+     "source": "https://www.africamuseum.be/fr/discover/history_articles/kongo-kingdom",
+     "pas_avec": [
+      38,
+      40
+     ]
+    },
+    {
+     "n": 40,
+     "niveau": "Rare",
+     "q": "Quel roi kongo a obtenu le retour de plus de 1 000 captifs du Brésil ?",
+     "bonne": "Pedro II",
+     "fausses": [
+      "João Ier",
+      "Lukeni lua Nimi",
+      "Pedro IV"
+     ],
+     "info": "Il avait écrit au pape et au roi d'Espagne.",
+     "source": "https://www.africamuseum.be/fr/discover/history_articles/kongo-kingdom",
+     "pas_avec": [
+      39
+     ]
+    },
+    {
+     "n": 41,
+     "niveau": "Rare",
+     "q": "Avec quel pays européen le Kongo s'est-il allié pour chasser les Portugais ?",
+     "bonne": "Les Pays-Bas",
+     "fausses": [
+      "L'Autriche",
+      "La Pologne",
+      "La Grèce"
+     ],
+     "info": "Ensemble, ils ont agi autour de Luanda en 1641.",
+     "source": "https://www.africamuseum.be/fr/discover/history_articles/kongo-kingdom",
+     "pas_avec": [
+      6
+     ]
+    },
+    {
+     "n": 42,
+     "niveau": "Rare",
+     "q": "À quelle bataille le roi António Ier du Kongo est-il mort en 1665 ?",
+     "bonne": "Mbwila",
+     "fausses": [
+      "Adoua",
+      "Isandlwana",
+      "Médine"
+     ],
+     "info": "Il affrontait les Portugais.",
+     "source": "https://sahistory.org.za/node/120968",
+     "pas_avec": [
+      6
+     ]
+    },
+    {
+     "n": 43,
+     "niveau": "Rare",
+     "q": "Selon la légende, combien d'enfants avait l'ancêtre Ne Kongo Nimi ?",
+     "bonne": "Trois",
+     "fausses": [
+      "Un",
+      "Sept",
+      "Douze"
+     ],
+     "info": "Leurs descendants formeraient les clans du peuple kongo.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 44,
+     "niveau": "Rare",
+     "q": "À quoi servaient les statues kongos appelées « mintadi » ?",
+     "bonne": "À remplacer le chef absent",
+     "fausses": [
+      "À faire peur aux oiseaux",
+      "À garder le grain",
+      "À mesurer le temps"
+     ],
+     "info": "Elles étaient en pierre ou en bois.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": []
+    },
+    {
+     "n": 45,
+     "niveau": "Rare",
+     "q": "De quoi étaient faits les très anciens vêtements kongos ?",
+     "bonne": "D'écorce battue",
+     "fausses": [
+      "De soie",
+      "De laine",
+      "De papier"
+     ],
+     "info": "On frappait la matière pour l'assouplir.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": []
+    },
+    {
+     "n": 46,
+     "niveau": "Rare",
+     "q": "Qui est Monimambu dans les récits kongos ?",
+     "bonne": "Un personnage qui fait des erreurs",
+     "fausses": [
+      "Un dieu qui commande la mer",
+      "Le tout premier évêque kongo",
+      "Un général venu du Portugal"
+     ],
+     "info": "Ses aventures amusent et donnent des leçons.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": []
+    },
+    {
+     "n": 47,
+     "niveau": "Rare",
+     "q": "Que poussait au centre de Mbanza Kongo, à côté du palais du roi ?",
+     "bonne": "Un arbre sacré",
+     "fausses": [
+      "Une vigne géante",
+      "Un champ de blé",
+      "Une forêt de bambous"
+     ],
+     "info": "Le tribunal se trouvait aussi dans ce quartier.",
+     "source": "https://whc.unesco.org/fr/list/1511/",
+     "pas_avec": [
+      5
+     ]
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que le wangila de la cuisine kongo ?",
+     "bonne": "Du sésame pilé",
+     "fausses": [
+      "Du lait caillé",
+      "Du miel sauvage",
+      "Du riz grillé"
+     ],
+     "info": "On y ajoute souvent de petites crevettes séchées.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": []
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "Qu'enseignait-on pendant le « longo », l'ancienne initiation kongo ?",
+     "bonne": "La tradition et la maîtrise de soi",
+     "fausses": [
+      "La navigation en haute mer",
+      "La lecture et l'écriture arabes",
+      "La fabrication du verre soufflé"
+     ],
+     "info": "Elle pouvait durer jusqu'à deux mois.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": []
+    },
+    {
+     "n": 50,
+     "niveau": "Rare",
+     "q": "Quel objet ferme la réserve magique d'une statue nkisi du musée de Chicago ?",
+     "bonne": "Un miroir",
+     "fausses": [
+      "Un cadenas",
+      "Une montre",
+      "Une perle bleue"
+     ],
+     "info": "La réserve se trouve sur le ventre de la statue.",
+     "source": "https://www.artic.edu/artworks/151358/power-figure-nkisi-nkondi",
+     "pas_avec": [
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amharas",
+   "nom": "Amharas",
+   "drapeaux": [
+    "ET"
+   ],
+   "video": null,
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Dans quel pays vivent les Amharas ?",
+     "bonne": "En Éthiopie",
+     "fausses": [
+      "En Égypte",
+      "Au Kenya",
+      "À Madagascar"
+     ],
+     "info": "Ils habitent surtout les hauts plateaux du centre et du nord.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara-0",
+     "pas_avec": [
+      7,
+      12,
+      24,
+      50
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Quelle est la langue des Amharas ?",
+     "bonne": "L'amharique",
+     "fausses": [
+      "L'arabe",
+      "Le swahili",
+      "Le somali"
+     ],
+     "info": "C'est aussi l'une des langues de travail de l'État éthiopien.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara-0",
+     "pas_avec": [
+      13,
+      24,
+      38,
+      40
+     ]
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Quelle est la religion de la plupart des Amharas ?",
+     "bonne": "Le christianisme orthodoxe",
+     "fausses": [
+      "Le bouddhisme",
+      "L'hindouisme",
+      "Le judaïsme"
+     ],
+     "info": "Elle est présente dans la région depuis le IVe siècle.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara-0",
+     "pas_avec": []
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Quelle grande galette accompagne presque tous les repas amharas ?",
+     "bonne": "L'injera",
+     "fausses": [
+      "La tortilla",
+      "La crêpe bretonne",
+      "Le naan"
+     ],
+     "info": "On s'en sert pour attraper la sauce avec les doigts.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      15,
+      16
+     ]
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "Dans quel paysage se trouve le pays amhara ?",
+     "bonne": "Les hautes montagnes",
+     "fausses": [
+      "Un désert de sable",
+      "Des îles",
+      "Une forêt de mangroves"
+     ],
+     "info": "On y vit entre 2 100 et 4 300 mètres d'altitude.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara-0",
+     "pas_avec": []
+    },
+    {
+     "n": 6,
+     "niveau": "Facile",
+     "q": "Quelle boisson chaude prépare-t-on devant les invités chez les Amharas ?",
+     "bonne": "Le café",
+     "fausses": [
+      "Le chocolat",
+      "Le maté",
+      "Le bouillon de poule"
+     ],
+     "info": "Les grains sont grillés et écrasés sur place.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      47
+     ]
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "Quelle armée européenne a été battue à Adoua en 1896 ?",
+     "bonne": "L'armée italienne",
+     "fausses": [
+      "L'armée espagnole",
+      "L'armée russe",
+      "L'armée grecque"
+     ],
+     "info": "Cette victoire a protégé l'indépendance de l'Éthiopie.",
+     "source": "https://www.universalis.fr/encyclopedie/adoua-bataille-d/",
+     "pas_avec": [
+      1,
+      8
+     ]
+    },
+    {
+     "n": 8,
+     "niveau": "Facile",
+     "q": "Quel empereur a gagné la bataille d'Adoua ?",
+     "bonne": "Ménélik II",
+     "fausses": [
+      "Soundiata Keïta",
+      "Chaka",
+      "Ramsès II"
+     ],
+     "info": "Il venait du Choa, une région du pays amhara.",
+     "source": "https://www.universalis.fr/encyclopedie/adoua-bataille-d/",
+     "pas_avec": [
+      7,
+      25,
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "n": 9,
+     "niveau": "Facile",
+     "q": "De quoi s'enveloppent souvent les Amharas par-dessus leurs habits ?",
+     "bonne": "D'un grand tissu de coton",
+     "fausses": [
+      "D'une peau d'ours",
+      "D'un imperméable",
+      "D'un filet de pêche"
+     ],
+     "info": "On l'appelle « gabi » ; il protège du froid des montagnes.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara-0",
+     "pas_avec": []
+    },
+    {
+     "n": 10,
+     "niveau": "Facile",
+     "q": "Quel sport a rendu célèbres les athlètes des hauts plateaux éthiopiens ?",
+     "bonne": "La course à pied",
+     "fausses": [
+      "Le ski",
+      "La natation",
+      "Le golf"
+     ],
+     "info": "Vivre en altitude les prépare bien.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara-0",
+     "pas_avec": []
+    },
+    {
+     "n": 11,
+     "niveau": "Facile",
+     "q": "Quel animal tire la charrue chez les paysans amharas ?",
+     "bonne": "Le bœuf",
+     "fausses": [
+      "L'éléphant",
+      "Le chameau",
+      "Le chien"
+     ],
+     "info": "La charrue est en bois, avec une pointe de fer.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 12,
+     "niveau": "Facile",
+     "q": "Quelle reine célèbre est liée à la légende des rois d'Éthiopie ?",
+     "bonne": "La reine de Saba",
+     "fausses": [
+      "Cléopâtre",
+      "La reine Pokou",
+      "La reine Victoria"
+     ],
+     "info": "En Éthiopie, on l'appelle Makeda.",
+     "source": "https://www.universalis.fr/encyclopedie/menelik-ii/",
+     "pas_avec": [
+      1,
+      26,
+      39
+     ]
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "À quelle famille appartient la langue amharique ?",
+     "bonne": "Les langues sémitiques",
+     "fausses": [
+      "Les langues bantoues",
+      "Les langues mandées",
+      "Les langues latines"
+     ],
+     "info": "Elle est parente de l'arabe et de l'hébreu.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara-0",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "Comment s'appelle l'ancienne langue sacrée de l'Église éthiopienne ?",
+     "bonne": "Le guèze",
+     "fausses": [
+      "Le latin",
+      "Le copte",
+      "Le berbère"
+     ],
+     "info": "On ne la parle plus au quotidien, un peu comme le latin.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara-0",
+     "pas_avec": [
+      39
+     ]
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "Avec quelle céréale à tout petits grains fait-on l'injera ?",
+     "bonne": "Le teff",
+     "fausses": [
+      "Le riz",
+      "L'avoine",
+      "Le seigle"
+     ],
+     "info": "Ses grains sont riches en fer.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      4
+     ]
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le wot, qu'on mange avec l'injera ?",
+     "bonne": "Un ragoût épicé",
+     "fausses": [
+      "Un fromage",
+      "Une salade de fruits",
+      "Une confiture"
+     ],
+     "info": "Il contient toujours du piment rouge.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      4
+     ]
+    },
+    {
+     "n": 17,
+     "niveau": "Moyen",
+     "q": "Avec quoi fabrique-t-on le tej ?",
+     "bonne": "Du miel",
+     "fausses": [
+      "Du lait",
+      "Du raisin",
+      "Du maïs"
+     ],
+     "info": "C'est une boisson alcoolisée très ancienne.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Que célèbre la fête de Timkat, en janvier ?",
+     "bonne": "Le baptême de Jésus",
+     "fausses": [
+      "La fin des récoltes",
+      "La naissance de l'empereur",
+      "La nouvelle lune"
+     ],
+     "info": "L'eau bénite est versée sur la foule.",
+     "source": "https://ich.unesco.org/en/RL/ethiopian-epiphany-01491",
+     "pas_avec": [
+      33,
+      49
+     ]
+    },
+    {
+     "n": 19,
+     "niveau": "Moyen",
+     "q": "Pendant la fête de Meskel, en septembre, que brûle-t-on ?",
+     "bonne": "Un grand bûcher",
+     "fausses": [
+      "Des bateaux",
+      "Des masques",
+      "Des lettres"
+     ],
+     "info": "On l'appelle « Damera ».",
+     "source": "https://ich.unesco.org/en/RL/commemoration-feast-of-the-finding-of-the-true-holy-cross-of-christ-00858",
+     "pas_avec": [
+      20,
+      27
+     ]
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "Que rappelle la fête de Meskel ?",
+     "bonne": "La découverte de la vraie Croix",
+     "fausses": [
+      "La victoire d'Adoua",
+      "La fondation d'Addis-Abeba",
+      "La moisson du teff"
+     ],
+     "info": "On doit régler ses disputes avant la fête.",
+     "source": "https://ich.unesco.org/en/RL/commemoration-feast-of-the-finding-of-the-true-holy-cross-of-christ-00858",
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Quelle ville fut la capitale des empereurs de 1632 à 1855 ?",
+     "bonne": "Gondar",
+     "fausses": [
+      "Harar",
+      "Massaoua",
+      "Mogadiscio"
+     ],
+     "info": "On y voit encore leurs châteaux de pierre.",
+     "source": "https://www.universalis.fr/encyclopedie/gondar/",
+     "pas_avec": [
+      22,
+      23,
+      42,
+      48
+     ]
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "Quel empereur a fait de Gondar sa capitale ?",
+     "bonne": "Fasilidas",
+     "fausses": [
+      "Ménélik II",
+      "Haïlé Sélassié",
+      "Théodoros II"
+     ],
+     "info": "Il a régné de 1632 à 1667.",
+     "source": "https://www.universalis.fr/encyclopedie/gondar/",
+     "pas_avec": [
+      21
+     ]
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "Quel grand lac se trouve près de Gondar ?",
+     "bonne": "Le lac Tana",
+     "fausses": [
+      "Le lac Tchad",
+      "Le lac Victoria",
+      "Le lac Malawi"
+     ],
+     "info": "Des manuscrits ont été cachés sur ses îles.",
+     "source": "https://www.universalis.fr/encyclopedie/gondar/",
+     "pas_avec": [
+      21
+     ]
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Que veut dire « Addis-Abeba » en amharique ?",
+     "bonne": "Nouvelle fleur",
+     "fausses": [
+      "Grande montagne",
+      "Ville du roi",
+      "Source chaude"
+     ],
+     "info": "C'est la capitale de l'Éthiopie.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      1,
+      2,
+      25
+     ]
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "Qui a convaincu Ménélik II de s'installer à Addis-Abeba ?",
+     "bonne": "L'impératrice Taytu",
+     "fausses": [
+      "Un général italien",
+      "La reine Victoria",
+      "Un marchand arabe"
+     ],
+     "info": "Elle aimait les sources chaudes de cet endroit.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      8,
+      24
+     ]
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "Selon la légende, qui était le père du premier roi Ménélik ?",
+     "bonne": "Le roi Salomon",
+     "fausses": [
+      "Alexandre le Grand",
+      "Jules César",
+      "Le prophète Noé"
+     ],
+     "info": "Sa mère serait la reine de Saba.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      12,
+      35,
+      39
+     ]
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "En quel mois commence l'année dans le calendrier éthiopien ?",
+     "bonne": "En septembre",
+     "fausses": [
+      "En janvier",
+      "En mars",
+      "En juin"
+     ],
+     "info": "Le Nouvel An tombe en général le 11.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "À quel sport ressemble le « genna », joué à Noël ?",
+     "bonne": "Au hockey",
+     "fausses": [
+      "Au tennis",
+      "À la boxe",
+      "Au ski"
+     ],
+     "info": "Les jeunes hommes s'affrontent par équipes.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Environ combien de jours de jeûne compte l'année d'un Amhara pratiquant ?",
+     "bonne": "Plus de 200",
+     "fausses": [
+      "Environ 10",
+      "Environ 40",
+      "Aucun"
+     ],
+     "info": "Les lentilles remplacent alors la viande.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara-0",
+     "pas_avec": []
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "Quelle viande est interdite chez les chrétiens amharas ?",
+     "bonne": "Le porc",
+     "fausses": [
+      "Le poulet",
+      "Le mouton",
+      "Le bœuf"
+     ],
+     "info": "Cette règle vient de l'Ancien Testament.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 31,
+     "niveau": "Moyen",
+     "q": "Que veut dire le prénom amhara Desta ?",
+     "bonne": "Joie",
+     "fausses": [
+      "Lune",
+      "Force",
+      "Voyage"
+     ],
+     "info": "C'est souvent la mère qui choisit le prénom.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 32,
+     "niveau": "Moyen",
+     "q": "Que veut dire le prénom amhara Almaz ?",
+     "bonne": "Diamant",
+     "fausses": [
+      "Étoile",
+      "Rivière",
+      "Princesse"
+     ],
+     "info": "Le prénom dit souvent ce que la mère a ressenti.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 33,
+     "niveau": "Moyen",
+     "q": "Que portent les prêtres sur la tête pendant la procession de Timkat ?",
+     "bonne": "Le tabot, réplique de l'Arche d'alliance",
+     "fausses": [
+      "Une statue de l'empereur",
+      "Un panier de pain",
+      "Un vase d'or"
+     ],
+     "info": "Chaque église a le sien.",
+     "source": "https://ich.unesco.org/en/RL/ethiopian-epiphany-01491",
+     "pas_avec": [
+      18
+     ]
+    },
+    {
+     "n": 34,
+     "niveau": "Moyen",
+     "q": "De quel pays viennent les eucalyptus qui entourent Addis-Abeba ?",
+     "bonne": "D'Australie",
+     "fausses": [
+      "De Norvège",
+      "Du Canada",
+      "Du Japon"
+     ],
+     "info": "Ménélik II les a fait planter pour avoir du bois.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      8
+     ]
+    },
+    {
+     "n": 35,
+     "niveau": "Rare",
+     "q": "Quel était le vrai nom de Ménélik II ?",
+     "bonne": "Sahlé-Maryam",
+     "fausses": [
+      "Tafari",
+      "Kassa",
+      "Fasilidas"
+     ],
+     "info": "Il a choisi « Ménélik » en souvenir du fils de Salomon.",
+     "source": "https://www.universalis.fr/encyclopedie/menelik-ii/",
+     "pas_avec": [
+      8,
+      26
+     ]
+    },
+    {
+     "n": 36,
+     "niveau": "Rare",
+     "q": "Où Ménélik II a-t-il été retenu prisonnier dans sa jeunesse ?",
+     "bonne": "À Magdala",
+     "fausses": [
+      "À Rome",
+      "À Harar",
+      "À Zanzibar"
+     ],
+     "info": "Il s'en est échappé en 1865, après près de dix ans.",
+     "source": "https://www.universalis.fr/encyclopedie/menelik-ii/",
+     "pas_avec": [
+      8
+     ]
+    },
+    {
+     "n": 37,
+     "niveau": "Rare",
+     "q": "Quel empereur, né Kassa, s'est fait couronner en 1855 ?",
+     "bonne": "Théodoros II",
+     "fausses": [
+      "Ménélik II",
+      "Fasilidas",
+      "Haïlé Sélassié"
+     ],
+     "info": "Il voulait unir tout le pays.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 38,
+     "niveau": "Rare",
+     "q": "Combien de caractères compte l'écriture ancienne à la base de l'amharique ?",
+     "bonne": "256",
+     "fausses": [
+      "26",
+      "50",
+      "1 000"
+     ],
+     "info": "Chaque signe représente une syllabe.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara-0",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 39,
+     "niveau": "Rare",
+     "q": "Quel livre en guèze raconte la légende de Salomon et de la reine de Saba ?",
+     "bonne": "Le Kebra Nagast",
+     "fausses": [
+      "La Chronique de Kano",
+      "L'Utendi wa Tambuka",
+      "Le Tarikh es-Soudan"
+     ],
+     "info": "Son titre veut dire « Gloire des rois ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      12,
+      14,
+      26
+     ]
+    },
+    {
+     "n": 40,
+     "niveau": "Rare",
+     "q": "Que désigne « cire et or » dans l'art de parler amhara ?",
+     "bonne": "Une phrase à double sens",
+     "fausses": [
+      "Une bougie d'église",
+      "Un bijou de mariage",
+      "Un impôt"
+     ],
+     "info": "En amharique, on dit « semmena-worq ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 41,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que le « guks », joué autour de Timkat ?",
+     "bonne": "Un tournoi à cheval",
+     "fausses": [
+      "Une course de pirogues",
+      "Un combat de coqs",
+      "Un concours de chant"
+     ],
+     "info": "Les lances sont en bois et on se protège avec un bouclier de cuir.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 42,
+     "niveau": "Rare",
+     "q": "Quelle est la longueur du mur qui entoure la cité royale de Gondar ?",
+     "bonne": "900 mètres",
+     "fausses": [
+      "50 mètres",
+      "10 kilomètres",
+      "100 kilomètres"
+     ],
+     "info": "L'enceinte entoure des palais, des églises et des monastères.",
+     "source": "https://whc.unesco.org/fr/list/19/",
+     "pas_avec": [
+      21
+     ]
+    },
+    {
+     "n": 43,
+     "niveau": "Rare",
+     "q": "Que veut dire « gobez », qu'on dit d'un jeune homme amhara ?",
+     "bonne": "Fort et beau, comme un guerrier",
+     "fausses": [
+      "Timide et silencieux",
+      "Riche marchand",
+      "Futur prêtre"
+     ],
+     "info": "On l'appelle ainsi vers l'âge de 18 ans.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 44,
+     "niveau": "Rare",
+     "q": "Qui sont les « buda » dans les croyances populaires amharas ?",
+     "bonne": "Des gens au mauvais œil",
+     "fausses": [
+      "Des anges gardiens",
+      "Des juges",
+      "Des poètes"
+     ],
+     "info": "On craint leur regard.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara-0",
+     "pas_avec": []
+    },
+    {
+     "n": 45,
+     "niveau": "Rare",
+     "q": "Avec quoi fait-on le savon traditionnel amhara ?",
+     "bonne": "Les fruits d'un arbuste, l'endod",
+     "fausses": [
+      "De la cendre de volcan",
+      "De la cire d'abeille",
+      "De l'huile de poisson"
+     ],
+     "info": "On écrase les fruits pour les faire mousser.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 46,
+     "niveau": "Rare",
+     "q": "Où sont en général construits les hameaux amharas ?",
+     "bonne": "Près du sommet des collines",
+     "fausses": [
+      "Au fond des vallées",
+      "Au milieu des lacs",
+      "Dans des grottes"
+     ],
+     "info": "On évite ainsi les inondations de la saison des pluies.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 47,
+     "niveau": "Rare",
+     "q": "Quel condiment met-on parfois dans le café amhara, à la place du sucre ?",
+     "bonne": "Du sel",
+     "fausses": [
+      "Du poivre",
+      "De l'ail",
+      "De la moutarde"
+     ],
+     "info": "C'est une habitude des campagnes.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      6
+     ]
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "Quel animal favori de l'empereur a eu son tombeau à Gondar ?",
+     "bonne": "Son cheval",
+     "fausses": [
+      "Son lion",
+      "Son chien",
+      "Son faucon"
+     ],
+     "info": "Le monument existe toujours.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      21
+     ]
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "Quel nom porte la veille de Timkat ?",
+     "bonne": "Ketera",
+     "fausses": [
+      "Fassika",
+      "Damera",
+      "Genna"
+     ],
+     "info": "Le mot évoque l'eau que l'on retient.",
+     "source": "https://ich.unesco.org/en/RL/ethiopian-epiphany-01491",
+     "pas_avec": [
+      18
+     ]
+    },
+    {
+     "n": 50,
+     "niveau": "Rare",
+     "q": "Quel nom porte la grande fête de Pâques en Éthiopie ?",
+     "bonne": "Fassika",
+     "fausses": [
+      "Meskel",
+      "Ketera",
+      "Genna"
+     ],
+     "info": "Elle arrive après un très long jeûne.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "swahilis",
+   "nom": "Swahilis",
+   "drapeaux": [
+    "TZ",
+    "KE",
+    "UG",
+    "CD"
+   ],
+   "video": null,
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Sur quelle côte de l'Afrique vivent les Swahilis ?",
+     "bonne": "La côte est",
+     "fausses": [
+      "La côte nord",
+      "La côte ouest",
+      "La côte sud"
+     ],
+     "info": "Leur pays s'étire le long de l'océan Indien.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Quel océan borde le pays swahili ?",
+     "bonne": "L'océan Indien",
+     "fausses": [
+      "L'océan Atlantique",
+      "L'océan Pacifique",
+      "L'océan Arctique"
+     ],
+     "info": "Les marchands swahilis commerçaient avec toute l'Asie.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Quelle est la religion des Swahilis ?",
+     "bonne": "L'islam",
+     "fausses": [
+      "Le bouddhisme",
+      "L'hindouisme",
+      "Le judaïsme"
+     ],
+     "info": "Elle est présente sur la côte depuis environ mille ans.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": [
+      43
+     ]
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Dans quels pays vivent surtout les Swahilis ?",
+     "bonne": "En Tanzanie et au Kenya",
+     "fausses": [
+      "Au Mali et au Niger",
+      "En Angola et en Namibie",
+      "Au Maroc et en Algérie"
+     ],
+     "info": "Mombasa et Dar es Salaam sont de grandes villes de la côte.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": [
+      18,
+      27
+     ]
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "Laquelle de ces îles est un haut lieu de la culture swahilie ?",
+     "bonne": "Zanzibar",
+     "fausses": [
+      "Gorée",
+      "Madère",
+      "La Corse"
+     ],
+     "info": "Sa ville de pierre est inscrite au patrimoine mondial.",
+     "source": "https://whc.unesco.org/fr/list/173/",
+     "pas_avec": [
+      11,
+      26,
+      41,
+      42,
+      48
+     ]
+    },
+    {
+     "n": 6,
+     "niveau": "Facile",
+     "q": "Que veut dire « Karibu » en swahili ?",
+     "bonne": "Bienvenue",
+     "fausses": [
+      "Au revoir",
+      "Merci",
+      "Pardon"
+     ],
+     "info": "C'est la réponse à un visiteur qui s'annonce.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "Quel mot swahili sert à dire bonjour dans toute l'Afrique de l'Est ?",
+     "bonne": "Jambo",
+     "fausses": [
+      "Hakuna",
+      "Safari",
+      "Simba"
+     ],
+     "info": "On entend aussi beaucoup « Asalaam Aleikhum ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 8,
+     "niveau": "Facile",
+     "q": "Quelle céréale est la base de la cuisine swahilie ?",
+     "bonne": "Le riz",
+     "fausses": [
+      "Le blé",
+      "L'avoine",
+      "Le seigle"
+     ],
+     "info": "On la cuit souvent au lait de coco.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 9,
+     "niveau": "Facile",
+     "q": "Quel fruit parfume de nombreux plats swahilis ?",
+     "bonne": "La noix de coco",
+     "fausses": [
+      "La pomme",
+      "La cerise",
+      "Le raisin"
+     ],
+     "info": "On râpe sa chair pour en tirer un lait épais.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": [
+      8
+     ]
+    },
+    {
+     "n": 10,
+     "niveau": "Facile",
+     "q": "De quoi vivaient surtout les anciennes villes swahilies ?",
+     "bonne": "Du commerce",
+     "fausses": [
+      "De la chasse au phoque",
+      "De la vigne",
+      "Des mines de charbon"
+     ],
+     "info": "Elles reliaient l'intérieur de l'Afrique et l'Asie.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili",
+     "pas_avec": [
+      48
+     ]
+    },
+    {
+     "n": 11,
+     "niveau": "Facile",
+     "q": "Quel écrivain qui a grandi à Zanzibar a reçu le prix Nobel en 2021 ?",
+     "bonne": "Abdulrazak Gurnah",
+     "fausses": [
+      "Wole Soyinka",
+      "Naguib Mahfouz",
+      "Nadine Gordimer"
+     ],
+     "info": "Ses romans parlent souvent d'exil.",
+     "source": "https://www.nobelprize.org/prizes/literature/2021/gurnah/facts/",
+     "pas_avec": [
+      5,
+      26
+     ]
+    },
+    {
+     "n": 12,
+     "niveau": "Facile",
+     "q": "Quel bâtiment se trouve au centre de chaque ville swahilie ?",
+     "bonne": "La mosquée",
+     "fausses": [
+      "Le phare",
+      "Le théâtre",
+      "La gare"
+     ],
+     "info": "Les hommes s'y réunissent le vendredi.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili",
+     "pas_avec": [
+      42
+     ]
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "De quel mot vient le nom « swahili » ?",
+     "bonne": "D'un mot arabe qui veut dire « côte »",
+     "fausses": [
+      "D'un mot portugais qui veut dire « bateau »",
+      "D'un mot perse qui veut dire « or »",
+      "D'un mot anglais qui veut dire « île »"
+     ],
+     "info": "Ce mot arabe est « sahil ».",
+     "source": "https://www.universalis.fr/encyclopedie/swahili/",
+     "pas_avec": []
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "À quelle famille appartient la langue swahilie ?",
+     "bonne": "Les langues bantoues",
+     "fausses": [
+      "Les langues sémitiques",
+      "Les langues latines",
+      "Les langues mandées"
+     ],
+     "info": "Elle a pourtant pris beaucoup de mots à l'arabe.",
+     "source": "https://www.universalis.fr/encyclopedie/swahili/",
+     "pas_avec": []
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "Avec quoi sont bâties les vieilles maisons de Lamu ?",
+     "bonne": "De la pierre de corail",
+     "fausses": [
+      "De la glace",
+      "Du marbre",
+      "De la brique rouge"
+     ],
+     "info": "On utilisait aussi du bois de palétuvier.",
+     "source": "https://whc.unesco.org/fr/list/1055/",
+     "pas_avec": [
+      17
+     ]
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Quel élément des maisons swahilies est célèbre pour ses sculptures ?",
+     "bonne": "La porte en bois",
+     "fausses": [
+      "Le toit",
+      "La cheminée",
+      "Le puits"
+     ],
+     "info": "Les artisans de Lamu sont réputés pour cet art.",
+     "source": "https://whc.unesco.org/fr/list/1055/",
+     "pas_avec": [
+      17
+     ]
+    },
+    {
+     "n": 17,
+     "niveau": "Moyen",
+     "q": "Quelle est la plus ancienne ville swahilie encore habitée et bien conservée ?",
+     "bonne": "Lamu",
+     "fausses": [
+      "Nairobi",
+      "Djibouti",
+      "Kampala"
+     ],
+     "info": "On y vit sans interruption depuis plus de 700 ans.",
+     "source": "https://whc.unesco.org/fr/list/1055/",
+     "pas_avec": [
+      15,
+      16,
+      18,
+      30,
+      32,
+      36,
+      40,
+      42
+     ]
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Dans quel pays se trouve la ville swahilie de Lamu ?",
+     "bonne": "Au Kenya",
+     "fausses": [
+      "En Tanzanie",
+      "En Somalie",
+      "Au Mozambique"
+     ],
+     "info": "La ville est sur une île.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": [
+      4,
+      17,
+      27,
+      42,
+      50
+     ]
+    },
+    {
+     "n": 19,
+     "niveau": "Moyen",
+     "q": "Que crie un visiteur swahili avant d'entrer dans une maison ?",
+     "bonne": "Hodi !",
+     "fausses": [
+      "Pole !",
+      "Asante !",
+      "Simba !"
+     ],
+     "info": "On attend la réponse avant d'entrer.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": [
+      6
+     ]
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "Avec quelle main serre-t-on, mange-t-on et donne-t-on chez les Swahilis ?",
+     "bonne": "La main droite",
+     "fausses": [
+      "La main gauche",
+      "Les deux ensemble",
+      "N'importe laquelle"
+     ],
+     "info": "L'autre main est jugée impure.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Comment un enfant swahili salue-t-il un aîné avec respect ?",
+     "bonne": "Il lui baise la main",
+     "fausses": [
+      "Il lui touche les pieds",
+      "Il ferme les yeux",
+      "Il frappe dans ses mains"
+     ],
+     "info": "On l'apprend dès le plus jeune âge.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "Comment s'appelle le tissu coloré que portent les femmes swahilies ?",
+     "bonne": "Le kanga",
+     "fausses": [
+      "Le kente",
+      "Le bogolan",
+      "Le sari"
+     ],
+     "info": "On le noue autour de la taille ou sur les épaules.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le taarab ?",
+     "bonne": "Une musique chantée",
+     "fausses": [
+      "Un gâteau",
+      "Un bateau",
+      "Un voile"
+     ],
+     "info": "On l'entend surtout dans les mariages et les concerts.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Quel art est le plus admiré chez les Swahilis ?",
+     "bonne": "La poésie",
+     "fausses": [
+      "La peinture à l'huile",
+      "Le mime",
+      "La danse classique"
+     ],
+     "info": "Des quartiers s'affrontaient dans des concours de vers.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili",
+     "pas_avec": []
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "Avec quoi les femmes swahilies se peignent-elles les mains avant un mariage ?",
+     "bonne": "Du henné",
+     "fausses": [
+      "De l'argile bleue",
+      "Du charbon",
+      "De la craie"
+     ],
+     "info": "Les dessins de fleurs durent plusieurs semaines.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "Quelle île a accueilli la capitale du sultan d'Oman au XIXe siècle ?",
+     "bonne": "Zanzibar",
+     "fausses": [
+      "Madagascar",
+      "Maurice",
+      "Socotra"
+     ],
+     "info": "Il y a fait construire un palais en 1832.",
+     "source": "https://www.universalis.fr/encyclopedie/zanzibar/",
+     "pas_avec": [
+      5,
+      11,
+      41,
+      48
+     ]
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "Quel grand port swahili les Portugais ont-ils pris au XVIe siècle ?",
+     "bonne": "Mombasa",
+     "fausses": [
+      "Le Cap",
+      "Dakar",
+      "Tunis"
+     ],
+     "info": "La ville est aujourd'hui au Kenya.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": [
+      4,
+      18,
+      40,
+      42
+     ]
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "Que veut dire « umoja » en swahili ?",
+     "bonne": "Unité",
+     "fausses": [
+      "Richesse",
+      "Voyage",
+      "Océan"
+     ],
+     "info": "Le mot est repris dans la fête afro-américaine Kwanzaa.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Avec quel alphabet écrivait-on autrefois le swahili ?",
+     "bonne": "L'alphabet arabe",
+     "fausses": [
+      "L'alphabet grec",
+      "L'alphabet chinois",
+      "L'alphabet russe"
+     ],
+     "info": "L'alphabet latin l'a remplacé au XIXe siècle.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili",
+     "pas_avec": []
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "Quelle grande fête religieuse attire des milliers de visiteurs à Lamu ?",
+     "bonne": "Maulidi",
+     "fausses": [
+      "Timkat",
+      "Durbar",
+      "Gèlèdè"
+     ],
+     "info": "Elle célèbre la naissance du Prophète.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": [
+      17,
+      36
+     ]
+    },
+    {
+     "n": 31,
+     "niveau": "Moyen",
+     "q": "Contre quoi les marchands de Kilwa obtenaient-ils de la porcelaine de Chine ?",
+     "bonne": "De l'or et de l'ivoire",
+     "fausses": [
+      "Du charbon et du fer",
+      "Du blé et du vin",
+      "Des fourrures"
+     ],
+     "info": "Ces richesses venaient de l'intérieur du continent.",
+     "source": "https://whc.unesco.org/fr/list/144/",
+     "pas_avec": [
+      37,
+      39
+     ]
+    },
+    {
+     "n": 32,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce qu'un « boutre », souvent vu sur la côte swahilie ?",
+     "bonne": "Un voilier",
+     "fausses": [
+      "Un marché",
+      "Un tambour",
+      "Un fromage"
+     ],
+     "info": "À Lamu, on en fabrique aussi des modèles réduits.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": [
+      17
+     ]
+    },
+    {
+     "n": 33,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le pilau, servi pour les grandes occasions ?",
+     "bonne": "Du riz à la viande et aux épices",
+     "fausses": [
+      "Une soupe de poisson",
+      "Un gâteau au miel",
+      "Une salade de mangue"
+     ],
+     "info": "On l'accompagne de tomates et d'oignons.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 34,
+     "niveau": "Moyen",
+     "q": "Avec quoi rompt-on traditionnellement le jeûne du ramadan chez les Swahilis ?",
+     "bonne": "Une datte et du café fort",
+     "fausses": [
+      "Un œuf et du lait",
+      "Un verre d'eau de mer",
+      "Une banane et du thé vert"
+     ],
+     "info": "Un grand repas en famille suit.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 35,
+     "niveau": "Rare",
+     "q": "De quelle année date l'Utendi wa Tambuka, un des plus vieux textes swahilis ?",
+     "bonne": "1728",
+     "fausses": [
+      "1066",
+      "1492",
+      "1960"
+     ],
+     "info": "C'est un long poème épique.",
+     "source": "https://www.sorosoro.org/le-swahili/",
+     "pas_avec": []
+    },
+    {
+     "n": 36,
+     "niveau": "Rare",
+     "q": "Quelle danse les hommes âgés de Lamu font-ils pendant Maulidi ?",
+     "bonne": "La danse des cannes",
+     "fausses": [
+      "La danse des sabres",
+      "La danse des masques",
+      "La danse du feu"
+     ],
+     "info": "Ils se balancent doucement de gauche à droite.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": [
+      17,
+      30
+     ]
+    },
+    {
+     "n": 37,
+     "niveau": "Rare",
+     "q": "Quelle ville swahilie frappait sa propre monnaie dès le XIe siècle ?",
+     "bonne": "Kilwa",
+     "fausses": [
+      "Lamu",
+      "Dar es Salaam",
+      "Nairobi"
+     ],
+     "info": "Ses ruines se trouvent sur une île de Tanzanie.",
+     "source": "https://whc.unesco.org/fr/list/144/",
+     "pas_avec": [
+      31,
+      38,
+      39,
+      42
+     ]
+    },
+    {
+     "n": 38,
+     "niveau": "Rare",
+     "q": "Quelle forme avait la grande piscine du palais Husuni Kubwa, à Kilwa ?",
+     "bonne": "Un octogone",
+     "fausses": [
+      "Un cercle",
+      "Un triangle",
+      "Une étoile"
+     ],
+     "info": "Le palais a sans doute été bâti entre 1310 et 1333.",
+     "source": "https://whc.unesco.org/fr/list/144/",
+     "pas_avec": [
+      37
+     ]
+    },
+    {
+     "n": 39,
+     "niveau": "Rare",
+     "q": "Avec quoi les bâtisseurs de Kilwa décoraient-ils certaines voûtes ?",
+     "bonne": "De la porcelaine de Chine",
+     "fausses": [
+      "Des dents de requin",
+      "Des plumes d'autruche",
+      "Des pièces d'or"
+     ],
+     "info": "Les pièces étaient incrustées dans la maçonnerie.",
+     "source": "https://whc.unesco.org/fr/list/144/",
+     "pas_avec": [
+      31,
+      37
+     ]
+    },
+    {
+     "n": 40,
+     "niveau": "Rare",
+     "q": "Quel est le nom swahili du parler de Mombasa ?",
+     "bonne": "Kimvita",
+     "fausses": [
+      "Kiamu",
+      "Kiunguja",
+      "Kikongo"
+     ],
+     "info": "Celui de Lamu s'appelle kiamu.",
+     "source": "https://www.universalis.fr/encyclopedie/swahili/",
+     "pas_avec": [
+      17,
+      27,
+      41
+     ]
+    },
+    {
+     "n": 41,
+     "niveau": "Rare",
+     "q": "Quel parler a servi de base au swahili standard en 1930 ?",
+     "bonne": "Celui de Zanzibar",
+     "fausses": [
+      "Celui de Lamu",
+      "Celui de Mombasa",
+      "Celui de Kilwa"
+     ],
+     "info": "On l'appelle « kiunguja ».",
+     "source": "https://www.sorosoro.org/le-swahili/",
+     "pas_avec": [
+      5,
+      26,
+      40
+     ]
+    },
+    {
+     "n": 42,
+     "niveau": "Rare",
+     "q": "Que veut dire « mji » en swahili ?",
+     "bonne": "Ville",
+     "fausses": [
+      "Bateau",
+      "Poème",
+      "Marée"
+     ],
+     "info": "Il désigne autant un gros village qu'une cité de pierre.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili",
+     "pas_avec": [
+      5,
+      12,
+      17,
+      18,
+      27,
+      37,
+      43
+     ]
+    },
+    {
+     "n": 43,
+     "niveau": "Rare",
+     "q": "Que fait-on pendant Mwaka, le Nouvel An swahili ?",
+     "bonne": "On purifie la ville",
+     "fausses": [
+      "On brûle les bateaux",
+      "On élit un roi",
+      "On plante du blé"
+     ],
+     "info": "Cette fête est plus ancienne que l'islam sur la côte.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili",
+     "pas_avec": [
+      3,
+      42
+     ]
+    },
+    {
+     "n": 44,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que le chakacha ?",
+     "bonne": "Une danse de femmes",
+     "fausses": [
+      "Un plat de crabe",
+      "Un impôt",
+      "Un filet de pêche"
+     ],
+     "info": "On la danse dans les mariages, entre femmes.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 45,
+     "niveau": "Rare",
+     "q": "Que portent les bébés swahilis à la taille contre les mauvais esprits ?",
+     "bonne": "Une cordelette avec des amulettes",
+     "fausses": [
+      "Une clochette d'argent",
+      "Une ceinture de cuir",
+      "Une chaîne de coquillages"
+     ],
+     "info": "On leur met aussi de l'encre noire sur le front.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 46,
+     "niveau": "Rare",
+     "q": "Comment dit-on par geste qu'un lieu est plein, chez les Swahilis ?",
+     "bonne": "On frappe le poing gauche sur la paume droite",
+     "fausses": [
+      "On lève les deux bras au-dessus de la tête",
+      "On se touche le nez avec le petit doigt",
+      "On ferme les yeux et on tourne sur soi"
+     ],
+     "info": "Le geste se fait plusieurs fois, rapidement.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 47,
+     "niveau": "Rare",
+     "q": "Que veut dire « binti » dans un nom swahili ?",
+     "bonne": "Fille de",
+     "fausses": [
+      "Mère de",
+      "Femme de",
+      "Reine de"
+     ],
+     "info": "Pour un garçon, on dit « bin ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "Quel pays a ouvert le premier consulat à Zanzibar, en 1836 ?",
+     "bonne": "Les États-Unis",
+     "fausses": [
+      "La France",
+      "L'Allemagne",
+      "Le Japon"
+     ],
+     "info": "L'île était alors un grand carrefour de commerce.",
+     "source": "https://www.universalis.fr/encyclopedie/zanzibar/",
+     "pas_avec": [
+      5,
+      10,
+      26
+     ]
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "Que désigne « mila » par opposition à « dini » chez les Swahilis ?",
+     "bonne": "Les coutumes locales",
+     "fausses": [
+      "Les impôts",
+      "Les bateaux de pêche",
+      "Les livres sacrés"
+     ],
+     "info": "« Dini » désigne la religion musulmane.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili",
+     "pas_avec": []
+    },
+    {
+     "n": 50,
+     "niveau": "Rare",
+     "q": "En quoi trempe-t-on les beignets swahilis appelés « kaimati » ?",
+     "bonne": "Un sirop à l'eau de rose",
+     "fausses": [
+      "Du vinaigre",
+      "De la sauce piquante",
+      "Du jus de citron"
+     ],
+     "info": "Le premier président du Kenya les adorait.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": [
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "somalis",
+   "nom": "Somalis",
+   "drapeaux": [
+    "SO",
+    "DJ",
+    "ET",
+    "KE"
+   ],
+   "video": null,
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Dans quelle région du continent vivent les Somalis ?",
+     "bonne": "La Corne de l'Afrique",
+     "fausses": [
+      "Le golfe de Guinée",
+      "Le Maghreb",
+      "Le bassin du Congo"
+     ],
+     "info": "C'est la pointe orientale du continent.",
+     "source": "https://www.universalis.fr/encyclopedie/somalie/",
+     "pas_avec": []
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Quelle est la religion des Somalis ?",
+     "bonne": "L'islam",
+     "fausses": [
+      "Le bouddhisme",
+      "L'hindouisme",
+      "Le judaïsme"
+     ],
+     "info": "La plupart sont sunnites.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": []
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Quel animal est le plus précieux pour les nomades somalis ?",
+     "bonne": "Le dromadaire",
+     "fausses": [
+      "Le chien",
+      "Le cochon",
+      "L'éléphant"
+     ],
+     "info": "Il représente la richesse et la santé.",
+     "source": "https://www.mnhs.org/mnopedia/search/index/place/somali-museum-minnesota",
+     "pas_avec": [
+      6
+     ]
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Dans quel pays, en dehors de la Somalie, vivent beaucoup de Somalis ?",
+     "bonne": "Djibouti",
+     "fausses": [
+      "Le Sénégal",
+      "La Namibie",
+      "Le Gabon"
+     ],
+     "info": "On en trouve aussi en Éthiopie et au Kenya.",
+     "source": "https://culturalatlas.sbs.com.au/articles/7823e4e7-8ac4-46a7-ad08-1cc456d308ea",
+     "pas_avec": []
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "Quelle est la plus grande ville historique de la côte somalienne ?",
+     "bonne": "Mogadiscio",
+     "fausses": [
+      "Nairobi",
+      "Khartoum",
+      "Kampala"
+     ],
+     "info": "C'est aussi la capitale de la Somalie.",
+     "source": "https://www.universalis.fr/encyclopedie/mogadiscio/",
+     "pas_avec": [
+      19,
+      34
+     ]
+    },
+    {
+     "n": 6,
+     "niveau": "Facile",
+     "q": "Quel lait est très apprécié des nomades somalis ?",
+     "bonne": "Le lait de chamelle",
+     "fausses": [
+      "Le lait d'amande",
+      "Le lait de soja",
+      "Le lait de jument"
+     ],
+     "info": "On lui prête de grandes vertus.",
+     "source": "https://ethnomed.org/?p=484",
+     "pas_avec": [
+      3,
+      46
+     ]
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "Quel art a rendu célèbres de nombreux Somalis dans tout leur pays ?",
+     "bonne": "La poésie",
+     "fausses": [
+      "La sculpture sur glace",
+      "L'opéra",
+      "La peinture à l'huile"
+     ],
+     "info": "Les vers se transmettent surtout de bouche à oreille.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": [
+      21
+     ]
+    },
+    {
+     "n": 8,
+     "niveau": "Facile",
+     "q": "Comment vivaient traditionnellement beaucoup de Somalis ?",
+     "bonne": "En nomades, avec leurs troupeaux",
+     "fausses": [
+      "En pêcheurs de baleines",
+      "En mineurs de charbon",
+      "En vignerons"
+     ],
+     "info": "Ils se déplacent selon l'eau et les pâturages.",
+     "source": "https://culturalatlas.sbs.com.au/articles/7823e4e7-8ac4-46a7-ad08-1cc456d308ea",
+     "pas_avec": []
+    },
+    {
+     "n": 9,
+     "niveau": "Facile",
+     "q": "Comment s'appelle la crêpe fermentée du petit déjeuner somali ?",
+     "bonne": "Canjeero ou laxoox",
+     "fausses": [
+      "Tortilla ou taco",
+      "Chikwangue",
+      "Kosai"
+     ],
+     "info": "Elle est souvent servie avec du thé sucré.",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9210053/",
+     "pas_avec": [
+      10,
+      32,
+      47
+     ]
+    },
+    {
+     "n": 10,
+     "niveau": "Facile",
+     "q": "Quelle boisson accompagne souvent les visites et le petit déjeuner somali ?",
+     "bonne": "Le thé sucré",
+     "fausses": [
+      "Le vin de palme",
+      "Le cidre",
+      "Le jus de tomate"
+     ],
+     "info": "Les salons de thé sont des lieux de discussion.",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9210053/",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 11,
+     "niveau": "Facile",
+     "q": "Quelle qualité est une valeur centrale chez les Somalis ?",
+     "bonne": "La générosité",
+     "fausses": [
+      "L'avarice",
+      "La méfiance",
+      "La paresse"
+     ],
+     "info": "Un voyageur peut compter sur l'accueil des inconnus.",
+     "source": "https://culturalatlas.sbs.com.au/articles/7823e4e7-8ac4-46a7-ad08-1cc456d308ea",
+     "pas_avec": []
+    },
+    {
+     "n": 12,
+     "niveau": "Facile",
+     "q": "Combien de branches a l'étoile du drapeau de la Somalie ?",
+     "bonne": "Cinq",
+     "fausses": [
+      "Trois",
+      "Six",
+      "Huit"
+     ],
+     "info": "Elles représentent les cinq territoires du peuple somali.",
+     "source": "https://culturalatlas.sbs.com.au/articles/7823e4e7-8ac4-46a7-ad08-1cc456d308ea",
+     "pas_avec": []
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "Selon une explication connue, que veut dire « so maal » ?",
+     "bonne": "Viens traire",
+     "fausses": [
+      "Peuple de la mer",
+      "Fils du lion",
+      "Terre du soleil"
+     ],
+     "info": "C'est une façon d'offrir du lait à un visiteur.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": [
+      46
+     ]
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "À quel groupe de langues appartient le somali ?",
+     "bonne": "Les langues couchitiques",
+     "fausses": [
+      "Les langues bantoues",
+      "Les langues mandées",
+      "Les langues latines"
+     ],
+     "info": "L'oromo et l'afar en font aussi partie.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": []
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "En quelle année le somali a-t-il adopté officiellement l'alphabet latin ?",
+     "bonne": "1972",
+     "fausses": [
+      "1804",
+      "1930",
+      "2001"
+     ],
+     "info": "Plusieurs écritures étaient utilisées avant.",
+     "source": "https://www.axl.cefan.ulaval.ca/afrique/somalie.htm",
+     "pas_avec": []
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Comment s'appelle la maison transportable des nomades somalis ?",
+     "bonne": "L'aqal",
+     "fausses": [
+      "La yourte",
+      "Le tipi",
+      "L'igloo"
+     ],
+     "info": "Elle est faite de branches et de nattes tissées.",
+     "source": "https://www.mnhs.org/mnopedia/search/index/place/somali-museum-minnesota",
+     "pas_avec": [
+      17
+     ]
+    },
+    {
+     "n": 17,
+     "niveau": "Moyen",
+     "q": "De quoi est recouverte la hutte des nomades somalis ?",
+     "bonne": "De nattes tissées à la main",
+     "fausses": [
+      "De tuiles",
+      "De plaques de tôle",
+      "De blocs de sel"
+     ],
+     "info": "Ces nattes s'appellent « kabad ».",
+     "source": "https://www.mnhs.org/mnopedia/search/index/place/somali-museum-minnesota",
+     "pas_avec": [
+      16
+     ]
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Chez les nomades somalis, qui trait les chamelles ?",
+     "bonne": "Les hommes",
+     "fausses": [
+      "Les femmes",
+      "Les fillettes",
+      "Les visiteurs"
+     ],
+     "info": "Femmes et enfants s'occupent plutôt des chèvres et des moutons.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": []
+    },
+    {
+     "n": 19,
+     "niveau": "Moyen",
+     "q": "Quel est le nom somali de Mogadiscio ?",
+     "bonne": "Xamaar",
+     "fausses": [
+      "Hargeisa",
+      "Berbera",
+      "Zeila"
+     ],
+     "info": "En somali, le X se prononce comme un h très soufflé.",
+     "source": "https://www.universalis.fr/encyclopedie/mogadiscio/",
+     "pas_avec": [
+      5
+     ]
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "Que font les Somalis pendant la fête du Dab-shiid ?",
+     "bonne": "Ils sautent par-dessus un feu",
+     "fausses": [
+      "Ils plongent dans la mer",
+      "Ils tirent à l'arc",
+      "Ils construisent une tour"
+     ],
+     "info": "« Dab-shiid » veut dire « allumer le feu ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": []
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Quelle règle suit la poésie somalie traditionnelle ?",
+     "bonne": "Répéter le même son au début des mots",
+     "fausses": [
+      "N'utiliser que des nombres",
+      "Changer de langue à chaque vers",
+      "Ne jamais nommer un animal"
+     ],
+     "info": "On appelle cela l'allitération.",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/muhammad-abdille-hassan",
+     "pas_avec": [
+      7
+     ]
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "Quel chef et poète somali a résisté aux Britanniques pendant vingt ans ?",
+     "bonne": "Muhammad Abdille Hassan",
+     "fausses": [
+      "Ousmane dan Fodio",
+      "Samory Touré",
+      "Abd el-Kader"
+     ],
+     "info": "Il est vu comme un père du nationalisme somali.",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/muhammad-abdille-hassan",
+     "pas_avec": [
+      23,
+      38
+     ]
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "Comment s'appelaient les combattants de Muhammad Abdille Hassan ?",
+     "bonne": "Les derviches",
+     "fausses": [
+      "Les mamelouks",
+      "Les Amazones",
+      "Les Mau Mau"
+     ],
+     "info": "Ils étaient environ 3 000 dès 1899.",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/muhammad-abdille-hassan",
+     "pas_avec": [
+      22,
+      37,
+      39
+     ]
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Qu'a-t-on découvert à Laas Geel, près de Hargeisa ?",
+     "bonne": "Des peintures rupestres",
+     "fausses": [
+      "Un temple romain",
+      "Une épave",
+      "Une mine de diamants"
+     ],
+     "info": "Elles auraient environ 5 000 ans.",
+     "source": "https://archeologie.culture.gouv.fr/en/laas-geel-african-lascaux",
+     "pas_avec": [
+      25,
+      35
+     ]
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "Quel animal domine les plus anciennes peintures de Laas Geel ?",
+     "bonne": "La vache",
+     "fausses": [
+      "Le requin",
+      "Le cheval",
+      "Le pingouin"
+     ],
+     "info": "Ces images sont l'œuvre des premiers éleveurs.",
+     "source": "https://archeologie.culture.gouv.fr/en/laas-geel-african-lascaux",
+     "pas_avec": [
+      24
+     ]
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "Quels sont les deux grands fleuves du pays somali ?",
+     "bonne": "Le Jubba et le Shabelle",
+     "fausses": [
+      "Le Tigre et l'Euphrate",
+      "Le Niger et la Bénoué",
+      "Le Nil et le Congo"
+     ],
+     "info": "Ils coulent toute l'année, ce qui est rare dans la région.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": []
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "Quel fruit mange-t-on avec le riz chez les Somalis ?",
+     "bonne": "La banane",
+     "fausses": [
+      "La fraise",
+      "Le melon",
+      "La cerise"
+     ],
+     "info": "On la prend par petits morceaux avec le plat salé.",
+     "source": "https://mspmag.com/eat-and-drink/the-state-of-somali-food-in-minnesota/",
+     "pas_avec": []
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le « sambusa », apprécié des Somalis ?",
+     "bonne": "Un chausson triangulaire farci",
+     "fausses": [
+      "Une soupe froide",
+      "Un pain rond",
+      "Une galette de mil"
+     ],
+     "info": "Il est souvent garni de viande épicée ou de poisson.",
+     "source": "https://worldtravelguide.net/guides/africa/somalia/food-and-drink",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Comment appelle-t-on la saison des pluies d'avril à juin en somali ?",
+     "bonne": "Gu'",
+     "fausses": [
+      "Dayr",
+      "Xeer",
+      "Reer"
+     ],
+     "info": "C'est l'une des deux saisons des pluies.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": []
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "Que désigne le mot somali « xeer » ?",
+     "bonne": "Le droit coutumier",
+     "fausses": [
+      "La danse de mariage",
+      "Le prix du sel",
+      "Le lait caillé"
+     ],
+     "info": "Celui des Issas est inscrit à l'UNESCO.",
+     "source": "https://ich.unesco.org/en/state/djibouti-DJ",
+     "pas_avec": []
+    },
+    {
+     "n": 31,
+     "niveau": "Moyen",
+     "q": "Sous quoi les anciens se réunissent-ils parfois pour rendre une décision ?",
+     "bonne": "Un arbre",
+     "fausses": [
+      "Une tente rouge",
+      "Un pont",
+      "Une grotte"
+     ],
+     "info": "Leur décision peut avoir la force d'une loi.",
+     "source": "https://culturalatlas.sbs.com.au/articles/7823e4e7-8ac4-46a7-ad08-1cc456d308ea",
+     "pas_avec": []
+    },
+    {
+     "n": 32,
+     "niveau": "Moyen",
+     "q": "Avec quoi verse-t-on et étale-t-on la pâte du canjeero ?",
+     "bonne": "Une tasse à fond plat",
+     "fausses": [
+      "Une fourchette",
+      "Un rouleau",
+      "Une plume"
+     ],
+     "info": "Le geste dessine une spirale.",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9210053/",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 33,
+     "niveau": "Moyen",
+     "q": "Quel port somalien exporte beaucoup de bétail sur le golfe d'Aden ?",
+     "bonne": "Berbera",
+     "fausses": [
+      "Mombasa",
+      "Massaoua",
+      "Lagos"
+     ],
+     "info": "Il existait déjà il y a environ 2 000 ans.",
+     "source": "https://www.universalis.fr/encyclopedie/hargeisa/",
+     "pas_avec": [
+      40
+     ]
+    },
+    {
+     "n": 34,
+     "niveau": "Moyen",
+     "q": "Quel produit parfumé partait autrefois du port de Mogadiscio ?",
+     "bonne": "L'encens",
+     "fausses": [
+      "La lavande",
+      "Le savon",
+      "La vanille"
+     ],
+     "info": "Les marchands l'échangeaient avec l'Arabie.",
+     "source": "https://www.universalis.fr/encyclopedie/mogadiscio/",
+     "pas_avec": [
+      5
+     ]
+    },
+    {
+     "n": 35,
+     "niveau": "Rare",
+     "q": "En quelle année des chercheurs ont-ils fait connaître les peintures de Laas Geel ?",
+     "bonne": "2002",
+     "fausses": [
+      "1896",
+      "1960",
+      "1978"
+     ],
+     "info": "Le site avait gardé des couleurs très vives.",
+     "source": "https://archeologie.culture.gouv.fr/en/laas-geel-african-lascaux",
+     "pas_avec": [
+      24
+     ]
+    },
+    {
+     "n": 36,
+     "niveau": "Rare",
+     "q": "Quelles lettres de l'alphabet latin le somali n'utilise-t-il pas ?",
+     "bonne": "P, V et Z",
+     "fausses": [
+      "A, E et I",
+      "B, D et G",
+      "M, N et R"
+     ],
+     "info": "Il n'a presque pas d'autres signes spéciaux.",
+     "source": "https://www.axl.cefan.ulaval.ca/afrique/somalie.htm",
+     "pas_avec": []
+    },
+    {
+     "n": 37,
+     "niveau": "Rare",
+     "q": "Quel est le nom de la grande forteresse des derviches somalis ?",
+     "bonne": "Taleh",
+     "fausses": [
+      "Magdala",
+      "Gondar",
+      "Kilwa"
+     ],
+     "info": "Des avions britanniques l'ont bombardée en 1920.",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/muhammad-abdille-hassan",
+     "pas_avec": [
+      23
+     ]
+    },
+    {
+     "n": 38,
+     "niveau": "Rare",
+     "q": "De quoi est mort Muhammad Abdille Hassan, en décembre 1920 ?",
+     "bonne": "De la grippe",
+     "fausses": [
+      "D'une morsure de serpent",
+      "D'une noyade",
+      "D'une chute de cheval"
+     ],
+     "info": "Il s'était replié dans l'est de l'Éthiopie.",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/muhammad-abdille-hassan",
+     "pas_avec": [
+      22
+     ]
+    },
+    {
+     "n": 39,
+     "niveau": "Rare",
+     "q": "Que faisaient certains derviches somalis pour garder les poèmes de leur chef ?",
+     "bonne": "Ils les apprenaient par cœur",
+     "fausses": [
+      "Ils les gravaient sur des os",
+      "Ils les brodaient",
+      "Ils les cachaient dans des puits"
+     ],
+     "info": "C'était leur seule mission.",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/muhammad-abdille-hassan",
+     "pas_avec": [
+      23
+     ]
+    },
+    {
+     "n": 40,
+     "niveau": "Rare",
+     "q": "Quels deux ports somalis étaient déjà prospères en 100 avant J.-C. ?",
+     "bonne": "Zeila et Berbera",
+     "fausses": [
+      "Lagos et Accra",
+      "Dakar et Banjul",
+      "Tunis et Alger"
+     ],
+     "info": "Ils se trouvent dans le nord du pays somali.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": [
+      33
+     ]
+    },
+    {
+     "n": 41,
+     "niveau": "Rare",
+     "q": "Quel rôle les nomades somalis avaient-ils compris avant les savants ?",
+     "bonne": "Celui des moustiques dans le paludisme",
+     "fausses": [
+      "Celui de la lune dans les marées",
+      "Celui du sel dans la mer",
+      "Celui des abeilles dans les fleurs"
+     ],
+     "info": "Les scientifiques ne l'ont prouvé que plus tard.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": []
+    },
+    {
+     "n": 42,
+     "niveau": "Rare",
+     "q": "Que désigne le mot somali « siyaaro » ?",
+     "bonne": "Un pèlerinage au tombeau d'un saint",
+     "fausses": [
+      "Une course de dromadaires",
+      "Un collier de mariage",
+      "Un vent du désert"
+     ],
+     "info": "C'est un grand moment de la vie religieuse.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": []
+    },
+    {
+     "n": 43,
+     "niveau": "Rare",
+     "q": "Quel titre porte un chef de clan chez les Somalis ?",
+     "bonne": "Suldaan ou ugas",
+     "fausses": [
+      "Oba ou oni",
+      "Damel ou bour",
+      "Mansa ou fama"
+     ],
+     "info": "Il préside le conseil des anciens.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": []
+    },
+    {
+     "n": 44,
+     "niveau": "Rare",
+     "q": "Que veut dire le mot somali « reer », très utilisé pour les familles ?",
+     "bonne": "Les gens",
+     "fausses": [
+      "Le puits",
+      "Le campement vide",
+      "La pluie"
+     ],
+     "info": "Il désigne les descendants d'un même homme.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": []
+    },
+    {
+     "n": 45,
+     "niveau": "Rare",
+     "q": "À quoi sert un « barkin » dans la vie traditionnelle somalie ?",
+     "bonne": "À poser sa tête pour dormir",
+     "fausses": [
+      "À puiser l'eau",
+      "À moudre le café",
+      "À attacher les chèvres"
+     ],
+     "info": "C'est un petit appuie-tête sculpté.",
+     "source": "https://www.mnhs.org/mnopedia/search/index/place/somali-museum-minnesota",
+     "pas_avec": []
+    },
+    {
+     "n": 46,
+     "niveau": "Rare",
+     "q": "Que garde-t-on dans un « dhiil » somali ?",
+     "bonne": "Du lait",
+     "fausses": [
+      "Des flèches",
+      "Du sable",
+      "Des lettres"
+     ],
+     "info": "Il peut être sculpté dans le bois ou tressé.",
+     "source": "https://www.mnhs.org/mnopedia/search/index/place/somali-museum-minnesota",
+     "pas_avec": [
+      6,
+      13
+     ]
+    },
+    {
+     "n": 47,
+     "niveau": "Rare",
+     "q": "Comment appelle-t-on le canjeero dans le nord du pays somali ?",
+     "bonne": "Laxoox",
+     "fausses": [
+      "Muufo",
+      "Suqaar",
+      "Maraq"
+     ],
+     "info": "Les deux noms désignent la même galette.",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9210053/",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "Quel bruit du soir évoque la maison dans la culture populaire somalie ?",
+     "bonne": "Celui de la pâte battue à la main",
+     "fausses": [
+      "Celui des cloches",
+      "Celui du moulin à eau",
+      "Celui des vagues"
+     ],
+     "info": "La pâte repose toute la nuit avant la cuisson.",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9210053/",
+     "pas_avec": []
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "Dans quelle ville américaine se trouve un grand musée somali ?",
+     "bonne": "Minneapolis",
+     "fausses": [
+      "Las Vegas",
+      "Miami",
+      "Honolulu"
+     ],
+     "info": "Il a été fondé en 2013 et compte plus de 700 objets.",
+     "source": "https://www.mnhs.org/mnopedia/search/index/place/somali-museum-minnesota",
+     "pas_avec": []
+    },
+    {
+     "n": 50,
+     "niveau": "Rare",
+     "q": "De quelle langue européenne vient le mot somali « baasto » ?",
+     "bonne": "De l'italien",
+     "fausses": [
+      "Du russe",
+      "Du suédois",
+      "De l'allemand"
+     ],
+     "info": "Il désigne les pâtes, arrivées avec la colonisation.",
+     "source": "https://www.axl.cefan.ulaval.ca/afrique/somalie.htm",
+     "pas_avec": []
+    }
+   ]
   }
  ]
 }
