@@ -2009,6 +2009,2226 @@
 "n": 30
 }
 ]
+},
+"mandinkas": {
+"nom": "Mandinka and Malinke",
+"questions": [
+{
+"q": "Which great empire did Sundiata Keita found?",
+"bonne": "The Mali Empire",
+"fausses": [
+"The Ghana Empire",
+"The Jolof Empire",
+"The Songhai Empire"
+],
+"info": "He was Malinke. His empire was born in the 13th century.",
+"n": 1
+},
+{
+"q": "How many strings does a classic kora have?",
+"bonne": "21",
+"fausses": [
+"6",
+"12",
+"40"
+],
+"info": "It is both a harp and a lute.",
+"n": 2
+},
+{
+"q": "What is the body of the kora made from?",
+"bonne": "Half a calabash",
+"fausses": [
+"A coconut",
+"A tortoise shell",
+"An iron pot"
+],
+"info": "It is covered with cowhide.",
+"n": 3
+},
+{
+"q": "How do you say “griot” in Mandinka?",
+"bonne": "Jali",
+"fausses": [
+"Mansa",
+"Dugu",
+"Numu"
+],
+"info": "The plural is “jalolu”.",
+"n": 4
+},
+{
+"q": "Which king of Mali left for Mecca in 1324 with a caravan loaded with gold?",
+"bonne": "Mansa Musa",
+"fausses": [
+"Soumaoro Kante",
+"Janke Waali",
+"Lat Dior"
+],
+"info": "His journey is still famous all over the world.",
+"n": 5
+},
+{
+"q": "Where was the Manden Charter proclaimed, according to tradition?",
+"bonne": "At Kurukan Fuga",
+"fausses": [
+"In Timbuktu",
+"In Kansala",
+"In Koumbi Saleh"
+],
+"info": "It was in the 13th century, after Sundiata's victory.",
+"n": 6
+},
+{
+"q": "What is the Kankurang?",
+"bonne": "An initiation rite with a mask",
+"fausses": [
+"A dish of rice and fish",
+"A harp with 21 strings",
+"A big night market"
+],
+"info": "It protects young people during their initiation.",
+"n": 7
+},
+{
+"q": "What does “Mandenka”, the origin of the word “Mandingo”, mean?",
+"bonne": "Person from Manden",
+"fausses": [
+"Son of the lion",
+"Kora player",
+"Master of gold"
+],
+"info": "Manden is this people's homeland.",
+"n": 8
+},
+{
+"q": "In which country do the Mandinka make up about a third of the population?",
+"bonne": "The Gambia",
+"fausses": [
+"Senegal",
+"Liberia",
+"Sierra Leone"
+],
+"info": "They are the largest people in the country.",
+"n": 9
+},
+{
+"q": "Which country's national anthem mentions the kora?",
+"bonne": "Senegal's",
+"fausses": [
+"Benin's",
+"Ghana's",
+"Togo's"
+],
+"info": "It opens by inviting people to play the kora and the balafon.",
+"n": 10
+},
+{
+"q": "Which famous novel tells the story of the Mandinka Kunta Kinte?",
+"bonne": "“Roots”",
+"fausses": [
+"“The Dark Child”",
+"“Amkoullel”",
+"“So Long a Letter”"
+],
+"info": "The American writer Alex Haley published it in 1976.",
+"n": 11
+},
+{
+"q": "What is the traditional trade of the “numu”?",
+"bonne": "Blacksmith",
+"fausses": [
+"Fisherman",
+"Weaver",
+"Shepherd"
+],
+"info": "They also kept much of the religious knowledge.",
+"n": 12
+},
+{
+"q": "Which battle did Sundiata win around 1235?",
+"bonne": "The Battle of Kirina",
+"fausses": [
+"The Battle of Kansala",
+"The Battle of Danki",
+"The Battle of Djilass"
+],
+"info": "There he defeated King Soumaoro Kante.",
+"n": 13
+},
+{
+"q": "Which king did Sundiata defeat to create his empire?",
+"bonne": "Soumaoro Kante, king of Sosso",
+"fausses": [
+"Biton Coulibaly, king of Segou",
+"Ndiadiane Ndiaye, king of Jolof",
+"Alfa Molo Balde, king of Fuladu"
+],
+"info": "Sosso had risen on the ruins of the Ghana Empire.",
+"n": 14
+},
+{
+"q": "Which language does the word “Malinke” come from?",
+"bonne": "Fula",
+"fausses": [
+"French",
+"Arabic",
+"Wolof"
+],
+"info": "It is the name the Fulani give to the people of Manden.",
+"n": 15
+},
+{
+"q": "Where is Manden, the homeland of the Malinke?",
+"bonne": "Between southern Mali and eastern Guinea",
+"fausses": [
+"Between southern Benin and eastern Togo",
+"Between Mauritania and Morocco",
+"Between Ghana and Burkina Faso"
+],
+"info": "It is the cradle of Sundiata's empire.",
+"n": 16
+},
+{
+"q": "Which 1953 book describes a Malinke childhood in Kouroussa, Guinea?",
+"bonne": "“The Dark Child”",
+"fausses": [
+"“Roots”",
+"“Amkoullel”",
+"“So Long a Letter”"
+],
+"info": "It is signed by Camara Laye, who was born in Kouroussa.",
+"n": 17
+},
+{
+"q": "On which day after birth does a child receive its name?",
+"bonne": "The 8th day",
+"fausses": [
+"The 1st day",
+"The 40th day",
+"The 100th day"
+],
+"info": "It is the day of the naming ceremony.",
+"n": 18
+},
+{
+"q": "What is sent to the family elders to ask for a girl's hand in marriage?",
+"bonne": "Kola nuts",
+"fausses": [
+"Rock salt",
+"A kora",
+"A wooden lion"
+],
+"info": "If they accept them, the engagement can begin.",
+"n": 19
+},
+{
+"q": "What is a “dugu”?",
+"bonne": "A village",
+"fausses": [
+"A drum",
+"A feast",
+"A hunter"
+],
+"info": "Its chief is the “dugu-tigi”.",
+"n": 20
+},
+{
+"q": "Which Mandinka leader founded the Wassoulou Empire and resisted the French?",
+"bonne": "Samory Toure",
+"fausses": [
+"El Hadj Umar Tall",
+"Lat Dior Diop",
+"Behanzin"
+],
+"info": "He was captured on 29 September 1898.",
+"n": 21
+},
+{
+"q": "What are traditional Mande hunters called?",
+"bonne": "Dozos",
+"fausses": [
+"Saltigues",
+"Agojie",
+"Gewel"
+],
+"info": "Their tunics carry amulets and cowrie shells.",
+"n": 22
+},
+{
+"q": "Where does the word “balafon” come from?",
+"bonne": "From Malinke, “bala player”",
+"fausses": [
+"From French, “ball” and “sound”",
+"From Portuguese, “singing wood”",
+"From Arabic, “great music”"
+],
+"info": "“Bala” is the name of the instrument.",
+"n": 23
+},
+{
+"q": "Which of these is a great family of griots?",
+"bonne": "The Kouyate",
+"fausses": [
+"The Keita",
+"The Camara",
+"The Konate"
+],
+"info": "Manden is also the cradle of the Diabate griots.",
+"n": 24
+},
+{
+"q": "In which year did UNESCO list the Manden Charter?",
+"bonne": "In 2009",
+"fausses": [
+"In 1960",
+"In 1987",
+"In 2021"
+],
+"info": "It is part of the intangible cultural heritage of humanity.",
+"n": 25
+},
+{
+"q": "In Kangaba, how often is the roof of the sacred hut rebuilt?",
+"bonne": "Every 7 years",
+"fausses": [
+"Every year",
+"Every 3 years",
+"Every 25 years"
+],
+"info": "All of Manden gathers for this celebration.",
+"n": 26
+},
+{
+"q": "What is the sacred hut of Kangaba, in Mali, called?",
+"bonne": "The Kamablon",
+"fausses": [
+"The Kaabu",
+"The Kumbengo",
+"The Kankurang"
+],
+"info": "Its roof is made of thatch.",
+"n": 27
+},
+{
+"q": "For which countries is the Kankurang listed by UNESCO?",
+"bonne": "The Gambia and Senegal",
+"fausses": [
+"Mali and Niger",
+"Benin and Togo",
+"Ghana and Ivory Coast"
+],
+"info": "It is a Mande initiation rite.",
+"n": 28
+},
+{
+"q": "Which Mandinka kingdom stretched across Guinea-Bissau, Senegal and The Gambia?",
+"bonne": "Kaabu",
+"fausses": [
+"Kongo",
+"Dahomey",
+"Macina"
+],
+"info": "It is also spelled Gabu.",
+"n": 29
+},
+{
+"q": "What was the capital of Kaabu?",
+"bonne": "Kansala",
+"fausses": [
+"Kangaba",
+"Kankan",
+"Kahone"
+],
+"info": "It was in today's Guinea-Bissau.",
+"n": 30
+},
+{
+"q": "What title did the emperor of Kaabu hold?",
+"bonne": "Mansaba",
+"fausses": [
+"Damel",
+"Almamy",
+"Oba"
+],
+"info": "“Mansa” means king, and “ba” means great.",
+"n": 31
+},
+{
+"q": "Which people belongs to the same large family as the Malinke?",
+"bonne": "The Bambara",
+"fausses": [
+"The Zulu",
+"The Yoruba",
+"The Kabyle"
+],
+"info": "Their languages are close: they are Manding languages.",
+"n": 32
+},
+{
+"q": "Which of Sundiata's generals is linked to the Mandinka's arrival in the west?",
+"bonne": "Tiramakhan Traore",
+"fausses": [
+"Samory Toure",
+"El Hadj Umar Tall",
+"Lat Dior Diop"
+],
+"info": "One tradition makes him the founder of Kaabu.",
+"n": 33
+},
+{
+"q": "What were the strings of old koras made of?",
+"bonne": "Thin strips of hide",
+"fausses": [
+"Gold thread",
+"Braided hair",
+"Cotton thread"
+],
+"info": "Today, nylon is used most of the time.",
+"n": 34
+},
+{
+"q": "Which musician is known as a great female kora player?",
+"bonne": "Sona Jobarteh",
+"fausses": [
+"Oumou Sangare",
+"Angelique Kidjo",
+"Yande Codou Sene"
+],
+"info": "The kora was mostly passed down from father to son.",
+"n": 35
+},
+{
+"q": "Kontron and Sanin are the legendary ancestors of whom?",
+"bonne": "Hunters",
+"fausses": [
+"Blacksmiths",
+"Fishermen",
+"Merchants"
+],
+"info": "According to tradition, the hunters' brotherhoods go back to them.",
+"n": 36
+},
+{
+"q": "Which great Malian kora player died in 2024?",
+"bonne": "Toumani Diabate",
+"fausses": [
+"Ali Farka Toure",
+"Salif Keita",
+"Boubacar Traore"
+],
+"info": "His father Sidiki Diabate was already a kora master.",
+"n": 37
+},
+{
+"q": "What is a “kafu”?",
+"bonne": "A group of villages",
+"fausses": [
+"A round hut",
+"A hunting dance",
+"A bag of cowries"
+],
+"info": "Its chief is the “kafu-tigi”.",
+"n": 38
+},
+{
+"q": "What is God called in the traditional Malinke religion?",
+"bonne": "Maa Ngala",
+"fausses": [
+"Roog",
+"Ata Emit",
+"Mawu"
+],
+"info": "The ancestors are the link between him and people.",
+"n": 39
+},
+{
+"q": "Which clan of griots plays a central role at the sacred hut of Kangaba?",
+"bonne": "The Diabate",
+"fausses": [
+"The Cissokho",
+"The Drame",
+"The Kante"
+],
+"info": "There they pass on the stories of Manden.",
+"n": 40
+},
+{
+"q": "What is also announced during the Kangaba roof ceremony?",
+"bonne": "What the next 7 years will bring",
+"fausses": [
+"The name of the new king",
+"The price of millet",
+"The weddings of the year"
+],
+"info": "The ceremony includes a divination rite.",
+"n": 41
+},
+{
+"q": "How many fingers are used to play the kora?",
+"bonne": "Four",
+"fausses": [
+"Two",
+"Six",
+"Ten"
+],
+"info": "Both thumbs and both index fingers.",
+"n": 42
+},
+{
+"q": "According to tradition, what does Janke Waali do when Kansala is about to fall?",
+"bonne": "He sets fire to the gunpowder store",
+"fausses": [
+"He flees along the river",
+"He hides the royal kora",
+"He hands over his crown"
+],
+"info": "The explosion is said to have killed many of the attackers.",
+"n": 43
+},
+{
+"q": "Who was the last emperor of Kaabu?",
+"bonne": "Janke Waali Sane",
+"fausses": [
+"Sundiata Keita",
+"Alfa Molo Balde",
+"Fode Kaba Dumbuya"
+],
+"info": "He died at the Battle of Kansala.",
+"n": 44
+},
+{
+"q": "In Kaabu, through whom was the throne inherited?",
+"bonne": "Through the mother's line",
+"fausses": [
+"Through the richest merchant",
+"Through the best hunter",
+"Through the griot's line"
+],
+"info": "This is rare among Mande peoples, who usually follow the father.",
+"n": 45
+},
+{
+"q": "Which families formed the “nyancho” warrior nobility?",
+"bonne": "The Mane and the Sane",
+"fausses": [
+"The Ba and the Sow",
+"The Faye and the Diouf",
+"The Gomis and the Mendy"
+],
+"info": "In The Gambia they are spelled Manneh and Sanneh.",
+"n": 46
+},
+{
+"q": "What is the name of the kora record released in Mali in 1970?",
+"bonne": "“Cordes anciennes”",
+"fausses": [
+"“Nuits de Bamako”",
+"“Les Ambassadeurs”",
+"“Racines du Manden”"
+],
+"info": "Sidiki Diabate and Djelimoussa Sissoko play on it.",
+"n": 47
+},
+{
+"q": "On the kora, what is the melody repeated in a loop called?",
+"bonne": "The kumbengo",
+"fausses": [
+"The sabar",
+"The tassu",
+"The koteba"
+],
+"info": "Improvised solos are called “birimintingo”.",
+"n": 48
+},
+{
+"q": "Which historian published “Sundiata: An Epic of Old Mali” in 1960?",
+"bonne": "Djibril Tamsir Niane",
+"fausses": [
+"Joseph Ki-Zerbo",
+"Cheikh Anta Diop",
+"Amadou Hampate Ba"
+],
+"info": "He wrote it from the account of the griot Mamadou Kouyate.",
+"n": 49
+},
+{
+"q": "Which explorer mentioned the kora in a book published in 1799?",
+"bonne": "Mungo Park",
+"fausses": [
+"Rene Caillie",
+"Louis-Gustave Binger",
+"Ibn Battuta"
+],
+"info": "It is the oldest known European mention.",
+"n": 50
+}
+]
+},
+"sereres": {
+"nom": "Serer",
+"questions": [
+{
+"q": "In which country do most Serer people live?",
+"bonne": "Senegal",
+"fausses": [
+"Mali",
+"Benin",
+"Guinea"
+],
+"info": "Some also live in The Gambia and Mauritania.",
+"n": 1
+},
+{
+"q": "Which Serer poet became the first president of Senegal?",
+"bonne": "Leopold Sedar Senghor",
+"fausses": [
+"Cheikh Anta Diop",
+"Blaise Diagne",
+"Ousmane Sembene"
+],
+"info": "He led the country from 1960 to 1980.",
+"n": 2
+},
+{
+"q": "What is God called in the traditional Serer religion?",
+"bonne": "Roog",
+"fausses": [
+"Mawu",
+"Maa Ngala",
+"Ata Emit"
+],
+"info": "People also say “Roog Sene”, Roog the immense.",
+"n": 3
+},
+{
+"q": "Who are the “pangool”?",
+"bonne": "The spirits of the ancestors",
+"fausses": [
+"The king's warriors",
+"The fishermen of the delta",
+"The drummers"
+],
+"info": "They are the link between the living and God.",
+"n": 4
+},
+{
+"q": "Who is the “saltigue”?",
+"bonne": "A priest who sees the future",
+"fausses": [
+"A canoe captain",
+"A salt seller",
+"A champion wrestler"
+],
+"info": "A woman can also be initiated.",
+"n": 5
+},
+{
+"q": "What is the Xooy?",
+"bonne": "A great divination ceremony",
+"fausses": [
+"A big fish dish",
+"A canoe race",
+"A royal family wedding"
+],
+"info": "The saltigues give their predictions there all night long.",
+"n": 6
+},
+{
+"q": "What were the two great Serer kingdoms?",
+"bonne": "Sine and Saloum",
+"fausses": [
+"Cayor and Waalo",
+"Kaabu and Futa",
+"Macina and Segou"
+],
+"info": "Today people speak of the Sine-Saloum region.",
+"n": 7
+},
+{
+"q": "Which very popular sport in Senegal is said to have Serer origins?",
+"bonne": "Wrestling",
+"fausses": [
+"Running",
+"Archery",
+"Swimming"
+],
+"info": "The big fights fill the stadiums of Dakar.",
+"n": 8
+},
+{
+"q": "What is much of the ground on Fadiouth island made of?",
+"bonne": "Shells",
+"fausses": [
+"Salt",
+"Wood",
+"Glass"
+],
+"info": "It is known as the island of shells.",
+"n": 9
+},
+{
+"q": "With which people of Casamance do the Serer share a joking kinship?",
+"bonne": "The Jola",
+"fausses": [
+"The Zulu",
+"The Fon",
+"The Tuareg"
+],
+"info": "They also joke with the Tukulor.",
+"n": 10
+},
+{
+"q": "What is “chere”?",
+"bonne": "A millet couscous",
+"fausses": [
+"A milk drink",
+"A striped cloth",
+"A small drum"
+],
+"info": "It is a dish the Serer love.",
+"n": 11
+},
+{
+"q": "Which sacred tree often receives offerings?",
+"bonne": "The baobab",
+"fausses": [
+"The fir",
+"The coconut tree",
+"The banana tree"
+],
+"info": "Offerings are also made to the sea and the river.",
+"n": 12
+},
+{
+"q": "In which year did UNESCO list the Xooy?",
+"bonne": "In 2013",
+"fausses": [
+"In 1960",
+"In 1981",
+"In 2024"
+],
+"info": "It is part of the intangible cultural heritage of humanity.",
+"n": 13
+},
+{
+"q": "When does the Xooy take place?",
+"bonne": "Just before the rainy season",
+"fausses": [
+"In the middle of the harvest",
+"On New Year's Day",
+"During the cold season"
+],
+"info": "People wait above all for the predictions about the rain.",
+"n": 14
+},
+{
+"q": "In which town is the great Xooy of Malango held every year?",
+"bonne": "Fatick",
+"fausses": [
+"Ziguinchor",
+"Saint-Louis",
+"Tambacounda"
+],
+"info": "Malango is the centre of the traditional healers.",
+"n": 15
+},
+{
+"q": "What title did the king hold among the Serer?",
+"bonne": "Maad",
+"fausses": [
+"Damel",
+"Brak",
+"Mansa"
+],
+"info": "The king of Sine was the “Maad a Sinig”.",
+"n": 16
+},
+{
+"q": "What was the capital of the kingdom of Sine?",
+"bonne": "Diakhao",
+"fausses": [
+"Kansala",
+"Linguere",
+"Abomey"
+],
+"info": "The king summoned the saltigues there for the great Xooy.",
+"n": 17
+},
+{
+"q": "Where was the king of Saloum crowned in 2017?",
+"bonne": "In Kahone",
+"fausses": [
+"In Dakar",
+"In Podor",
+"In Kaolack"
+],
+"info": "Today his role is symbolic and cultural.",
+"n": 18
+},
+{
+"q": "According to legend, where does the joking kinship between Serer and Jola come from?",
+"bonne": "From two sisters separated at sea",
+"fausses": [
+"From two kings at war",
+"From a wedding in Dakar",
+"From a horse race"
+],
+"info": "One is said to be the ancestor of the Serer, the other of the Jola.",
+"n": 19
+},
+{
+"q": "Where did the two sisters' canoe break apart, according to legend?",
+"bonne": "At Sangomar Point",
+"fausses": [
+"At Lake Retba",
+"At the Dindefelo falls",
+"On Goree Island"
+],
+"info": "That is where their paths parted.",
+"n": 20
+},
+{
+"q": "Which star do the Serer call “Yoonir”?",
+"bonne": "Sirius",
+"fausses": [
+"The Sun",
+"The North Star",
+"Venus"
+],
+"info": "It is the brightest star in the night sky.",
+"n": 21
+},
+{
+"q": "In which town was Leopold Sedar Senghor born?",
+"bonne": "Joal",
+"fausses": [
+"Saint-Louis",
+"Thies",
+"Podor"
+],
+"info": "It is a town on the coast, south of Dakar.",
+"n": 22
+},
+{
+"q": "In which year did UNESCO list the Saloum Delta?",
+"bonne": "In 2011",
+"fausses": [
+"In 1960",
+"In 1985",
+"In 2024"
+],
+"info": "People have lived there for more than two thousand years.",
+"n": 23
+},
+{
+"q": "Among the Serer, what does “jom” mean?",
+"bonne": "Honour",
+"fausses": [
+"Rain",
+"Dance",
+"Wealth"
+],
+"info": "The word can also mean “heart”.",
+"n": 24
+},
+{
+"q": "Who are the Niominka?",
+"bonne": "The Serer of the Saloum islands",
+"fausses": [
+"The guards of the king of Sine",
+"The griots of Fatick",
+"The wrestlers of Joal"
+],
+"info": "They are both fishermen and farmers.",
+"n": 25
+},
+{
+"q": "What is the “ndut”?",
+"bonne": "The initiation of young people",
+"fausses": [
+"The harvest festival",
+"The fishermen's song",
+"The king's hut"
+],
+"info": "It marks the passage to adulthood.",
+"n": 26
+},
+{
+"q": "Who was President Senghor's griot singer?",
+"bonne": "Yande Codou Sene",
+"fausses": [
+"Sona Jobarteh",
+"Aline Sitoe Diatta",
+"Ndate Yalla Mbodj"
+],
+"info": "She was a great voice of Serer singing.",
+"n": 27
+},
+{
+"q": "Which movement did Senghor create with the poet Aime Cesaire?",
+"bonne": "Negritude",
+"fausses": [
+"Surrealism",
+"Romanticism",
+"Mbalax"
+],
+"info": "It celebrated Black cultures.",
+"n": 28
+},
+{
+"q": "Which animal represents the pangool?",
+"bonne": "The snake",
+"fausses": [
+"The lion",
+"The rooster",
+"The tortoise"
+],
+"info": "“Fangool” is the singular of “pangool”.",
+"n": 29
+},
+{
+"q": "Where was Senghor the first African to sit?",
+"bonne": "At the French Academy",
+"fausses": [
+"At the UN",
+"At the Vatican",
+"At NASA"
+],
+"info": "He was elected to it in 1983.",
+"n": 30
+},
+{
+"q": "In Fadiouth, who rests side by side in the same cemetery?",
+"bonne": "Christians and Muslims",
+"fausses": [
+"Kings and queens",
+"Fishermen and French sailors",
+"Griots and wrestlers"
+],
+"info": "This cemetery is covered with shells too.",
+"n": 31
+},
+{
+"q": "With which family do the Faye share jokes?",
+"bonne": "The Diouf",
+"fausses": [
+"The Keita",
+"The Mendy",
+"The Traore"
+],
+"info": "This joking kinship exists between several families.",
+"n": 32
+},
+{
+"q": "Which language is Serer close to?",
+"bonne": "Fula",
+"fausses": [
+"Arabic",
+"Hausa",
+"Zulu"
+],
+"info": "It has also shared a lot with Wolof.",
+"n": 33
+},
+{
+"q": "Which leader died in 1867 while fighting the kingdom of Sine?",
+"bonne": "Maba Diakhou Ba",
+"fausses": [
+"Samory Toure",
+"Mansa Musa",
+"Behanzin"
+],
+"info": "It was at the Battle of Somb.",
+"n": 34
+},
+{
+"q": "Which great Senegalese wrestler is Serer?",
+"bonne": "Yekini",
+"fausses": [
+"Roger Milla",
+"Samuel Eto'o",
+"Usain Bolt"
+],
+"info": "He comes from Bassoul, in the Saloum islands.",
+"n": 35
+},
+{
+"q": "What does the star Yoonir announce to farmers?",
+"bonne": "The start of the sowing season",
+"fausses": [
+"The end of the world",
+"The return of the fishermen",
+"The birth of a king"
+],
+"info": "Its return to the sky helped people know when to sow.",
+"n": 36
+},
+{
+"q": "Who was the last king of the old kingdom of Sine?",
+"bonne": "Mahecor Diouf",
+"fausses": [
+"Lat Dior Diop",
+"Samory Toure",
+"Mansa Musa"
+],
+"info": "He is buried in Diakhao, in the royal house.",
+"n": 37
+},
+{
+"q": "What is the singular of “pangool”?",
+"bonne": "Fangool",
+"fausses": [
+"Bangool",
+"Pangoolo",
+"Mangool"
+],
+"info": "In Serer, it is often the start of the word that changes.",
+"n": 38
+},
+{
+"q": "Which king of Sine won the Battle of Somb in 1867?",
+"bonne": "Coumba Ndoffene Diouf",
+"fausses": [
+"Mahecor Diouf",
+"Lat Dior Diop",
+"Janke Waali Sane"
+],
+"info": "Another, later king had the same name.",
+"n": 39
+},
+{
+"q": "According to tradition, who was the first Guelwar king of Sine?",
+"bonne": "Maissa Waly Dione",
+"fausses": [
+"Sundiata Keita",
+"Biton Coulibaly",
+"Tiramakhan Traore"
+],
+"info": "It is also spelled Maysa Wali Jon.",
+"n": 40
+},
+{
+"q": "In which village is the Raan celebrated?",
+"bonne": "Tukar",
+"fausses": [
+"Joal",
+"Nder",
+"Oussouye"
+],
+"info": "It is held on a Thursday, after the new moon of April.",
+"n": 41
+},
+{
+"q": "Which ancestor is honoured at the Raan festival?",
+"bonne": "Lamane Jegan Joof",
+"fausses": [
+"Ndiadiane Ndiaye",
+"Sundiata Keita",
+"Kocc Barma Fall"
+],
+"info": "According to tradition, he is the one who founded Tukar.",
+"n": 42
+},
+{
+"q": "What do Serer speakers of Cangin languages call God?",
+"bonne": "Koox",
+"fausses": [
+"Roog",
+"Yalla",
+"Nyame"
+],
+"info": "The Noon and the Ndut speak Cangin languages.",
+"n": 43
+},
+{
+"q": "Which of these is a Cangin language spoken by Serer people?",
+"bonne": "Noon",
+"fausses": [
+"Fon",
+"Bambara",
+"Soninke"
+],
+"info": "There are also Ndut, Saafi, Palor and Laalaa.",
+"n": 44
+},
+{
+"q": "Before the kings, who led Serer society?",
+"bonne": "The lamane",
+"fausses": [
+"The damel",
+"The griot",
+"The captain"
+],
+"info": "He was the master of the land.",
+"n": 45
+},
+{
+"q": "Which dynasty, linked to Kaabu by tradition, ruled Sine?",
+"bonne": "The Guelwar",
+"fausses": [
+"The Nyancho",
+"The Denianke",
+"The Bacili"
+],
+"info": "Power was passed on through the mother.",
+"n": 46
+},
+{
+"q": "In which village is the tomb of the first king of Sine?",
+"bonne": "Mbissel",
+"fausses": [
+"Nder",
+"Kabrousse",
+"Kangaba"
+],
+"info": "According to tradition, Mbissel was the first capital of Sine.",
+"n": 47
+},
+{
+"q": "What is the “junjung”?",
+"bonne": "The royal drum",
+"fausses": [
+"The golden throne",
+"The king's canoe",
+"The priest's cap"
+],
+"info": "It announced the king's presence or called the people together.",
+"n": 48
+},
+{
+"q": "What does “Mbind Diogoye”, Senghor's childhood home, mean?",
+"bonne": "The house of the lion",
+"fausses": [
+"The house of rice",
+"The house of the stars",
+"The house of the king"
+],
+"info": "Diogoye was also one of his father's first names.",
+"n": 49
+},
+{
+"q": "Who was the “great Diaraf” in the kingdom of Sine?",
+"bonne": "The king's chief adviser",
+"fausses": [
+"The head of the fishermen",
+"The keeper of the salt",
+"The queen's cook"
+],
+"info": "He was the second most important person in the kingdom.",
+"n": 50
+}
+]
+},
+"diolas": {
+"nom": "Jola",
+"questions": [
+{
+"q": "In which region of Senegal do most Jola people live?",
+"bonne": "Casamance",
+"fausses": [
+"Futa Toro",
+"Saint-Louis",
+"The Ferlo"
+],
+"info": "Some also live in The Gambia and Guinea-Bissau.",
+"n": 1
+},
+{
+"q": "Which crop is at the heart of Jola life?",
+"bonne": "Rice",
+"fausses": [
+"Wheat",
+"Cocoa",
+"Tea"
+],
+"info": "They grow it in paddies flooded by the rain.",
+"n": 2
+},
+{
+"q": "Who was Aline Sitoe Diatta?",
+"bonne": "A woman who resisted the colonisers",
+"fausses": [
+"A singer from Dakar",
+"A queen of Waalo",
+"A wrestling champion"
+],
+"info": "She is still a great heroine for the Jola.",
+"n": 3
+},
+{
+"q": "What is God called among the Jola?",
+"bonne": "Ata Emit",
+"fausses": [
+"Roog",
+"Mawu",
+"Maa Ngala"
+],
+"info": "The name is linked to the sky and the rain.",
+"n": 4
+},
+{
+"q": "What is an impluvium house for?",
+"bonne": "Collecting rainwater",
+"fausses": [
+"Smoking fish",
+"Storing canoes",
+"Forging iron"
+],
+"info": "Water from the roof falls into a basin in the middle of the house.",
+"n": 5
+},
+{
+"q": "What is the ekonting?",
+"bonne": "A calabash lute",
+"fausses": [
+"A horned mask",
+"A rice dish",
+"A wrestling dance"
+],
+"info": "It is also spelled akonting.",
+"n": 6
+},
+{
+"q": "What is the Kumpo's costume made of?",
+"bonne": "Palm fibres",
+"fausses": [
+"Ostrich feathers",
+"Lion skin",
+"Silk cloth"
+],
+"info": "Usually from the palmyra palm. The Bainuk also claim this mask.",
+"n": 7
+},
+{
+"q": "With which people do the Jola share a joking kinship?",
+"bonne": "The Serer",
+"fausses": [
+"The Zulu",
+"The Kabyle",
+"The Hausa"
+],
+"info": "A legend tells of two sisters separated at sea.",
+"n": 8
+},
+{
+"q": "Which colour does the king of Oussouye always wear?",
+"bonne": "Red",
+"fausses": [
+"Blue",
+"Green",
+"White"
+],
+"info": "It is the colour of power.",
+"n": 9
+},
+{
+"q": "Which means of transport is named after Aline Sitoe Diatta?",
+"bonne": "The Dakar-Ziguinchor ferry",
+"fausses": [
+"The Dakar-Banjul plane",
+"The Dakar-Bamako train",
+"The Thies-Kaolack bus"
+],
+"info": "It has been running since 2008.",
+"n": 10
+},
+{
+"q": "Which drink do the Jola collect from palm trees?",
+"bonne": "Palm wine",
+"fausses": [
+"Coffee",
+"Cane juice",
+"Coconut milk"
+],
+"info": "In Jola it is called “bunuk”.",
+"n": 11
+},
+{
+"q": "Are the Jola (Diola) and the Dyula (Dioula) the same people?",
+"bonne": "No, they are two different peoples",
+"fausses": [
+"Yes, only the accent changes",
+"Yes, since 1960",
+"Yes, but only in The Gambia"
+],
+"info": "The Dyula are known for trade, the Jola for rice.",
+"n": 12
+},
+{
+"q": "In which village was Aline Sitoe Diatta born?",
+"bonne": "Kabrousse",
+"fausses": [
+"Mlomp",
+"Enampore",
+"Kafountine"
+],
+"info": "She was born around 1920.",
+"n": 13
+},
+{
+"q": "What was Aline Sitoe Diatta's nickname?",
+"bonne": "The Lady of Kabrousse",
+"fausses": [
+"The Lioness of Sine",
+"The Queen of Rice",
+"The Mother of Fogny"
+],
+"info": "Kabrousse is her village.",
+"n": 14
+},
+{
+"q": "To which town in Mali was Aline Sitoe Diatta deported?",
+"bonne": "Timbuktu",
+"fausses": [
+"Bamako",
+"Segou",
+"Mopti"
+],
+"info": "She died there in 1944, aged 24.",
+"n": 15
+},
+{
+"q": "In which year was Aline Sitoe Diatta arrested?",
+"bonne": "In 1943",
+"fausses": [
+"In 1886",
+"In 1914",
+"In 1960"
+],
+"info": "The colonial administration accused her of pushing people to disobey.",
+"n": 16
+},
+{
+"q": "What do the Jola call themselves?",
+"bonne": "Ajamaat",
+"fausses": [
+"Haalpulaar",
+"Imazighen",
+"Manjaku"
+],
+"info": "The word means “human being”.",
+"n": 17
+},
+{
+"q": "Which American instrument is very similar to the ekonting?",
+"bonne": "The banjo",
+"fausses": [
+"The saxophone",
+"The harmonica",
+"The drum kit"
+],
+"info": "Researchers see the ekonting as an ancestor of the banjo.",
+"n": 18
+},
+{
+"q": "What is the “bukut”?",
+"bonne": "The great initiation of boys",
+"fausses": [
+"The new rice festival",
+"The Sunday market",
+"The king's wedding"
+],
+"info": "Part of it takes place in the sacred forest.",
+"n": 19
+},
+{
+"q": "How long, at the very least, passes between two bukut in a village?",
+"bonne": "About twenty years",
+"fausses": [
+"Just one year",
+"About five years",
+"More than a century"
+],
+"info": "Some villages have waited more than 40 years.",
+"n": 20
+},
+{
+"q": "How many strings does the ekonting have?",
+"bonne": "Three",
+"fausses": [
+"One",
+"Eight",
+"Twenty-one"
+],
+"info": "It is the traditional lute of the Jola.",
+"n": 21
+},
+{
+"q": "What is the “bougarabou”?",
+"bonne": "A drum",
+"fausses": [
+"A flute",
+"A hat",
+"A canoe"
+],
+"info": "Today one player often plays several at the same time.",
+"n": 22
+},
+{
+"q": "How does the Kumpo dance?",
+"bonne": "It spins around a stick",
+"fausses": [
+"It walks on stilts",
+"It jumps into the fire",
+"It dances lying down"
+],
+"info": "The stick comes out of the top of its costume.",
+"n": 23
+},
+{
+"q": "What does the king of Oussouye always hold in his hand?",
+"bonne": "A small straw broom",
+"fausses": [
+"A golden sword",
+"A calabash of water",
+"An iron spear"
+],
+"info": "It is the symbol of his power.",
+"n": 24
+},
+{
+"q": "What is the rice from the king of Oussouye's fields used for?",
+"bonne": "Helping those in need",
+"fausses": [
+"Paying soldiers",
+"Being sold in Dakar",
+"Feeding his horses"
+],
+"info": "This harvest is not for sale.",
+"n": 25
+},
+{
+"q": "Which houses is the village of Mlomp famous for?",
+"bonne": "Two-storey earth houses",
+"fausses": [
+"Houses on the water",
+"Glass towers",
+"Underground huts"
+],
+"info": "They are rare in West Africa.",
+"n": 26
+},
+{
+"q": "What is the “kajando” for?",
+"bonne": "Working the rice fields",
+"fausses": [
+"Fishing for shrimp",
+"Climbing trees",
+"Beating the drum"
+],
+"info": "It is a locally made tool, also called kadiandou.",
+"n": 27
+},
+{
+"q": "What is special about traditional Jola society?",
+"bonne": "It has no castes",
+"fausses": [
+"It has no elders",
+"It has no villages",
+"It has no festivals"
+],
+"info": "Big decisions are made with the council of elders.",
+"n": 28
+},
+{
+"q": "What are the “bakin”?",
+"bonne": "Protective spirits",
+"fausses": [
+"Fishing nets",
+"Grains of rice",
+"War chiefs"
+],
+"info": "They protect families, villages and rice fields.",
+"n": 29
+},
+{
+"q": "What are the Jola also called in Guinea-Bissau?",
+"bonne": "The Floup",
+"fausses": [
+"The Bijago",
+"The Balanta",
+"The Papel"
+],
+"info": "People also say Felupe.",
+"n": 30
+},
+{
+"q": "Which of these is a branch of the Jola people?",
+"bonne": "The Blouf",
+"fausses": [
+"The Noon",
+"The Wodaabe",
+"The Lebou"
+],
+"info": "The Kassa are another one.",
+"n": 31
+},
+{
+"q": "What is forbidden in traditional Jola wrestling?",
+"bonne": "Punching",
+"fausses": [
+"Wearing bracelets",
+"Wrestling between villages",
+"Being cheered on"
+],
+"info": "Villages compete by age group.",
+"n": 32
+},
+{
+"q": "Which Jola dialect is one of Senegal's national languages?",
+"bonne": "Fogny",
+"fausses": [
+"Creole",
+"Noon",
+"Pulaar"
+],
+"info": "It is the most widely spoken Jola dialect.",
+"n": 33
+},
+{
+"q": "What is the largest city in Casamance?",
+"bonne": "Ziguinchor",
+"fausses": [
+"Oussouye",
+"Bignona",
+"Kolda"
+],
+"info": "It stands on the Casamance River.",
+"n": 34
+},
+{
+"q": "Which resort in Casamance is famous for its beaches?",
+"bonne": "Cap Skirring",
+"fausses": [
+"Saly",
+"Ngor",
+"Toubab Dialaw"
+],
+"info": "It is on the Atlantic, in Lower Casamance.",
+"n": 35
+},
+{
+"q": "What does “ajamaat” mean?",
+"bonne": "Human being",
+"fausses": [
+"Man of rice",
+"Child of the river",
+"People of the king"
+],
+"info": "As opposed to an animal.",
+"n": 36
+},
+{
+"q": "What does “bunuk” mean in Jola?",
+"bonne": "Palm wine",
+"fausses": [
+"The rice field",
+"The rain",
+"The sacred forest"
+],
+"info": "It is collected at the top of palm trees.",
+"n": 37
+},
+{
+"q": "Which Jola musician from The Gambia made the ekonting known around the world?",
+"bonne": "Daniel Jatta",
+"fausses": [
+"Youssou N'Dour",
+"Baaba Maal",
+"Ismael Lo"
+],
+"info": "He played this instrument, as his father did.",
+"n": 38
+},
+{
+"q": "In which year was the ekonting presented to banjo collectors?",
+"bonne": "In 2000",
+"fausses": [
+"In 1900",
+"In 1945",
+"In 1970"
+],
+"info": "It was in the United States, in Massachusetts.",
+"n": 39
+},
+{
+"q": "How many years of detention was Aline Sitoe Diatta sentenced to?",
+"bonne": "Ten years",
+"fausses": [
+"One year",
+"Three years",
+"Fifty years"
+],
+"info": "She died less than a year after arriving in Timbuktu.",
+"n": 40
+},
+{
+"q": "In which year did King Sibiloumbaye Diedhiou take the throne?",
+"bonne": "In 2000",
+"fausses": [
+"In 1920",
+"In 1960",
+"In 2020"
+],
+"info": "It was on 17 January.",
+"n": 41
+},
+{
+"q": "Which disease did Aline Sitoe Diatta die of in detention?",
+"bonne": "Scurvy",
+"fausses": [
+"Malaria",
+"Flu",
+"Smallpox"
+],
+"info": "This disease is caused by a lack of vitamin C.",
+"n": 42
+},
+{
+"q": "Which village near Oussouye is known for its pottery?",
+"bonne": "Edioungou",
+"fausses": [
+"Kansala",
+"Kangaba",
+"Tukar"
+],
+"info": "It lies east of Oussouye.",
+"n": 43
+},
+{
+"q": "What is the “ejumba”?",
+"bonne": "A horned initiation mask",
+"fausses": [
+"A two-storey rice granary",
+"A rice and honey cake",
+"A large wooden drum"
+],
+"info": "It is woven from plant fibres.",
+"n": 44
+},
+{
+"q": "Which old Jola kingdom is home to famous impluvium houses?",
+"bonne": "Bandial",
+"fausses": [
+"Kaabu",
+"Cayor",
+"Waalo"
+],
+"info": "Senegal has proposed them for the UNESCO list.",
+"n": 45
+},
+{
+"q": "Which other masks go with the Kumpo?",
+"bonne": "Samay and Niasse",
+"fausses": [
+"Ciwara and Komo",
+"Gelede and Zangbeto",
+"Simb and Sabar"
+],
+"info": "Samay invites the villagers to come.",
+"n": 46
+},
+{
+"q": "What were ekonting strings once made from?",
+"bonne": "Palm roots",
+"fausses": [
+"Horsehair",
+"Copper wire",
+"Cotton fibres"
+],
+"info": "Today, nylon fishing line is used.",
+"n": 47
+},
+{
+"q": "What is the “bombolong”?",
+"bonne": "A slit drum",
+"fausses": [
+"A fishing net",
+"A wedding necklace",
+"A small oven"
+],
+"info": "It is carved from a tree trunk.",
+"n": 48
+},
+{
+"q": "In the legend of the two sisters, who is the ancestor of the Jola?",
+"bonne": "Aguene",
+"fausses": [
+"Diambogne",
+"Yennenga",
+"Abla Pokou"
+],
+"info": "Diambogne is said to be that of the Serer.",
+"n": 49
+},
+{
+"q": "In which village was an impluvium-style guesthouse built in 1974?",
+"bonne": "Enampore",
+"fausses": [
+"Mlomp",
+"Kabrousse",
+"Cap Skirring"
+],
+"info": "It burned down in 1987 and was then rebuilt.",
+"n": 50
+}
+]
+},
+"manjaks": {
+"nom": "Manjak",
+"questions": [
+{
+"q": "Which country do the Manjak come from?",
+"bonne": "Guinea-Bissau",
+"fausses": [
+"Ivory Coast",
+"Burkina Faso",
+"Sierra Leone"
+],
+"info": "Many also live in Senegal and The Gambia.",
+"n": 1
+},
+{
+"q": "What does “Man jaku” mean in the Manjak language?",
+"bonne": "I tell you",
+"fausses": [
+"Have a good trip",
+"My brother",
+"The sea"
+],
+"info": "That is where the people's name comes from.",
+"n": 2
+},
+{
+"q": "Which language do the names Gomes, Mendes and Pereira come from?",
+"bonne": "Portuguese",
+"fausses": [
+"English",
+"Arabic",
+"Spanish"
+],
+"info": "They date from colonial times.",
+"n": 3
+},
+{
+"q": "Which skill are the Manjak famous for?",
+"bonne": "Weaving cloth",
+"fausses": [
+"Diamond cutting",
+"Glass pottery",
+"Ice sculpture"
+],
+"info": "Manjak cloth is worn at the big moments of life.",
+"n": 4
+},
+{
+"q": "How is the name Gomes spelled in Senegal?",
+"bonne": "Gomis",
+"fausses": [
+"Gueye",
+"Gassama",
+"Gaye"
+],
+"info": "It is the same name on both sides of the border.",
+"n": 5
+},
+{
+"q": "How is the name Mendes spelled in Senegal?",
+"bonne": "Mendy",
+"fausses": [
+"Mane",
+"Mbengue",
+"Mbaye"
+],
+"info": "In The Gambia, people also write Mendez.",
+"n": 6
+},
+{
+"q": "Which Senegalese goalkeeper has a name very common among the Manjak?",
+"bonne": "Edouard Mendy",
+"fausses": [
+"Sadio Mane",
+"Kalidou Koulibaly",
+"Ismaila Sarr"
+],
+"info": "Mendy is the Senegalese form of Mendes.",
+"n": 7
+},
+{
+"q": "On which occasions is Manjak cloth brought out?",
+"bonne": "Births, weddings and funerals",
+"fausses": [
+"Only on Sundays",
+"Only for fishing",
+"Never, it stays hidden"
+],
+"info": "It goes with life from beginning to end.",
+"n": 8
+},
+{
+"q": "What is traditional Manjak cloth made of?",
+"bonne": "Cotton",
+"fausses": [
+"Leather",
+"Raffia",
+"Plastic"
+],
+"info": "It is soft, supple and thick.",
+"n": 9
+},
+{
+"q": "Which crop was at the heart of the Manjak economy?",
+"bonne": "Rice",
+"fausses": [
+"Wheat",
+"Cocoa",
+"Grapes"
+],
+"info": "It is grown in fields won from the mangrove.",
+"n": 10
+},
+{
+"q": "Who weaves Manjak cloth, according to tradition?",
+"bonne": "Men",
+"fausses": [
+"Children",
+"Queens",
+"Priests"
+],
+"info": "The skill is passed down from father to son.",
+"n": 11
+},
+{
+"q": "Which European country has a large Manjak community?",
+"bonne": "France",
+"fausses": [
+"Poland",
+"Norway",
+"Greece"
+],
+"info": "There are also communities in Portugal and Spain.",
+"n": 12
+},
+{
+"q": "In which region of Guinea-Bissau do most Manjak live?",
+"bonne": "Cacheu",
+"fausses": [
+"Gabu",
+"Bafata",
+"Tombali"
+],
+"info": "It is on the coast, in the north of the country.",
+"n": 13
+},
+{
+"q": "Which village in Casamance bears the name of the Manjak people?",
+"bonne": "Santhiaba Manjaque",
+"fausses": [
+"Cap Skirring",
+"Kafountine",
+"Bignona"
+],
+"info": "Manjak is also spoken in Mandina Manjaque and Mpack.",
+"n": 14
+},
+{
+"q": "How is the name Pereira spelled in Senegal?",
+"bonne": "Preira",
+"fausses": [
+"Pouye",
+"Perrin",
+"Pire"
+],
+"info": "In The Gambia, it is written Prera.",
+"n": 15
+},
+{
+"q": "Which name from Guinea-Bissau matches the Senegalese name Basse?",
+"bonne": "Vaz",
+"fausses": [
+"Lopes",
+"Silva",
+"Correia"
+],
+"info": "In The Gambia, it becomes Bass.",
+"n": 16
+},
+{
+"q": "How is the name Silva spelled in Senegal?",
+"bonne": "Sylva",
+"fausses": [
+"Sylla",
+"Sall",
+"Seck"
+],
+"info": "It is spelled the same way in The Gambia.",
+"n": 17
+},
+{
+"q": "How is the name Correia spelled in Senegal?",
+"bonne": "Correa",
+"fausses": [
+"Kora",
+"Coly",
+"Corr"
+],
+"info": "Just one little “i” makes the difference.",
+"n": 18
+},
+{
+"q": "According to legend, who taught a Manjak man to weave?",
+"bonne": "A spirit",
+"fausses": [
+"A Portuguese king",
+"An Arab merchant",
+"A spider"
+],
+"info": "The man then passed this secret on to others.",
+"n": 19
+},
+{
+"q": "How is a large Manjak cloth made?",
+"bonne": "By sewing woven strips together",
+"fausses": [
+"By painting a large canvas",
+"By gluing leaves",
+"By cutting a roll of silk"
+],
+"info": "The strips are narrow and woven by hand.",
+"n": 20
+},
+{
+"q": "What is woven Manjak cloth called in Senegal?",
+"bonne": "Seru rabal",
+"fausses": [
+"Bogolan",
+"Kente",
+"Wax"
+],
+"info": "“Seru” means cloth in Wolof.",
+"n": 21
+},
+{
+"q": "Which kingdom brought the Manjak chiefdoms together?",
+"bonne": "The kingdom of Bassarel",
+"fausses": [
+"The kingdom of Sine",
+"The kingdom of Kong",
+"The kingdom of Cayor"
+],
+"info": "It is in Guinea-Bissau.",
+"n": 22
+},
+{
+"q": "What was the ruler of Bassarel called?",
+"bonne": "The king of kings",
+"fausses": [
+"The sun king",
+"The son of the lion",
+"The master of fire"
+],
+"info": "Other Manjak kings recognised his authority.",
+"n": 23
+},
+{
+"q": "What is a “regulo”?",
+"bonne": "A king or local chief",
+"fausses": [
+"A weaver",
+"A fisherman",
+"A masked dancer"
+],
+"info": "The word is still used in Guinea-Bissau.",
+"n": 24
+},
+{
+"q": "On which island of Guinea-Bissau is Manjak spoken?",
+"bonne": "Pecixe",
+"fausses": [
+"Goree",
+"Zanzibar",
+"Bubaque"
+],
+"info": "Its neighbour, Jeta island, is Manjak too.",
+"n": 25
+},
+{
+"q": "What is a “bolanha”?",
+"bonne": "A rice field in the mangrove",
+"fausses": [
+"A sea canoe",
+"A beach market",
+"A ceremonial dress"
+],
+"info": "Dykes keep the seawater out.",
+"n": 26
+},
+{
+"q": "What do the carved wooden posts of Manjak shrines represent?",
+"bonne": "The ancestors",
+"fausses": [
+"The neighbouring countries",
+"The fish of the river",
+"The days of the week"
+],
+"info": "They are called “pitchap”.",
+"n": 27
+},
+{
+"q": "Which people is very close to the Manjak in language?",
+"bonne": "The Mankanya",
+"fausses": [
+"The Tuareg",
+"The Fulani",
+"The Hausa"
+],
+"info": "The Papel also speak a closely related language.",
+"n": 28
+},
+{
+"q": "Which film-maker with a Manjak name directed “Felicite”?",
+"bonne": "Alain Gomis",
+"fausses": [
+"Ousmane Sembene",
+"Djibril Diop Mambety",
+"Souleymane Cisse"
+],
+"info": "His film won the top prize at FESPACO in 2017.",
+"n": 29
+},
+{
+"q": "Which president of Guinea-Bissau was born in Calequisse, in Manjak country?",
+"bonne": "Jose Mario Vaz",
+"fausses": [
+"Amilcar Cabral",
+"Leopold Sedar Senghor",
+"Abdou Diouf"
+],
+"info": "He led the country from 2014 to 2020.",
+"n": 30
+},
+{
+"q": "Who led the struggle for Guinea-Bissau's independence?",
+"bonne": "Amilcar Cabral",
+"fausses": [
+"Nelson Mandela",
+"Thomas Sankara",
+"Kwame Nkrumah"
+],
+"info": "He was killed in January 1973, a few months before independence.",
+"n": 31
+},
+{
+"q": "In which year did Guinea-Bissau proclaim its independence?",
+"bonne": "In 1973",
+"fausses": [
+"In 1945",
+"In 1960",
+"In 1990"
+],
+"info": "It was on 24 September.",
+"n": 32
+},
+{
+"q": "What is the official language of Guinea-Bissau?",
+"bonne": "Portuguese",
+"fausses": [
+"French",
+"English",
+"Arabic"
+],
+"info": "In the street, you mostly hear Creole.",
+"n": 33
+},
+{
+"q": "In 1959, which workers went on strike at Pidjiguiti, in Bissau?",
+"bonne": "The dockers of the port",
+"fausses": [
+"The weavers",
+"The teachers",
+"The railway workers"
+],
+"info": "The police opened fire on them. Many of these dockers were Manjak.",
+"n": 34
+},
+{
+"q": "On which day does Guinea-Bissau honour the dockers killed in 1959?",
+"bonne": "3 August",
+"fausses": [
+"1 January",
+"8 March",
+"25 December"
+],
+"info": "It is a public holiday in the country.",
+"n": 35
+},
+{
+"q": "How is the name Gomes spelled in The Gambia?",
+"bonne": "Gomez",
+"fausses": [
+"Gomis",
+"Gambo",
+"Gaam"
+],
+"info": "In Senegal, it is Gomis.",
+"n": 36
+},
+{
+"q": "Which Senegalese name matches Lopes?",
+"bonne": "Lopy",
+"fausses": [
+"Lo",
+"Ly",
+"Lam"
+],
+"info": "One name, two spellings.",
+"n": 37
+},
+{
+"q": "Which name from Guinea-Bissau matches Ndiaye in Senegal and Njie in The Gambia?",
+"bonne": "Injai",
+"fausses": [
+"Indira",
+"Iala",
+"Embalo"
+],
+"info": "One name, three spellings.",
+"n": 38
+},
+{
+"q": "Which village did the first Manjak weaver come from, according to legend?",
+"bonne": "Kalekis",
+"fausses": [
+"Kabrousse",
+"Kansala",
+"Kirina"
+],
+"info": "The secret of weaving is said to have spread from there.",
+"n": 39
+},
+{
+"q": "Which monument in Bissau honours the dockers of 1959?",
+"bonne": "The Hand of Timba",
+"fausses": [
+"The Gate of the Sun",
+"The Tower of Kings",
+"The Lion of Cacheu"
+],
+"info": "It is shaped like a big black fist.",
+"n": 40
+},
+{
+"q": "How many strips are often sewn together to make a Manjak cloth?",
+"bonne": "Six",
+"fausses": [
+"One",
+"Two",
+"Fifty"
+],
+"info": "Each strip is woven by hand, separately.",
+"n": 41
+},
+{
+"q": "Which fashion designer from Dakar uses woven cloth in her collections?",
+"bonne": "Adama Paris",
+"fausses": [
+"Coco Chanel",
+"Stella McCartney",
+"Vivienne Westwood"
+],
+"info": "The designer Aissa Dione also uses it for interiors.",
+"n": 42
+},
+{
+"q": "Which great museum owns a Manjak cloth from Calequisse?",
+"bonne": "The Metropolitan Museum, New York",
+"fausses": [
+"The Louvre, Paris",
+"The Prado, Madrid",
+"The Hermitage, Russia"
+],
+"info": "This cloth dates from the 1960s.",
+"n": 43
+},
+{
+"q": "What political record does Jose Mario Vaz hold in Guinea-Bissau?",
+"bonne": "First elected president to finish his term",
+"fausses": [
+"Youngest president in Africa",
+"President elected seven times",
+"First king to become president"
+],
+"info": "He was president from 2014 to 2020.",
+"n": 44
+},
+{
+"q": "How many times has Alain Gomis won the Golden Stallion at FESPACO?",
+"bonne": "Twice",
+"fausses": [
+"Never",
+"Five times",
+"Ten times"
+],
+"info": "For “Tey” in 2013 and “Felicite” in 2017.",
+"n": 45
+},
+{
+"q": "With which club did Edouard Mendy win the Champions League in 2021?",
+"bonne": "Chelsea",
+"fausses": [
+"Barcelona",
+"Real Madrid",
+"Bayern Munich"
+],
+"info": "He was the team's goalkeeper.",
+"n": 46
+},
+{
+"q": "Where was the king of Bassarel deported in 1914?",
+"bonne": "To Sao Tome",
+"fausses": [
+"To Gabon",
+"To Martinique",
+"To Lisbon"
+],
+"info": "The colonial army had destroyed his court.",
+"n": 47
+},
+{
+"q": "What is the “kakanda”?",
+"bonne": "The mother's line",
+"fausses": [
+"A war dance",
+"A rice granary",
+"A fishing festival"
+],
+"info": "Near the palaces, the statues are grouped by lineage.",
+"n": 48
+},
+{
+"q": "Which island lies just west of Pecixe?",
+"bonne": "Jeta",
+"fausses": [
+"Goree",
+"Carabane",
+"Santiago"
+],
+"info": "Manjak is spoken there too.",
+"n": 49
+},
+{
+"q": "Which language group does Manjak belong to?",
+"bonne": "The Bak languages",
+"fausses": [
+"The Mande languages",
+"The Bantu languages",
+"The Berber languages"
+],
+"info": "Jola and Balanta are also in this group.",
+"n": 50
+}
+]
 }
 }
 }
