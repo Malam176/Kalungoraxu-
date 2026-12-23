@@ -315,7 +315,7 @@
 
                 <!-- RENDEZ-VOUS QUOTIDIEN : pour que les gens se croisent (heure calculée par texteRendezVous) -->
                 <section class="bg-emerald-50 rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony">
-                    <p class="rendez-vous text-sm font-extrabold text-ebony leading-relaxed">🕗 Rendez-vous tous les soirs à 20 h (heure de Paris).</p>
+                    <p class="rendez-vous text-sm font-extrabold text-ebony leading-relaxed">🌳 L'arbre à palabre : rendez-vous tous les soirs à 20 h (heure de Paris).</p>
                 </section>
 
                 <!-- 3. ÉTAPE 1 : TON PSEUDO (OPTIONNEL) -->
@@ -1520,11 +1520,11 @@
             const paris = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", hourCycle: "h23" }).format(now));
             const gmt = HEURE_RDV - ((paris - now.getUTCHours() + 24) % 24);
             if (paris === HEURE_RDV) return currentLang === "en"
-                ? "🕗 It's our daily meeting time: start a chat now!"
-                : "🕗 C'est l'heure du rendez-vous : lance la discussion maintenant !";
+                ? "🌳 It's palaver tree time: start a chat now!"
+                : "🌳 C'est l'heure de l'arbre à palabre : lance la discussion maintenant !";
             return currentLang === "en"
-                ? `🕗 Meet every evening at ${HEURE_RDV}:00 in Paris, ${gmt}:00 in Dakar, Bamako and Abidjan: come at the same time to find someone to talk to.`
-                : `🕗 Rendez-vous tous les soirs à ${HEURE_RDV} h à Paris, ${gmt} h à Dakar, Bamako et Abidjan : venez à la même heure pour trouver quelqu'un avec qui discuter.`;
+                ? `🌳 The palaver tree: meet every evening at ${HEURE_RDV}:00 in Paris, ${gmt}:00 in Dakar, Bamako and Abidjan: come at the same time to find someone to talk to.`
+                : `🌳 L'arbre à palabre : rendez-vous tous les soirs à ${HEURE_RDV} h à Paris, ${gmt} h à Dakar, Bamako et Abidjan : venez à la même heure pour trouver quelqu'un avec qui discuter.`;
         }
         function textesAttente() {
             const en = currentLang === "en", joue = !!document.querySelector("#attente-cadre iframe");
