@@ -122,6 +122,9 @@
         }
 
         /* Barre de défilement fine pour les grilles d'ethnies et le salon de chat */
+        .ligne-ethnies { grid-column: 1 / -1; display: flex; flex-wrap: wrap; }
+        .ligne-ethnies > button { flex: 1 1 auto; }
+        @media (max-width: 639px) { .ligne-ethnies > button > span:last-child { font-size: clamp(9.6px, 6.4vw - 13.2px, 12px); } }
         .custom-scroll::-webkit-scrollbar {
             width: 6px;
         }
@@ -1258,16 +1261,27 @@
         // =========================================================================
         // 7. RENDU DES GRILLES D'ETHNIES (NOM EN HAUT + DRAPEAUX EMOJIS EN DESSOUS)
         // =========================================================================
+        // Un peuple a plus de 4 drapeaux (Peul) : les 3 cartes de sa ligne prennent chacune la place de leurs drapeaux, sans espace vide.
+        function ligneEthnies() {
+            const n = window.matchMedia("(min-width: 768px)").matches ? 4 : window.matchMedia("(min-width: 350px)").matches ? 3 : 2, i = ETHNICITIES.findIndex(e => e.flags.length > 4);
+            return i < 0 ? [0, 0] : [i - i % n, i - i % n + n];
+        }
+        function poserEthnies(cartes) {
+            const [a, b] = ligneEthnies();
+            return a === b ? cartes.join("") : cartes.slice(0, a).join("") + `<div class="ligne-ethnies gap-1.5 sm:gap-2">${cartes.slice(a, b).join("")}</div>` + cartes.slice(b).join("");
+        }
+        const styleLigne = i => { const [a, b] = ligneEthnies(); return i >= a && i < b ? ' style="width:auto"' : ""; };
+
         function renderMyEthnicities() {
             const container = document.getElementById("originGrid");
             if (!container) return;
 
-            container.innerHTML = ETHNICITIES.map(eth => {
+            container.innerHTML = poserEthnies(ETHNICITIES.map((eth, i) => {
                 const isSelected = eth.id === myEthnicityId;
                 return `
                     <button
                         type="button"
-                        onclick="selectMyEthnicity('${eth.id}')"${eth.flags.length > 4 ? ' style="grid-column:span 2"' : ""}
+                        onclick="selectMyEthnicity('${eth.id}')"${styleLigne(i)}
                         class="w-full min-w-0 px-1.5 sm:px-2.5 py-2 rounded-xl border-2 text-left flex flex-col items-start justify-between gap-1.5 transition-all cursor-pointer ${
                             isSelected
                                 ? "bg-ebony text-ivory-card border-ebony shadow-ebony-sm"
@@ -1278,7 +1292,7 @@
                         ${renderFlags(eth.flags, true)}
                     </button>
                 `;
-            }).join("");
+            }));
         }
 
         function renderTargetEthnicities() {
@@ -1305,12 +1319,12 @@
                 </button>
             `;
 
-            const ethButtons = ETHNICITIES.map(eth => {
+            const ethButtons = poserEthnies(ETHNICITIES.map((eth, i) => {
                 const isSelected = eth.id === targetEthnicityId;
                 return `
                     <button
                         type="button"
-                        onclick="selectTargetEthnicity('${eth.id}')"${eth.flags.length > 4 ? ' style="grid-column:span 2"' : ""}
+                        onclick="selectTargetEthnicity('${eth.id}')"${styleLigne(i)}
                         class="w-full min-w-0 px-1.5 sm:px-2.5 py-2 rounded-xl border-2 text-left flex flex-col items-start justify-between gap-1.5 transition-all cursor-pointer ${
                             isSelected
                                 ? "bg-forest text-white border-ebony shadow-ebony-sm"
@@ -1321,7 +1335,7 @@
                         ${renderFlags(eth.flags, true)}
                     </button>
                 `;
-            }).join("");
+            }));
 
             container.innerHTML = surpriseCard + ethButtons;
         }
