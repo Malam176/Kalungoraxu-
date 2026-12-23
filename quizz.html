@@ -56,6 +56,8 @@
         .large { width: 100%; }
         .lien { background: none; border: 0; box-shadow: none; min-height: 44px; padding: 8px 4px; font-weight: 700; font-size: 14px; color: var(--brun); text-decoration: underline; text-underline-offset: 3px; }
         .lien:active { transform: none; }
+        .source { margin-top: 4px; scroll-margin-bottom: 20px; font-size: 14px; overflow-wrap: anywhere; }
+        .source a { display: inline-block; padding: 8px 0; color: var(--terre-fonce); font-weight: 700; text-underline-offset: 3px; }
         .retour { min-height: 40px; padding: 6px 12px; font-size: 14px; border-radius: 12px; }
 
         /* Choix du peuple */
@@ -234,8 +236,9 @@
                 <button type="button" class="plein large" id="suite"></button>
                 <div class="outils" id="outils">
                     <button type="button" class="lien" id="ouvrir-signaler" aria-expanded="false" aria-controls="signaler">Signaler une information fausse</button>
-                    <a class="bouton lien" id="source" target="_blank" rel="noopener">Voir la source</a>
+                    <button type="button" class="lien" id="voir-source" aria-expanded="false" aria-controls="source-nom">Voir la source</button>
                 </div>
+                <p class="source" id="source-nom" hidden></p>
                 <form id="signaler" hidden>
                     <label for="erreur">Qu'est-ce qui est faux ?</label>
                     <textarea id="erreur" maxlength="600" required placeholder="Exemple : chez nous, ce mot veut dire autre chose…"></textarea>
@@ -310,8 +313,7 @@
         } catch (e) { /* le compteur ne doit jamais gêner le jeu */ }
     }
     const NB = 10, DOSAGE = { Facile: 2, Moyen: 4, Rare: 4 };
-    const NIVEAUX = { Facile: "Facile", Moyen: "Moyen", Rare: "Peu connu" };
-    const DRAPEAUX = { ML: "🇲🇱", SN: "🇸🇳", MR: "🇲🇷", GM: "🇬🇲", GN: "🇬🇳", NG: "🇳🇬", CI: "🇨🇮", BF: "🇧🇫", BJ: "🇧🇯", TG: "🇹🇬" };
+    const DRAPEAUX = { ML: "🇲🇱", SN: "🇸🇳", MR: "🇲🇷", GM: "🇬🇲", GN: "🇬🇳", NG: "🇳🇬", CI: "🇨🇮", BF: "🇧🇫", BJ: "🇧🇯", TG: "🇹🇬", GW: "🇬🇼" };
     const $ = (id) => document.getElementById(id);
     const VUES = ["vue-choix", "vue-mode", "vue-salon", "vue-defi", "vue-jeu", "vue-fin"];
     let base = [], peuples = [], langue = "fr", voulue = "fr", partie = null, defi = null, choisi = null, aSignaler = null;
@@ -353,6 +355,7 @@
         "Toi": "You",
         "Signaler une information fausse": "Report wrong information",
         "Voir la source": "See the source",
+        "Wikipédia": "Wikipedia",
         "Qu'est-ce qui est faux ?": "What is wrong?",
         "Exemple : chez nous, ce mot veut dire autre chose…": "Example: where I come from, this word means something else…",
         "Ton message est anonyme. N'écris pas de nom ni de numéro de téléphone.": "Your message is anonymous. Do not write any name or phone number.",
@@ -370,9 +373,6 @@
         "{0} te défie !": "{0} challenges you!",
         "Un ami": "A friend",
         "Le quizz : les {0}. Son score : {1}/10. Tu vas avoir les mêmes 10 questions. Tu fais mieux ?": "The quiz: the {0}. Their score: {1}/10. You will get the same 10 questions. Can you do better?",
-        "Facile": "Easy",
-        "Moyen": "Medium",
-        "Peu connu": "Little known",
         "✓ Bonne réponse": "✓ Right answer",
         "✗ Ta réponse": "✗ Your answer",
         "Bravo !": "Well done!",
@@ -397,7 +397,8 @@
         "Défie un ami": "Challenge a friend",
         "Il aura les mêmes 10 questions que toi. Le meilleur gagne.": "They will get the same 10 questions as you. The best one wins.",
         "Rejouer avec d'autres questions": "Play again with other questions",
-        "Voir la vidéo sur les {0}": "Watch the video about the {0} (in French)",
+        "Voir une vidéo des {0}": "Watch a video about the {0} (in French)",
+        "Source : ": "Source: ",
         "Voir nos vidéos sur YouTube": "Watch our videos on YouTube (in French)",
         "Trouvée": "Found",
         "Ratée": "Missed",
@@ -518,6 +519,31 @@
         return location.origin + location.pathname + "#" + m.toString();
     }
 
+    // ---- Nom lisible de chaque source, affiché avant d'ouvrir la page.
+    const SITES = {
+        "ich.unesco.org": "UNESCO, patrimoine immatériel", "whc.unesco.org": "UNESCO, patrimoine mondial", "au-senegal.com": "Au Sénégal", "seneplus.com": "SenePlus",
+        "ceas.iscte.pt": "Revue Etnográfica (Lisbonne)", "endangeredalphabets.net": "Endangered Alphabets", "pagnific.com": "Pagnific", "lesoleil.sn": "Le Soleil (Sénégal)", "sorosoro.org": "Sorosoro",
+        "larousse.fr": "Larousse", "folklife.si.edu": "Smithsonian Folklife", "folkways-media.si.edu": "Smithsonian Folkways", "shs.hal.science": "HAL, archives de la recherche", "revues.acaref.net": "Revues ACAREF",
+        "memoires.usenghor-francophonie.org": "Université Senghor", "senego.com": "Senego", "lepetitjournal.com": "Lepetitjournal.com", "npr.org": "NPR", "fullmoonafrica.org": "Full Moon Africa",
+        "soninkara.com": "Soninkara", "humanitiesacrossborders.org": "Humanities Across Borders", "wikiwand.com": "Wikiwand", "webouest.ca": "WebOuest", "voice4thought.org": "Voice4Thought",
+        "dictionnaire.artcena.fr": "Artcena", "books.openedition.org": "OpenEdition Books", "afrique.le360.ma": "Le360 Afrique", "unige.ch": "Université de Genève", "commons.wikimedia.org": "Wikimedia Commons",
+        "horizon.documentation.ird.fr": "IRD", "iwh.icesco.org": "ICESCO", "museunacional.ufrj.br": "Museu Nacional (Rio de Janeiro)", "afrik.com": "Afrik.com", "lanouvelletribune.info": "La Nouvelle Tribune",
+        "takamtikou.bnf.fr": "Takam Tikou, BnF", "dspace.uac.bj": "Université d'Abomey-Calavi", "memoireonline.com": "Mémoire Online", "ndarinfo.com": "Ndarinfo", "universalis.fr": "Encyclopædia Universalis",
+        "pastemagazine.com": "Paste Magazine", "letemps.ch": "Le Temps", "repository.kulib.kyoto-u.ac.jp": "Université de Kyoto", "voyage-senegal.com": "Voyage Sénégal", "seneweb.com": "Seneweb", "routard.com": "Le Routard",
+        "worldheritagesite.org": "World Heritage Site", "data.abuledu.org": "AbulÉdu", "kaolackcreations.com": "Kaolack Créations", "uniogbis.unmissions.org": "Nations unies (Guinée-Bissau)", "atlasobscura.com": "Atlas Obscura",
+        "marketplace.anka.africa": "ANKA", "metmuseum.org": "Metropolitan Museum of Art", "rtp.pt": "RTP (Portugal)", "acgroupvoyages.com": "AC Group Voyages"
+    };
+    function nomSource(url) {
+        const u = new URL(url), site = u.hostname.replace(/^www\./, "");
+        if (!site.endsWith("wikipedia.org")) return SITES[site] || site;
+        let page = u.pathname.replace("/wiki/", ""); try { page = decodeURIComponent(page); } catch (e) {}
+        return T("Wikipédia") + (site.startsWith("en.") && langue !== "en" ? " (en anglais)" : site.startsWith("fr.") && langue === "en" ? " (in French)" : "") + (langue === "en" ? ", “{0}”" : ", « {0} »").replace("{0}", () => page.replace(/_/g, " "));
+    }
+    function ecrireSource(p, q) {
+        const a = document.createElement("a"); a.target = "_blank"; a.rel = "noopener"; a.href = q.source; a.textContent = fr(nomSource(q.source)) + " ↗";
+        p.textContent = ""; p.append(fr(T("Source : ")), a);
+    }
+
     // ---- 1. Choix
     function vueChoix() {
         defi = null; partie = null; quitterDirect();
@@ -556,7 +582,7 @@
         const pa = $("pastilles"); pa.textContent = "";
         partie.questions.forEach((_, k) => { const i = document.createElement("i"); i.className = k < partie.i ? (partie.suivi[k] ? "oui" : "non") : k === partie.i ? "ici" : ""; pa.append(i); });
         $("compte").textContent = (partie.i + 1) + "/10";
-        $("niveau").textContent = T("Les {0}", partie.p.nom) + " · " + T(NIVEAUX[q.niveau]);
+        $("niveau").textContent = T("Les {0}", partie.p.nom);
         $("question").textContent = fr(q.q);
         const zone = $("choix"); zone.textContent = "";
         melanger([q.bonne, ...q.fausses]).forEach(t => {
@@ -565,7 +591,7 @@
             b.append(s); b.dataset.t = t; b.addEventListener("click", () => repondre(b, q)); zone.append(b);
         });
         $("reponse").hidden = true; $("attend-autre").hidden = true; rangerSignal(); aSignaler = { p: partie.p, q };
-        $("barre-direct").hidden = !D.enJeu; $("outils").hidden = D.enJeu; $("suite").disabled = false;
+        $("barre-direct").hidden = !D.enJeu; $("outils").hidden = D.enJeu; $("source-nom").hidden = true; $("suite").disabled = false;
         $("ouvrir-signaler").hidden = false; $("ouvrir-signaler").setAttribute("aria-expanded", "false");
         montrer("vue-jeu");
         $("question").focus({ preventScroll: true });
@@ -589,7 +615,7 @@
         $("pastilles").children[partie.i].className = juste ? "oui" : "non";
         $("verdict").textContent = fr(T(juste ? "Bravo !" : bouton ? "Raté !" : "Temps écoulé !"));
         $("info").textContent = fr(q.info);
-        $("source").href = q.source;
+        ecrireSource($("source-nom"), q); $("source-nom").hidden = true; $("voir-source").setAttribute("aria-expanded", "false");
         $("suite").textContent = T(partie.i + 1 < NB ? "Question suivante" : "Voir mon score");
         $("reponse").hidden = false;
         const vues = memoire.vues[partie.p.id] = (memoire.vues[partie.p.id] || []).filter(n => n !== q.n);
@@ -634,7 +660,7 @@
         $("bloc-revanche").hidden = true; $("bloc-partage").hidden = false; $("rejouer").className = "plein";
         remplirRevue();
         $("video").href = p.video ? "https://www.youtube.com/shorts/" + p.video : "https://www.youtube.com/@Kalungoraxu";
-        $("video").textContent = p.video ? T("Voir la vidéo sur les {0}", p.nom) : T("Voir nos vidéos sur YouTube");
+        $("video").textContent = p.video ? T("Voir une vidéo des {0}", p.nom) : T("Voir nos vidéos sur YouTube");
         $("copier").textContent = T("Copier le lien");
         majPartage(); montrer("vue-fin"); $("fin-titre").focus({ preventScroll: true });
     }
@@ -650,13 +676,15 @@
             const f = document.createElement("p"); f.textContent = fr(q.info);
             const o = document.createElement("div"); o.className = "outils";
             const g = document.createElement("button"); g.type = "button"; g.className = "lien"; g.textContent = T("Signaler une information fausse");
-            const a = document.createElement("a"); a.className = "bouton lien"; a.target = "_blank"; a.rel = "noopener"; a.href = q.source; a.textContent = T("Voir la source");
+            const a = document.createElement("button"); a.type = "button"; a.className = "lien"; a.textContent = T("Voir la source"); a.setAttribute("aria-expanded", "false");
+            const src = document.createElement("p"); src.className = "source"; src.hidden = true; ecrireSource(src, q);
+            a.addEventListener("click", () => { src.hidden = !src.hidden; a.setAttribute("aria-expanded", String(!src.hidden)); });
             g.addEventListener("click", () => {
                 const ici = $("signaler").parentNode === c && !$("signaler").hidden;
                 aSignaler = { p: partie.p, q }; c.append($("signaler"), $("merci")); $("merci").hidden = true; $("erreur").value = "";
                 $("signaler").hidden = ici; if (!ici) $("erreur").focus();
             });
-            o.append(g, a); c.append(b, f, o); d.append(s, c); z.append(d);
+            o.append(g, a); c.append(b, f, o, src); d.append(s, c); z.append(d);
         });
     }
     function majPartage() {
@@ -950,6 +978,10 @@
         const l = lienDefi();
         try { await navigator.clipboard.writeText(l); $("copier").textContent = T("Lien copié ✓"); }
         catch (e) { window.prompt(T("Copie ce lien :"), l); }
+    });
+    $("voir-source").addEventListener("click", () => {
+        const s = $("source-nom"); s.hidden = !s.hidden; $("voir-source").setAttribute("aria-expanded", String(!s.hidden));
+        if (!s.hidden) s.scrollIntoView({ block: "nearest" });
     });
     $("ouvrir-signaler").addEventListener("click", () => {
         const f = $("signaler"); f.hidden = !f.hidden; $("ouvrir-signaler").setAttribute("aria-expanded", String(!f.hidden)); $("merci").hidden = true;

@@ -2814,6 +2814,3118 @@
      "pas_avec": []
     }
    ]
+  },
+  {
+   "id": "mandinkas",
+   "nom": "Mandinkas et Malinkés",
+   "drapeaux": [
+    "GM",
+    "SN",
+    "ML",
+    "GN"
+   ],
+   "video": "8KFJG1HGihA",
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Quel grand empire Soundiata Keïta a-t-il fondé ?",
+     "bonne": "L'empire du Mali",
+     "fausses": [
+      "L'empire du Ghana",
+      "L'empire du Djolof",
+      "L'empire songhaï"
+     ],
+     "info": "Il était malinké. Son empire est né au XIIIe siècle.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": []
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Combien de cordes a une kora classique ?",
+     "bonne": "21",
+     "fausses": [
+      "6",
+      "12",
+      "40"
+     ],
+     "info": "C'est à la fois une harpe et un luth.",
+     "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+     "pas_avec": []
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Avec quoi fabrique-t-on la caisse de la kora ?",
+     "bonne": "Une demi-calebasse",
+     "fausses": [
+      "Une noix de coco",
+      "Une carapace de tortue",
+      "Une marmite en fer"
+     ],
+     "info": "On la recouvre d'une peau de vache.",
+     "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+     "pas_avec": []
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Comment dit-on « griot » en mandinka ?",
+     "bonne": "Jali",
+     "fausses": [
+      "Mansa",
+      "Dugu",
+      "Numu"
+     ],
+     "info": "Le pluriel est « jalolu ».",
+     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "pas_avec": []
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "Quel roi du Mali est parti à La Mecque en 1324 avec une caravane chargée d'or ?",
+     "bonne": "Mansa Moussa",
+     "fausses": [
+      "Soumaoro Kanté",
+      "Janke Waali",
+      "Lat Dior"
+     ],
+     "info": "Son voyage est resté célèbre dans le monde entier.",
+     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "pas_avec": []
+    },
+    {
+     "n": 6,
+     "niveau": "Facile",
+     "q": "Où la Charte du Manden a-t-elle été proclamée, selon la tradition ?",
+     "bonne": "À Kouroukan Fouga",
+     "fausses": [
+      "À Tombouctou",
+      "À Kansala",
+      "À Koumbi Saleh"
+     ],
+     "info": "C'était au XIIIe siècle, après la victoire de Soundiata.",
+     "source": "https://whc.unesco.org/fr/listesindicatives/6280/",
+     "pas_avec": []
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "Qu'est-ce que le Kankurang ?",
+     "bonne": "Un rite d'initiation avec un masque",
+     "fausses": [
+      "Un plat de riz avec du poisson",
+      "Une harpe à 21 cordes",
+      "Un grand marché de nuit"
+     ],
+     "info": "Il protège les jeunes pendant leur initiation.",
+     "source": "https://ich.unesco.org/fr/listes?display1=regionIDs&multinational=3",
+     "pas_avec": [
+      28
+     ]
+    },
+    {
+     "n": 8,
+     "niveau": "Facile",
+     "q": "Que veut dire « Mandenka », à l'origine du mot « Mandingue » ?",
+     "bonne": "Habitant du Manden",
+     "fausses": [
+      "Fils du lion",
+      "Joueur de kora",
+      "Maître de l'or"
+     ],
+     "info": "Le Manden est le pays d'origine de ce peuple.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      16
+     ]
+    },
+    {
+     "n": 9,
+     "niveau": "Facile",
+     "q": "Dans quel pays les Mandinkas forment-ils environ un tiers de la population ?",
+     "bonne": "En Gambie",
+     "fausses": [
+      "Au Sénégal",
+      "Au Liberia",
+      "En Sierra Leone"
+     ],
+     "info": "Ils y sont le premier peuple du pays.",
+     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "pas_avec": [
+      28,
+      29,
+      46
+     ]
+    },
+    {
+     "n": 10,
+     "niveau": "Facile",
+     "q": "L'hymne national de quel pays cite la kora ?",
+     "bonne": "Celui du Sénégal",
+     "fausses": [
+      "Celui du Bénin",
+      "Celui du Ghana",
+      "Celui du Togo"
+     ],
+     "info": "Il commence par inviter à jouer de la kora et du balafon.",
+     "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+     "pas_avec": []
+    },
+    {
+     "n": 11,
+     "niveau": "Facile",
+     "q": "Quel célèbre roman raconte l'histoire du Mandinka Kunta Kinte ?",
+     "bonne": "« Racines »",
+     "fausses": [
+      "« L'Enfant noir »",
+      "« Amkoullel »",
+      "« Une si longue lettre »"
+     ],
+     "info": "L'Américain Alex Haley l'a publié en 1976.",
+     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "pas_avec": []
+    },
+    {
+     "n": 12,
+     "niveau": "Facile",
+     "q": "Quel est le métier traditionnel des « numu » ?",
+     "bonne": "Forgeron",
+     "fausses": [
+      "Pêcheur",
+      "Tisserand",
+      "Berger"
+     ],
+     "info": "Ils gardaient aussi une grande part du savoir religieux.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": []
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "Quelle bataille Soundiata a-t-il gagnée vers 1235 ?",
+     "bonne": "La bataille de Kirina",
+     "fausses": [
+      "La bataille de Kansala",
+      "La bataille de Danki",
+      "La bataille de Djilass"
+     ],
+     "info": "Il y a battu le roi Soumaoro Kanté.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      14
+     ]
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "Quel roi Soundiata a-t-il battu pour créer son empire ?",
+     "bonne": "Soumaoro Kanté, roi du Sosso",
+     "fausses": [
+      "Biton Coulibaly, roi de Ségou",
+      "Ndiadiane Ndiaye, roi du Djolof",
+      "Alfa Molo Baldé, roi du Fouladou"
+     ],
+     "info": "Le Sosso s'était élevé sur les ruines de l'empire du Ghana.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      13
+     ]
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "De quelle langue vient le mot « Malinké » ?",
+     "bonne": "Du peul",
+     "fausses": [
+      "Du français",
+      "De l'arabe",
+      "Du wolof"
+     ],
+     "info": "C'est le nom que les Peuls donnent aux habitants du Manden.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": []
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Où se trouve le Manden, pays d'origine des Malinkés ?",
+     "bonne": "Entre le sud du Mali et l'est de la Guinée",
+     "fausses": [
+      "Entre le sud du Bénin et l'est du Togo",
+      "Entre la Mauritanie et le Maroc",
+      "Entre le Ghana et le Burkina Faso"
+     ],
+     "info": "C'est le berceau de l'empire de Soundiata.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      8
+     ]
+    },
+    {
+     "n": 17,
+     "niveau": "Moyen",
+     "q": "Quel livre de 1953 raconte une enfance malinké à Kouroussa, en Guinée ?",
+     "bonne": "« L'Enfant noir »",
+     "fausses": [
+      "« Racines »",
+      "« Amkoullel »",
+      "« Une si longue lettre »"
+     ],
+     "info": "Il est signé Camara Laye, né à Kouroussa.",
+     "source": "https://www.universalis.fr/encyclopedie/camara-laye/",
+     "pas_avec": []
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Quel jour après la naissance l'enfant reçoit-il son nom ?",
+     "bonne": "Le 8e jour",
+     "fausses": [
+      "Le 1er jour",
+      "Le 40e jour",
+      "Le 100e jour"
+     ],
+     "info": "C'est le jour de la fête du baptême.",
+     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "pas_avec": []
+    },
+    {
+     "n": 19,
+     "niveau": "Moyen",
+     "q": "Que fait-on porter aux anciens de la famille pour demander une fille en mariage ?",
+     "bonne": "Des noix de kola",
+     "fausses": [
+      "Du sel gemme",
+      "Une kora",
+      "Un lion en bois"
+     ],
+     "info": "S'ils les acceptent, les fiançailles peuvent commencer.",
+     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "pas_avec": []
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce qu'un « dugu » ?",
+     "bonne": "Un village",
+     "fausses": [
+      "Un tambour",
+      "Un repas de fête",
+      "Un chasseur"
+     ],
+     "info": "Son chef est le « dugu-tigi ».",
+     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "pas_avec": [
+      38
+     ]
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Quel chef mandingue a fondé l'empire du Wassoulou et résisté aux Français ?",
+     "bonne": "Samory Touré",
+     "fausses": [
+      "El Hadj Omar Tall",
+      "Lat Dior Diop",
+      "Béhanzin"
+     ],
+     "info": "Il a été capturé le 29 septembre 1898.",
+     "source": "https://en.wikipedia.org/wiki/Samori_Ture",
+     "pas_avec": []
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "Comment appelle-t-on les chasseurs traditionnels mandingues ?",
+     "bonne": "Les dozos",
+     "fausses": [
+      "Les saltigués",
+      "Les agojié",
+      "Les géwël"
+     ],
+     "info": "Leur boubou porte des amulettes et des cauris.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      36
+     ]
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "D'où vient le mot « balafon » ?",
+     "bonne": "Du malinké, « joueur de bala »",
+     "fausses": [
+      "Du français, « bal » et « son »",
+      "Du portugais, « bois qui chante »",
+      "De l'arabe, « grande musique »"
+     ],
+     "info": "« Bala » est le nom de l'instrument.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": []
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Laquelle est une grande famille de griots ?",
+     "bonne": "Les Kouyaté",
+     "fausses": [
+      "Les Keïta",
+      "Les Camara",
+      "Les Konaté"
+     ],
+     "info": "Le Manden est aussi le berceau des griots Diabaté.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      40,
+      49
+     ]
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "En quelle année l'UNESCO a-t-elle inscrit la Charte du Manden ?",
+     "bonne": "En 2009",
+     "fausses": [
+      "En 1960",
+      "En 1987",
+      "En 2021"
+     ],
+     "info": "Elle est au patrimoine culturel immatériel de l'humanité.",
+     "source": "https://ich.unesco.org/fr/listes?display1=regionIDs&multinational=3",
+     "pas_avec": []
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "À Kangaba, tous les combien refait-on le toit de la case sacrée ?",
+     "bonne": "Tous les 7 ans",
+     "fausses": [
+      "Tous les ans",
+      "Tous les 3 ans",
+      "Tous les 25 ans"
+     ],
+     "info": "Tout le Manden se rassemble pour cette fête.",
+     "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
+     "pas_avec": [
+      41
+     ]
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "Comment s'appelle la case sacrée de Kangaba, au Mali ?",
+     "bonne": "Le Kamablon",
+     "fausses": [
+      "Le Kaabu",
+      "Le Kumbengo",
+      "Le Kankurang"
+     ],
+     "info": "Son toit est en chaume.",
+     "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
+     "pas_avec": []
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "Pour quels pays le Kankurang est-il inscrit à l'UNESCO ?",
+     "bonne": "La Gambie et le Sénégal",
+     "fausses": [
+      "Le Mali et le Niger",
+      "Le Bénin et le Togo",
+      "Le Ghana et la Côte d'Ivoire"
+     ],
+     "info": "C'est un rite d'initiation mandingue.",
+     "source": "https://ich.unesco.org/fr/listes?display1=regionIDs&multinational=3",
+     "pas_avec": [
+      7,
+      9
+     ]
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Quel royaume mandinka s'étendait sur la Guinée-Bissau, le Sénégal et la Gambie ?",
+     "bonne": "Le Kaabu",
+     "fausses": [
+      "Le Kongo",
+      "Le Danhomè",
+      "Le Macina"
+     ],
+     "info": "On l'écrit aussi Gabou.",
+     "source": "https://en.wikipedia.org/wiki/Kaabu",
+     "pas_avec": [
+      9,
+      30,
+      31,
+      33,
+      44,
+      45
+     ]
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "Quelle était la capitale du Kaabu ?",
+     "bonne": "Kansala",
+     "fausses": [
+      "Kangaba",
+      "Kankan",
+      "Kahone"
+     ],
+     "info": "Elle se trouvait dans l'actuelle Guinée-Bissau.",
+     "source": "https://en.wikipedia.org/wiki/Kaabu",
+     "pas_avec": [
+      29,
+      43,
+      44
+     ]
+    },
+    {
+     "n": 31,
+     "niveau": "Moyen",
+     "q": "Quel titre portait l'empereur du Kaabu ?",
+     "bonne": "Mansaba",
+     "fausses": [
+      "Damel",
+      "Almamy",
+      "Oba"
+     ],
+     "info": "« Mansa » veut dire roi, et « ba », grand.",
+     "source": "https://en.wikipedia.org/wiki/Kaabu",
+     "pas_avec": [
+      29
+     ]
+    },
+    {
+     "n": 32,
+     "niveau": "Moyen",
+     "q": "Quel peuple est de la même grande famille que les Malinkés ?",
+     "bonne": "Les Bambaras",
+     "fausses": [
+      "Les Zoulous",
+      "Les Yorubas",
+      "Les Kabyles"
+     ],
+     "info": "Leurs langues sont proches : ce sont des langues mandingues.",
+     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "pas_avec": []
+    },
+    {
+     "n": 33,
+     "niveau": "Moyen",
+     "q": "Quel général de Soundiata est lié à l'arrivée des Mandinkas à l'ouest ?",
+     "bonne": "Tiramakhan Traoré",
+     "fausses": [
+      "Samory Touré",
+      "El Hadj Omar Tall",
+      "Lat Dior Diop"
+     ],
+     "info": "Une tradition fait de lui le fondateur du Kaabu.",
+     "source": "https://en.wikipedia.org/wiki/Kaabu",
+     "pas_avec": [
+      29
+     ]
+    },
+    {
+     "n": 34,
+     "niveau": "Moyen",
+     "q": "En quoi étaient faites les cordes des anciennes koras ?",
+     "bonne": "En fines lanières de cuir",
+     "fausses": [
+      "En fil d'or",
+      "En cheveux tressés",
+      "En fil de coton"
+     ],
+     "info": "Aujourd'hui, on utilise surtout du nylon.",
+     "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+     "pas_avec": []
+    },
+    {
+     "n": 35,
+     "niveau": "Moyen",
+     "q": "Quelle musicienne est connue comme une grande joueuse de kora ?",
+     "bonne": "Sona Jobarteh",
+     "fausses": [
+      "Oumou Sangaré",
+      "Angélique Kidjo",
+      "Yandé Codou Sène"
+     ],
+     "info": "La kora se transmettait surtout de père en fils.",
+     "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+     "pas_avec": []
+    },
+    {
+     "n": 36,
+     "niveau": "Rare",
+     "q": "Kontron et Sanin sont les ancêtres légendaires de qui ?",
+     "bonne": "Des chasseurs",
+     "fausses": [
+      "Des forgerons",
+      "Des pêcheurs",
+      "Des marchands"
+     ],
+     "info": "Les confréries de chasseurs remontent à eux, selon la tradition.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      22
+     ]
+    },
+    {
+     "n": 37,
+     "niveau": "Rare",
+     "q": "Quel grand joueur de kora malien est mort en 2024 ?",
+     "bonne": "Toumani Diabaté",
+     "fausses": [
+      "Ali Farka Touré",
+      "Salif Keïta",
+      "Boubacar Traoré"
+     ],
+     "info": "Son père Sidiki Diabaté était déjà un maître de la kora.",
+     "source": "https://en.wikipedia.org/wiki/Toumani_Diabaté",
+     "pas_avec": [
+      40
+     ]
+    },
+    {
+     "n": 38,
+     "niveau": "Rare",
+     "q": "Qu'est-ce qu'un « kafu » ?",
+     "bonne": "Un groupe de villages",
+     "fausses": [
+      "Une case ronde",
+      "Une danse de chasse",
+      "Un sac de cauris"
+     ],
+     "info": "Son chef est le « kafu-tigi ».",
+     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "pas_avec": [
+      20
+     ]
+    },
+    {
+     "n": 39,
+     "niveau": "Rare",
+     "q": "Dans la religion traditionnelle malinké, comment s'appelle Dieu ?",
+     "bonne": "Maa Ngala",
+     "fausses": [
+      "Roog",
+      "Ata Emit",
+      "Mawu"
+     ],
+     "info": "Les ancêtres servent de lien entre lui et les hommes.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": []
+    },
+    {
+     "n": 40,
+     "niveau": "Rare",
+     "q": "Quel clan de griots tient une place centrale à la case sacrée de Kangaba ?",
+     "bonne": "Les Diabaté",
+     "fausses": [
+      "Les Cissokho",
+      "Les Dramé",
+      "Les Kanté"
+     ],
+     "info": "Ils y transmettent les récits du Manden.",
+     "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
+     "pas_avec": [
+      24,
+      37,
+      47
+     ]
+    },
+    {
+     "n": 41,
+     "niveau": "Rare",
+     "q": "Pendant la fête du toit de Kangaba, qu'annonce-t-on aussi ?",
+     "bonne": "L'avenir des 7 prochaines années",
+     "fausses": [
+      "Le nom du nouveau roi",
+      "Le prix du mil",
+      "Les mariages de l'année"
+     ],
+     "info": "La cérémonie comporte un rite de divination.",
+     "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
+     "pas_avec": [
+      26
+     ]
+    },
+    {
+     "n": 42,
+     "niveau": "Rare",
+     "q": "Avec combien de doigts joue-t-on de la kora ?",
+     "bonne": "Quatre",
+     "fausses": [
+      "Deux",
+      "Six",
+      "Dix"
+     ],
+     "info": "Les deux pouces et les deux index.",
+     "source": "https://www.pastemagazine.com/music/the-kora-a-primer/",
+     "pas_avec": []
+    },
+    {
+     "n": 43,
+     "niveau": "Rare",
+     "q": "Selon la tradition, que fait Janke Waali quand Kansala va tomber ?",
+     "bonne": "Il met le feu à la réserve de poudre",
+     "fausses": [
+      "Il s'enfuit par le fleuve",
+      "Il cache la kora royale",
+      "Il offre sa couronne"
+     ],
+     "info": "L'explosion aurait tué une grande partie des attaquants.",
+     "source": "https://en.wikipedia.org/wiki/Kaabu",
+     "pas_avec": [
+      30,
+      44
+     ]
+    },
+    {
+     "n": 44,
+     "niveau": "Rare",
+     "q": "Qui a été le dernier empereur du Kaabu ?",
+     "bonne": "Janke Waali Sané",
+     "fausses": [
+      "Soundiata Keïta",
+      "Alfa Molo Baldé",
+      "Fodé Kaba Doumbouya"
+     ],
+     "info": "Il est mort à la bataille de Kansala.",
+     "source": "https://en.wikipedia.org/wiki/Kaabu",
+     "pas_avec": [
+      29,
+      30,
+      43
+     ]
+    },
+    {
+     "n": 45,
+     "niveau": "Rare",
+     "q": "Au Kaabu, par qui passait l'héritage du trône ?",
+     "bonne": "Par la lignée de la mère",
+     "fausses": [
+      "Par le plus riche marchand",
+      "Par le meilleur chasseur",
+      "Par la lignée du griot"
+     ],
+     "info": "C'est rare chez les peuples mandingues, où l'on suit d'habitude le père.",
+     "source": "https://en.wikipedia.org/wiki/Kaabu",
+     "pas_avec": [
+      29
+     ]
+    },
+    {
+     "n": 46,
+     "niveau": "Rare",
+     "q": "Quelles familles formaient la noblesse guerrière « nyancho » ?",
+     "bonne": "Les Mané et les Sané",
+     "fausses": [
+      "Les Ba et les Sow",
+      "Les Faye et les Diouf",
+      "Les Gomis et les Mendy"
+     ],
+     "info": "On les écrit Manneh et Sanneh en Gambie.",
+     "source": "https://en.wikipedia.org/wiki/Kaabu",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 47,
+     "niveau": "Rare",
+     "q": "Comment s'appelle le disque de koras sorti au Mali en 1970 ?",
+     "bonne": "« Cordes anciennes »",
+     "fausses": [
+      "« Nuits de Bamako »",
+      "« Les Ambassadeurs »",
+      "« Racines du Manden »"
+     ],
+     "info": "On y entend Sidiki Diabaté et Djelimoussa Sissoko.",
+     "source": "https://www.letemps.ch/culture/ballake-sissoko-kora-corps",
+     "pas_avec": [
+      40
+     ]
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "À la kora, comment appelle-t-on la mélodie répétée en boucle ?",
+     "bonne": "Le kumbengo",
+     "fausses": [
+      "Le sabar",
+      "Le tassu",
+      "Le koteba"
+     ],
+     "info": "Les solos improvisés s'appellent « birimintingo ».",
+     "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+     "pas_avec": []
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "Quel historien a publié « Soundjata ou l'épopée mandingue » en 1960 ?",
+     "bonne": "Djibril Tamsir Niane",
+     "fausses": [
+      "Joseph Ki-Zerbo",
+      "Cheikh Anta Diop",
+      "Amadou Hampâté Bâ"
+     ],
+     "info": "Il l'a écrit d'après le récit du griot Mamadou Kouyaté.",
+     "source": "https://fr.wikipedia.org/wiki/Djibril_Tamsir_Niane",
+     "pas_avec": [
+      24
+     ]
+    },
+    {
+     "n": 50,
+     "niveau": "Rare",
+     "q": "Quel explorateur a parlé de la kora dans un livre paru en 1799 ?",
+     "bonne": "Mungo Park",
+     "fausses": [
+      "René Caillié",
+      "Louis-Gustave Binger",
+      "Ibn Battuta"
+     ],
+     "info": "C'est la plus ancienne mention européenne connue.",
+     "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+     "pas_avec": []
+    }
+   ]
+  },
+  {
+   "id": "sereres",
+   "nom": "Sérères",
+   "drapeaux": [
+    "SN",
+    "GM",
+    "MR"
+   ],
+   "video": "DcjFYWy2eCU",
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Dans quel pays vivent la plupart des Sérères ?",
+     "bonne": "Au Sénégal",
+     "fausses": [
+      "Au Mali",
+      "Au Bénin",
+      "En Guinée"
+     ],
+     "info": "On en trouve aussi en Gambie et en Mauritanie.",
+     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "pas_avec": [
+      2,
+      8,
+      35
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Quel poète sérère est devenu le premier président du Sénégal ?",
+     "bonne": "Léopold Sédar Senghor",
+     "fausses": [
+      "Cheikh Anta Diop",
+      "Blaise Diagne",
+      "Ousmane Sembène"
+     ],
+     "info": "Il a dirigé le pays de 1960 à 1980.",
+     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "pas_avec": [
+      1,
+      22
+     ]
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Comment s'appelle Dieu dans la religion traditionnelle sérère ?",
+     "bonne": "Roog",
+     "fausses": [
+      "Mawu",
+      "Maa Ngala",
+      "Ata Emit"
+     ],
+     "info": "On dit aussi « Roog Sène », Roog l'immense.",
+     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "pas_avec": []
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Qui sont les « pangool » ?",
+     "bonne": "Les esprits des ancêtres",
+     "fausses": [
+      "Les guerriers du roi",
+      "Les pêcheurs du delta",
+      "Les joueurs de tambour"
+     ],
+     "info": "Ils font le lien entre les vivants et Dieu.",
+     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "pas_avec": []
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "Qui est le « saltigué » ?",
+     "bonne": "Un prêtre qui voit l'avenir",
+     "fausses": [
+      "Un chef de pirogue",
+      "Un vendeur de sel",
+      "Un lutteur champion"
+     ],
+     "info": "Une femme peut aussi être initiée.",
+     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "pas_avec": [
+      6
+     ]
+    },
+    {
+     "n": 6,
+     "niveau": "Facile",
+     "q": "Qu'est-ce que le Xooy ?",
+     "bonne": "Une grande cérémonie de divination",
+     "fausses": [
+      "Un grand plat de poisson",
+      "Une course de pirogues",
+      "Un mariage dans la famille royale"
+     ],
+     "info": "Les saltigués y donnent leurs prédictions toute la nuit.",
+     "source": "https://fr.wikipedia.org/wiki/Xooy",
+     "pas_avec": [
+      5,
+      14
+     ]
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "Quels étaient les deux grands royaumes sérères ?",
+     "bonne": "Le Sine et le Saloum",
+     "fausses": [
+      "Le Cayor et le Waalo",
+      "Le Kaabu et le Fouta",
+      "Le Macina et Ségou"
+     ],
+     "info": "Aujourd'hui, on parle de la région du Sine-Saloum.",
+     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "pas_avec": []
+    },
+    {
+     "n": 8,
+     "niveau": "Facile",
+     "q": "À quel sport très populaire au Sénégal attribue-t-on une origine sérère ?",
+     "bonne": "La lutte",
+     "fausses": [
+      "La course à pied",
+      "Le tir à l'arc",
+      "La natation"
+     ],
+     "info": "Les grands combats remplissent les stades de Dakar.",
+     "source": "https://fr.wikipedia.org/wiki/Sérères",
+     "pas_avec": [
+      1,
+      35
+     ]
+    },
+    {
+     "n": 9,
+     "niveau": "Facile",
+     "q": "De quoi est fait en grande partie le sol de l'île de Fadiouth ?",
+     "bonne": "De coquillages",
+     "fausses": [
+      "De sel",
+      "De bois",
+      "De verre"
+     ],
+     "info": "On l'appelle l'île aux coquillages.",
+     "source": "https://au-senegal.com/le-saviez-vous-12-choses-etonnantes-que-vous-ne-saviez-peut-etre-pas-sur-le-senegal,18525.html?lang=fr",
+     "pas_avec": [
+      31
+     ]
+    },
+    {
+     "n": 10,
+     "niveau": "Facile",
+     "q": "Avec quel peuple de Casamance les Sérères sont-ils cousins à plaisanterie ?",
+     "bonne": "Les Diolas",
+     "fausses": [
+      "Les Zoulous",
+      "Les Fons",
+      "Les Touaregs"
+     ],
+     "info": "Ils plaisantent aussi avec les Toucouleurs.",
+     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 11,
+     "niveau": "Facile",
+     "q": "Qu'est-ce que le « chéré » ?",
+     "bonne": "Un couscous de mil",
+     "fausses": [
+      "Une boisson au lait",
+      "Un pagne rayé",
+      "Un petit tambour"
+     ],
+     "info": "C'est un plat très aimé des Sérères.",
+     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "pas_avec": []
+    },
+    {
+     "n": 12,
+     "niveau": "Facile",
+     "q": "Quel arbre sacré reçoit souvent des offrandes ?",
+     "bonne": "Le baobab",
+     "fausses": [
+      "Le sapin",
+      "Le cocotier",
+      "Le bananier"
+     ],
+     "info": "On en fait aussi à la mer et au fleuve.",
+     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "pas_avec": []
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "En quelle année l'UNESCO a-t-elle inscrit le Xooy ?",
+     "bonne": "En 2013",
+     "fausses": [
+      "En 1960",
+      "En 1981",
+      "En 2024"
+     ],
+     "info": "Il est au patrimoine culturel immatériel de l'humanité.",
+     "source": "https://fr.wikipedia.org/wiki/Xooy",
+     "pas_avec": []
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "Quand a lieu le Xooy ?",
+     "bonne": "Juste avant la saison des pluies",
+     "fausses": [
+      "Au milieu de la récolte",
+      "Le jour de l'an",
+      "Pendant la saison froide"
+     ],
+     "info": "On y attend surtout les prédictions sur la pluie.",
+     "source": "https://fr.wikipedia.org/wiki/Xooy",
+     "pas_avec": [
+      6
+     ]
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "Dans quelle ville se tient chaque année le grand Xooy de Malango ?",
+     "bonne": "À Fatick",
+     "fausses": [
+      "À Ziguinchor",
+      "À Saint-Louis",
+      "À Tambacounda"
+     ],
+     "info": "Malango est le centre des guérisseurs traditionnels.",
+     "source": "https://www.au-senegal.com/reflet-de-la-diversite-culturelle-de-fatick,9938.html?lang=fr",
+     "pas_avec": []
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Quel titre portait le roi chez les Sérères ?",
+     "bonne": "Maad",
+     "fausses": [
+      "Damel",
+      "Brak",
+      "Mansa"
+     ],
+     "info": "Le roi du Sine était le « Maad a Sinig ».",
+     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "pas_avec": []
+    },
+    {
+     "n": 17,
+     "niveau": "Moyen",
+     "q": "Quelle était la capitale du royaume du Sine ?",
+     "bonne": "Diakhao",
+     "fausses": [
+      "Kansala",
+      "Linguère",
+      "Abomey"
+     ],
+     "info": "Le roi y convoquait les saltigués pour le grand Xooy.",
+     "source": "https://www.au-senegal.com/reflet-de-la-diversite-culturelle-de-fatick,9938.html?lang=fr",
+     "pas_avec": [
+      37
+     ]
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Où a été couronné le roi du Saloum en 2017 ?",
+     "bonne": "À Kahone",
+     "fausses": [
+      "À Dakar",
+      "À Podor",
+      "À Kaolack"
+     ],
+     "info": "Son rôle est aujourd'hui symbolique et culturel.",
+     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "pas_avec": []
+    },
+    {
+     "n": 19,
+     "niveau": "Moyen",
+     "q": "D'où vient, selon la légende, le cousinage entre Sérères et Diolas ?",
+     "bonne": "De deux sœurs séparées en mer",
+     "fausses": [
+      "De deux rois en guerre",
+      "D'un mariage à Dakar",
+      "D'une course de chevaux"
+     ],
+     "info": "L'une serait l'ancêtre des Sérères, l'autre des Diolas.",
+     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "pas_avec": [
+      10,
+      20
+     ]
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "Où la pirogue des deux sœurs s'est-elle brisée, selon la légende ?",
+     "bonne": "À la pointe de Sangomar",
+     "fausses": [
+      "Au lac Rose",
+      "Aux chutes de Dindéfélo",
+      "Sur l'île de Gorée"
+     ],
+     "info": "C'est là que leurs chemins se sont séparés.",
+     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Quelle étoile les Sérères appellent-ils « Yoonir » ?",
+     "bonne": "Sirius",
+     "fausses": [
+      "Le Soleil",
+      "L'étoile polaire",
+      "Vénus"
+     ],
+     "info": "C'est l'étoile la plus brillante de la nuit.",
+     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "pas_avec": [
+      36
+     ]
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "Dans quelle ville est né Léopold Sédar Senghor ?",
+     "bonne": "À Joal",
+     "fausses": [
+      "À Saint-Louis",
+      "À Thiès",
+      "À Podor"
+     ],
+     "info": "C'est une ville de la côte, au sud de Dakar.",
+     "source": "https://www.larousse.fr/encyclopedie/personnage/Léopold_Sédar_Senghor/143907",
+     "pas_avec": [
+      2,
+      49
+     ]
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "En quelle année l'UNESCO a-t-elle inscrit le delta du Saloum ?",
+     "bonne": "En 2011",
+     "fausses": [
+      "En 1960",
+      "En 1985",
+      "En 2024"
+     ],
+     "info": "Des gens y vivent depuis plus de deux mille ans.",
+     "source": "https://whc.unesco.org/fr/actualites/768/",
+     "pas_avec": []
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Chez les Sérères, que désigne le « jom » ?",
+     "bonne": "L'honneur",
+     "fausses": [
+      "La pluie",
+      "La danse",
+      "La richesse"
+     ],
+     "info": "Le mot peut aussi vouloir dire « cœur ».",
+     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "pas_avec": []
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "Qui sont les Niominkas ?",
+     "bonne": "Les Sérères des îles du Saloum",
+     "fausses": [
+      "Les gardes du roi du Sine",
+      "Les griots de Fatick",
+      "Les lutteurs de Joal"
+     ],
+     "info": "Ils sont à la fois pêcheurs et cultivateurs.",
+     "source": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/a6ca1c81-7128-4eb0-96e6-ec2d7ad0115b/content",
+     "pas_avec": []
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le « ndut » ?",
+     "bonne": "L'initiation des jeunes",
+     "fausses": [
+      "La fête des moissons",
+      "Le chant des pêcheurs",
+      "La case du roi"
+     ],
+     "info": "Elle marque le passage à l'âge adulte.",
+     "source": "https://fr.wikipedia.org/wiki/Sérères",
+     "pas_avec": []
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "Qui était la griotte du président Senghor ?",
+     "bonne": "Yandé Codou Sène",
+     "fausses": [
+      "Sona Jobarteh",
+      "Aline Sitoé Diatta",
+      "Ndaté Yalla Mbodj"
+     ],
+     "info": "C'était une grande voix du chant sérère.",
+     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "pas_avec": []
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "Quel mouvement Senghor a-t-il créé avec le poète Aimé Césaire ?",
+     "bonne": "La négritude",
+     "fausses": [
+      "Le surréalisme",
+      "Le romantisme",
+      "Le mbalax"
+     ],
+     "info": "Il mettait en valeur les cultures noires.",
+     "source": "https://www.larousse.fr/encyclopedie/personnage/Léopold_Sédar_Senghor/143907",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Quel animal représente les pangool ?",
+     "bonne": "Le serpent",
+     "fausses": [
+      "Le lion",
+      "Le coq",
+      "La tortue"
+     ],
+     "info": "« Fangool » est le singulier de « pangool ».",
+     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "pas_avec": [
+      38
+     ]
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "Où Senghor a-t-il été le premier Africain à siéger ?",
+     "bonne": "À l'Académie française",
+     "fausses": [
+      "À l'ONU",
+      "Au Vatican",
+      "À la NASA"
+     ],
+     "info": "Il y a été élu en 1983.",
+     "source": "https://www.larousse.fr/encyclopedie/personnage/Léopold_Sédar_Senghor/143907",
+     "pas_avec": []
+    },
+    {
+     "n": 31,
+     "niveau": "Moyen",
+     "q": "À Fadiouth, qui repose côte à côte dans le même cimetière ?",
+     "bonne": "Des chrétiens et des musulmans",
+     "fausses": [
+      "Des rois et des reines",
+      "Des pêcheurs et des marins français",
+      "Des griots et des lutteurs"
+     ],
+     "info": "Ce cimetière est lui aussi couvert de coquillages.",
+     "source": "https://lepetitjournal.com/dakar/a-voir-a-faire/fadiouth-la-decouverte-de-lile-aux-coquillages-245194",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 32,
+     "niveau": "Moyen",
+     "q": "Avec quelle famille les Faye plaisantent-ils ?",
+     "bonne": "Les Diouf",
+     "fausses": [
+      "Les Keïta",
+      "Les Mendy",
+      "Les Traoré"
+     ],
+     "info": "Cette parenté à plaisanterie existe entre plusieurs familles.",
+     "source": "https://fr.wikipedia.org/wiki/Sérères",
+     "pas_avec": []
+    },
+    {
+     "n": 33,
+     "niveau": "Moyen",
+     "q": "De quelle langue le sérère est-il proche ?",
+     "bonne": "Du peul",
+     "fausses": [
+      "De l'arabe",
+      "Du haoussa",
+      "Du zoulou"
+     ],
+     "info": "Il a aussi beaucoup échangé avec le wolof.",
+     "source": "https://fr.wikipedia.org/wiki/Sérères",
+     "pas_avec": []
+    },
+    {
+     "n": 34,
+     "niveau": "Moyen",
+     "q": "Quel chef est mort en 1867 en combattant le royaume du Sine ?",
+     "bonne": "Maba Diakhou Bâ",
+     "fausses": [
+      "Samory Touré",
+      "Mansa Moussa",
+      "Béhanzin"
+     ],
+     "info": "C'était à la bataille de Somb.",
+     "source": "https://lesoleil.sn/actualites/societe-fait-divers/ziarra-de-somb-loeuvre-de-maba-diakhou-ba-revisitee/",
+     "pas_avec": [
+      39
+     ]
+    },
+    {
+     "n": 35,
+     "niveau": "Moyen",
+     "q": "Quel grand lutteur sénégalais est sérère ?",
+     "bonne": "Yékini",
+     "fausses": [
+      "Roger Milla",
+      "Samuel Eto'o",
+      "Usain Bolt"
+     ],
+     "info": "Il vient de Bassoul, dans les îles du Saloum.",
+     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "pas_avec": [
+      1,
+      8
+     ]
+    },
+    {
+     "n": 36,
+     "niveau": "Rare",
+     "q": "Qu'annonce l'étoile Yoonir aux paysans ?",
+     "bonne": "Le début de la saison des semis",
+     "fausses": [
+      "La fin du monde",
+      "Le retour des pêcheurs",
+      "La naissance d'un roi"
+     ],
+     "info": "Son retour dans le ciel aidait à savoir quand semer.",
+     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "pas_avec": [
+      21
+     ]
+    },
+    {
+     "n": 37,
+     "niveau": "Rare",
+     "q": "Qui a été le dernier roi de l'ancien royaume du Sine ?",
+     "bonne": "Mahecor Diouf",
+     "fausses": [
+      "Lat Dior Diop",
+      "Samory Touré",
+      "Mansa Moussa"
+     ],
+     "info": "Il est enterré à Diakhao, dans la maison royale.",
+     "source": "https://au-senegal.com/mahecor-diouf-roi-du-sine,15626.html",
+     "pas_avec": [
+      17
+     ]
+    },
+    {
+     "n": 38,
+     "niveau": "Rare",
+     "q": "Quel est le singulier de « pangool » ?",
+     "bonne": "Fangool",
+     "fausses": [
+      "Bangool",
+      "Pangoolo",
+      "Mangool"
+     ],
+     "info": "En sérère, c'est souvent le début du mot qui change.",
+     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "pas_avec": [
+      29
+     ]
+    },
+    {
+     "n": 39,
+     "niveau": "Rare",
+     "q": "Quel roi du Sine a gagné la bataille de Somb, en 1867 ?",
+     "bonne": "Coumba Ndoffène Diouf",
+     "fausses": [
+      "Mahecor Diouf",
+      "Lat Dior Diop",
+      "Janke Waali Sané"
+     ],
+     "info": "Un autre roi, plus tard, a porté le même nom.",
+     "source": "https://lesoleil.sn/actualites/societe-fait-divers/ziarra-de-somb-loeuvre-de-maba-diakhou-ba-revisitee/",
+     "pas_avec": [
+      34
+     ]
+    },
+    {
+     "n": 40,
+     "niveau": "Rare",
+     "q": "Selon la tradition, qui a été le premier roi guelwar du Sine ?",
+     "bonne": "Maïssa Waly Dione",
+     "fausses": [
+      "Soundiata Keïta",
+      "Biton Coulibaly",
+      "Tiramakhan Traoré"
+     ],
+     "info": "On l'écrit aussi Maysa Wali Jon.",
+     "source": "https://au-senegal.com/mbissel-premiere-capitale-du-royaume-du-sine-saloum,17886.html",
+     "pas_avec": [
+      46,
+      47
+     ]
+    },
+    {
+     "n": 41,
+     "niveau": "Rare",
+     "q": "Dans quel village fête-t-on le Raan ?",
+     "bonne": "À Tukar",
+     "fausses": [
+      "À Joal",
+      "À Nder",
+      "À Oussouye"
+     ],
+     "info": "C'est un jeudi, après la nouvelle lune d'avril.",
+     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "pas_avec": [
+      42
+     ]
+    },
+    {
+     "n": 42,
+     "niveau": "Rare",
+     "q": "Quel ancêtre honore-t-on à la fête du Raan ?",
+     "bonne": "Lamane Jegan Joof",
+     "fausses": [
+      "Ndiadiane Ndiaye",
+      "Soundiata Keïta",
+      "Kocc Barma Fall"
+     ],
+     "info": "Selon la tradition, c'est lui qui a fondé Tukar.",
+     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "pas_avec": [
+      41
+     ]
+    },
+    {
+     "n": 43,
+     "niveau": "Rare",
+     "q": "Comment les Sérères de langue cangin appellent-ils Dieu ?",
+     "bonne": "Koox",
+     "fausses": [
+      "Roog",
+      "Yalla",
+      "Nyame"
+     ],
+     "info": "Les Noons et les Nduts parlent des langues cangin.",
+     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "pas_avec": [
+      44
+     ]
+    },
+    {
+     "n": 44,
+     "niveau": "Rare",
+     "q": "Laquelle est une langue cangin, parlée par des Sérères ?",
+     "bonne": "Le noon",
+     "fausses": [
+      "Le fon",
+      "Le bambara",
+      "Le soninké"
+     ],
+     "info": "Il y a aussi le ndut, le saafi, le palor et le laala.",
+     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "pas_avec": [
+      43
+     ]
+    },
+    {
+     "n": 45,
+     "niveau": "Rare",
+     "q": "Avant les rois, qui était à la tête de la société sérère ?",
+     "bonne": "Le lamane",
+     "fausses": [
+      "Le damel",
+      "Le griot",
+      "Le capitaine"
+     ],
+     "info": "Il était maître des terres.",
+     "source": "https://fr.wikipedia.org/wiki/Sérères",
+     "pas_avec": []
+    },
+    {
+     "n": 46,
+     "niveau": "Rare",
+     "q": "Quelle dynastie, liée au Kaabu selon la tradition, a régné sur le Sine ?",
+     "bonne": "Les Guelwar",
+     "fausses": [
+      "Les Nyancho",
+      "Les Denianké",
+      "Les Bacili"
+     ],
+     "info": "Le pouvoir s'y transmettait par la mère.",
+     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "pas_avec": [
+      40
+     ]
+    },
+    {
+     "n": 47,
+     "niveau": "Rare",
+     "q": "Dans quel village se trouve le mausolée du premier roi du Sine ?",
+     "bonne": "À Mbissel",
+     "fausses": [
+      "À Nder",
+      "À Kabrousse",
+      "À Kangaba"
+     ],
+     "info": "Selon la tradition, Mbissel a été la première capitale du Sine.",
+     "source": "https://au-senegal.com/mbissel-premiere-capitale-du-royaume-du-sine-saloum,17886.html",
+     "pas_avec": [
+      40
+     ]
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que le « junjung » ?",
+     "bonne": "Le tambour royal",
+     "fausses": [
+      "Le trône en or",
+      "La pirogue du roi",
+      "Le bonnet du prêtre"
+     ],
+     "info": "Il annonçait la présence du roi ou appelait le peuple.",
+     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "pas_avec": []
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "Que veut dire « Mbind Diogoye », la maison d'enfance de Senghor ?",
+     "bonne": "La maison du lion",
+     "fausses": [
+      "La maison du riz",
+      "La maison des étoiles",
+      "La maison du roi"
+     ],
+     "info": "Diogoye était aussi un prénom de son père.",
+     "source": "https://www.seneplus.com/article/joal-la-maison-denfance-de-senghor-tombe-dans-loubli",
+     "pas_avec": [
+      22
+     ]
+    },
+    {
+     "n": 50,
+     "niveau": "Rare",
+     "q": "Qui était le « grand Diaraf » au royaume du Sine ?",
+     "bonne": "Le grand conseiller du roi",
+     "fausses": [
+      "Le chef des pêcheurs",
+      "Le gardien du sel",
+      "Le cuisinier de la reine"
+     ],
+     "info": "C'était la deuxième personnalité du royaume.",
+     "source": "https://lesoleil.sn/actualites/societe-fait-divers/le-diaraf-la-deuxieme-personnalite-du-royaume-4-4/",
+     "pas_avec": []
+    }
+   ]
+  },
+  {
+   "id": "diolas",
+   "nom": "Diolas",
+   "drapeaux": [
+    "SN",
+    "GM",
+    "GW"
+   ],
+   "video": "DcjFYWy2eCU",
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Dans quelle région du Sénégal vivent surtout les Diolas ?",
+     "bonne": "En Casamance",
+     "fausses": [
+      "Au Fouta-Toro",
+      "À Saint-Louis",
+      "Dans le Ferlo"
+     ],
+     "info": "On en trouve aussi en Gambie et en Guinée-Bissau.",
+     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "pas_avec": [
+      34,
+      35
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Quelle culture est au cœur de la vie diola ?",
+     "bonne": "Le riz",
+     "fausses": [
+      "Le blé",
+      "Le cacao",
+      "Le thé"
+     ],
+     "info": "Ils le cultivent dans des rizières inondées par la pluie.",
+     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "pas_avec": []
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Qui était Aline Sitoé Diatta ?",
+     "bonne": "Une femme qui a résisté aux colons",
+     "fausses": [
+      "Une chanteuse de Dakar",
+      "Une reine du Waalo",
+      "Une championne de lutte"
+     ],
+     "info": "Elle est toujours une grande héroïne pour les Diolas.",
+     "source": "https://fr.wikipedia.org/wiki/Aline_Sitoé_Diatta",
+     "pas_avec": []
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Comment s'appelle Dieu chez les Diolas ?",
+     "bonne": "Ata Emit",
+     "fausses": [
+      "Roog",
+      "Mawu",
+      "Maa Ngala"
+     ],
+     "info": "Son nom est lié au ciel et à la pluie.",
+     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "pas_avec": []
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "À quoi sert une case à impluvium ?",
+     "bonne": "À recueillir l'eau de pluie",
+     "fausses": [
+      "À fumer le poisson",
+      "À garder les pirogues",
+      "À forger le fer"
+     ],
+     "info": "L'eau du toit tombe dans un bassin au centre de la maison.",
+     "source": "https://www.voyage-senegal.com/guide/region/casamance",
+     "pas_avec": [
+      50
+     ]
+    },
+    {
+     "n": 6,
+     "niveau": "Facile",
+     "q": "Qu'est-ce que l'ekonting ?",
+     "bonne": "Un luth en calebasse",
+     "fausses": [
+      "Un masque à cornes",
+      "Un plat de riz",
+      "Une danse de lutte"
+     ],
+     "info": "On l'écrit aussi akonting.",
+     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "pas_avec": [
+      21
+     ]
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "De quoi est fait le costume du Kumpo ?",
+     "bonne": "De fibres de palmier",
+     "fausses": [
+      "De plumes d'autruche",
+      "De peau de lion",
+      "De pagnes en soie"
+     ],
+     "info": "Le plus souvent du rônier. Les Baïnouks revendiquent aussi ce masque.",
+     "source": "https://fr.wikipedia.org/wiki/Kumpo",
+     "pas_avec": [
+      23
+     ]
+    },
+    {
+     "n": 8,
+     "niveau": "Facile",
+     "q": "Avec quel peuple les Diolas sont-ils cousins à plaisanterie ?",
+     "bonne": "Les Sérères",
+     "fausses": [
+      "Les Zoulous",
+      "Les Kabyles",
+      "Les Haoussas"
+     ],
+     "info": "Une légende raconte l'histoire de deux sœurs séparées en mer.",
+     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "pas_avec": [
+      49
+     ]
+    },
+    {
+     "n": 9,
+     "niveau": "Facile",
+     "q": "Quelle couleur porte toujours le roi d'Oussouye ?",
+     "bonne": "Le rouge",
+     "fausses": [
+      "Le bleu",
+      "Le vert",
+      "Le blanc"
+     ],
+     "info": "C'est la couleur du pouvoir.",
+     "source": "https://www.au-senegal.com/le-roi-d-oussouye,2085.html?lang=fr",
+     "pas_avec": []
+    },
+    {
+     "n": 10,
+     "niveau": "Facile",
+     "q": "Quel moyen de transport porte le nom d'Aline Sitoé Diatta ?",
+     "bonne": "Le bateau Dakar-Ziguinchor",
+     "fausses": [
+      "L'avion Dakar-Banjul",
+      "Le train Dakar-Bamako",
+      "Le bus Thiès-Kaolack"
+     ],
+     "info": "Il fait la liaison depuis 2008.",
+     "source": "https://fr.wikipedia.org/wiki/Aline_Sitoé_Diatta",
+     "pas_avec": []
+    },
+    {
+     "n": 11,
+     "niveau": "Facile",
+     "q": "Quelle boisson les Diolas récoltent-ils sur les palmiers ?",
+     "bonne": "Le vin de palme",
+     "fausses": [
+      "Le café",
+      "Le jus de canne",
+      "Le lait de coco"
+     ],
+     "info": "En diola, on l'appelle « bunuk ».",
+     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "pas_avec": [
+      37
+     ]
+    },
+    {
+     "n": 12,
+     "niveau": "Facile",
+     "q": "Les Diolas et les Dioulas, est-ce le même peuple ?",
+     "bonne": "Non, ce sont deux peuples différents",
+     "fausses": [
+      "Oui, seul l'accent change",
+      "Oui, depuis 1960",
+      "Oui, mais en Gambie seulement"
+     ],
+     "info": "Les Dioulas sont connus pour le commerce, les Diolas pour le riz.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": []
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "Dans quel village est née Aline Sitoé Diatta ?",
+     "bonne": "Kabrousse",
+     "fausses": [
+      "Mlomp",
+      "Enampore",
+      "Kafountine"
+     ],
+     "info": "Elle est née vers 1920.",
+     "source": "https://fr.wikipedia.org/wiki/Aline_Sitoé_Diatta",
+     "pas_avec": [
+      14
+     ]
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "Quel était le surnom d'Aline Sitoé Diatta ?",
+     "bonne": "La Dame de Kabrousse",
+     "fausses": [
+      "La Lionne du Sine",
+      "La Reine du riz",
+      "La Mère du Fogny"
+     ],
+     "info": "Kabrousse est son village.",
+     "source": "https://fr.wikipedia.org/wiki/Aline_Sitoé_Diatta",
+     "pas_avec": [
+      13
+     ]
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "Dans quelle ville du Mali Aline Sitoé Diatta a-t-elle été déportée ?",
+     "bonne": "Tombouctou",
+     "fausses": [
+      "Bamako",
+      "Ségou",
+      "Mopti"
+     ],
+     "info": "Elle y est morte en 1944, à 24 ans.",
+     "source": "https://fr.wikipedia.org/wiki/Aline_Sitoé_Diatta",
+     "pas_avec": [
+      40
+     ]
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "En quelle année Aline Sitoé Diatta a-t-elle été arrêtée ?",
+     "bonne": "En 1943",
+     "fausses": [
+      "En 1886",
+      "En 1914",
+      "En 1960"
+     ],
+     "info": "L'administration coloniale l'accusait de pousser le peuple à désobéir.",
+     "source": "https://fr.wikipedia.org/wiki/Aline_Sitoé_Diatta",
+     "pas_avec": []
+    },
+    {
+     "n": 17,
+     "niveau": "Moyen",
+     "q": "Comment les Diolas se nomment-ils eux-mêmes ?",
+     "bonne": "Ajamaat",
+     "fausses": [
+      "Haalpulaar",
+      "Imazighen",
+      "Manjaku"
+     ],
+     "info": "Le mot veut dire « être humain ».",
+     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "pas_avec": [
+      36
+     ]
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Quel instrument américain ressemble beaucoup à l'ekonting ?",
+     "bonne": "Le banjo",
+     "fausses": [
+      "Le saxophone",
+      "L'harmonica",
+      "La batterie"
+     ],
+     "info": "Des chercheurs voient l'ekonting comme un ancêtre du banjo.",
+     "source": "https://www.npr.org/2011/08/23/139880625/the-banjos-roots-reconsidered",
+     "pas_avec": [
+      38,
+      39
+     ]
+    },
+    {
+     "n": 19,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le « bukut » ?",
+     "bonne": "La grande initiation des garçons",
+     "fausses": [
+      "La fête du nouveau riz",
+      "Le marché du dimanche",
+      "Le mariage du roi"
+     ],
+     "info": "Elle se passe en partie dans le bois sacré.",
+     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "pas_avec": [
+      20
+     ]
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "Combien de temps passe au moins entre deux bukut dans un village ?",
+     "bonne": "Une vingtaine d'années",
+     "fausses": [
+      "Une seule année",
+      "Environ cinq ans",
+      "Plus d'un siècle"
+     ],
+     "info": "Certains villages ont attendu plus de 40 ans.",
+     "source": "https://au-senegal.com/le-boukout-en-pays-diola,2318.html",
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Combien de cordes a l'ekonting ?",
+     "bonne": "Trois",
+     "fausses": [
+      "Une",
+      "Huit",
+      "Vingt-et-une"
+     ],
+     "info": "C'est le luth traditionnel des Diolas.",
+     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "pas_avec": [
+      6,
+      47
+     ]
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le « bougarabou » ?",
+     "bonne": "Un tambour",
+     "fausses": [
+      "Une flûte",
+      "Un chapeau",
+      "Une pirogue"
+     ],
+     "info": "Aujourd'hui, un joueur en frappe souvent plusieurs à la fois.",
+     "source": "https://en.wikipedia.org/wiki/Bougarabou",
+     "pas_avec": []
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "Comment le Kumpo danse-t-il ?",
+     "bonne": "Il tourne autour d'un bâton",
+     "fausses": [
+      "Il marche sur des échasses",
+      "Il saute dans le feu",
+      "Il danse couché"
+     ],
+     "info": "Le bâton sort du haut de son costume.",
+     "source": "https://fr.wikipedia.org/wiki/Kumpo",
+     "pas_avec": [
+      7
+     ]
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Que tient toujours le roi d'Oussouye à la main ?",
+     "bonne": "Un petit balai de paille",
+     "fausses": [
+      "Une épée en or",
+      "Une calebasse d'eau",
+      "Une lance de fer"
+     ],
+     "info": "C'est le symbole de sa puissance.",
+     "source": "https://www.au-senegal.com/le-roi-d-oussouye,2085.html?lang=fr",
+     "pas_avec": []
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "À quoi sert le riz des champs du roi d'Oussouye ?",
+     "bonne": "À aider ceux qui en ont besoin",
+     "fausses": [
+      "À payer des soldats",
+      "À être vendu à Dakar",
+      "À nourrir ses chevaux"
+     ],
+     "info": "Cette récolte n'est pas à vendre.",
+     "source": "https://www.seneweb.com/fr/news/Societe/oussouye-dans-l-rsquo-antichambre-d-rsqu_n_421215.html",
+     "pas_avec": []
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "Pour quelles maisons le village de Mlomp est-il célèbre ?",
+     "bonne": "Des maisons en terre à étage",
+     "fausses": [
+      "Des maisons sur l'eau",
+      "Des tours en verre",
+      "Des cases sous la terre"
+     ],
+     "info": "Elles sont rares en Afrique de l'Ouest.",
+     "source": "https://www.routard.com/fr/guide/afrique/senegal/casamance/oussouye",
+     "pas_avec": []
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "À quoi sert le « kajando » ?",
+     "bonne": "À travailler la rizière",
+     "fausses": [
+      "À pêcher la crevette",
+      "À grimper aux arbres",
+      "À battre le tambour"
+     ],
+     "info": "C'est un outil fabriqué sur place, appelé aussi kadiandou.",
+     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "pas_avec": []
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce qui est particulier dans la société diola traditionnelle ?",
+     "bonne": "Elle n'a pas de castes",
+     "fausses": [
+      "Elle n'a pas d'anciens",
+      "Elle n'a pas de villages",
+      "Elle n'a pas de fêtes"
+     ],
+     "info": "Les grandes décisions se prennent avec le conseil des anciens.",
+     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que les « bakin » ?",
+     "bonne": "Des esprits protecteurs",
+     "fausses": [
+      "Des filets de pêche",
+      "Des grains de riz",
+      "Des chefs de guerre"
+     ],
+     "info": "Ils protègent les familles, les villages et les rizières.",
+     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "pas_avec": []
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "Comment appelle-t-on aussi les Diolas en Guinée-Bissau ?",
+     "bonne": "Les Floups",
+     "fausses": [
+      "Les Bijagos",
+      "Les Balantes",
+      "Les Papels"
+     ],
+     "info": "On dit aussi Felupes.",
+     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "pas_avec": []
+    },
+    {
+     "n": 31,
+     "niveau": "Moyen",
+     "q": "Laquelle est une branche du peuple diola ?",
+     "bonne": "Les Blouf",
+     "fausses": [
+      "Les Noon",
+      "Les Wodaabe",
+      "Les Lébous"
+     ],
+     "info": "Les Kassa en sont une autre.",
+     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "pas_avec": []
+    },
+    {
+     "n": 32,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce qui est interdit dans la lutte diola traditionnelle ?",
+     "bonne": "Frapper avec les poings",
+     "fausses": [
+      "Porter des bracelets",
+      "Lutter entre villages",
+      "Se faire encourager"
+     ],
+     "info": "Les villages s'affrontent par tranches d'âge.",
+     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "pas_avec": []
+    },
+    {
+     "n": 33,
+     "niveau": "Moyen",
+     "q": "Quel parler diola fait partie des langues nationales du Sénégal ?",
+     "bonne": "Le fogny",
+     "fausses": [
+      "Le créole",
+      "Le noon",
+      "Le pulaar"
+     ],
+     "info": "C'est le parler diola le plus répandu.",
+     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "pas_avec": []
+    },
+    {
+     "n": 34,
+     "niveau": "Moyen",
+     "q": "Quelle est la plus grande ville de Casamance ?",
+     "bonne": "Ziguinchor",
+     "fausses": [
+      "Oussouye",
+      "Bignona",
+      "Kolda"
+     ],
+     "info": "Elle est au bord du fleuve Casamance.",
+     "source": "https://en.wikipedia.org/wiki/Casamance",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 35,
+     "niveau": "Moyen",
+     "q": "Quelle station de Casamance est célèbre pour ses plages ?",
+     "bonne": "Cap Skirring",
+     "fausses": [
+      "Saly",
+      "Ngor",
+      "Toubab Dialaw"
+     ],
+     "info": "Elle est au bord de l'Atlantique, en Basse-Casamance.",
+     "source": "https://fr.wikipedia.org/wiki/Casamance",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 36,
+     "niveau": "Rare",
+     "q": "Que veut dire « ajamaat » ?",
+     "bonne": "Être humain",
+     "fausses": [
+      "Homme du riz",
+      "Enfant du fleuve",
+      "Peuple du roi"
+     ],
+     "info": "C'est par opposition à l'animal.",
+     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "pas_avec": [
+      17
+     ]
+    },
+    {
+     "n": 37,
+     "niveau": "Rare",
+     "q": "Que veut dire « bunuk » en diola ?",
+     "bonne": "Le vin de palme",
+     "fausses": [
+      "La rizière",
+      "La pluie",
+      "Le bois sacré"
+     ],
+     "info": "On le récolte en haut des palmiers.",
+     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "pas_avec": [
+      11
+     ]
+    },
+    {
+     "n": 38,
+     "niveau": "Rare",
+     "q": "Quel musicien diola de Gambie a fait connaître l'ekonting dans le monde ?",
+     "bonne": "Daniel Jatta",
+     "fausses": [
+      "Youssou N'Dour",
+      "Baaba Maal",
+      "Ismaël Lô"
+     ],
+     "info": "Il jouait de cet instrument comme son père.",
+     "source": "https://www.npr.org/2011/08/23/139880625/the-banjos-roots-reconsidered",
+     "pas_avec": [
+      18
+     ]
+    },
+    {
+     "n": 39,
+     "niveau": "Rare",
+     "q": "En quelle année l'ekonting a-t-il été présenté aux collectionneurs de banjos ?",
+     "bonne": "En 2000",
+     "fausses": [
+      "En 1900",
+      "En 1945",
+      "En 1970"
+     ],
+     "info": "C'était aux États-Unis, dans le Massachusetts.",
+     "source": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40600.pdf",
+     "pas_avec": [
+      18
+     ]
+    },
+    {
+     "n": 40,
+     "niveau": "Rare",
+     "q": "À combien d'années de détention Aline Sitoé Diatta a-t-elle été condamnée ?",
+     "bonne": "Dix ans",
+     "fausses": [
+      "Un an",
+      "Trois ans",
+      "Cinquante ans"
+     ],
+     "info": "Elle est morte moins d'un an après son arrivée à Tombouctou.",
+     "source": "https://seneplus.com/node/162449",
+     "pas_avec": [
+      15
+     ]
+    },
+    {
+     "n": 41,
+     "niveau": "Rare",
+     "q": "En quelle année le roi Sibiloumbaye Diédhiou est-il monté sur le trône ?",
+     "bonne": "En 2000",
+     "fausses": [
+      "En 1920",
+      "En 1960",
+      "En 2020"
+     ],
+     "info": "C'était le 17 janvier.",
+     "source": "https://en.wikipedia.org/wiki/King_of_Oussouye",
+     "pas_avec": []
+    },
+    {
+     "n": 42,
+     "niveau": "Rare",
+     "q": "De quelle maladie est morte Aline Sitoé Diatta en détention ?",
+     "bonne": "Du scorbut",
+     "fausses": [
+      "Du paludisme",
+      "De la grippe",
+      "De la variole"
+     ],
+     "info": "Cette maladie vient d'un manque de vitamine C.",
+     "source": "https://seneplus.com/node/162449",
+     "pas_avec": []
+    },
+    {
+     "n": 43,
+     "niveau": "Rare",
+     "q": "Quel village près d'Oussouye est connu pour sa poterie ?",
+     "bonne": "Edioungou",
+     "fausses": [
+      "Kansala",
+      "Kangaba",
+      "Tukar"
+     ],
+     "info": "Il se trouve à l'est d'Oussouye.",
+     "source": "https://au-senegal.com/la-casamance,026.html",
+     "pas_avec": []
+    },
+    {
+     "n": 44,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que l'« ejumba » ?",
+     "bonne": "Un masque d'initiation à cornes",
+     "fausses": [
+      "Un grenier de riz à étage",
+      "Un gâteau de riz au miel",
+      "Un grand tambour de bois"
+     ],
+     "info": "Il est tissé en fibres végétales.",
+     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "pas_avec": []
+    },
+    {
+     "n": 45,
+     "niveau": "Rare",
+     "q": "De quel ancien royaume diola viennent des cases à impluvium célèbres ?",
+     "bonne": "Bandial",
+     "fausses": [
+      "Kaabu",
+      "Cayor",
+      "Waalo"
+     ],
+     "info": "Le Sénégal les a proposées pour la liste de l'UNESCO.",
+     "source": "https://www.worldheritagesite.org/tentative/id/2076",
+     "pas_avec": []
+    },
+    {
+     "n": 46,
+     "niveau": "Rare",
+     "q": "Quels autres masques vont avec le Kumpo ?",
+     "bonne": "Le Samay et le Niasse",
+     "fausses": [
+      "Le Ciwara et le Komo",
+      "Le Gèlèdè et le Zangbeto",
+      "Le Simb et le Sabar"
+     ],
+     "info": "Le Samay invite les gens du village à venir.",
+     "source": "https://data.abuledu.org/wp/?LOM=23178",
+     "pas_avec": []
+    },
+    {
+     "n": 47,
+     "niveau": "Rare",
+     "q": "Avec quoi faisait-on autrefois les cordes de l'ekonting ?",
+     "bonne": "Des racines de palmier",
+     "fausses": [
+      "Des crins de cheval",
+      "Du fil de cuivre",
+      "Des fibres de coton"
+     ],
+     "info": "Aujourd'hui, on prend du fil de pêche en nylon.",
+     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "pas_avec": [
+      21
+     ]
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que le « bombolong » ?",
+     "bonne": "Un tambour à fente",
+     "fausses": [
+      "Un filet de pêche",
+      "Un collier de mariage",
+      "Un petit four"
+     ],
+     "info": "Il est taillé dans un tronc d'arbre.",
+     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "pas_avec": []
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "Dans la légende des deux sœurs, qui est l'ancêtre des Diolas ?",
+     "bonne": "Aguène",
+     "fausses": [
+      "Diambogne",
+      "Yennenga",
+      "Abla Pokou"
+     ],
+     "info": "Diambogne serait celle des Sérères.",
+     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "pas_avec": [
+      8
+     ]
+    },
+    {
+     "n": 50,
+     "niveau": "Rare",
+     "q": "Dans quel village a-t-on bâti en 1974 un campement en case à impluvium ?",
+     "bonne": "Enampore",
+     "fausses": [
+      "Mlomp",
+      "Kabrousse",
+      "Cap Skirring"
+     ],
+     "info": "Il a brûlé en 1987, puis il a été reconstruit.",
+     "source": "https://au-senegal.com/campement-villageois-d-enampore,084.html",
+     "pas_avec": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "manjaks",
+   "nom": "Manjaks",
+   "drapeaux": [
+    "GW",
+    "SN",
+    "GM"
+   ],
+   "video": "siaPaVU0Wpg",
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "De quel pays sont originaires les Manjaks ?",
+     "bonne": "De la Guinée-Bissau",
+     "fausses": [
+      "De la Côte d'Ivoire",
+      "Du Burkina Faso",
+      "De la Sierra Leone"
+     ],
+     "info": "Beaucoup vivent aussi au Sénégal et en Gambie.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": [
+      13,
+      31,
+      32,
+      33,
+      35
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Que veut dire « Man jaku » en langue manjak ?",
+     "bonne": "Je te dis",
+     "fausses": [
+      "Bon voyage",
+      "Mon frère",
+      "La mer"
+     ],
+     "info": "C'est de là que vient le nom du peuple.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": []
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "De quelle langue viennent les noms Gomes, Mendes et Pereira ?",
+     "bonne": "Du portugais",
+     "fausses": [
+      "De l'anglais",
+      "De l'arabe",
+      "De l'espagnol"
+     ],
+     "info": "Ils datent de l'époque de la colonisation.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": [
+      33
+     ]
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Pour quel savoir-faire les Manjaks sont-ils célèbres ?",
+     "bonne": "Le tissage des pagnes",
+     "fausses": [
+      "La taille du diamant",
+      "La poterie en verre",
+      "La sculpture sur glace"
+     ],
+     "info": "Le pagne manjak se porte aux grands moments de la vie.",
+     "source": "https://fullmoonafrica.org/blog/createurs-mode-casamance",
+     "pas_avec": []
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "Au Sénégal, comment s'écrit le nom Gomes ?",
+     "bonne": "Gomis",
+     "fausses": [
+      "Gueye",
+      "Gassama",
+      "Gaye"
+     ],
+     "info": "C'est le même nom des deux côtés de la frontière.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": [
+      36,
+      45
+     ]
+    },
+    {
+     "n": 6,
+     "niveau": "Facile",
+     "q": "Au Sénégal, comment s'écrit le nom Mendes ?",
+     "bonne": "Mendy",
+     "fausses": [
+      "Mané",
+      "Mbengue",
+      "Mbaye"
+     ],
+     "info": "En Gambie, on écrit aussi Mendez.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": [
+      7,
+      46
+     ]
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "Quel gardien de but sénégalais porte un nom très courant chez les Manjaks ?",
+     "bonne": "Édouard Mendy",
+     "fausses": [
+      "Sadio Mané",
+      "Kalidou Koulibaly",
+      "Ismaïla Sarr"
+     ],
+     "info": "Mendy est la forme sénégalaise de Mendes.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": [
+      6,
+      46
+     ]
+    },
+    {
+     "n": 8,
+     "niveau": "Facile",
+     "q": "À quelles occasions sort-on le pagne manjak ?",
+     "bonne": "Naissances, mariages et funérailles",
+     "fausses": [
+      "Seulement le dimanche",
+      "Seulement à la pêche",
+      "Jamais, on le garde caché"
+     ],
+     "info": "Il accompagne la vie du début à la fin.",
+     "source": "http://pagnific.com/le-manjak-pagne-tisse-du-peuple-manjak",
+     "pas_avec": []
+    },
+    {
+     "n": 9,
+     "niveau": "Facile",
+     "q": "En quelle matière est fait le pagne manjak traditionnel ?",
+     "bonne": "En coton",
+     "fausses": [
+      "En cuir",
+      "En raphia",
+      "En plastique"
+     ],
+     "info": "Il est doux, souple et épais.",
+     "source": "http://pagnific.com/le-manjak-pagne-tisse-du-peuple-manjak",
+     "pas_avec": []
+    },
+    {
+     "n": 10,
+     "niveau": "Facile",
+     "q": "Quelle culture était au cœur de l'économie manjak ?",
+     "bonne": "Le riz",
+     "fausses": [
+      "Le blé",
+      "Le cacao",
+      "Le raisin"
+     ],
+     "info": "On le cultive dans des champs gagnés sur la mangrove.",
+     "source": "https://en.wikipedia.org/wiki/Manjak_people",
+     "pas_avec": [
+      26
+     ]
+    },
+    {
+     "n": 11,
+     "niveau": "Facile",
+     "q": "Qui tisse le pagne manjak, selon la tradition ?",
+     "bonne": "Les hommes",
+     "fausses": [
+      "Les enfants",
+      "Les reines",
+      "Les prêtres"
+     ],
+     "info": "Le savoir se transmet de père en fils.",
+     "source": "http://pagnific.com/le-manjak-pagne-tisse-du-peuple-manjak",
+     "pas_avec": []
+    },
+    {
+     "n": 12,
+     "niveau": "Facile",
+     "q": "Dans quel pays d'Europe trouve-t-on une grande communauté manjak ?",
+     "bonne": "En France",
+     "fausses": [
+      "En Pologne",
+      "En Norvège",
+      "En Grèce"
+     ],
+     "info": "Il y en a aussi au Portugal et en Espagne.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": []
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "Dans quelle région de Guinée-Bissau vivent surtout les Manjaks ?",
+     "bonne": "Cacheu",
+     "fausses": [
+      "Gabou",
+      "Bafata",
+      "Tombali"
+     ],
+     "info": "C'est sur la côte, au nord du pays.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "Quel village de Casamance porte le nom du peuple manjak ?",
+     "bonne": "Santhiaba Manjaque",
+     "fausses": [
+      "Cap Skirring",
+      "Kafountine",
+      "Bignona"
+     ],
+     "info": "On parle aussi manjak à Mandina Manjaque et à Mpack.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": []
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "Au Sénégal, comment s'écrit le nom Pereira ?",
+     "bonne": "Preira",
+     "fausses": [
+      "Pouye",
+      "Perrin",
+      "Pire"
+     ],
+     "info": "En Gambie, on écrit Prera.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": []
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "À quel nom de Guinée-Bissau correspond le nom sénégalais Basse ?",
+     "bonne": "Vaz",
+     "fausses": [
+      "Lopes",
+      "Silva",
+      "Correia"
+     ],
+     "info": "En Gambie, il devient Bass.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": [
+      30
+     ]
+    },
+    {
+     "n": 17,
+     "niveau": "Moyen",
+     "q": "Au Sénégal, comment s'écrit le nom Silva ?",
+     "bonne": "Sylva",
+     "fausses": [
+      "Sylla",
+      "Sall",
+      "Seck"
+     ],
+     "info": "On l'écrit aussi comme ça en Gambie.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": []
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Au Sénégal, comment s'écrit le nom Correia ?",
+     "bonne": "Correa",
+     "fausses": [
+      "Kora",
+      "Coly",
+      "Corr"
+     ],
+     "info": "Un seul petit « i » de différence.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": []
+    },
+    {
+     "n": 19,
+     "niveau": "Moyen",
+     "q": "Selon la légende, qui a appris le tissage à un homme manjak ?",
+     "bonne": "Un esprit",
+     "fausses": [
+      "Un roi portugais",
+      "Un marchand arabe",
+      "Une araignée"
+     ],
+     "info": "L'homme a ensuite transmis ce secret aux autres.",
+     "source": "http://pagnific.com/le-manjak-pagne-tisse-du-peuple-manjak",
+     "pas_avec": [
+      39
+     ]
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "Comment obtient-on un grand pagne manjak ?",
+     "bonne": "On coud plusieurs bandes tissées",
+     "fausses": [
+      "On peint une grande toile",
+      "On colle des feuilles",
+      "On découpe un rouleau de soie"
+     ],
+     "info": "Les bandes sont étroites et tissées à la main.",
+     "source": "https://fullmoonafrica.org/blog/createurs-mode-casamance",
+     "pas_avec": [
+      41
+     ]
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Au Sénégal, comment appelle-t-on le pagne tissé manjak ?",
+     "bonne": "Sëru rabal",
+     "fausses": [
+      "Bogolan",
+      "Kenté",
+      "Wax"
+     ],
+     "info": "« Sëru » veut dire pagne en wolof.",
+     "source": "https://kaolackcreations.com/index.php/2019/11/16/les-tissus-africains-on-en-parle-le-pagne-mandjak/",
+     "pas_avec": []
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "Quel royaume réunissait les chefferies manjaks ?",
+     "bonne": "Le royaume de Bassarel",
+     "fausses": [
+      "Le royaume du Sine",
+      "Le royaume de Kong",
+      "Le royaume du Cayor"
+     ],
+     "info": "Il se trouve en Guinée-Bissau.",
+     "source": "https://en.wikipedia.org/wiki/Manjak_people",
+     "pas_avec": [
+      23
+     ]
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "Comment appelait-on le souverain de Bassarel ?",
+     "bonne": "Le roi des rois",
+     "fausses": [
+      "Le roi soleil",
+      "Le fils du lion",
+      "Le maître du feu"
+     ],
+     "info": "D'autres rois manjaks reconnaissaient son autorité.",
+     "source": "http://ceas.iscte.pt/etnografica/docs/vol_06/N1/Vol_vi_N1_93-112.pdf",
+     "pas_avec": [
+      22
+     ]
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce qu'un « régulo » ?",
+     "bonne": "Un roi ou un chef local",
+     "fausses": [
+      "Un tisserand",
+      "Un pêcheur",
+      "Un danseur masqué"
+     ],
+     "info": "Le mot s'utilise encore en Guinée-Bissau.",
+     "source": "http://ceas.iscte.pt/etnografica/docs/vol_06/N1/Vol_vi_N1_93-112.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "Sur quelle île de Guinée-Bissau parle-t-on manjak ?",
+     "bonne": "Pecixe",
+     "fausses": [
+      "Gorée",
+      "Zanzibar",
+      "Bubaque"
+     ],
+     "info": "Sa voisine, l'île de Jeta, est aussi manjak.",
+     "source": "https://en.wikipedia.org/wiki/Pecixe",
+     "pas_avec": [
+      49
+     ]
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce qu'une « bolanha » ?",
+     "bonne": "Une rizière dans la mangrove",
+     "fausses": [
+      "Une pirogue pour la mer",
+      "Un marché sur la plage",
+      "Une robe de cérémonie"
+     ],
+     "info": "Des digues empêchent l'eau de mer d'entrer.",
+     "source": "https://en.wikipedia.org/wiki/Manjak_people",
+     "pas_avec": [
+      10
+     ]
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "Que représentent les poteaux de bois sculptés des autels manjaks ?",
+     "bonne": "Les ancêtres",
+     "fausses": [
+      "Les pays voisins",
+      "Les poissons du fleuve",
+      "Les jours de la semaine"
+     ],
+     "info": "On les appelle « pitchap ».",
+     "source": "https://en.wikipedia.org/wiki/Manjak_people",
+     "pas_avec": []
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "Quel peuple est très proche des Manjaks par la langue ?",
+     "bonne": "Les Mancagnes",
+     "fausses": [
+      "Les Touaregs",
+      "Les Peuls",
+      "Les Haoussas"
+     ],
+     "info": "Les Papels aussi parlent une langue proche.",
+     "source": "http://ceas.iscte.pt/etnografica/docs/vol_06/N1/Vol_vi_N1_93-112.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Quel cinéaste au nom manjak a réalisé « Félicité » ?",
+     "bonne": "Alain Gomis",
+     "fausses": [
+      "Ousmane Sembène",
+      "Djibril Diop Mambéty",
+      "Souleymane Cissé"
+     ],
+     "info": "Son film a gagné le grand prix du FESPACO en 2017.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": [
+      45
+     ]
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "Quel président de Guinée-Bissau est né à Calequisse, en pays manjak ?",
+     "bonne": "José Mário Vaz",
+     "fausses": [
+      "Amílcar Cabral",
+      "Léopold Sédar Senghor",
+      "Abdou Diouf"
+     ],
+     "info": "Il a dirigé le pays de 2014 à 2020.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": [
+      16,
+      44
+     ]
+    },
+    {
+     "n": 31,
+     "niveau": "Moyen",
+     "q": "Qui a mené la lutte pour l'indépendance de la Guinée-Bissau ?",
+     "bonne": "Amílcar Cabral",
+     "fausses": [
+      "Nelson Mandela",
+      "Thomas Sankara",
+      "Kwame Nkrumah"
+     ],
+     "info": "Il a été tué en janvier 1973, quelques mois avant l'indépendance.",
+     "source": "https://fr.wikipedia.org/wiki/Amílcar_Cabral",
+     "pas_avec": [
+      1,
+      32
+     ]
+    },
+    {
+     "n": 32,
+     "niveau": "Moyen",
+     "q": "En quelle année la Guinée-Bissau a-t-elle proclamé son indépendance ?",
+     "bonne": "En 1973",
+     "fausses": [
+      "En 1945",
+      "En 1960",
+      "En 1990"
+     ],
+     "info": "C'était le 24 septembre.",
+     "source": "https://uniogbis.unmissions.org/en/main-data",
+     "pas_avec": [
+      1,
+      31
+     ]
+    },
+    {
+     "n": 33,
+     "niveau": "Moyen",
+     "q": "Quelle est la langue officielle de la Guinée-Bissau ?",
+     "bonne": "Le portugais",
+     "fausses": [
+      "Le français",
+      "L'anglais",
+      "L'arabe"
+     ],
+     "info": "Dans la rue, on entend surtout le créole.",
+     "source": "https://fr.wikipedia.org/wiki/Guinée-Bissau",
+     "pas_avec": [
+      1,
+      3
+     ]
+    },
+    {
+     "n": 34,
+     "niveau": "Moyen",
+     "q": "En 1959, quels travailleurs ont fait grève à Pidjiguiti, à Bissau ?",
+     "bonne": "Les dockers du port",
+     "fausses": [
+      "Les tisserands",
+      "Les instituteurs",
+      "Les cheminots"
+     ],
+     "info": "La police a tiré sur eux. Beaucoup de ces dockers étaient manjaks.",
+     "source": "https://en.wikipedia.org/wiki/Manjak_people",
+     "pas_avec": [
+      35,
+      40
+     ]
+    },
+    {
+     "n": 35,
+     "niveau": "Moyen",
+     "q": "Quel jour la Guinée-Bissau rend-elle hommage aux dockers tués en 1959 ?",
+     "bonne": "Le 3 août",
+     "fausses": [
+      "Le 1er janvier",
+      "Le 8 mars",
+      "Le 25 décembre"
+     ],
+     "info": "C'est un jour férié dans le pays.",
+     "source": "https://en.wikipedia.org/wiki/Pidjiguiti_massacre",
+     "pas_avec": [
+      1,
+      34,
+      40
+     ]
+    },
+    {
+     "n": 36,
+     "niveau": "Rare",
+     "q": "En Gambie, comment s'écrit le nom Gomes ?",
+     "bonne": "Gomez",
+     "fausses": [
+      "Gomis",
+      "Gambo",
+      "Gaam"
+     ],
+     "info": "Au Sénégal, c'est Gomis.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": [
+      5
+     ]
+    },
+    {
+     "n": 37,
+     "niveau": "Rare",
+     "q": "Quel nom sénégalais correspond à Lopes ?",
+     "bonne": "Lopy",
+     "fausses": [
+      "Lo",
+      "Ly",
+      "Lam"
+     ],
+     "info": "Un même nom, deux écritures.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": []
+    },
+    {
+     "n": 38,
+     "niveau": "Rare",
+     "q": "Quel nom de Guinée-Bissau correspond à Ndiaye au Sénégal et Njie en Gambie ?",
+     "bonne": "Injai",
+     "fausses": [
+      "Indira",
+      "Ialá",
+      "Embaló"
+     ],
+     "info": "Un même nom, trois écritures.",
+     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "pas_avec": []
+    },
+    {
+     "n": 39,
+     "niveau": "Rare",
+     "q": "De quel village était le premier tisserand manjak, selon la légende ?",
+     "bonne": "Kalëkis",
+     "fausses": [
+      "Kabrousse",
+      "Kansala",
+      "Kirina"
+     ],
+     "info": "Le secret du tissage serait parti de là.",
+     "source": "http://pagnific.com/le-manjak-pagne-tisse-du-peuple-manjak",
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 40,
+     "niveau": "Rare",
+     "q": "Quel monument de Bissau honore les dockers de 1959 ?",
+     "bonne": "La Main de Timba",
+     "fausses": [
+      "La Porte du Soleil",
+      "La Tour des Rois",
+      "Le Lion de Cacheu"
+     ],
+     "info": "Il a la forme d'un grand poing noir.",
+     "source": "https://www.atlasobscura.com/places/hand-of-timba",
+     "pas_avec": [
+      34,
+      35
+     ]
+    },
+    {
+     "n": 41,
+     "niveau": "Rare",
+     "q": "Combien de bandes coud-on souvent pour faire un pagne manjak ?",
+     "bonne": "Six",
+     "fausses": [
+      "Une",
+      "Deux",
+      "Cinquante"
+     ],
+     "info": "Chaque bande est tissée à la main, à part.",
+     "source": "https://marketplace.anka.africa/article/pme-002-woven-cotton-manjak-loincloth-160-140-cm-manjak-fabric-multicolour/EASMB3E",
+     "pas_avec": [
+      20
+     ]
+    },
+    {
+     "n": 42,
+     "niveau": "Rare",
+     "q": "Quelle styliste de Dakar utilise le pagne tissé dans ses collections ?",
+     "bonne": "Adama Paris",
+     "fausses": [
+      "Coco Chanel",
+      "Stella McCartney",
+      "Vivienne Westwood"
+     ],
+     "info": "La créatrice Aïssa Dione l'utilise aussi pour la décoration.",
+     "source": "https://lepetitjournal.com/dakar/comprendre-senegal/le-pagne-tisse-manjak-un-precieux-savoir-faire-artisanal-264492",
+     "pas_avec": []
+    },
+    {
+     "n": 43,
+     "niveau": "Rare",
+     "q": "Quel grand musée possède un tissu manjak venu de Calequisse ?",
+     "bonne": "Le Metropolitan Museum de New York",
+     "fausses": [
+      "Le musée du Louvre à Paris",
+      "Le musée du Prado à Madrid",
+      "Le musée de l'Ermitage en Russie"
+     ],
+     "info": "Ce tissu date des années 1960.",
+     "source": "https://www.metmuseum.org/toah/works-of-art/2009.259",
+     "pas_avec": []
+    },
+    {
+     "n": 44,
+     "niveau": "Rare",
+     "q": "Quel record politique José Mário Vaz détient-il en Guinée-Bissau ?",
+     "bonne": "Premier président élu à finir son mandat",
+     "fausses": [
+      "Plus jeune président d'Afrique",
+      "Président élu sept fois",
+      "Premier roi devenu président"
+     ],
+     "info": "Il a été président de 2014 à 2020.",
+     "source": "https://www.rtp.pt/noticias/mundo/ex-pr-da-guine-bissau-jose-mario-vaz-adere-ao-movimento-para-a-alternancia-democratica_n1434755",
+     "pas_avec": [
+      30
+     ]
+    },
+    {
+     "n": 45,
+     "niveau": "Rare",
+     "q": "Combien de fois Alain Gomis a-t-il gagné l'Étalon d'or du FESPACO ?",
+     "bonne": "Deux fois",
+     "fausses": [
+      "Jamais",
+      "Cinq fois",
+      "Dix fois"
+     ],
+     "info": "Pour « Tey » en 2013 et « Félicité » en 2017.",
+     "source": "https://seneplus.com/node/98019",
+     "pas_avec": [
+      5,
+      29
+     ]
+    },
+    {
+     "n": 46,
+     "niveau": "Rare",
+     "q": "Avec quel club Édouard Mendy a-t-il gagné la Ligue des champions en 2021 ?",
+     "bonne": "Chelsea",
+     "fausses": [
+      "Barcelone",
+      "Le Real Madrid",
+      "Le Bayern Munich"
+     ],
+     "info": "Il était le gardien de but de l'équipe.",
+     "source": "https://fr.wikipedia.org/wiki/Édouard_Mendy",
+     "pas_avec": [
+      6,
+      7
+     ]
+    },
+    {
+     "n": 47,
+     "niveau": "Rare",
+     "q": "Où le roi de Bassarel a-t-il été déporté en 1914 ?",
+     "bonne": "À São Tomé",
+     "fausses": [
+      "Au Gabon",
+      "En Martinique",
+      "À Lisbonne"
+     ],
+     "info": "L'armée coloniale avait détruit sa cour.",
+     "source": "http://ceas.iscte.pt/etnografica/docs/vol_06/N1/Vol_vi_N1_93-112.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que la « kakanda » ?",
+     "bonne": "La lignée de la mère",
+     "fausses": [
+      "Une danse de guerre",
+      "Un grenier à riz",
+      "Une fête de pêche"
+     ],
+     "info": "Près des palais, on groupe les statues par lignée.",
+     "source": "http://ceas.iscte.pt/etnografica/docs/vol_06/N1/Vol_vi_N1_93-112.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "Quelle île se trouve juste à l'ouest de Pecixe ?",
+     "bonne": "Jeta",
+     "fausses": [
+      "Gorée",
+      "Carabane",
+      "Santiago"
+     ],
+     "info": "On y parle aussi manjak.",
+     "source": "https://en.wikipedia.org/wiki/Pecixe",
+     "pas_avec": [
+      25
+     ]
+    },
+    {
+     "n": 50,
+     "niveau": "Rare",
+     "q": "Dans quel groupe de langues classe-t-on le manjak ?",
+     "bonne": "Les langues bak",
+     "fausses": [
+      "Les langues mandé",
+      "Les langues bantoues",
+      "Les langues berbères"
+     ],
+     "info": "Le diola et le balante sont aussi dans ce groupe.",
+     "source": "http://ceas.iscte.pt/etnografica/docs/vol_06/N1/Vol_vi_N1_93-112.pdf",
+     "pas_avec": []
+    }
+   ]
   }
  ]
 }
