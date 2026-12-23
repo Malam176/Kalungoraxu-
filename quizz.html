@@ -531,7 +531,9 @@
         "takamtikou.bnf.fr": "Takam Tikou, BnF", "dspace.uac.bj": "Université d'Abomey-Calavi", "memoireonline.com": "Mémoire Online", "ndarinfo.com": "Ndarinfo", "universalis.fr": "Encyclopædia Universalis",
         "pastemagazine.com": "Paste Magazine", "letemps.ch": "Le Temps", "repository.kulib.kyoto-u.ac.jp": "Université de Kyoto", "voyage-senegal.com": "Voyage Sénégal", "seneweb.com": "Seneweb", "routard.com": "Le Routard",
         "worldheritagesite.org": "World Heritage Site", "data.abuledu.org": "AbulÉdu", "kaolackcreations.com": "Kaolack Créations", "uniogbis.unmissions.org": "Nations unies (Guinée-Bissau)", "atlasobscura.com": "Atlas Obscura",
-        "marketplace.anka.africa": "ANKA", "metmuseum.org": "Metropolitan Museum of Art", "rtp.pt": "RTP (Portugal)", "acgroupvoyages.com": "AC Group Voyages"
+        "marketplace.anka.africa": "ANKA", "metmuseum.org": "Metropolitan Museum of Art", "rtp.pt": "RTP (Portugal)", "acgroupvoyages.com": "AC Group Voyages",
+        "accessgambia.com": "Access Gambia", "omeka-s.grinnell.edu": "Grinnell College", "guineenews.org": "Guinéenews", "thepoint.gm": "The Point (Gambie)", "my-gambia.com": "My Gambia", "musicinafrica.net": "Music In Africa",
+        "worldliteraturetoday.org": "World Literature Today", "muse.jhu.edu": "Project MUSE", "thecollector.com": "TheCollector", "deezer.com": "Deezer", "fr.vikidia.org": "Vikidia", "bu.edu": "Université de Boston", "lexilogos.com": "Lexilogos"
     };
     function nomSource(url) {
         const u = new URL(url), site = u.hostname.replace(/^www\./, "");
@@ -621,7 +623,8 @@
         const vues = memoire.vues[partie.p.id] = (memoire.vues[partie.p.id] || []).filter(n => n !== q.n);
         vues.push(q.n);
         // Presque tout a été vu : on oublie les plus anciennes pour qu'elles puissent revenir.
-        if (vues.length > partie.p.questions.length - NB) vues.splice(0, vues.length - (partie.p.questions.length - NB));
+        const max = partie.p.questions.filter(x => !x.retiree).length - NB;
+        if (vues.length > max) vues.splice(0, vues.length - max);
         retenir();
         const bas = $("suite").getBoundingClientRect().bottom - window.innerHeight + 24;
         if (bas > 0) window.scrollBy({ top: bas, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });

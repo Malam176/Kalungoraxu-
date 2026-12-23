@@ -2817,12 +2817,11 @@
   },
   {
    "id": "mandinkas",
-   "nom": "Mandinkas et Malinkés",
+   "nom": "Mandinkas",
    "drapeaux": [
     "GM",
     "SN",
-    "ML",
-    "GN"
+    "GW"
    ],
    "video": "8KFJG1HGihA",
    "questions": [
@@ -2838,7 +2837,8 @@
      ],
      "info": "Il était malinké. Son empire est né au XIIIe siècle.",
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 2,
@@ -2880,7 +2880,9 @@
      ],
      "info": "Le pluriel est « jalolu ».",
      "source": "https://en.wikipedia.org/wiki/Mandinka_people",
-     "pas_avec": []
+     "pas_avec": [
+      61
+     ]
     },
     {
      "n": 5,
@@ -2894,7 +2896,8 @@
      ],
      "info": "Son voyage est resté célèbre dans le monde entier.",
      "source": "https://en.wikipedia.org/wiki/Mandinka_people",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 6,
@@ -2908,7 +2911,8 @@
      ],
      "info": "C'était au XIIIe siècle, après la victoire de Soundiata.",
      "source": "https://whc.unesco.org/fr/listesindicatives/6280/",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 7,
@@ -2923,7 +2927,9 @@
      "info": "Il protège les jeunes pendant leur initiation.",
      "source": "https://ich.unesco.org/fr/listes?display1=regionIDs&multinational=3",
      "pas_avec": [
-      28
+      28,
+      59,
+      60
      ]
     },
     {
@@ -2940,7 +2946,8 @@
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
      "pas_avec": [
       16
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 9,
@@ -2957,7 +2964,22 @@
      "pas_avec": [
       28,
       29,
-      46
+      46,
+      52,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      61,
+      62,
+      63,
+      64,
+      66,
+      67,
+      68,
+      69
      ]
     },
     {
@@ -2972,7 +2994,10 @@
      ],
      "info": "Il commence par inviter à jouer de la kora et du balafon.",
      "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
-     "pas_avec": []
+     "pas_avec": [
+      29,
+      68
+     ]
     },
     {
      "n": 11,
@@ -2986,7 +3011,10 @@
      ],
      "info": "L'Américain Alex Haley l'a publié en 1976.",
      "source": "https://en.wikipedia.org/wiki/Mandinka_people",
-     "pas_avec": []
+     "pas_avec": [
+      57,
+      58
+     ]
     },
     {
      "n": 12,
@@ -3000,7 +3028,8 @@
      ],
      "info": "Ils gardaient aussi une grande part du savoir religieux.",
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 13,
@@ -3016,7 +3045,8 @@
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
      "pas_avec": [
       14
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 14,
@@ -3032,7 +3062,8 @@
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
      "pas_avec": [
       13
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 15,
@@ -3046,7 +3077,8 @@
      ],
      "info": "C'est le nom que les Peuls donnent aux habitants du Manden.",
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 16,
@@ -3062,7 +3094,8 @@
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
      "pas_avec": [
       8
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 17,
@@ -3076,7 +3109,8 @@
      ],
      "info": "Il est signé Camara Laye, né à Kouroussa.",
      "source": "https://www.universalis.fr/encyclopedie/camara-laye/",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 18,
@@ -3119,7 +3153,11 @@
      "info": "Son chef est le « dugu-tigi ».",
      "source": "https://en.wikipedia.org/wiki/Mandinka_people",
      "pas_avec": [
-      38
+      38,
+      56,
+      57,
+      70,
+      72
      ]
     },
     {
@@ -3134,7 +3172,8 @@
      ],
      "info": "Il a été capturé le 29 septembre 1898.",
      "source": "https://en.wikipedia.org/wiki/Samori_Ture",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 22,
@@ -3150,7 +3189,8 @@
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
      "pas_avec": [
       36
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 23,
@@ -3164,7 +3204,8 @@
      ],
      "info": "« Bala » est le nom de l'instrument.",
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 24,
@@ -3181,7 +3222,8 @@
      "pas_avec": [
       40,
       49
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 25,
@@ -3195,7 +3237,8 @@
      ],
      "info": "Elle est au patrimoine culturel immatériel de l'humanité.",
      "source": "https://ich.unesco.org/fr/listes?display1=regionIDs&multinational=3",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 26,
@@ -3211,7 +3254,8 @@
      "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
      "pas_avec": [
       41
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 27,
@@ -3225,7 +3269,8 @@
      ],
      "info": "Son toit est en chaume.",
      "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 28,
@@ -3258,11 +3303,13 @@
      "source": "https://en.wikipedia.org/wiki/Kaabu",
      "pas_avec": [
       9,
+      10,
       30,
       31,
       33,
       44,
-      45
+      45,
+      74
      ]
     },
     {
@@ -3311,7 +3358,8 @@
      ],
      "info": "Leurs langues sont proches : ce sont des langues mandingues.",
      "source": "https://en.wikipedia.org/wiki/Mandinka_people",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 33,
@@ -3355,7 +3403,9 @@
      ],
      "info": "La kora se transmettait surtout de père en fils.",
      "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
-     "pas_avec": []
+     "pas_avec": [
+      66
+     ]
     },
     {
      "n": 36,
@@ -3371,7 +3421,8 @@
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
      "pas_avec": [
       22
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 37,
@@ -3387,7 +3438,8 @@
      "source": "https://en.wikipedia.org/wiki/Toumani_Diabaté",
      "pas_avec": [
       40
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 38,
@@ -3417,7 +3469,8 @@
      ],
      "info": "Les ancêtres servent de lien entre lui et les hommes.",
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 40,
@@ -3435,7 +3488,8 @@
       24,
       37,
       47
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 41,
@@ -3451,7 +3505,8 @@
      "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
      "pas_avec": [
       26
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 42,
@@ -3548,7 +3603,8 @@
      "source": "https://www.letemps.ch/culture/ballake-sissoko-kora-corps",
      "pas_avec": [
       40
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 48,
@@ -3578,7 +3634,8 @@
      "source": "https://fr.wikipedia.org/wiki/Djibril_Tamsir_Niane",
      "pas_avec": [
       24
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 50,
@@ -3593,6 +3650,1198 @@
      "info": "C'est la plus ancienne mention européenne connue.",
      "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
      "pas_avec": []
+    },
+    {
+     "n": 51,
+     "niveau": "Facile",
+     "q": "Qu'est-ce que le « bantaba » ?",
+     "bonne": "La place où le village se réunit",
+     "fausses": [
+      "Une sauce au poisson",
+      "Un tambour de guerre",
+      "Un pagne de mariage"
+     ],
+     "info": "C'est souvent à l'ombre d'un grand arbre.",
+     "source": "https://accessgambia.com/information/bantaba.html",
+     "pas_avec": []
+    },
+    {
+     "n": 52,
+     "niveau": "Facile",
+     "q": "Qu'est-ce que le « domoda » ?",
+     "bonne": "Une sauce à la pâte d'arachide",
+     "fausses": [
+      "Une danse de la pluie",
+      "Un chapeau de paille",
+      "Une longue pirogue"
+     ],
+     "info": "Ce plat mandinka est très aimé dans toute la Gambie.",
+     "source": "https://en.wikipedia.org/wiki/Gambian_cuisine",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 53,
+     "niveau": "Facile",
+     "q": "Comment dit-on « merci » en mandinka ?",
+     "bonne": "Abaraka",
+     "fausses": [
+      "Jërëjëf",
+      "Akwaba",
+      "Asante"
+     ],
+     "info": "« Jërëjëf », c'est merci en wolof.",
+     "source": "https://en.wikipedia.org/wiki/Mandinka_language",
+     "pas_avec": []
+    },
+    {
+     "n": 54,
+     "niveau": "Facile",
+     "q": "Au bord de quel fleuve se trouvaient beaucoup de royaumes mandinkas ?",
+     "bonne": "Le fleuve Gambie",
+     "fausses": [
+      "Le Nil",
+      "Le Congo",
+      "Le Zambèze"
+     ],
+     "info": "Le pays d'aujourd'hui porte le nom de ce fleuve.",
+     "source": "https://www.universalis.fr/encyclopedie/gambie/3-l-histoire-des-royaumes-mandinguesa-la-republique-moderne/",
+     "pas_avec": [
+      9,
+      62,
+      69
+     ]
+    },
+    {
+     "n": 55,
+     "niveau": "Facile",
+     "q": "Quelle est la capitale de la Gambie ?",
+     "bonne": "Banjul",
+     "fausses": [
+      "Dakar",
+      "Bissau",
+      "Conakry"
+     ],
+     "info": "Elle est à l'embouchure du fleuve.",
+     "source": "https://fr.wikipedia.org/wiki/Banjul",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 56,
+     "niveau": "Moyen",
+     "q": "En Gambie, qui est l'« alkalo » ?",
+     "bonne": "Le chef du village",
+     "fausses": [
+      "Le joueur de kora",
+      "Le gardien des troupeaux",
+      "Le maître d'école"
+     ],
+     "info": "Il vient souvent de la famille qui a fondé le village.",
+     "source": "https://accessgambia.com/information/village.html",
+     "pas_avec": [
+      9,
+      20
+     ]
+    },
+    {
+     "n": 57,
+     "niveau": "Moyen",
+     "q": "De quel village gambien vient Kunta Kinte, dans « Racines » ?",
+     "bonne": "Juffureh",
+     "fausses": [
+      "Kansala",
+      "Kangaba",
+      "Mbissel"
+     ],
+     "info": "Les visiteurs y rencontrent encore la famille Kinteh.",
+     "source": "https://www.worldheritagesite.org/list/Kunta+Kinteh+Island",
+     "pas_avec": [
+      9,
+      11,
+      20
+     ]
+    },
+    {
+     "n": 58,
+     "niveau": "Moyen",
+     "q": "Depuis 2011, quel nom porte l'ancienne île James, en Gambie ?",
+     "bonne": "L'île Kunta Kinteh",
+     "fausses": [
+      "L'île Mansa Moussa",
+      "L'île aux Serpents",
+      "L'île de Gorée"
+     ],
+     "info": "Des captifs y étaient enfermés avant la traversée de l'Atlantique.",
+     "source": "https://en.wikipedia.org/wiki/Kunta_Kinteh_Island",
+     "pas_avec": [
+      9,
+      11,
+      73
+     ]
+    },
+    {
+     "n": 59,
+     "niveau": "Moyen",
+     "q": "Quelle ville de Gambie a un musée et un festival du Kankurang ?",
+     "bonne": "Janjanbureh",
+     "fausses": [
+      "Banjul",
+      "Brikama",
+      "Bakau"
+     ],
+     "info": "Elle est sur une île, au milieu du fleuve.",
+     "source": "https://thepoint.gm/africa/gambia/article/janjanbureh-museum-at-finishing-stage",
+     "pas_avec": [
+      7,
+      9
+     ]
+    },
+    {
+     "n": 60,
+     "niveau": "Moyen",
+     "q": "De quoi est couvert le Kankurang ?",
+     "bonne": "D'écorce, de fibres et de feuilles",
+     "fausses": [
+      "De plumes de paon",
+      "De perles de verre",
+      "De peau de crocodile"
+     ],
+     "info": "Il représente la discipline et la protection.",
+     "source": "https://www.my-gambia.com/article/experience-janjanbureh-kankurang-festival-2026/",
+     "pas_avec": [
+      7
+     ]
+    },
+    {
+     "n": 61,
+     "niveau": "Moyen",
+     "q": "Quel musicien gambien est surnommé le « roi de la kora » ?",
+     "bonne": "Jaliba Kuyateh",
+     "fausses": [
+      "Salif Keïta",
+      "Mory Kanté",
+      "Baaba Maal"
+     ],
+     "info": "En mandinka, « jaliba » veut dire grand griot.",
+     "source": "https://www.musicinafrica.net/node/8807",
+     "pas_avec": [
+      4,
+      9
+     ]
+    },
+    {
+     "n": 62,
+     "niveau": "Moyen",
+     "q": "Lequel était un royaume mandinka au bord du fleuve Gambie ?",
+     "bonne": "Le Wuli",
+     "fausses": [
+      "Le Danhomè",
+      "Le Kongo",
+      "Le Buganda"
+     ],
+     "info": "Il se trouvait sur la rive nord du fleuve.",
+     "source": "https://en.wikipedia.org/wiki/Kingdom_of_Wuli",
+     "pas_avec": [
+      9,
+      54
+     ]
+    },
+    {
+     "n": 63,
+     "niveau": "Moyen",
+     "q": "Quel Mandinka est devenu le premier président de la Gambie ?",
+     "bonne": "Dawda Jawara",
+     "fausses": [
+      "Modibo Keïta",
+      "Sékou Touré",
+      "Léopold Sédar Senghor"
+     ],
+     "info": "Avant la politique, il était vétérinaire.",
+     "source": "https://en.wikipedia.org/wiki/Dawda_Jawara",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 64,
+     "niveau": "Moyen",
+     "q": "En quelle année la Gambie est-elle devenue indépendante ?",
+     "bonne": "En 1965",
+     "fausses": [
+      "En 1945",
+      "En 1975",
+      "En 1990"
+     ],
+     "info": "C'était le 18 février.",
+     "source": "https://fr.wikipedia.org/wiki/Gambie",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 65,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le « lenjengo » ?",
+     "bonne": "Une danse",
+     "fausses": [
+      "Un plat de riz",
+      "Un filet de pêche",
+      "Un impôt du roi"
+     ],
+     "info": "Ce sont surtout les femmes et les filles qui la dansent.",
+     "source": "https://omeka-s.grinnell.edu/s/MusicalInstruments/page/tantango",
+     "pas_avec": []
+    },
+    {
+     "n": 66,
+     "niveau": "Moyen",
+     "q": "Qu'a créé Sona Jobarteh en Gambie ?",
+     "bonne": "Une école",
+     "fausses": [
+      "Un parc d'animaux",
+      "Une équipe de lutte",
+      "Une marque de voitures"
+     ],
+     "info": "Elle porte le nom de son grand-père, Amadu Bansang Jobarteh.",
+     "source": "https://worldliteraturetoday.org/node/6357",
+     "pas_avec": [
+      9,
+      35
+     ]
+    },
+    {
+     "n": 67,
+     "niveau": "Moyen",
+     "q": "D'où vient la musique de l'hymne national de la Gambie ?",
+     "bonne": "D'un chant mandinka",
+     "fausses": [
+      "D'un opéra italien",
+      "D'un film américain",
+      "D'un chant de marins anglais"
+     ],
+     "info": "Il s'inspire du chant « Foday Kaba Dumbuya ».",
+     "source": "https://en.wikipedia.org/wiki/Music_of_the_Gambia",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 68,
+     "niveau": "Moyen",
+     "q": "Dans quelle région du sud du Sénégal vivent beaucoup de Mandinkas ?",
+     "bonne": "En Casamance",
+     "fausses": [
+      "Au Fouta-Toro",
+      "Dans le Ferlo",
+      "Au Walo"
+     ],
+     "info": "Elle touche la Gambie et la Guinée-Bissau.",
+     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "pas_avec": [
+      9,
+      10
+     ]
+    },
+    {
+     "n": 69,
+     "niveau": "Rare",
+     "q": "Quel royaume se trouvait à l'embouchure du fleuve Gambie ?",
+     "bonne": "Le Niumi",
+     "fausses": [
+      "Le Macina",
+      "Le Kénédougou",
+      "Le Fouta-Djalon"
+     ],
+     "info": "On l'appelait aussi royaume de Barra.",
+     "source": "https://en.wikipedia.org/wiki/Kingdom_of_Niumi",
+     "pas_avec": [
+      9,
+      54,
+      75
+     ]
+    },
+    {
+     "n": 70,
+     "niveau": "Rare",
+     "q": "Avec quel jazzman américain Foday Musa Suso a-t-il fait un disque ?",
+     "bonne": "Herbie Hancock",
+     "fausses": [
+      "Louis Armstrong",
+      "Ray Charles",
+      "Nat King Cole"
+     ],
+     "info": "Ce disque de 1985 s'appelle « Village Life ».",
+     "source": "https://en.wikipedia.org/wiki/Foday_Musa_Suso",
+     "pas_avec": [
+      20
+     ]
+    },
+    {
+     "n": 71,
+     "niveau": "Rare",
+     "q": "Chez les Mandinkas, quel tambour mène les deux autres ?",
+     "bonne": "Le sabaro",
+     "fausses": [
+      "Le bougarabou",
+      "Le tama",
+      "Le bombolong"
+     ],
+     "info": "Les deux autres sont le kutiriba et le kutirindingo.",
+     "source": "https://omeka-s.grinnell.edu/s/MusicalInstruments/page/tantango",
+     "pas_avec": []
+    },
+    {
+     "n": 72,
+     "niveau": "Rare",
+     "q": "En mandinka, qu'est-ce qu'un « kabilo » ?",
+     "bonne": "Un clan familial",
+     "fausses": [
+      "Un jour de marché",
+      "Une mesure de riz",
+      "Un masque de fête"
+     ],
+     "info": "Plusieurs clans forment un village.",
+     "source": "https://accessgambia.com/information/village.html",
+     "pas_avec": [
+      20
+     ]
+    },
+    {
+     "n": 73,
+     "niveau": "Rare",
+     "q": "En quelle année l'UNESCO a-t-elle inscrit l'île Kunta Kinteh ?",
+     "bonne": "En 2003",
+     "fausses": [
+      "En 1965",
+      "En 1978",
+      "En 2020"
+     ],
+     "info": "Elle s'appelait encore l'île James.",
+     "source": "https://whc.unesco.org/en/list/761/documents",
+     "pas_avec": [
+      58
+     ]
+    },
+    {
+     "n": 74,
+     "niveau": "Rare",
+     "q": "Quel guerrier est le héros de l'un des premiers airs appris à la kora ?",
+     "bonne": "Kelefa Sané",
+     "fausses": [
+      "Samory Touré",
+      "Lat Dior Diop",
+      "Biton Coulibaly"
+     ],
+     "info": "Selon les griots, ce prince venait du Kaabu.",
+     "source": "https://muse.jhu.edu/book/795",
+     "pas_avec": [
+      29
+     ]
+    },
+    {
+     "n": 75,
+     "niveau": "Rare",
+     "q": "Quel navigateur vénitien a parlé du Niumi dès les années 1450 ?",
+     "bonne": "Alvise Cadamosto",
+     "fausses": [
+      "Marco Polo",
+      "Christophe Colomb",
+      "Vasco de Gama"
+     ],
+     "info": "C'est la première trace écrite de ce nom.",
+     "source": "https://en.wikipedia.org/wiki/Kingdom_of_Niumi",
+     "pas_avec": [
+      69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "malinkes",
+   "nom": "Malinkés",
+   "drapeaux": [
+    "GN",
+    "ML",
+    "CI"
+   ],
+   "video": "8KFJG1HGihA",
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Quel grand empire Soundiata Keïta a-t-il fondé ?",
+     "bonne": "L'empire du Mali",
+     "fausses": [
+      "L'empire du Ghana",
+      "L'empire du Djolof",
+      "L'empire songhaï"
+     ],
+     "info": "Il était malinké. Son empire est né au XIIIe siècle.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      10
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Quel roi du Mali est parti à La Mecque en 1324 avec une caravane chargée d'or ?",
+     "bonne": "Mansa Moussa",
+     "fausses": [
+      "Soumaoro Kanté",
+      "Janke Waali",
+      "Lat Dior"
+     ],
+     "info": "Son voyage est resté célèbre dans le monde entier.",
+     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "pas_avec": []
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Où la Charte du Manden a-t-elle été proclamée, selon la tradition ?",
+     "bonne": "À Kouroukan Fouga",
+     "fausses": [
+      "À Tombouctou",
+      "À Kansala",
+      "À Koumbi Saleh"
+     ],
+     "info": "C'était au XIIIe siècle, après la victoire de Soundiata.",
+     "source": "https://whc.unesco.org/fr/listesindicatives/6280/",
+     "pas_avec": []
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Que veut dire « Mandenka », à l'origine du mot « Mandingue » ?",
+     "bonne": "Habitant du Manden",
+     "fausses": [
+      "Fils du lion",
+      "Joueur de kora",
+      "Maître de l'or"
+     ],
+     "info": "Le Manden est le pays d'origine de ce peuple.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      16
+     ]
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "Quel est le métier traditionnel des « numu » ?",
+     "bonne": "Forgeron",
+     "fausses": [
+      "Pêcheur",
+      "Tisserand",
+      "Berger"
+     ],
+     "info": "Ils gardaient aussi une grande part du savoir religieux.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": []
+    },
+    {
+     "n": 6,
+     "niveau": "Facile",
+     "q": "Quel tambour, joué à mains nues, est au cœur de la musique malinké ?",
+     "bonne": "Le djembé",
+     "fausses": [
+      "Le bougarabou",
+      "Le tama",
+      "Le bombolong"
+     ],
+     "info": "Il a fait le tour du monde avec les Ballets africains de Guinée.",
+     "source": "https://en.wikipedia.org/wiki/Famoudou_Konaté",
+     "pas_avec": [
+      48
+     ]
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "Quelle grande ville de Haute-Guinée est au cœur du pays malinké ?",
+     "bonne": "Kankan",
+     "fausses": [
+      "Boké",
+      "Conakry",
+      "Nzérékoré"
+     ],
+     "info": "Ses habitants l'appellent aussi le « Nabaya ».",
+     "source": "https://guineenews.org/2024/09/05/culture-importance-role-et-caracteristiques-de-la-mamaya-dans-le-nabaya/",
+     "pas_avec": [
+      26,
+      46
+     ]
+    },
+    {
+     "n": 8,
+     "niveau": "Facile",
+     "q": "Selon l'épopée, que ne savait pas faire Soundiata enfant ?",
+     "bonne": "Marcher",
+     "fausses": [
+      "Parler",
+      "Chanter",
+      "Nager"
+     ],
+     "info": "Un jour, il se lève en s'appuyant sur une barre de fer.",
+     "source": "https://www.thecollector.com/sundiata-epic/",
+     "pas_avec": []
+    },
+    {
+     "n": 9,
+     "niveau": "Facile",
+     "q": "Quel griot guinéen a fait danser le monde avec « Yéké Yéké » ?",
+     "bonne": "Mory Kanté",
+     "fausses": [
+      "Youssou N'Dour",
+      "Alpha Blondy",
+      "Baaba Maal"
+     ],
+     "info": "On l'appelait le « griot électrique ».",
+     "source": "https://www.universalis.fr/encyclopedie/mory-kante/",
+     "pas_avec": [
+      26
+     ]
+    },
+    {
+     "n": 10,
+     "niveau": "Facile",
+     "q": "De quel grand empereur le chanteur Salif Keïta est-il un descendant ?",
+     "bonne": "Soundiata Keïta",
+     "fausses": [
+      "Samory Touré",
+      "El Hadj Omar Tall",
+      "Sonni Ali Ber"
+     ],
+     "info": "Il est né au village de Djoliba, au Mali.",
+     "source": "https://www.deezer.com/mx/artist/1399",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 11,
+     "niveau": "Facile",
+     "q": "Quel fleuve les Malinkés appellent-ils « Djoliba » ?",
+     "bonne": "Le Niger",
+     "fausses": [
+      "Le Nil",
+      "Le Congo",
+      "La Gambie"
+     ],
+     "info": "Il prend sa source en Guinée.",
+     "source": "https://fr.vikidia.org/wiki/Niger_(fleuve)",
+     "pas_avec": []
+    },
+    {
+     "n": 12,
+     "niveau": "Facile",
+     "q": "Qu'est-ce que le N'Ko ?",
+     "bonne": "Un alphabet",
+     "fausses": [
+      "Un collier",
+      "Un plat de mil",
+      "Un jeu de cartes"
+     ],
+     "info": "Il sert à écrire le malinké et les langues sœurs.",
+     "source": "https://en.wikipedia.org/wiki/N%27Ko_script",
+     "pas_avec": [
+      26,
+      27,
+      46,
+      47,
+      50
+     ]
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "Quelle bataille Soundiata a-t-il gagnée vers 1235 ?",
+     "bonne": "La bataille de Kirina",
+     "fausses": [
+      "La bataille de Kansala",
+      "La bataille de Danki",
+      "La bataille de Djilass"
+     ],
+     "info": "Il y a battu le roi Soumaoro Kanté.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      14
+     ]
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "Quel roi Soundiata a-t-il battu pour créer son empire ?",
+     "bonne": "Soumaoro Kanté, roi du Sosso",
+     "fausses": [
+      "Biton Coulibaly, roi de Ségou",
+      "Ndiadiane Ndiaye, roi du Djolof",
+      "Alfa Molo Baldé, roi du Fouladou"
+     ],
+     "info": "Le Sosso s'était élevé sur les ruines de l'empire du Ghana.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      13
+     ]
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "De quelle langue vient le mot « Malinké » ?",
+     "bonne": "Du peul",
+     "fausses": [
+      "Du français",
+      "De l'arabe",
+      "Du wolof"
+     ],
+     "info": "C'est le nom que les Peuls donnent aux habitants du Manden.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": []
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Où se trouve le Manden, pays d'origine des Malinkés ?",
+     "bonne": "Entre le sud du Mali et l'est de la Guinée",
+     "fausses": [
+      "Entre le sud du Bénin et l'est du Togo",
+      "Entre la Mauritanie et le Maroc",
+      "Entre le Ghana et le Burkina Faso"
+     ],
+     "info": "C'est le berceau de l'empire de Soundiata.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      4
+     ]
+    },
+    {
+     "n": 17,
+     "niveau": "Moyen",
+     "q": "Quel livre de 1953 raconte une enfance malinké à Kouroussa, en Guinée ?",
+     "bonne": "« L'Enfant noir »",
+     "fausses": [
+      "« Racines »",
+      "« Amkoullel »",
+      "« Une si longue lettre »"
+     ],
+     "info": "Il est signé Camara Laye, né à Kouroussa.",
+     "source": "https://www.universalis.fr/encyclopedie/camara-laye/",
+     "pas_avec": []
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Quel chef mandingue a fondé l'empire du Wassoulou et résisté aux Français ?",
+     "bonne": "Samory Touré",
+     "fausses": [
+      "El Hadj Omar Tall",
+      "Lat Dior Diop",
+      "Béhanzin"
+     ],
+     "info": "Il a été capturé le 29 septembre 1898.",
+     "source": "https://en.wikipedia.org/wiki/Samori_Ture",
+     "pas_avec": []
+    },
+    {
+     "n": 19,
+     "niveau": "Moyen",
+     "q": "Comment appelle-t-on les chasseurs traditionnels mandingues ?",
+     "bonne": "Les dozos",
+     "fausses": [
+      "Les saltigués",
+      "Les agojié",
+      "Les géwël"
+     ],
+     "info": "Leur boubou porte des amulettes et des cauris.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      36
+     ]
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "D'où vient le mot « balafon » ?",
+     "bonne": "Du malinké, « joueur de bala »",
+     "fausses": [
+      "Du français, « bal » et « son »",
+      "Du portugais, « bois qui chante »",
+      "De l'arabe, « grande musique »"
+     ],
+     "info": "« Bala » est le nom de l'instrument.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": []
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Laquelle est une grande famille de griots ?",
+     "bonne": "Les Kouyaté",
+     "fausses": [
+      "Les Keïta",
+      "Les Camara",
+      "Les Konaté"
+     ],
+     "info": "Le Manden est aussi le berceau des griots Diabaté.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      39,
+      42
+     ]
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "En quelle année l'UNESCO a-t-elle inscrit la Charte du Manden ?",
+     "bonne": "En 2009",
+     "fausses": [
+      "En 1960",
+      "En 1987",
+      "En 2021"
+     ],
+     "info": "Elle est au patrimoine culturel immatériel de l'humanité.",
+     "source": "https://ich.unesco.org/fr/listes?display1=regionIDs&multinational=3",
+     "pas_avec": []
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "À Kangaba, tous les combien refait-on le toit de la case sacrée ?",
+     "bonne": "Tous les 7 ans",
+     "fausses": [
+      "Tous les ans",
+      "Tous les 3 ans",
+      "Tous les 25 ans"
+     ],
+     "info": "Tout le Manden se rassemble pour cette fête.",
+     "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
+     "pas_avec": [
+      40
+     ]
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Comment s'appelle la case sacrée de Kangaba, au Mali ?",
+     "bonne": "Le Kamablon",
+     "fausses": [
+      "Le Kaabu",
+      "Le Kumbengo",
+      "Le Kankurang"
+     ],
+     "info": "Son toit est en chaume.",
+     "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
+     "pas_avec": []
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "Quel peuple est de la même grande famille que les Malinkés ?",
+     "bonne": "Les Bambaras",
+     "fausses": [
+      "Les Zoulous",
+      "Les Yorubas",
+      "Les Kabyles"
+     ],
+     "info": "Leurs langues sont proches : ce sont des langues mandingues.",
+     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "pas_avec": []
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "Qui a inventé l'alphabet N'Ko ?",
+     "bonne": "Solomana Kanté",
+     "fausses": [
+      "Camara Laye",
+      "Sékou Touré",
+      "Mory Kanté"
+     ],
+     "info": "Il venait de la région de Kankan, en Guinée.",
+     "source": "https://en.wikipedia.org/wiki/N%27Ko_script",
+     "pas_avec": [
+      7,
+      9,
+      12,
+      46
+     ]
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "En quelle année l'alphabet N'Ko a-t-il été créé ?",
+     "bonne": "En 1949",
+     "fausses": [
+      "En 1235",
+      "En 1880",
+      "En 2005"
+     ],
+     "info": "Il s'est ensuite répandu en Afrique de l'Ouest.",
+     "source": "https://en.wikipedia.org/wiki/N%27Ko_script",
+     "pas_avec": [
+      12
+     ]
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "Que veut dire « N'Ko » dans les langues mandingues ?",
+     "bonne": "Je dis",
+     "fausses": [
+      "Mon pays",
+      "La lumière",
+      "Bonne route"
+     ],
+     "info": "On peut lire ainsi « je dis » dans le nom même de l'écriture.",
+     "source": "https://www.endangeredalphabets.net/?p=330",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le Sosso-Bala ?",
+     "bonne": "Un balafon sacré",
+     "fausses": [
+      "Un puits royal",
+      "Une grande mosquée",
+      "Un trône en or"
+     ],
+     "info": "Il aurait appartenu au roi Soumaoro Kanté.",
+     "source": "https://ich.unesco.org/fr/RL?RL=00009",
+     "pas_avec": [
+      44
+     ]
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "Qui est la mère de Soundiata dans l'épopée ?",
+     "bonne": "Sogolon",
+     "fausses": [
+      "Yennenga",
+      "Abla Pokou",
+      "Aline Sitoé Diatta"
+     ],
+     "info": "On la surnomme la femme-buffle.",
+     "source": "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_mali/sundiata-an-epic",
+     "pas_avec": []
+    },
+    {
+     "n": 31,
+     "niveau": "Moyen",
+     "q": "Quel est le nom du griot de Soundiata ?",
+     "bonne": "Balla Fasséké",
+     "fausses": [
+      "Mory Kanté",
+      "Kocc Barma Fall",
+      "Mamadou Kouyaté"
+     ],
+     "info": "Son père était déjà le griot du roi.",
+     "source": "https://en.wikipedia.org/wiki/Balla_Fasséké",
+     "pas_avec": []
+    },
+    {
+     "n": 32,
+     "niveau": "Moyen",
+     "q": "Qui est le père de Soundiata dans l'épopée ?",
+     "bonne": "Naré Maghan Konaté",
+     "fausses": [
+      "Tiramakhan Traoré",
+      "Fakoli Doumbia",
+      "Dankaran Touman"
+     ],
+     "info": "C'était un roi du Manden.",
+     "source": "https://en.wikipedia.org/wiki/Epic_of_Sundiata",
+     "pas_avec": []
+    },
+    {
+     "n": 33,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que la « Mamaya » ?",
+     "bonne": "Une grande danse de Kankan",
+     "fausses": [
+      "Une soupe de poisson",
+      "Une prière du matin",
+      "Une course de chevaux"
+     ],
+     "info": "Elle est classée au patrimoine culturel de la Guinée.",
+     "source": "https://guineenews.org/2024/09/05/culture-importance-role-et-caracteristiques-de-la-mamaya-dans-le-nabaya/",
+     "pas_avec": [
+      34
+     ]
+    },
+    {
+     "n": 34,
+     "niveau": "Moyen",
+     "q": "Autour de quelle fête danse-t-on la Mamaya ?",
+     "bonne": "La Tabaski",
+     "fausses": [
+      "Le jour de l'an",
+      "La fête du riz",
+      "La fête de la musique"
+     ],
+     "info": "On la danse dans les jours qui suivent.",
+     "source": "https://guineenews.org/2024/09/05/culture-importance-role-et-caracteristiques-de-la-mamaya-dans-le-nabaya/",
+     "pas_avec": [
+      33
+     ]
+    },
+    {
+     "n": 35,
+     "niveau": "Moyen",
+     "q": "Dans l'épopée, quelle est la capitale de Soundiata ?",
+     "bonne": "Niani",
+     "fausses": [
+      "Ségou",
+      "Abomey",
+      "Kong"
+     ],
+     "info": "On la situe le plus souvent dans l'actuelle Guinée.",
+     "source": "https://www.lexilogos.com/mali.htm",
+     "pas_avec": []
+    },
+    {
+     "n": 36,
+     "niveau": "Rare",
+     "q": "Kontron et Sanin sont les ancêtres légendaires de qui ?",
+     "bonne": "Des chasseurs",
+     "fausses": [
+      "Des forgerons",
+      "Des pêcheurs",
+      "Des marchands"
+     ],
+     "info": "Les confréries de chasseurs remontent à eux, selon la tradition.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 37,
+     "niveau": "Rare",
+     "q": "Quel grand joueur de kora malien est mort en 2024 ?",
+     "bonne": "Toumani Diabaté",
+     "fausses": [
+      "Ali Farka Touré",
+      "Salif Keïta",
+      "Boubacar Traoré"
+     ],
+     "info": "Son père Sidiki Diabaté était déjà un maître de la kora.",
+     "source": "https://en.wikipedia.org/wiki/Toumani_Diabaté",
+     "pas_avec": [
+      39
+     ]
+    },
+    {
+     "n": 38,
+     "niveau": "Rare",
+     "q": "Dans la religion traditionnelle malinké, comment s'appelle Dieu ?",
+     "bonne": "Maa Ngala",
+     "fausses": [
+      "Roog",
+      "Ata Emit",
+      "Mawu"
+     ],
+     "info": "Les ancêtres servent de lien entre lui et les hommes.",
+     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "pas_avec": []
+    },
+    {
+     "n": 39,
+     "niveau": "Rare",
+     "q": "Quel clan de griots tient une place centrale à la case sacrée de Kangaba ?",
+     "bonne": "Les Diabaté",
+     "fausses": [
+      "Les Cissokho",
+      "Les Dramé",
+      "Les Kanté"
+     ],
+     "info": "Ils y transmettent les récits du Manden.",
+     "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
+     "pas_avec": [
+      21,
+      37,
+      41
+     ]
+    },
+    {
+     "n": 40,
+     "niveau": "Rare",
+     "q": "Pendant la fête du toit de Kangaba, qu'annonce-t-on aussi ?",
+     "bonne": "L'avenir des 7 prochaines années",
+     "fausses": [
+      "Le nom du nouveau roi",
+      "Le prix du mil",
+      "Les mariages de l'année"
+     ],
+     "info": "La cérémonie comporte un rite de divination.",
+     "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
+     "pas_avec": [
+      23
+     ]
+    },
+    {
+     "n": 41,
+     "niveau": "Rare",
+     "q": "Comment s'appelle le disque de koras sorti au Mali en 1970 ?",
+     "bonne": "« Cordes anciennes »",
+     "fausses": [
+      "« Nuits de Bamako »",
+      "« Les Ambassadeurs »",
+      "« Racines du Manden »"
+     ],
+     "info": "On y entend Sidiki Diabaté et Djelimoussa Sissoko.",
+     "source": "https://www.letemps.ch/culture/ballake-sissoko-kora-corps",
+     "pas_avec": [
+      39
+     ]
+    },
+    {
+     "n": 42,
+     "niveau": "Rare",
+     "q": "Quel historien a publié « Soundjata ou l'épopée mandingue » en 1960 ?",
+     "bonne": "Djibril Tamsir Niane",
+     "fausses": [
+      "Joseph Ki-Zerbo",
+      "Cheikh Anta Diop",
+      "Amadou Hampâté Bâ"
+     ],
+     "info": "Il l'a écrit d'après le récit du griot Mamadou Kouyaté.",
+     "source": "https://fr.wikipedia.org/wiki/Djibril_Tamsir_Niane",
+     "pas_avec": [
+      21,
+      45
+     ]
+    },
+    {
+     "n": 43,
+     "niveau": "Rare",
+     "q": "Dans quel village de Guinée garde-t-on le Sosso-Bala ?",
+     "bonne": "Niagassola",
+     "fausses": [
+      "Kouroussa",
+      "Kirina",
+      "Siby"
+     ],
+     "info": "Il repose dans une case ronde en terre.",
+     "source": "https://ich.unesco.org/fr/RL?RL=00009",
+     "pas_avec": []
+    },
+    {
+     "n": 44,
+     "niveau": "Rare",
+     "q": "Combien de lames a le Sosso-Bala ?",
+     "bonne": "20",
+     "fausses": [
+      "7",
+      "12",
+      "50"
+     ],
+     "info": "Il mesure environ un mètre cinquante de long.",
+     "source": "https://ich.unesco.org/fr/RL?RL=00009",
+     "pas_avec": [
+      29
+     ]
+    },
+    {
+     "n": 45,
+     "niveau": "Rare",
+     "q": "Quelle famille de griots veille sur le Sosso-Bala ?",
+     "bonne": "Les Kouyaté",
+     "fausses": [
+      "Les Diabaté",
+      "Les Cissokho",
+      "Les Suso"
+     ],
+     "info": "Seul leur patriarche a le droit d'en jouer.",
+     "source": "https://ich.unesco.org/fr/RL?RL=00009",
+     "pas_avec": [
+      42
+     ]
+    },
+    {
+     "n": 46,
+     "niveau": "Rare",
+     "q": "Dans quelle ville de Côte d'Ivoire l'alphabet N'Ko est-il né ?",
+     "bonne": "Bingerville",
+     "fausses": [
+      "Abidjan",
+      "Bouaké",
+      "Korhogo"
+     ],
+     "info": "Son créateur l'a ensuite rapporté à Kankan.",
+     "source": "https://en.wikipedia.org/wiki/N%27Ko_script",
+     "pas_avec": [
+      7,
+      12,
+      26
+     ]
+    },
+    {
+     "n": 47,
+     "niveau": "Rare",
+     "q": "Dans quel sens écrit-on le N'Ko ?",
+     "bonne": "De droite à gauche",
+     "fausses": [
+      "De gauche à droite",
+      "De haut en bas",
+      "En rond"
+     ],
+     "info": "C'est aussi le sens de l'arabe.",
+     "source": "https://en.wikipedia.org/wiki/N%27Ko_script",
+     "pas_avec": [
+      12
+     ]
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "Quel maître malinké du djembé a joué avec les Ballets africains de 1959 à 1985 ?",
+     "bonne": "Famoudou Konaté",
+     "fausses": [
+      "Toumani Diabaté",
+      "Salif Keïta",
+      "Ali Farka Touré"
+     ],
+     "info": "Il est né en 1940, près de Kouroussa.",
+     "source": "https://en.wikipedia.org/wiki/Famoudou_Konaté",
+     "pas_avec": [
+      6
+     ]
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "Avec le dununba et le sangban, quel est le troisième tambour dunun ?",
+     "bonne": "Le kenkeni",
+     "fausses": [
+      "Le sabaro",
+      "Le sabar",
+      "Le tama"
+     ],
+     "info": "C'est lui qui a le son le plus aigu.",
+     "source": "https://en.wikipedia.org/wiki/Dunun",
+     "pas_avec": []
+    },
+    {
+     "n": 50,
+     "niveau": "Rare",
+     "q": "Quel jour fête-t-on l'alphabet N'Ko ?",
+     "bonne": "Le 14 avril",
+     "fausses": [
+      "Le 1er mai",
+      "Le 14 juillet",
+      "Le 2 octobre"
+     ],
+     "info": "C'est la date où l'alphabet aurait été terminé.",
+     "source": "https://en.wikipedia.org/wiki/N%27Ko_script",
+     "pas_avec": [
+      12
+     ]
     }
    ]
   },

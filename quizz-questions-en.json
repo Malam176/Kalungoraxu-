@@ -2011,7 +2011,7 @@
 ]
 },
 "mandinkas": {
-"nom": "Mandinka and Malinke",
+"nom": "Mandinka",
 "questions": [
 {
 "q": "Which great empire did Sundiata Keita found?",
@@ -2562,6 +2562,281 @@
 ],
 "info": "It is the oldest known European mention.",
 "n": 50
+},
+{
+"q": "What is the “bantaba”?",
+"bonne": "The place where the village meets",
+"fausses": [
+"A fish sauce",
+"A war drum",
+"A wedding cloth"
+],
+"info": "It is often in the shade of a big tree.",
+"n": 51
+},
+{
+"q": "What is “domoda”?",
+"bonne": "A stew made with peanut paste",
+"fausses": [
+"A rain dance",
+"A straw hat",
+"A long canoe"
+],
+"info": "This Mandinka dish is loved all over The Gambia.",
+"n": 52
+},
+{
+"q": "How do you say “thank you” in Mandinka?",
+"bonne": "Abaraka",
+"fausses": [
+"Jerejef",
+"Akwaba",
+"Asante"
+],
+"info": "“Jerejef” is thank you in Wolof.",
+"n": 53
+},
+{
+"q": "Which river were many Mandinka kingdoms built along?",
+"bonne": "The Gambia River",
+"fausses": [
+"The Nile",
+"The Congo",
+"The Zambezi"
+],
+"info": "Today's country is named after this river.",
+"n": 54
+},
+{
+"q": "What is the capital of The Gambia?",
+"bonne": "Banjul",
+"fausses": [
+"Dakar",
+"Bissau",
+"Conakry"
+],
+"info": "It stands at the mouth of the river.",
+"n": 55
+},
+{
+"q": "In The Gambia, who is the “alkalo”?",
+"bonne": "The village chief",
+"fausses": [
+"The kora player",
+"The herdsman",
+"The schoolteacher"
+],
+"info": "He often comes from the family that founded the village.",
+"n": 56
+},
+{
+"q": "Which Gambian village does Kunta Kinte come from in “Roots”?",
+"bonne": "Juffureh",
+"fausses": [
+"Kansala",
+"Kangaba",
+"Mbissel"
+],
+"info": "Visitors can still meet the Kinteh family there.",
+"n": 57
+},
+{
+"q": "Since 2011, what has the former James Island in The Gambia been called?",
+"bonne": "Kunta Kinteh Island",
+"fausses": [
+"Mansa Musa Island",
+"Snake Island",
+"Goree Island"
+],
+"info": "Captives were held there before the Atlantic crossing.",
+"n": 58
+},
+{
+"q": "Which Gambian town has a Kankurang museum and festival?",
+"bonne": "Janjanbureh",
+"fausses": [
+"Banjul",
+"Brikama",
+"Bakau"
+],
+"info": "It is on an island in the middle of the river.",
+"n": 59
+},
+{
+"q": "What is the Kankurang covered in?",
+"bonne": "Bark, fibres and leaves",
+"fausses": [
+"Peacock feathers",
+"Glass beads",
+"Crocodile skin"
+],
+"info": "It stands for discipline and protection.",
+"n": 60
+},
+{
+"q": "Which Gambian musician is nicknamed the “King of Kora”?",
+"bonne": "Jaliba Kuyateh",
+"fausses": [
+"Salif Keita",
+"Mory Kante",
+"Baaba Maal"
+],
+"info": "In Mandinka, “jaliba” means great griot.",
+"n": 61
+},
+{
+"q": "Which of these was a Mandinka kingdom on the Gambia River?",
+"bonne": "Wuli",
+"fausses": [
+"Dahomey",
+"Kongo",
+"Buganda"
+],
+"info": "It was on the north bank of the river.",
+"n": 62
+},
+{
+"q": "Which Mandinka became the first president of The Gambia?",
+"bonne": "Dawda Jawara",
+"fausses": [
+"Modibo Keita",
+"Sekou Toure",
+"Leopold Sedar Senghor"
+],
+"info": "Before politics, he was a veterinary surgeon.",
+"n": 63
+},
+{
+"q": "In which year did The Gambia become independent?",
+"bonne": "In 1965",
+"fausses": [
+"In 1945",
+"In 1975",
+"In 1990"
+],
+"info": "It was on 18 February.",
+"n": 64
+},
+{
+"q": "What is the “lenjengo”?",
+"bonne": "A dance",
+"fausses": [
+"A rice dish",
+"A fishing net",
+"A royal tax"
+],
+"info": "It is danced mostly by women and girls.",
+"n": 65
+},
+{
+"q": "What did Sona Jobarteh create in The Gambia?",
+"bonne": "A school",
+"fausses": [
+"A wildlife park",
+"A wrestling team",
+"A car brand"
+],
+"info": "It is named after her grandfather, Amadu Bansang Jobarteh.",
+"n": 66
+},
+{
+"q": "Where does the music of The Gambia's national anthem come from?",
+"bonne": "A Mandinka song",
+"fausses": [
+"An Italian opera",
+"An American film",
+"An English sea shanty"
+],
+"info": "It is based on the song “Foday Kaba Dumbuya”.",
+"n": 67
+},
+{
+"q": "In which region of southern Senegal do many Mandinka live?",
+"bonne": "Casamance",
+"fausses": [
+"Futa Toro",
+"The Ferlo",
+"Walo"
+],
+"info": "It borders The Gambia and Guinea-Bissau.",
+"n": 68
+},
+{
+"q": "Which kingdom stood at the mouth of the Gambia River?",
+"bonne": "Niumi",
+"fausses": [
+"Macina",
+"Kenedougou",
+"Futa Jallon"
+],
+"info": "It was also called the kingdom of Barra.",
+"n": 69
+},
+{
+"q": "Which American jazzman did Foday Musa Suso make a record with?",
+"bonne": "Herbie Hancock",
+"fausses": [
+"Louis Armstrong",
+"Ray Charles",
+"Nat King Cole"
+],
+"info": "This 1985 record is called “Village Life”.",
+"n": 70
+},
+{
+"q": "Among the Mandinka, which drum leads the other two?",
+"bonne": "The sabaro",
+"fausses": [
+"The bougarabou",
+"The tama",
+"The bombolong"
+],
+"info": "The other two are the kutiriba and the kutirindingo.",
+"n": 71
+},
+{
+"q": "In Mandinka, what is a “kabilo”?",
+"bonne": "A family clan",
+"fausses": [
+"A market day",
+"A measure of rice",
+"A festival mask"
+],
+"info": "Several clans make up a village.",
+"n": 72
+},
+{
+"q": "In which year did UNESCO list Kunta Kinteh Island?",
+"bonne": "In 2003",
+"fausses": [
+"In 1965",
+"In 1978",
+"In 2020"
+],
+"info": "It was still called James Island.",
+"n": 73
+},
+{
+"q": "Which warrior is the hero of one of the first tunes learned on the kora?",
+"bonne": "Kelefa Sane",
+"fausses": [
+"Samory Toure",
+"Lat Dior Diop",
+"Biton Coulibaly"
+],
+"info": "According to the griots, this prince came from Kaabu.",
+"n": 74
+},
+{
+"q": "Which Venetian navigator mentioned Niumi as early as the 1450s?",
+"bonne": "Alvise Cadamosto",
+"fausses": [
+"Marco Polo",
+"Christopher Columbus",
+"Vasco da Gama"
+],
+"info": "It is the first written trace of this name.",
+"n": 75
 }
 ]
 },
@@ -4226,6 +4501,561 @@
 "The Berber languages"
 ],
 "info": "Jola and Balanta are also in this group.",
+"n": 50
+}
+]
+},
+"malinkes": {
+"nom": "Malinke",
+"questions": [
+{
+"q": "Which great empire did Sundiata Keita found?",
+"bonne": "The Mali Empire",
+"fausses": [
+"The Ghana Empire",
+"The Jolof Empire",
+"The Songhai Empire"
+],
+"info": "He was Malinke. His empire was born in the 13th century.",
+"n": 1
+},
+{
+"q": "Which king of Mali left for Mecca in 1324 with a caravan loaded with gold?",
+"bonne": "Mansa Musa",
+"fausses": [
+"Soumaoro Kante",
+"Janke Waali",
+"Lat Dior"
+],
+"info": "His journey is still famous all over the world.",
+"n": 2
+},
+{
+"q": "Where was the Manden Charter proclaimed, according to tradition?",
+"bonne": "At Kurukan Fuga",
+"fausses": [
+"In Timbuktu",
+"In Kansala",
+"In Koumbi Saleh"
+],
+"info": "It was in the 13th century, after Sundiata's victory.",
+"n": 3
+},
+{
+"q": "What does “Mandenka”, the origin of the word “Mandingo”, mean?",
+"bonne": "Person from Manden",
+"fausses": [
+"Son of the lion",
+"Kora player",
+"Master of gold"
+],
+"info": "Manden is this people's homeland.",
+"n": 4
+},
+{
+"q": "What is the traditional trade of the “numu”?",
+"bonne": "Blacksmith",
+"fausses": [
+"Fisherman",
+"Weaver",
+"Shepherd"
+],
+"info": "They also kept much of the religious knowledge.",
+"n": 5
+},
+{
+"q": "Which drum, played with bare hands, is at the heart of Malinke music?",
+"bonne": "The djembe",
+"fausses": [
+"The bougarabou",
+"The tama",
+"The bombolong"
+],
+"info": "It toured the world with Les Ballets Africains of Guinea.",
+"n": 6
+},
+{
+"q": "Which large town in Upper Guinea is at the heart of Malinke country?",
+"bonne": "Kankan",
+"fausses": [
+"Boke",
+"Conakry",
+"Nzerekore"
+],
+"info": "Its people also call it “Nabaya”.",
+"n": 7
+},
+{
+"q": "According to the epic, what could Sundiata not do as a child?",
+"bonne": "Walk",
+"fausses": [
+"Talk",
+"Sing",
+"Swim"
+],
+"info": "One day, he stood up by leaning on an iron bar.",
+"n": 8
+},
+{
+"q": "Which Guinean griot made the world dance with “Yeke Yeke”?",
+"bonne": "Mory Kante",
+"fausses": [
+"Youssou N'Dour",
+"Alpha Blondy",
+"Baaba Maal"
+],
+"info": "He was called the “electric griot”.",
+"n": 9
+},
+{
+"q": "Which great emperor is the singer Salif Keita a descendant of?",
+"bonne": "Sundiata Keita",
+"fausses": [
+"Samory Toure",
+"El Hadj Umar Tall",
+"Sonni Ali Ber"
+],
+"info": "He was born in the village of Djoliba, in Mali.",
+"n": 10
+},
+{
+"q": "Which river do the Malinke call “Djoliba”?",
+"bonne": "The Niger",
+"fausses": [
+"The Nile",
+"The Congo",
+"The Gambia"
+],
+"info": "Its source is in Guinea.",
+"n": 11
+},
+{
+"q": "What is N'Ko?",
+"bonne": "An alphabet",
+"fausses": [
+"A necklace",
+"A millet dish",
+"A card game"
+],
+"info": "It is used to write Malinke and its sister languages.",
+"n": 12
+},
+{
+"q": "Which battle did Sundiata win around 1235?",
+"bonne": "The Battle of Kirina",
+"fausses": [
+"The Battle of Kansala",
+"The Battle of Danki",
+"The Battle of Djilass"
+],
+"info": "There he defeated King Soumaoro Kante.",
+"n": 13
+},
+{
+"q": "Which king did Sundiata defeat to create his empire?",
+"bonne": "Soumaoro Kante, king of Sosso",
+"fausses": [
+"Biton Coulibaly, king of Segou",
+"Ndiadiane Ndiaye, king of Jolof",
+"Alfa Molo Balde, king of Fuladu"
+],
+"info": "Sosso had risen on the ruins of the Ghana Empire.",
+"n": 14
+},
+{
+"q": "Which language does the word “Malinke” come from?",
+"bonne": "Fula",
+"fausses": [
+"French",
+"Arabic",
+"Wolof"
+],
+"info": "It is the name the Fulani give to the people of Manden.",
+"n": 15
+},
+{
+"q": "Where is Manden, the homeland of the Malinke?",
+"bonne": "Between southern Mali and eastern Guinea",
+"fausses": [
+"Between southern Benin and eastern Togo",
+"Between Mauritania and Morocco",
+"Between Ghana and Burkina Faso"
+],
+"info": "It is the cradle of Sundiata's empire.",
+"n": 16
+},
+{
+"q": "Which 1953 book describes a Malinke childhood in Kouroussa, Guinea?",
+"bonne": "“The Dark Child”",
+"fausses": [
+"“Roots”",
+"“Amkoullel”",
+"“So Long a Letter”"
+],
+"info": "It is signed by Camara Laye, who was born in Kouroussa.",
+"n": 17
+},
+{
+"q": "Which Mandinka leader founded the Wassoulou Empire and resisted the French?",
+"bonne": "Samory Toure",
+"fausses": [
+"El Hadj Umar Tall",
+"Lat Dior Diop",
+"Behanzin"
+],
+"info": "He was captured on 29 September 1898.",
+"n": 18
+},
+{
+"q": "What are traditional Mande hunters called?",
+"bonne": "Dozos",
+"fausses": [
+"Saltigues",
+"Agojie",
+"Gewel"
+],
+"info": "Their tunics carry amulets and cowrie shells.",
+"n": 19
+},
+{
+"q": "Where does the word “balafon” come from?",
+"bonne": "From Malinke, “bala player”",
+"fausses": [
+"From French, “ball” and “sound”",
+"From Portuguese, “singing wood”",
+"From Arabic, “great music”"
+],
+"info": "“Bala” is the name of the instrument.",
+"n": 20
+},
+{
+"q": "Which of these is a great family of griots?",
+"bonne": "The Kouyate",
+"fausses": [
+"The Keita",
+"The Camara",
+"The Konate"
+],
+"info": "Manden is also the cradle of the Diabate griots.",
+"n": 21
+},
+{
+"q": "In which year did UNESCO list the Manden Charter?",
+"bonne": "In 2009",
+"fausses": [
+"In 1960",
+"In 1987",
+"In 2021"
+],
+"info": "It is part of the intangible cultural heritage of humanity.",
+"n": 22
+},
+{
+"q": "In Kangaba, how often is the roof of the sacred hut rebuilt?",
+"bonne": "Every 7 years",
+"fausses": [
+"Every year",
+"Every 3 years",
+"Every 25 years"
+],
+"info": "All of Manden gathers for this celebration.",
+"n": 23
+},
+{
+"q": "What is the sacred hut of Kangaba, in Mali, called?",
+"bonne": "The Kamablon",
+"fausses": [
+"The Kaabu",
+"The Kumbengo",
+"The Kankurang"
+],
+"info": "Its roof is made of thatch.",
+"n": 24
+},
+{
+"q": "Which people belongs to the same large family as the Malinke?",
+"bonne": "The Bambara",
+"fausses": [
+"The Zulu",
+"The Yoruba",
+"The Kabyle"
+],
+"info": "Their languages are close: they are Manding languages.",
+"n": 25
+},
+{
+"q": "Who invented the N'Ko alphabet?",
+"bonne": "Solomana Kante",
+"fausses": [
+"Camara Laye",
+"Sekou Toure",
+"Mory Kante"
+],
+"info": "He came from the Kankan region, in Guinea.",
+"n": 26
+},
+{
+"q": "In which year was the N'Ko alphabet created?",
+"bonne": "In 1949",
+"fausses": [
+"In 1235",
+"In 1880",
+"In 2005"
+],
+"info": "It then spread across West Africa.",
+"n": 27
+},
+{
+"q": "What does “N'Ko” mean in the Manding languages?",
+"bonne": "I say",
+"fausses": [
+"My country",
+"The light",
+"Safe journey"
+],
+"info": "So the script's own name says “I say”.",
+"n": 28
+},
+{
+"q": "What is the Sosso-Bala?",
+"bonne": "A sacred balafon",
+"fausses": [
+"A royal well",
+"A great mosque",
+"A golden throne"
+],
+"info": "It is said to have belonged to King Soumaoro Kante.",
+"n": 29
+},
+{
+"q": "Who is Sundiata's mother in the epic?",
+"bonne": "Sogolon",
+"fausses": [
+"Yennenga",
+"Abla Pokou",
+"Aline Sitoe Diatta"
+],
+"info": "She is nicknamed the buffalo woman.",
+"n": 30
+},
+{
+"q": "What is the name of Sundiata's griot?",
+"bonne": "Balla Fasseke",
+"fausses": [
+"Mory Kante",
+"Kocc Barma Fall",
+"Mamadou Kouyate"
+],
+"info": "His father was already the king's griot.",
+"n": 31
+},
+{
+"q": "Who is Sundiata's father in the epic?",
+"bonne": "Nare Maghann Konate",
+"fausses": [
+"Tiramakhan Traore",
+"Fakoli Doumbia",
+"Dankaran Touman"
+],
+"info": "He was a king of Manden.",
+"n": 32
+},
+{
+"q": "What is the “Mamaya”?",
+"bonne": "A great dance from Kankan",
+"fausses": [
+"A fish soup",
+"A morning prayer",
+"A horse race"
+],
+"info": "It is listed as part of Guinea's cultural heritage.",
+"n": 33
+},
+{
+"q": "Around which festival is the Mamaya danced?",
+"bonne": "Tabaski (Eid al-Adha)",
+"fausses": [
+"New Year's Day",
+"The rice festival",
+"World Music Day"
+],
+"info": "It is danced in the days that follow.",
+"n": 34
+},
+{
+"q": "In the epic, what is Sundiata's capital?",
+"bonne": "Niani",
+"fausses": [
+"Segou",
+"Abomey",
+"Kong"
+],
+"info": "It is most often placed in today's Guinea.",
+"n": 35
+},
+{
+"q": "Kontron and Sanin are the legendary ancestors of whom?",
+"bonne": "Hunters",
+"fausses": [
+"Blacksmiths",
+"Fishermen",
+"Merchants"
+],
+"info": "According to tradition, the hunters' brotherhoods go back to them.",
+"n": 36
+},
+{
+"q": "Which great Malian kora player died in 2024?",
+"bonne": "Toumani Diabate",
+"fausses": [
+"Ali Farka Toure",
+"Salif Keita",
+"Boubacar Traore"
+],
+"info": "His father Sidiki Diabate was already a kora master.",
+"n": 37
+},
+{
+"q": "What is God called in the traditional Malinke religion?",
+"bonne": "Maa Ngala",
+"fausses": [
+"Roog",
+"Ata Emit",
+"Mawu"
+],
+"info": "The ancestors are the link between him and people.",
+"n": 38
+},
+{
+"q": "Which clan of griots plays a central role at the sacred hut of Kangaba?",
+"bonne": "The Diabate",
+"fausses": [
+"The Cissokho",
+"The Drame",
+"The Kante"
+],
+"info": "There they pass on the stories of Manden.",
+"n": 39
+},
+{
+"q": "What is also announced during the Kangaba roof ceremony?",
+"bonne": "What the next 7 years will bring",
+"fausses": [
+"The name of the new king",
+"The price of millet",
+"The weddings of the year"
+],
+"info": "The ceremony includes a divination rite.",
+"n": 40
+},
+{
+"q": "What is the name of the kora record released in Mali in 1970?",
+"bonne": "“Cordes anciennes”",
+"fausses": [
+"“Nuits de Bamako”",
+"“Les Ambassadeurs”",
+"“Racines du Manden”"
+],
+"info": "Sidiki Diabate and Djelimoussa Sissoko play on it.",
+"n": 41
+},
+{
+"q": "Which historian published “Sundiata: An Epic of Old Mali” in 1960?",
+"bonne": "Djibril Tamsir Niane",
+"fausses": [
+"Joseph Ki-Zerbo",
+"Cheikh Anta Diop",
+"Amadou Hampate Ba"
+],
+"info": "He wrote it from the account of the griot Mamadou Kouyate.",
+"n": 42
+},
+{
+"q": "In which village in Guinea is the Sosso-Bala kept?",
+"bonne": "Niagassola",
+"fausses": [
+"Kouroussa",
+"Kirina",
+"Siby"
+],
+"info": "It rests in a round earthen hut.",
+"n": 43
+},
+{
+"q": "How many bars does the Sosso-Bala have?",
+"bonne": "20",
+"fausses": [
+"7",
+"12",
+"50"
+],
+"info": "It is about one and a half metres long.",
+"n": 44
+},
+{
+"q": "Which griot family watches over the Sosso-Bala?",
+"bonne": "The Kouyate",
+"fausses": [
+"The Diabate",
+"The Cissokho",
+"The Suso"
+],
+"info": "Only their patriarch is allowed to play it.",
+"n": 45
+},
+{
+"q": "In which town in Ivory Coast was the N'Ko alphabet born?",
+"bonne": "Bingerville",
+"fausses": [
+"Abidjan",
+"Bouake",
+"Korhogo"
+],
+"info": "Its creator then took it back to Kankan.",
+"n": 46
+},
+{
+"q": "In which direction is N'Ko written?",
+"bonne": "From right to left",
+"fausses": [
+"From left to right",
+"From top to bottom",
+"In a circle"
+],
+"info": "Arabic is written the same way.",
+"n": 47
+},
+{
+"q": "Which Malinke djembe master played with Les Ballets Africains from 1959 to 1985?",
+"bonne": "Famoudou Konate",
+"fausses": [
+"Toumani Diabate",
+"Salif Keita",
+"Ali Farka Toure"
+],
+"info": "He was born in 1940, near Kouroussa.",
+"n": 48
+},
+{
+"q": "Alongside the dununba and the sangban, what is the third dunun drum?",
+"bonne": "The kenkeni",
+"fausses": [
+"The sabaro",
+"The sabar",
+"The tama"
+],
+"info": "It has the highest pitch.",
+"n": 49
+},
+{
+"q": "On which day is the N'Ko alphabet celebrated?",
+"bonne": "14 April",
+"fausses": [
+"1 May",
+"14 July",
+"2 October"
+],
+"info": "It is the date the alphabet is said to have been completed.",
 "n": 50
 }
 ]
