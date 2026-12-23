@@ -5,11 +5,11 @@
     <meta name="color-scheme" content="only light">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Le quizz des peuples d'Afrique — Kalungoraxu</title>
-    <meta name="description" content="Tu connais bien les Soninkés, les Peuls, les Bambaras, les Dioulas, les Fons ou les Wolofs ? 10 questions, seul ou contre un ami.">
+    <meta name="description" content="Tu connais bien les Soninkés, les Peuls, les Bambaras, les Dioulas, les Fons ou les Wolofs ? 10 questions, seul ou en direct contre quelqu'un.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Kalungoraxu">
     <meta property="og:title" content="Tu connais bien les peuples d'Afrique ? Le quizz Kalungoraxu">
-    <meta property="og:description" content="10 questions, seul ou contre un ami. Tu vas apprendre des choses que peu de gens savent.">
+    <meta property="og:description" content="10 questions, seul ou en direct contre quelqu'un. Tu vas apprendre des choses que peu de gens savent.">
     <meta property="og:url" content="https://kalungoraxu.vercel.app/quizz.html">
     <meta property="og:image" content="https://kalungoraxu.vercel.app/partage.jpg">
     <meta property="og:image:width" content="1200">
@@ -88,6 +88,31 @@
         #info { margin: 6px 0 16px; }
         .outils { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; margin-top: 8px; }
 
+        /* En direct */
+        .modes { display: grid; gap: 14px; margin-top: 20px; }
+        .modes button { flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; padding: 15px 18px; box-shadow: 0 4px 0 0 var(--noir); }
+        .modes b { font-size: 18px; font-weight: 800; }
+        .modes span { font-size: 14px; font-weight: 600; opacity: .88; }
+        .attente { display: flex; align-items: center; gap: 12px; margin-top: 20px; padding: 14px 16px; background: var(--peche); border-radius: 14px; }
+        .attente::before { content: ""; flex: none; width: 12px; height: 12px; border-radius: 50%; background: var(--ocre); animation: pouls 1.2s ease-in-out infinite; }
+        .attente.pret::before { background: var(--foret); animation: none; }
+        @keyframes pouls { 50% { opacity: .25; } }
+        #barre-direct { margin-bottom: 16px; }
+        .face { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-weight: 800; }
+        .face span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .face b { font-family: Fraunces, Georgia, serif; font-size: 24px; font-variant-numeric: lining-nums tabular-nums; margin: 0 4px; }
+        .temps { height: 9px; margin-top: 8px; border-radius: 5px; background: var(--bord); overflow: hidden; }
+        .temps i { display: block; height: 100%; width: 100%; background: var(--ocre); transform-origin: left; }
+        .temps.presse i { background: var(--rouge); }
+        #choix button.choisi { border-color: var(--noir); color: var(--noir); background: var(--peche); }
+        #absent { margin-top: 18px; padding: 16px; border: 2px solid var(--noir); border-radius: 14px; background: var(--peche); }
+        #revue details { border-bottom: 2px solid var(--bord); }
+        #revue summary { cursor: pointer; padding: 12px 0; font-weight: 700; display: flex; gap: 10px; list-style: none; }
+        #revue summary::-webkit-details-marker { display: none; }
+        #revue summary i { font-style: normal; font-weight: 800; flex: none; width: 16px; color: var(--rouge); }
+        #revue summary i.oui { color: var(--foret); }
+        #revue .detail { padding: 0 0 14px 26px; }
+
         /* Signaler */
         #signaler { margin-top: 10px; background: var(--peche); border-radius: 14px; padding: 16px; }
         label { display: block; font-weight: 800; margin-bottom: 6px; }
@@ -111,7 +136,7 @@
         #annonce { background: var(--peche); border: 2px solid var(--noir); border-radius: 14px; padding: 18px; }
         #annonce h1 { margin-bottom: 8px; }
         @media (min-width: 560px) { #peuples { grid-template-columns: 1fr 1fr 1fr; } .pile.deux { grid-template-columns: 1fr 1fr; } main { padding-top: 32px; } }
-        @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+        @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
     </style>
 </head>
 <body>
@@ -131,9 +156,40 @@
             <p class="doux" style="margin-top:10px">Choisis un peuple et réponds à 10 questions.</p>
             <div id="peuples"></div>
             <div class="regles petit doux">
-                <p><b>Seul :</b> les questions changent à chaque partie.</p>
-                <p><b>Contre un ami :</b> joue d'abord, puis envoie-lui le lien. Il aura les mêmes questions que toi.</p>
+                <p>Tu peux jouer seul, ou en direct contre quelqu'un. Les questions changent à chaque partie.</p>
             </div>
+        </section>
+
+        <!-- 1 bis. Choisir comment jouer -->
+        <section id="vue-mode" hidden>
+            <h1 id="mode-titre"></h1>
+            <div class="modes">
+                <button type="button" class="plein" id="mode-seul"><b>Jouer seul</b><span>À ton rythme. À la fin, tu peux défier un ami.</span></button>
+                <button type="button" id="mode-ami"><b>En direct avec un ami</b><span>Envoie-lui un lien, vous jouez en même temps.</span></button>
+                <button type="button" id="mode-hasard"><b>En direct contre quelqu'un</b><span>Une personne au hasard, qui attend aussi.</span></button>
+            </div>
+            <button type="button" class="lien large" id="mode-retour" style="margin-top:14px">Choisir un autre peuple</button>
+        </section>
+
+        <!-- 1 ter. Salle d'attente du direct -->
+        <section id="vue-salon" hidden>
+            <h1 id="salon-titre"></h1>
+            <p id="salon-texte" class="doux" style="margin-top:10px"></p>
+            <div id="salon-nom" style="margin-top:18px">
+                <label for="nom-direct">Ton prénom ou ton pseudo</label>
+                <input type="text" id="nom-direct" maxlength="20" autocomplete="off" placeholder="Facultatif">
+            </div>
+            <div class="pile deux" id="salon-inviter">
+                <a class="bouton vert" id="salon-whatsapp" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+                <button type="button" id="salon-copier">Copier le lien</button>
+            </div>
+            <div class="pile" id="salon-rejoindre"><button type="button" class="plein large" id="rejoindre">Rejoindre la partie</button></div>
+            <p class="attente" id="salon-etat" role="status"></p>
+            <div class="pile" id="salon-secours" hidden>
+                <button type="button" id="secours-ami">Inviter un ami</button>
+                <button type="button" id="secours-seul">Jouer seul</button>
+            </div>
+            <button type="button" class="lien large" id="salon-quitter" style="margin-top:14px">Annuler</button>
         </section>
 
         <!-- 2. Un ami t'a défié -->
@@ -150,14 +206,19 @@
 
         <!-- 3. La partie -->
         <section id="vue-jeu" hidden>
+            <div id="barre-direct" hidden>
+                <div class="face"><span>Toi <b id="pts-moi">0</b></span><span><b id="pts-autre">0</b> <em id="nom-autre" style="font-style:normal"></em></span></div>
+                <div class="temps" id="temps" aria-hidden="true"><i></i></div>
+            </div>
             <div class="avance"><div class="pastilles" id="pastilles" aria-hidden="true"></div><span class="compte" id="compte"></span></div>
             <span class="niveau" id="niveau"></span>
             <h1 id="question" tabindex="-1"></h1>
             <div id="choix"></div>
+            <p class="attente" id="attend-autre" role="status" hidden></p>
             <div id="reponse" hidden>
                 <div aria-live="polite"><p id="verdict"></p><p id="info"></p></div>
                 <button type="button" class="plein large" id="suite"></button>
-                <div class="outils">
+                <div class="outils" id="outils">
                     <button type="button" class="lien" id="ouvrir-signaler" aria-expanded="false" aria-controls="signaler">Signaler une information fausse</button>
                     <a class="bouton lien" id="source" target="_blank" rel="noopener">Voir la source</a>
                 </div>
@@ -169,6 +230,10 @@
                 </form>
                 <p id="merci" class="petit" role="status" hidden></p>
             </div>
+            <div id="absent" hidden>
+                <p id="absent-texte" role="status" style="font-weight:800"></p>
+                <div class="rang"><button type="button" class="plein" id="absent-seul">Finir seul</button><button type="button" id="absent-quitter">Arrêter</button></div>
+            </div>
         </section>
 
         <!-- 4. Le résultat -->
@@ -177,7 +242,11 @@
             <p class="note" id="fin-note" style="margin-top:12px"></p>
             <div class="duel" id="fin-duel" hidden></div>
             <p id="fin-mot" style="margin-top:10px"></p>
-            <div class="bloc">
+            <div id="bloc-revanche" class="pile" hidden>
+                <button type="button" class="plein" id="revanche">Revanche</button>
+                <p id="revanche-etat" class="petit doux" role="status" hidden></p>
+            </div>
+            <div class="bloc" id="bloc-partage">
                 <h2 id="partage-titre"></h2>
                 <p class="doux" id="partage-texte"></p>
                 <div style="margin-top:14px">
@@ -190,7 +259,12 @@
                 </div>
             </div>
             <div class="bloc">
-                <h2>Et maintenant ?</h2>
+                <h2>Revoir les questions</h2>
+                <p class="doux petit">Touche une question pour lire l'explication, voir la source ou signaler une information fausse.</p>
+                <div id="revue" style="margin-top:8px"></div>
+            </div>
+            <div class="bloc">
+                <h2>Et maintenant&nbsp;?</h2>
                 <div class="pile">
                     <button type="button" class="plein" id="rejouer"></button>
                     <button type="button" id="autre">Choisir un autre peuple</button>
@@ -211,8 +285,8 @@
     const NIVEAUX = { Facile: "Facile", Moyen: "Moyen", Rare: "Peu connu" };
     const DRAPEAUX = { ML: "🇲🇱", SN: "🇸🇳", MR: "🇲🇷", GM: "🇬🇲", GN: "🇬🇳", NG: "🇳🇬", CI: "🇨🇮", BF: "🇧🇫", BJ: "🇧🇯", TG: "🇹🇬" };
     const $ = (id) => document.getElementById(id);
-    const VUES = ["vue-choix", "vue-defi", "vue-jeu", "vue-fin"];
-    let peuples = [], partie = null, defi = null;
+    const VUES = ["vue-choix", "vue-mode", "vue-salon", "vue-defi", "vue-jeu", "vue-fin"];
+    let peuples = [], partie = null, defi = null, choisi = null, aSignaler = null;
 
     // Petite mémoire sur l'appareil : questions déjà vues et meilleur score. Le jeu marche aussi sans.
     const CLE = "kalungoraxu-quizz";
@@ -274,7 +348,7 @@
 
     // ---- 1. Choix
     function vueChoix() {
-        defi = null; partie = null;
+        defi = null; partie = null; quitterDirect();
         if (location.hash) history.replaceState(null, "", location.pathname);
         const zone = $("peuples"); zone.textContent = "";
         peuples.forEach(p => {
@@ -284,10 +358,13 @@
             const d = document.createElement("span"); d.className = "drapeaux"; d.setAttribute("aria-hidden", "true"); d.textContent = p.drapeaux.map(c => DRAPEAUX[c] || "").join("");
             const r = memoire.record[p.id];
             bas.append(d, r === undefined ? "Pas encore joué" : "Ton record : " + r + "/10");
-            b.append(nom, bas); b.addEventListener("click", () => lancer(p, tirer(p)));
+            b.append(nom, bas); b.addEventListener("click", () => vueMode(p));
             zone.append(b);
         });
         montrer("vue-choix");
+    }
+    function vueMode(p) {
+        choisi = p; $("mode-titre").textContent = "Les " + p.nom; montrer("vue-mode");
     }
     function vueDefi() {
         $("defi-titre").textContent = fr((defi.de || "Un ami") + " te défie !");
@@ -300,6 +377,7 @@
         partie = { p, questions, i: 0, score: 0, suivi: [] };
         poser();
     }
+    const rangerSignal = () => { $("reponse").append($("signaler"), $("merci")); $("signaler").hidden = true; $("merci").hidden = true; $("erreur").value = ""; };
     function poser() {
         const q = partie.questions[partie.i];
         const pa = $("pastilles"); pa.textContent = "";
@@ -313,17 +391,22 @@
             const s = document.createElement("span"); s.textContent = fr(t);
             b.append(s); b.dataset.t = t; b.addEventListener("click", () => repondre(b, q)); zone.append(b);
         });
-        $("reponse").hidden = true; $("signaler").hidden = true; $("merci").hidden = true; $("erreur").value = "";
+        $("reponse").hidden = true; $("attend-autre").hidden = true; rangerSignal(); aSignaler = { p: partie.p, q };
+        $("barre-direct").hidden = !D.enJeu; $("outils").hidden = D.enJeu; $("suite").disabled = false;
         $("ouvrir-signaler").hidden = false; $("ouvrir-signaler").setAttribute("aria-expanded", "false");
         montrer("vue-jeu");
         $("question").focus({ preventScroll: true });
     }
     function repondre(bouton, q) {
         if (partie.suivi.length > partie.i) return;
+        if (D.enJeu) return repondreDirect(bouton, q);
         const juste = bouton.dataset.t === q.bonne;
         partie.suivi.push(juste); if (juste) partie.score++;
+        corriger(bouton, q, juste);
+    }
+    function corriger(bouton, q, juste) {
         [...$("choix").children].forEach(b => {
-            b.disabled = true;
+            b.disabled = true; b.classList.remove("choisi");
             const bon = b.dataset.t === q.bonne;
             if (bon || b === bouton) {
                 b.classList.add(bon ? "bon" : "faux");
@@ -331,7 +414,7 @@
             }
         });
         $("pastilles").children[partie.i].className = juste ? "oui" : "non";
-        $("verdict").textContent = fr(juste ? "Bravo !" : "Raté !");
+        $("verdict").textContent = fr(juste ? "Bravo !" : bouton ? "Raté !" : "Temps écoulé !");
         $("info").textContent = fr(q.info);
         $("source").href = q.source;
         $("suite").textContent = partie.i + 1 < NB ? "Question suivante" : "Voir mon score";
@@ -374,10 +457,33 @@
         }
         $("fin-mot").textContent = fr(mot(score, p.nom));
         $("rejouer").textContent = "Rejouer avec d'autres questions";
+        $("bloc-revanche").hidden = true; $("bloc-partage").hidden = false; $("rejouer").className = "plein";
+        remplirRevue();
         $("video").href = p.video ? "https://www.youtube.com/shorts/" + p.video : "https://www.youtube.com/@Kalungoraxu";
         $("video").textContent = p.video ? "Voir la vidéo sur les " + p.nom : "Voir nos vidéos sur YouTube";
         $("copier").textContent = "Copier le lien";
         majPartage(); montrer("vue-fin"); $("fin-titre").focus({ preventScroll: true });
+    }
+    function remplirRevue() {
+        rangerSignal();
+        const z = $("revue"); z.textContent = "";
+        partie.questions.forEach((q, k) => {
+            const d = document.createElement("details"), s = document.createElement("summary"), i = document.createElement("i"), t = document.createElement("span");
+            i.textContent = partie.suivi[k] ? "✓" : "✗"; i.className = partie.suivi[k] ? "oui" : ""; i.setAttribute("aria-label", partie.suivi[k] ? "Trouvée" : "Ratée"); i.setAttribute("role", "img");
+            t.textContent = fr(q.q); s.append(i, t);
+            const c = document.createElement("div"); c.className = "detail";
+            const b = document.createElement("p"); b.style.fontWeight = "800"; b.textContent = fr(q.bonne);
+            const f = document.createElement("p"); f.textContent = fr(q.info);
+            const o = document.createElement("div"); o.className = "outils";
+            const g = document.createElement("button"); g.type = "button"; g.className = "lien"; g.textContent = "Signaler une information fausse";
+            const a = document.createElement("a"); a.className = "bouton lien"; a.target = "_blank"; a.rel = "noopener"; a.href = q.source; a.textContent = "Voir la source";
+            g.addEventListener("click", () => {
+                const ici = $("signaler").parentNode === c && !$("signaler").hidden;
+                aSignaler = { p: partie.p, q }; c.append($("signaler"), $("merci")); $("merci").hidden = true; $("erreur").value = "";
+                $("signaler").hidden = ici; if (!ici) $("erreur").focus();
+            });
+            o.append(g, a); c.append(b, f, o); d.append(s, c); z.append(d);
+        });
     }
     function majPartage() {
         if (!partie) return;
@@ -389,7 +495,7 @@
     async function envoyerErreur(e) {
         e.preventDefault();
         const texte = $("erreur").value.trim(); if (texte.length < 3) { $("erreur").focus(); return; }
-        const q = partie.questions[partie.i], ref = partie.p.id + "-" + q.n, b = $("envoyer-erreur"), merci = $("merci");
+        const q = aSignaler.q, ref = aSignaler.p.id + "-" + q.n, b = $("envoyer-erreur"), merci = $("merci");
         b.disabled = true; b.textContent = "Envoi…";
         let ok = false;
         try {
@@ -411,12 +517,257 @@
         }
     }
 
+    // =====================================================================
+    // EN DIRECT : deux personnes jouent en même temps.
+    // Tout passe par Supabase Realtime (messages éphémères) : rien n'est écrit dans la base.
+    // Celui qui invite est « l'hôte » : c'est lui qui fait avancer les questions.
+    // Au hasard, aucun pseudo n'est échangé.
+    // =====================================================================
+    const TEMPS = 20000, LECTURE = 10000;
+    const D = { sb: null, moi: code(12), canal: null, attente: null, hote: false, hasard: false, enJeu: false, salon: null, autre: null, la: false, t: {}, essai: 0 };
+    function code(n) { const a = "abcdefghjkmnpqrstuvwxyz23456789"; return [...crypto.getRandomValues(new Uint8Array(n))].map(x => a[x % a.length]).join(""); }
+    const stop = (k) => { clearTimeout(D.t[k]); clearInterval(D.t[k]); delete D.t[k]; };
+    const nomAutre = () => D.hasard ? "Ton adversaire" : (D.autre && D.autre.nom) || "Ton ami";
+    const etat = (t, pret) => { $("salon-etat").textContent = t; $("salon-etat").classList.toggle("pret", !!pret); $("salon-etat").hidden = false; };
+
+    let chargement = null;
+    function charger() {
+        if (D.sb) return Promise.resolve();
+        if (!chargement) chargement = new Promise((ok, non) => {
+            const s = document.createElement("script"); s.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"; s.onload = ok;
+            s.onerror = () => { chargement = null; s.remove(); non(new Error("chargement")); }; document.head.append(s);
+        }).then(() => { D.sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false } }); });
+        return chargement;
+    }
+    function ouvrirCanal(sujet, meta, recevoir, presence) {
+        const c = D.sb.channel(sujet, { config: { broadcast: { self: false }, presence: { key: D.moi } } });
+        c.on("broadcast", { event: "m" }, ({ payload }) => { if (payload && payload.de !== D.moi && typeof payload.de === "string") recevoir(payload); });
+        c.on("presence", { event: "sync" }, () => presence(c.presenceState()));
+        c.subscribe((st) => { if (st === "SUBSCRIBED") { c.track(meta()); c.pret && c.pret(); } });
+        return c;
+    }
+    const fermer = (c) => { if (c && D.sb) D.sb.removeChannel(c); };
+    const dire = (m) => { if (D.canal) D.canal.send({ type: "broadcast", event: "m", payload: { ...m, de: D.moi } }); };
+
+    function quitterDirect() {
+        Object.keys(D.t).forEach(stop); D.essai++;
+        if (D.canal) { dire({ t: "partir" }); const c = D.canal; setTimeout(() => fermer(c), 250); }
+        fermer(D.attente);
+        Object.assign(D, { canal: null, attente: null, enJeu: false, fini: false, autre: null, la: false, salon: null, invite: null, hasard: false, hote: false, revMoi: false, revAutre: false });
+        $("absent").hidden = true;
+    }
+
+    // ---- Salle d'attente : inviter un ami
+    function preparerSalon(titre, texte, o) {
+        $("salon-titre").textContent = fr(titre); $("salon-texte").textContent = fr(texte);
+        $("salon-nom").hidden = !o.nom; $("salon-inviter").hidden = !o.inviter; $("salon-rejoindre").hidden = !o.rejoindre;
+        $("salon-secours").hidden = true; $("salon-etat").hidden = true; montrer("vue-salon");
+    }
+    function lienSalon() {
+        const m = new URLSearchParams({ salon: D.salon, p: choisi.id }), de = nomPropre($("nom-direct").value);
+        if (de) m.set("de", de);
+        return location.origin + location.pathname + "#" + m.toString();
+    }
+    function majInvitation() {
+        if (!D.salon || !D.hote || !choisi) return;
+        $("salon-whatsapp").href = "https://wa.me/?text=" + encodeURIComponent("Viens jouer contre moi, en direct, au quizz sur les " + choisi.nom + ". Je t'attends : " + lienSalon());
+        $("salon-copier").textContent = "Copier le lien";
+        if (D.autre) dire({ t: "nom", nom: nomPropre($("nom-direct").value) });
+    }
+    function vueHote() {
+        quitterDirect(); D.hote = true; D.salon = code(12);
+        preparerSalon("Invite ton ami", "Le quizz : les " + choisi.nom + ". Envoie le lien, puis reviens sur cette page : la partie commence dès que vous êtes là tous les deux.", { nom: true, inviter: true });
+        majInvitation(); entrer("En attente de ton ami…");
+    }
+    function lireInvitation() {
+        const m = new URLSearchParams(location.hash.slice(1)), s = m.get("salon"), p = peuples.find(x => x.id === m.get("p"));
+        return s && /^[a-z0-9]{12}$/.test(s) && p ? { salon: s, p, de: nomPropre(m.get("de")) } : null;
+    }
+    function vueInvite(inv) {
+        quitterDirect(); choisi = inv.p; D.salon = inv.salon; D.invite = inv;
+        preparerSalon((inv.de || "Un ami") + " t'attend !", "Vous allez jouer en direct au quizz sur les " + inv.p.nom + ". Mêmes questions, en même temps, 20 secondes pour répondre.", { nom: true, rejoindre: true });
+    }
+    function rejoindre() {
+        $("salon-rejoindre").hidden = true;
+        entrer("Connexion…");
+    }
+    function entrer(message) {
+        const essai = D.essai; etat(message);
+        charger().then(() => {
+            if (essai !== D.essai) return;
+            D.canal = ouvrirCanal("quizz-salon-" + D.salon, () => ({ h: D.hote }), recevoirSalon, presenceSalon);
+            D.canal.pret = () => { saluer(false); if (D.enJeu && !D.hote) dire({ t: "ou" }); };
+            if (!D.hote && !D.enJeu) { etat("On cherche " + (D.hasard ? "ton adversaire" : (D.invite && D.invite.de) || "ton ami") + "…"); D.t.seul = setTimeout(() => { if (!D.autre) D.hasard ? chercher() : etat("Personne pour l'instant. Demande à ton ami de garder la page du quizz ouverte."); }, 12000); }
+            if (D.hote && D.hasard) D.t.seul = setTimeout(() => { if (!D.autre) chercher(); }, 12000);
+        }).catch(() => { if (essai === D.essai) etat("Connexion impossible. Vérifie ton réseau, puis réessaie."); });
+    }
+    const saluer = (rep) => dire({ t: "coucou", h: D.hote, rep, nom: D.hasard ? "" : nomPropre($("nom-direct").value) });
+
+    function presenceSalon(s) {
+        const la = !!(D.autre && s[D.autre.id]);
+        if (la === D.la) return;
+        D.la = la;
+        if (la) { stop("parti"); if (!D.fini) $("absent").hidden = true; }
+        else if (D.autre) D.t.parti = setTimeout(() => autreParti(false), D.enJeu ? 9000 : 1500);
+    }
+    function autreParti(expres) {
+        if (D.enJeu) { $("absent-texte").textContent = nomAutre() + (expres ? " a quitté la partie." : " n'est plus connecté."); $("absent").hidden = false; }
+        else if (D.fini) { $("revanche").disabled = true; $("revanche-etat").textContent = nomAutre() + " est parti."; $("revanche-etat").hidden = false; }
+        else { D.autre = null; stop("debut"); if (D.hasard) chercher(); else etat(D.hote ? "En attente de ton ami…" : "Ton ami est parti. On l'attend…"); }
+    }
+    function recevoirSalon(m) {
+        if (m.t === "coucou") {
+            if (!!m.h === D.hote) return;                                   // deux hôtes ou deux invités : ignoré
+            if (D.autre && D.autre.id !== m.de) { if (D.hote && (D.la || D.enJeu)) { dire({ t: "complet", a: m.de }); return; } if (!D.hote) return; }
+            D.autre = { id: m.de, nom: nomPropre(m.nom) }; D.la = true; stop("parti"); stop("seul");
+            if (!m.rep) saluer(true);
+            if (!D.enJeu && !D.fini) {
+                etat(nomAutre() + " est là ! Ça commence…", true); $("salon-secours").hidden = true;
+                if (D.hote && !D.t.debut) D.t.debut = setTimeout(() => { stop("debut"); demarrer(); }, 2500);
+            }
+            return;
+        }
+        if (m.t === "complet") { if (m.a === D.moi) { const p = choisi; quitterDirect(); choisi = p; preparerSalon("La partie a déjà commencé", "Il y a déjà deux joueurs. Tu peux lancer ta propre partie.", {}); $("salon-secours").hidden = false; } return; }
+        if (!D.autre || m.de !== D.autre.id) return;
+        if (m.t === "nom") { D.autre.nom = nomPropre(m.nom); $("nom-autre").textContent = nomAutre(); }
+        else if (m.t === "partir") { stop("parti"); D.la = false; autreParti(true); }
+        else if (m.t === "debut" && !D.hote) {
+            const p = peuples.find(x => x.id === m.p), q = p && Array.isArray(m.n) && m.n.length === NB && new Set(m.n).size === NB ? m.n.map(k => p.questions.find(x => x.n === k)) : [];
+            if (q.length === NB && q.every(Boolean)) commencer(p, q);
+        }
+        else if (m.t === "question" && !D.hote && D.enJeu && Number.isInteger(m.i) && m.i > partie.i && m.i < NB) avancer(m.i);
+        else if (m.t === "ou" && D.hote && D.enJeu) dire({ t: "question", i: partie.i });
+        else if (m.t === "rep" && D.enJeu && Number.isInteger(m.i) && m.score >= 0 && m.score <= NB && m.ms >= 0) {
+            D.pts = m.score; D.ms = m.ms; D.rep[m.i] = true; verifier();
+        }
+        else if (m.t === "pret" && D.enJeu && m.i === partie.i) { D.pretAutre = true; if (D.hote && D.pretMoi) suivante(); }
+        else if (m.t === "revanche" && D.fini) { D.revAutre = true; $("revanche-etat").textContent = nomAutre() + " veut sa revanche !"; $("revanche-etat").hidden = false; revancheSiDeux(); }
+    }
+
+    // ---- Au hasard : tout le monde attend au même endroit ; le plus ancien propose au suivant.
+    function chercher() {
+        const p = choisi; quitterDirect(); choisi = p; D.hasard = true;
+        preparerSalon("On cherche quelqu'un", "Dès qu'une autre personne arrive, la partie commence. Le peuple est tiré au sort entre vos deux choix.", {});
+        etat("Recherche en cours…"); const essai = D.essai, arrive = Date.now(); let liste = [], propose = null, pris = false;
+        D.t.long = setTimeout(() => { etat("Personne pour l'instant. On continue de chercher tant que tu restes ici."); $("salon-secours").hidden = false; }, 15000);
+        charger().then(() => {
+            if (essai !== D.essai) return;
+            const c = D.attente = ouvrirCanal("quizz-hasard", () => ({ t: arrive, p: p.id }), (m) => {
+                if (pris || m.a !== D.moi || !/^[a-z0-9]{12}$/.test(m.salon || "")) return;
+                const q = peuples.find(x => x.id === m.p); if (!q) return;
+                if (m.t === "propose") { pris = true; envoyer({ t: "accepte", a: m.de, salon: m.salon, p: m.p }); setTimeout(() => partir(m.salon, q, false), 300); }
+                else if (m.t === "accepte" && propose && m.salon === propose.salon && m.de === propose.a) { pris = true; partir(m.salon, q, true); }
+            }, (s) => { liste = Object.entries(s).map(([id, v]) => ({ id, t: Number(v[0] && v[0].t) || 0, p: v[0] && v[0].p })).sort((a, b) => a.t - b.t || (a.id < b.id ? -1 : 1)); apparier(); });
+            const envoyer = (m) => c.send({ type: "broadcast", event: "m", payload: { ...m, de: D.moi } });
+            const partir = (salon, q, hote) => { if (essai !== D.essai) return; stop("long"); stop("paire"); fermer(D.attente); D.attente = null; choisi = q; D.salon = salon; D.hote = hote; entrer("Quelqu'un est là ! Connexion…"); };
+            function apparier() {
+                if (pris || essai !== D.essai) return;
+                const k = liste.findIndex(x => x.id === D.moi), v = k >= 0 && k % 2 === 0 ? liste[k + 1] : null;
+                if (!v || (propose && Date.now() - propose.quand < 4000)) return;
+                const q = peuples.find(x => x.id === (Math.random() < .5 ? p.id : v.p)) || p;
+                propose = { a: v.id, salon: code(12), quand: Date.now() }; envoyer({ t: "propose", a: v.id, salon: propose.salon, p: q.id });
+            }
+            D.t.paire = setInterval(apparier, 2000);
+        }).catch(() => { if (essai === D.essai) { etat("Connexion impossible. Vérifie ton réseau, puis réessaie."); $("salon-secours").hidden = false; } });
+    }
+
+    // ---- La partie en direct
+    function demarrer() {
+        if (!D.autre) return;
+        const q = tirer(choisi); dire({ t: "debut", p: choisi.id, n: q.map(x => x.n) }); commencer(choisi, q);
+    }
+    function commencer(p, questions) {
+        choisi = p; defi = null; partie = { p, questions, i: 0, score: 0, suivi: [], ms: 0 };
+        Object.assign(D, { enJeu: true, fini: false, pts: 0, ms: 0, rep: [], revMoi: false, revAutre: false });
+        if (location.hash) history.replaceState(null, "", location.pathname);
+        $("nom-autre").textContent = nomAutre(); poserDirect();
+    }
+    const majPoints = () => { $("pts-moi").textContent = partie.score; $("pts-autre").textContent = D.pts; };
+    function poserDirect() {
+        ["temps", "secours", "suite", "attend"].forEach(stop);
+        D.choix = null; D.revele = false; D.pretMoi = false; D.pretAutre = false; poser(); majPoints();
+        const t0 = Date.now(); D.t0 = t0; const jauge = $("temps");
+        const tic = () => {
+            const reste = Math.max(0, TEMPS - (Date.now() - t0)); jauge.firstElementChild.style.transform = "scaleX(" + reste / TEMPS + ")"; jauge.classList.toggle("presse", reste < 5000);
+            if (!reste) { stop("temps"); if (partie.suivi.length <= partie.i) repondreDirect(null, partie.questions[partie.i]); }
+        };
+        tic(); D.t.temps = setInterval(tic, 150);
+        D.t.secours = setTimeout(() => { D.rep[partie.i] = true; verifier(); }, TEMPS + 3000);   // réponse jamais arrivée
+    }
+    function repondreDirect(bouton, q) {
+        const juste = !!bouton && bouton.dataset.t === q.bonne;
+        partie.suivi.push(juste); partie.ms += Math.min(TEMPS, Date.now() - D.t0); if (juste) partie.score++;
+        D.choix = bouton; stop("temps");
+        [...$("choix").children].forEach(b => { b.disabled = true; if (b === bouton) b.classList.add("choisi"); });
+        dire({ t: "rep", i: partie.i, score: partie.score, ms: partie.ms });
+        if (!D.rep[partie.i]) { $("attend-autre").textContent = "On attend la réponse de " + (D.hasard ? "ton adversaire" : (D.autre && D.autre.nom) || "ton ami") + "…"; $("attend-autre").hidden = false; }
+        verifier();
+    }
+    function verifier() {
+        if (D.revele || !D.rep[partie.i] || partie.suivi.length <= partie.i) return;
+        D.revele = true; stop("secours"); $("attend-autre").hidden = true; $("temps").firstElementChild.style.transform = "scaleX(0)";
+        corriger(D.choix, partie.questions[partie.i], partie.suivi[partie.i]); majPoints();
+        const der = partie.i + 1 >= NB; let s = LECTURE / 1000;
+        const mot = () => { if (!D.pretMoi) $("suite").textContent = (der ? "Voir le résultat" : "Question suivante") + " (" + s + ")"; };
+        mot(); D.t.suite = setInterval(() => { s--; mot(); if (s <= 0) { stop("suite"); der ? finirDirect() : D.hote ? suivante() : attendreHote(); } }, 1000);
+    }
+    function attendreHote() {
+        $("suite").disabled = true; $("suite").textContent = "On attend " + (D.hasard ? "ton adversaire" : (D.autre && D.autre.nom) || "ton ami") + "…";
+        dire({ t: "ou" }); D.t.attend = setTimeout(() => { if (D.enJeu && D.revele) autreParti(false); }, 9000);
+    }
+    function pretDirect() {
+        if (!D.revele || D.pretMoi) return;
+        if (partie.i + 1 >= NB) return finirDirect();
+        D.pretMoi = true; $("suite").disabled = true; $("suite").textContent = "On attend " + (D.hasard ? "ton adversaire" : (D.autre && D.autre.nom) || "ton ami") + "…";
+        dire({ t: "pret", i: partie.i }); if (D.hote && D.pretAutre) suivante();
+    }
+    function suivante() { const i = partie.i + 1; dire({ t: "question", i }); avancer(i); }
+    function avancer(i) {
+        while (partie.suivi.length < i) partie.suivi.push(false);                              // questions manquées pendant une coupure
+        partie.i = i; $("absent").hidden = true; poserDirect();
+    }
+    function finirSeul() {
+        const p = partie; quitterDirect(); partie = p;
+        if (partie.suivi.length > partie.i) partie.i++;
+        partie.i < NB ? poser() : finir();
+    }
+    function finirDirect() {
+        ["temps", "secours", "suite", "attend", "parti"].forEach(stop); D.enJeu = false; D.fini = true;
+        defi = { p: partie.p, questions: partie.questions, score: D.pts, de: D.hasard ? "Ton adversaire" : D.autre && D.autre.nom };
+        finir(); defi = null;
+        if (partie.score === D.pts && Math.abs(partie.ms - D.ms) >= 100) {
+            const gagne = partie.ms < D.ms; $("fin-titre").textContent = fr(gagne ? "Tu as gagné !" : nomAutre() + " a gagné !");
+            $("fin-mot").textContent = "Même score, mais " + (gagne ? "tu as" : (D.hasard ? "ton adversaire a" : ((D.autre && D.autre.nom) || "ton ami") + " a")) + " répondu plus vite.";
+            $("fin-duel").children[gagne ? 0 : 1].className = "gagne";
+        }
+        $("bloc-partage").hidden = true; $("bloc-revanche").hidden = false; $("rejouer").className = ""; $("rejouer").textContent = "Jouer seul"; $("revanche").disabled = !D.la; $("revanche").textContent = "Revanche"; $("revanche-etat").hidden = D.la;
+        if (!D.la) $("revanche-etat").textContent = nomAutre() + " est parti.";
+    }
+    function demanderRevanche() {
+        D.revMoi = true; $("revanche").disabled = true; $("revanche").textContent = "Revanche demandée…"; dire({ t: "revanche" }); revancheSiDeux();
+    }
+    function revancheSiDeux() { if (D.revMoi && D.revAutre && D.hote) demarrer(); }
+
+    // Retour sur la page (après WhatsApp, un appel…) : on se reconnecte si le téléphone avait coupé.
+    document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState !== "visible" || !D.sb) return;
+        if (D.attente && D.attente.state !== "joined" && D.attente.state !== "joining") return chercher();
+        if (!D.salon || !D.canal) return;
+        setTimeout(() => {
+            if (!D.canal) return;
+            if (D.canal.state === "joined" && D.sb.realtime.isConnected()) { saluer(false); if (D.enJeu && !D.hote) dire({ t: "ou" }); return; }
+            const vieux = D.canal, suite = vieux.pret; fermer(vieux);
+            D.canal = ouvrirCanal("quizz-salon-" + D.salon, () => ({ h: D.hote }), recevoirSalon, presenceSalon); D.canal.pret = suite;
+        }, 400);
+    });
+    window.addEventListener("pagehide", (e) => { if (!e.persisted) dire({ t: "partir" }); });
+
     // ---- Boutons
-    $("suite").addEventListener("click", () => { partie.i++; partie.i < NB ? poser() : finir(); });
+    $("suite").addEventListener("click", () => { if (D.enJeu) return pretDirect(); partie.i++; partie.i < NB ? poser() : finir(); });
     $("defi-jouer").addEventListener("click", () => lancer(defi.p, defi.questions));
     $("defi-non").addEventListener("click", vueChoix);
     $("autre").addEventListener("click", vueChoix);
-    $("rejouer").addEventListener("click", () => { const p = partie.p; defi = null; if (location.hash) history.replaceState(null, "", location.pathname); lancer(p, tirer(p)); });
+    $("rejouer").addEventListener("click", () => { const p = partie.p; defi = null; quitterDirect(); if (location.hash) history.replaceState(null, "", location.pathname); lancer(p, tirer(p)); });
     $("pseudo").addEventListener("input", majPartage);
     $("copier").addEventListener("click", async () => {
         const l = lienDefi();
@@ -428,7 +779,26 @@
         if (!f.hidden) $("erreur").focus();
     });
     $("signaler").addEventListener("submit", envoyerErreur);
-    const ouvrir = () => { defi = lireDefi(); defi ? vueDefi() : vueChoix(); };
+    const ouvrir = () => {
+        const inv = lireInvitation(); if (inv) return vueInvite(inv);
+        defi = lireDefi(); defi ? vueDefi() : vueChoix();
+    };
+    $("mode-seul").addEventListener("click", () => lancer(choisi, tirer(choisi)));
+    $("mode-ami").addEventListener("click", () => vueHote());
+    $("mode-hasard").addEventListener("click", () => chercher());
+    $("mode-retour").addEventListener("click", vueChoix);
+    $("salon-quitter").addEventListener("click", () => { const p = choisi; quitterDirect(); if (location.hash) history.replaceState(null, "", location.pathname); p ? vueMode(p) : vueChoix(); });
+    $("secours-ami").addEventListener("click", () => vueHote());
+    $("secours-seul").addEventListener("click", () => { quitterDirect(); lancer(choisi, tirer(choisi)); });
+    $("rejoindre").addEventListener("click", rejoindre);
+    $("nom-direct").addEventListener("input", majInvitation);
+    $("salon-copier").addEventListener("click", async () => {
+        const l = lienSalon();
+        try { await navigator.clipboard.writeText(l); $("salon-copier").textContent = "Lien copié ✓"; } catch (e) { window.prompt("Copie ce lien :", l); }
+    });
+    $("absent-seul").addEventListener("click", finirSeul);
+    $("absent-quitter").addEventListener("click", vueChoix);
+    $("revanche").addEventListener("click", demanderRevanche);
     window.addEventListener("hashchange", () => { if (peuples.length && location.hash) ouvrir(); });
 
     fetch("/quizz-questions.json").then(r => { if (!r.ok) throw 0; return r.json(); })
