@@ -113,6 +113,12 @@
         #revue summary i.oui { color: var(--foret); }
         #revue .detail { padding: 0 0 14px 26px; }
 
+        #langues { display: flex; gap: 8px; margin-bottom: 18px; }
+        #langues[hidden] { display: none; }
+        #langues button { min-height: 44px; padding: 6px 16px; border-radius: 999px; box-shadow: none; font-size: 14px; border-color: var(--bord); }
+        #langues button[aria-pressed="true"] { background: var(--noir); border-color: var(--noir); color: #fffdf8; }
+        #aide a { color: inherit; font-weight: 700; overflow-wrap: anywhere; }
+
         /* Signaler */
         #signaler { margin-top: 10px; background: var(--peche); border-radius: 14px; padding: 16px; }
         label { display: block; font-weight: 800; margin-bottom: 6px; }
@@ -148,6 +154,10 @@
     </div></header>
 
     <main class="colonne">
+        <div id="langues" role="group" aria-label="Langue / Language" hidden>
+            <button type="button" data-l="fr" lang="fr" aria-pressed="true">Français</button>
+            <button type="button" data-l="en" lang="en" aria-pressed="false">English</button>
+        </div>
         <p id="etat" role="status">Chargement des questions…</p>
 
         <!-- 1. Choisir un peuple -->
@@ -157,6 +167,7 @@
             <div id="peuples"></div>
             <div class="regles petit doux">
                 <p>Tu peux jouer seul, ou en direct contre quelqu'un. Les questions changent à chaque partie.</p>
+                <p id="aide" hidden><b>Tu parles soninké, wolof, pulaar ou bambara ?</b> <span>Aide-nous à traduire le quizz :</span> <a href="mailto:kalungoraxu@gmail.com?subject=Traduire%20le%20quizz">kalungoraxu@gmail.com</a></p>
             </div>
         </section>
 
@@ -286,7 +297,7 @@
     const DRAPEAUX = { ML: "🇲🇱", SN: "🇸🇳", MR: "🇲🇷", GM: "🇬🇲", GN: "🇬🇳", NG: "🇳🇬", CI: "🇨🇮", BF: "🇧🇫", BJ: "🇧🇯", TG: "🇹🇬" };
     const $ = (id) => document.getElementById(id);
     const VUES = ["vue-choix", "vue-mode", "vue-salon", "vue-defi", "vue-jeu", "vue-fin"];
-    let peuples = [], partie = null, defi = null, choisi = null, aSignaler = null;
+    let base = [], peuples = [], langue = "fr", voulue = "fr", partie = null, defi = null, choisi = null, aSignaler = null;
 
     // Petite mémoire sur l'appareil : questions déjà vues et meilleur score. Le jeu marche aussi sans.
     const CLE = "kalungoraxu-quizz";
@@ -294,8 +305,152 @@
     try { const m = JSON.parse(localStorage.getItem(CLE)); if (m && m.vues && m.record) memoire = m; } catch (e) {}
     const retenir = () => { try { localStorage.setItem(CLE, JSON.stringify(memoire)); } catch (e) {} };
 
+    // ---- Langues. Français et anglais ; les autres langues du site attendent des relecteurs.
+    // Les textes français servent de clé : une phrase sans traduction reste en français.
+    const EN = {
+        "Accueil": "Home",
+        "Chargement des questions…": "Loading the questions…",
+        "Teste tes connaissances pour mieux connaître l'Afrique": "Test your knowledge and get to know Africa better",
+        "Choisis un peuple et réponds à 10 questions.": "Choose a people and answer 10 questions.",
+        "Tu peux jouer seul, ou en direct contre quelqu'un. Les questions changent à chaque partie.": "You can play alone, or live against someone. The questions change every game.",
+        "Tu parles soninké, wolof, pulaar ou bambara ?": "Do you speak Soninke, Wolof, Pulaar or Bambara?",
+        "Aide-nous à traduire le quizz :": "Help us translate the quiz:",
+        "Jouer seul": "Play alone",
+        "À ton rythme. À la fin, tu peux défier un ami.": "At your own pace. At the end, you can challenge a friend.",
+        "En direct avec un ami": "Live with a friend",
+        "Envoie-lui un lien, vous jouez en même temps.": "Send them a link and play at the same time.",
+        "En direct contre quelqu'un": "Live against someone",
+        "Une personne au hasard, qui attend aussi.": "A random person who is waiting too.",
+        "Choisir un autre peuple": "Choose another people",
+        "Ton prénom ou ton pseudo": "Your first name or nickname",
+        "Facultatif": "Optional",
+        "Envoyer sur WhatsApp": "Send on WhatsApp",
+        "Copier le lien": "Copy the link",
+        "Lien copié ✓": "Link copied ✓",
+        "Copie ce lien :": "Copy this link:",
+        "Rejoindre la partie": "Join the game",
+        "Inviter un ami": "Invite a friend",
+        "Annuler": "Cancel",
+        "Relever le défi": "Accept the challenge",
+        "Choisir un autre quizz": "Choose another quiz",
+        "Toi": "You",
+        "Signaler une information fausse": "Report wrong information",
+        "Voir la source": "See the source",
+        "Qu'est-ce qui est faux ?": "What is wrong?",
+        "Exemple : chez nous, ce mot veut dire autre chose…": "Example: where I come from, this word means something else…",
+        "Ton message est anonyme. N'écris pas de nom ni de numéro de téléphone.": "Your message is anonymous. Do not write any name or phone number.",
+        "Envoyer": "Send",
+        "Finir seul": "Finish alone",
+        "Arrêter": "Stop",
+        "Revanche": "Rematch",
+        "Revoir les questions": "Review the questions",
+        "Touche une question pour lire l'explication, voir la source ou signaler une information fausse.": "Tap a question to read the explanation, see the source or report wrong information.",
+        "Et maintenant ?": "What now?",
+        "Discuter avec d'autres peuples d'Afrique": "Chat with other peoples of Africa",
+        "Pas encore joué": "Not played yet",
+        "Ton record : {0}/10": "Your best: {0}/10",
+        "Les {0}": "The {0}",
+        "{0} te défie !": "{0} challenges you!",
+        "Un ami": "A friend",
+        "Le quizz : les {0}. Son score : {1}/10. Tu vas avoir les mêmes 10 questions. Tu fais mieux ?": "The quiz: the {0}. Their score: {1}/10. You will get the same 10 questions. Can you do better?",
+        "Facile": "Easy",
+        "Moyen": "Medium",
+        "Peu connu": "Little known",
+        "✓ Bonne réponse": "✓ Right answer",
+        "✗ Ta réponse": "✗ Your answer",
+        "Bravo !": "Well done!",
+        "Raté !": "Missed!",
+        "Temps écoulé !": "Time's up!",
+        "Question suivante": "Next question",
+        "Voir mon score": "See my score",
+        "Sans faute ! Même les anciens seraient fiers.": "A perfect score! Even the elders would be proud.",
+        "Très fort. Tu connais bien les {0}.": "Impressive. You know the {0} well.",
+        "Bien joué. Rejoue : il te reste des choses à découvrir.": "Well played. Play again: there is more to discover.",
+        "Tu viens d'apprendre plein de choses sur les {0}. Retente ta chance !": "You have just learned a lot about the {0}. Try again!",
+        "Ton ami": "Your friend",
+        "ton ami": "your friend",
+        "Ton adversaire": "Your opponent",
+        "ton adversaire": "your opponent",
+        "Tu as gagné !": "You won!",
+        "{0} a gagné !": "{0} won!",
+        "Égalité !": "It's a tie!",
+        "Les {0} : ton score": "The {0}: your score",
+        "Envoie-lui ton score": "Send them your score",
+        "Tu peux aussi défier quelqu'un d'autre avec les mêmes questions.": "You can also challenge someone else with the same questions.",
+        "Défie un ami": "Challenge a friend",
+        "Il aura les mêmes 10 questions que toi. Le meilleur gagne.": "They will get the same 10 questions as you. The best one wins.",
+        "Rejouer avec d'autres questions": "Play again with other questions",
+        "Voir la vidéo sur les {0}": "Watch the video about the {0} (in French)",
+        "Voir nos vidéos sur YouTube": "Watch our videos on YouTube (in French)",
+        "Trouvée": "Found",
+        "Ratée": "Missed",
+        "J'ai fait {0}/10 au quizz sur les {1}. Tu fais mieux ?": "I scored {0}/10 on the quiz about the {1}. Can you do better?",
+        "Envoi…": "Sending…",
+        "Merci ! On vérifie, puis on corrige si besoin.": "Thank you! We will check, then correct it if needed.",
+        "L'envoi n'a pas marché. Ton message est toujours là : réessaie, ou ": "Sending failed. Your message is still here: try again, or ",
+        "envoie-le par e-mail": "send it by e-mail",
+        "Viens jouer contre moi, en direct, au quizz sur les {0}. Je t'attends :": "Come and play live against me, the quiz about the {0}. I'm waiting for you:",
+        "Invite ton ami": "Invite your friend",
+        "Le quizz : les {0}. Envoie le lien, puis reviens sur cette page : la partie commence dès que vous êtes là tous les deux.": "The quiz: the {0}. Send the link, then come back to this page: the game starts as soon as you are both here.",
+        "En attente de ton ami…": "Waiting for your friend…",
+        "{0} t'attend !": "{0} is waiting for you!",
+        "Vous allez jouer en direct au quizz sur les {0}. Mêmes questions, en même temps, 20 secondes pour répondre.": "You are going to play live, the quiz about the {0}. Same questions, at the same time, 20 seconds to answer.",
+        "Connexion…": "Connecting…",
+        "On cherche {0}…": "Looking for {0}…",
+        "Personne pour l'instant. Demande à ton ami de garder la page du quizz ouverte.": "Nobody yet. Ask your friend to keep the quiz page open.",
+        "Connexion impossible. Vérifie ton réseau, puis réessaie.": "Could not connect. Check your network, then try again.",
+        "{0} a quitté la partie.": "{0} left the game.",
+        "{0} n'est plus connecté.": "{0} is no longer connected.",
+        "{0} est parti.": "{0} has left.",
+        "Ton ami est parti. On l'attend…": "Your friend has left. Waiting for them…",
+        "{0} est là ! Ça commence…": "{0} is here! Starting…",
+        "La partie a déjà commencé": "The game has already started",
+        "Il y a déjà deux joueurs. Tu peux lancer ta propre partie.": "There are already two players. You can start your own game.",
+        "{0} veut sa revanche !": "{0} wants a rematch!",
+        "On cherche quelqu'un": "Looking for someone",
+        "Dès qu'une autre personne arrive, la partie commence. Le peuple est tiré au sort entre vos deux choix.": "As soon as another person arrives, the game starts. The people is drawn at random between your two choices.",
+        "Recherche en cours…": "Searching…",
+        "Personne pour l'instant. On continue de chercher tant que tu restes ici.": "Nobody yet. We keep looking as long as you stay here.",
+        "Quelqu'un est là ! Connexion…": "Someone is here! Connecting…",
+        "On attend la réponse de {0}…": "Waiting for the answer from {0}…",
+        "On attend {0}…": "Waiting for {0}…",
+        "Voir le résultat": "See the result",
+        "Même score, mais tu as répondu plus vite.": "Same score, but you answered faster.",
+        "Même score, mais {0} a répondu plus vite.": "Same score, but {0} answered faster.",
+        "Revanche demandée…": "Rematch requested…",
+        "Les questions n'ont pas pu se charger. Vérifie ta connexion.": "The questions could not be loaded. Check your connection.",
+        "Réessayer": "Try again",
+        "Chargement…": "Loading…"
+    };
+    const AIDE = { wo: "wolof", ff: "pulaar", bm: "bambara", snk: "soninké" };
+    const T = (s, ...v) => (langue === "en" && EN[s] || s).replace(/\{(\d)\}/g, (_, k) => v[k]);
+    const FIXES = [];
+    (function relever(n) {
+        for (const c of n.childNodes) {
+            if (c.nodeType === 3 && c.data.trim()) FIXES.push([c, "data", c.data.replace(/\u00a0/g, " ").trim(), c.data]);
+            else if (c.nodeType === 1 && c.id !== "langues") { if (c.placeholder) FIXES.push([c, "placeholder", c.placeholder, c.placeholder]); relever(c); }
+        }
+    })($("page"));
+    let anglais = null;
+    async function choisirLangue(l) {
+        voulue = l === "en" || AIDE[l] ? l : "fr";
+        if (voulue === "en" && !anglais) {
+            for (let i = 0; i < 3 && !anglais; i++) try { const r = await fetch("/quizz-questions-en.json"); if (r.ok) anglais = (await r.json()).peuples; } catch (e) { await new Promise(f => setTimeout(f, 600)); }
+            if (!anglais) voulue = "fr";
+        }
+        langue = voulue === "en" ? "en" : "fr";
+        document.documentElement.lang = langue;
+        FIXES.forEach(([n, k, cle, tel]) => { n[k] = langue === "en" && EN[cle] ? EN[cle] : tel; });
+        // Une question que l'anglais n'a pas encore reste en français.
+        peuples = base.map(p => {
+            const e = langue === "en" && anglais[p.id];
+            return { ...p, nom: e ? e.nom : p.nom, questions: p.questions.map(q => ({ ...q, ...(e && e.questions.find(x => x.n === q.n)), fr: q })) };
+        });
+        document.querySelectorAll("#langues button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.l === langue)));
+        $("aide").hidden = false;
+    }
     const melanger = (t) => { t = t.slice(); for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
-    const montrer = (vue) => { VUES.forEach(v => $(v).hidden = v !== vue); $("etat").hidden = true; window.scrollTo(0, 0); };
+    const montrer = (vue) => { VUES.forEach(v => $(v).hidden = v !== vue); $("langues").hidden = !(vue === "vue-choix" || vue === "vue-mode" || vue === "vue-defi" || (vue === "vue-salon" && !$("salon-rejoindre").hidden)); $("etat").hidden = true; window.scrollTo(0, 0); };
     // Espaces insécables : jamais de « ? » ou de « : » seul en début de ligne.
     const fr = (t) => String(t).replace(/ ([:;?!»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
     const nomPropre = (s) => String(s || "").replace(/[\u0000-\u001f\u007f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 20);
@@ -357,18 +512,18 @@
             const bas = document.createElement("span"); bas.className = "bas";
             const d = document.createElement("span"); d.className = "drapeaux"; d.setAttribute("aria-hidden", "true"); d.textContent = p.drapeaux.map(c => DRAPEAUX[c] || "").join("");
             const r = memoire.record[p.id];
-            bas.append(d, r === undefined ? "Pas encore joué" : "Ton record : " + r + "/10");
+            bas.append(d, r === undefined ? T("Pas encore joué") : T("Ton record : {0}/10", r));
             b.append(nom, bas); b.addEventListener("click", () => vueMode(p));
             zone.append(b);
         });
         montrer("vue-choix");
     }
     function vueMode(p) {
-        choisi = p; $("mode-titre").textContent = "Les " + p.nom; montrer("vue-mode");
+        choisi = p; $("mode-titre").textContent = T("Les {0}", p.nom); montrer("vue-mode");
     }
     function vueDefi() {
-        $("defi-titre").textContent = fr((defi.de || "Un ami") + " te défie !");
-        $("defi-texte").textContent = fr("Le quizz : les " + defi.p.nom + ". Son score : " + defi.score + "/10. Tu vas avoir les mêmes 10 questions. Tu fais mieux ?");
+        $("defi-titre").textContent = fr(T("{0} te défie !", defi.de || T("Un ami")));
+        $("defi-texte").textContent = fr(T("Le quizz : les {0}. Son score : {1}/10. Tu vas avoir les mêmes 10 questions. Tu fais mieux ?", defi.p.nom, defi.score));
         montrer("vue-defi");
     }
 
@@ -383,7 +538,7 @@
         const pa = $("pastilles"); pa.textContent = "";
         partie.questions.forEach((_, k) => { const i = document.createElement("i"); i.className = k < partie.i ? (partie.suivi[k] ? "oui" : "non") : k === partie.i ? "ici" : ""; pa.append(i); });
         $("compte").textContent = (partie.i + 1) + "/10";
-        $("niveau").textContent = "Les " + partie.p.nom + " · " + NIVEAUX[q.niveau];
+        $("niveau").textContent = T("Les {0}", partie.p.nom) + " · " + T(NIVEAUX[q.niveau]);
         $("question").textContent = fr(q.q);
         const zone = $("choix"); zone.textContent = "";
         melanger([q.bonne, ...q.fausses]).forEach(t => {
@@ -410,14 +565,14 @@
             const bon = b.dataset.t === q.bonne;
             if (bon || b === bouton) {
                 b.classList.add(bon ? "bon" : "faux");
-                const s = document.createElement("span"); s.className = "signe"; s.textContent = bon ? "✓ Bonne réponse" : "✗ Ta réponse"; b.append(s);
+                const s = document.createElement("span"); s.className = "signe"; s.textContent = T(bon ? "✓ Bonne réponse" : "✗ Ta réponse"); b.append(s);
             }
         });
         $("pastilles").children[partie.i].className = juste ? "oui" : "non";
-        $("verdict").textContent = fr(juste ? "Bravo !" : bouton ? "Raté !" : "Temps écoulé !");
+        $("verdict").textContent = fr(T(juste ? "Bravo !" : bouton ? "Raté !" : "Temps écoulé !"));
         $("info").textContent = fr(q.info);
         $("source").href = q.source;
-        $("suite").textContent = partie.i + 1 < NB ? "Question suivante" : "Voir mon score";
+        $("suite").textContent = T(partie.i + 1 < NB ? "Question suivante" : "Voir mon score");
         $("reponse").hidden = false;
         const vues = memoire.vues[partie.p.id] = (memoire.vues[partie.p.id] || []).filter(n => n !== q.n);
         vues.push(q.n);
@@ -430,10 +585,10 @@
 
     // ---- 3. Résultat
     function mot(s, nom) {
-        if (s === 10) return "Sans faute ! Même les anciens seraient fiers.";
-        if (s >= 8) return "Très fort. Tu connais bien les " + nom + ".";
-        if (s >= 5) return "Bien joué. Rejoue : il te reste des choses à découvrir.";
-        return "Tu viens d'apprendre plein de choses sur les " + nom + ". Retente ta chance !";
+        if (s === 10) return T("Sans faute ! Même les anciens seraient fiers.");
+        if (s >= 8) return T("Très fort. Tu connais bien les {0}.", nom);
+        if (s >= 5) return T("Bien joué. Rejoue : il te reste des choses à découvrir.");
+        return T("Tu viens d'apprendre plein de choses sur les {0}. Retente ta chance !", nom);
     }
     function finir() {
         const { p, score } = partie;
@@ -442,26 +597,26 @@
         const d = $("fin-duel"); d.textContent = "";
         n.hidden = !!defi; d.hidden = !defi;
         if (defi) {
-            const autre = defi.de || "Ton ami";
-            $("fin-titre").textContent = fr(score > defi.score ? "Tu as gagné !" : score < defi.score ? autre + " a gagné !" : "Égalité !");
-            [["Toi", score, defi.score], [autre, defi.score, score]].forEach(([qui, a, b]) => {
+            const autre = defi.de || T("Ton ami");
+            $("fin-titre").textContent = fr(score > defi.score ? T("Tu as gagné !") : score < defi.score ? T("{0} a gagné !", autre) : T("Égalité !"));
+            [[T("Toi"), score, defi.score], [autre, defi.score, score]].forEach(([qui, a, b]) => {
                 const c = document.createElement("div"); if (a > b) c.className = "gagne";
                 const x = document.createElement("span"); x.textContent = qui; const y = document.createElement("b"); y.textContent = a + "/10"; c.append(x, y); d.append(c);
             });
-            $("partage-titre").textContent = "Envoie-lui ton score";
-            $("partage-texte").textContent = "Tu peux aussi défier quelqu'un d'autre avec les mêmes questions.";
+            $("partage-titre").textContent = T("Envoie-lui ton score");
+            $("partage-texte").textContent = T("Tu peux aussi défier quelqu'un d'autre avec les mêmes questions.");
         } else {
-            $("fin-titre").textContent = fr("Les " + p.nom + " : ton score");
-            $("partage-titre").textContent = "Défie un ami";
-            $("partage-texte").textContent = "Il aura les mêmes 10 questions que toi. Le meilleur gagne.";
+            $("fin-titre").textContent = fr(T("Les {0} : ton score", p.nom));
+            $("partage-titre").textContent = T("Défie un ami");
+            $("partage-texte").textContent = T("Il aura les mêmes 10 questions que toi. Le meilleur gagne.");
         }
         $("fin-mot").textContent = fr(mot(score, p.nom));
-        $("rejouer").textContent = "Rejouer avec d'autres questions";
+        $("rejouer").textContent = T("Rejouer avec d'autres questions");
         $("bloc-revanche").hidden = true; $("bloc-partage").hidden = false; $("rejouer").className = "plein";
         remplirRevue();
         $("video").href = p.video ? "https://www.youtube.com/shorts/" + p.video : "https://www.youtube.com/@Kalungoraxu";
-        $("video").textContent = p.video ? "Voir la vidéo sur les " + p.nom : "Voir nos vidéos sur YouTube";
-        $("copier").textContent = "Copier le lien";
+        $("video").textContent = p.video ? T("Voir la vidéo sur les {0}", p.nom) : T("Voir nos vidéos sur YouTube");
+        $("copier").textContent = T("Copier le lien");
         majPartage(); montrer("vue-fin"); $("fin-titre").focus({ preventScroll: true });
     }
     function remplirRevue() {
@@ -469,14 +624,14 @@
         const z = $("revue"); z.textContent = "";
         partie.questions.forEach((q, k) => {
             const d = document.createElement("details"), s = document.createElement("summary"), i = document.createElement("i"), t = document.createElement("span");
-            i.textContent = partie.suivi[k] ? "✓" : "✗"; i.className = partie.suivi[k] ? "oui" : ""; i.setAttribute("aria-label", partie.suivi[k] ? "Trouvée" : "Ratée"); i.setAttribute("role", "img");
+            i.textContent = partie.suivi[k] ? "✓" : "✗"; i.className = partie.suivi[k] ? "oui" : ""; i.setAttribute("aria-label", T(partie.suivi[k] ? "Trouvée" : "Ratée")); i.setAttribute("role", "img");
             t.textContent = fr(q.q); s.append(i, t);
             const c = document.createElement("div"); c.className = "detail";
             const b = document.createElement("p"); b.style.fontWeight = "800"; b.textContent = fr(q.bonne);
             const f = document.createElement("p"); f.textContent = fr(q.info);
             const o = document.createElement("div"); o.className = "outils";
-            const g = document.createElement("button"); g.type = "button"; g.className = "lien"; g.textContent = "Signaler une information fausse";
-            const a = document.createElement("a"); a.className = "bouton lien"; a.target = "_blank"; a.rel = "noopener"; a.href = q.source; a.textContent = "Voir la source";
+            const g = document.createElement("button"); g.type = "button"; g.className = "lien"; g.textContent = T("Signaler une information fausse");
+            const a = document.createElement("a"); a.className = "bouton lien"; a.target = "_blank"; a.rel = "noopener"; a.href = q.source; a.textContent = T("Voir la source");
             g.addEventListener("click", () => {
                 const ici = $("signaler").parentNode === c && !$("signaler").hidden;
                 aSignaler = { p: partie.p, q }; c.append($("signaler"), $("merci")); $("merci").hidden = true; $("erreur").value = "";
@@ -487,7 +642,7 @@
     }
     function majPartage() {
         if (!partie) return;
-        const t = "J'ai fait " + partie.score + "/10 au quizz sur les " + partie.p.nom + ". Tu fais mieux ? " + lienDefi();
+        const t = T("J'ai fait {0}/10 au quizz sur les {1}. Tu fais mieux ?", partie.score, partie.p.nom) + " " + lienDefi();
         $("whatsapp").href = "https://wa.me/?text=" + encodeURIComponent(t);
     }
 
@@ -496,24 +651,24 @@
         e.preventDefault();
         const texte = $("erreur").value.trim(); if (texte.length < 3) { $("erreur").focus(); return; }
         const q = aSignaler.q, ref = aSignaler.p.id + "-" + q.n, b = $("envoyer-erreur"), merci = $("merci");
-        b.disabled = true; b.textContent = "Envoi…";
+        b.disabled = true; b.textContent = T("Envoi…");
         let ok = false;
         try {
             const r = await fetch(SUPABASE_URL + "/rest/v1/rpc/signaler_question", {
                 method: "POST", headers: { "Content-Type": "application/json", apikey: SUPABASE_ANON_KEY },
-                body: JSON.stringify({ p_question: ref, p_intitule: q.q, p_message: texte })
+                body: JSON.stringify({ p_question: ref, p_intitule: (langue === "fr" ? "" : "[" + langue + "] ") + q.fr.q, p_message: texte })
             });
             ok = r.ok;
         } catch (err) {}
-        b.disabled = false; b.textContent = "Envoyer"; merci.textContent = ""; merci.hidden = false;
+        b.disabled = false; b.textContent = T("Envoyer"); merci.textContent = ""; merci.hidden = false;
         if (ok) {
-            merci.textContent = "Merci ! On vérifie, puis on corrige si besoin.";
+            merci.textContent = T("Merci ! On vérifie, puis on corrige si besoin.");
             $("signaler").hidden = true; $("ouvrir-signaler").hidden = true;
         } else {
             const a = document.createElement("a");
-            a.href = "mailto:kalungoraxu@gmail.com?subject=" + encodeURIComponent("Quizz : erreur à la question " + ref) + "&body=" + encodeURIComponent("Question : " + q.q + "\n\nCe qui est faux : " + texte);
-            a.textContent = "envoie-le par e-mail";
-            merci.append("L'envoi n'a pas marché. Ton message est toujours là : réessaie, ou ", a, ".");
+            a.href = "mailto:kalungoraxu@gmail.com?subject=" + encodeURIComponent("Quizz : erreur à la question " + ref) + "&body=" + encodeURIComponent("Question : " + q.fr.q + "\n\nCe qui est faux : " + texte);
+            a.textContent = T("envoie-le par e-mail");
+            merci.append(T("L'envoi n'a pas marché. Ton message est toujours là : réessaie, ou "), a, ".");
         }
     }
 
@@ -527,7 +682,8 @@
     const D = { sb: null, moi: code(12), canal: null, attente: null, hote: false, hasard: false, enJeu: false, salon: null, autre: null, la: false, t: {}, essai: 0 };
     function code(n) { const a = "abcdefghjkmnpqrstuvwxyz23456789"; return [...crypto.getRandomValues(new Uint8Array(n))].map(x => a[x % a.length]).join(""); }
     const stop = (k) => { clearTimeout(D.t[k]); clearInterval(D.t[k]); delete D.t[k]; };
-    const nomAutre = () => D.hasard ? "Ton adversaire" : (D.autre && D.autre.nom) || "Ton ami";
+    const nomAutre = () => D.hasard ? T("Ton adversaire") : (D.autre && D.autre.nom) || T("Ton ami");
+    const toiAutre = () => D.hasard ? T("ton adversaire") : (D.autre && D.autre.nom) || T("ton ami");
     const etat = (t, pret) => { $("salon-etat").textContent = t; $("salon-etat").classList.toggle("pret", !!pret); $("salon-etat").hidden = false; };
 
     let chargement = null;
@@ -570,14 +726,14 @@
     }
     function majInvitation() {
         if (!D.salon || !D.hote || !choisi) return;
-        $("salon-whatsapp").href = "https://wa.me/?text=" + encodeURIComponent("Viens jouer contre moi, en direct, au quizz sur les " + choisi.nom + ". Je t'attends : " + lienSalon());
-        $("salon-copier").textContent = "Copier le lien";
+        $("salon-whatsapp").href = "https://wa.me/?text=" + encodeURIComponent(T("Viens jouer contre moi, en direct, au quizz sur les {0}. Je t'attends :", choisi.nom) + " " + lienSalon());
+        $("salon-copier").textContent = T("Copier le lien");
         if (D.autre) dire({ t: "nom", nom: nomPropre($("nom-direct").value) });
     }
     function vueHote() {
         quitterDirect(); D.hote = true; D.salon = code(12);
-        preparerSalon("Invite ton ami", "Le quizz : les " + choisi.nom + ". Envoie le lien, puis reviens sur cette page : la partie commence dès que vous êtes là tous les deux.", { nom: true, inviter: true });
-        majInvitation(); entrer("En attente de ton ami…");
+        preparerSalon(T("Invite ton ami"), T("Le quizz : les {0}. Envoie le lien, puis reviens sur cette page : la partie commence dès que vous êtes là tous les deux.", choisi.nom), { nom: true, inviter: true });
+        majInvitation(); entrer(T("En attente de ton ami…"));
     }
     function lireInvitation() {
         const m = new URLSearchParams(location.hash.slice(1)), s = m.get("salon"), p = peuples.find(x => x.id === m.get("p"));
@@ -585,11 +741,12 @@
     }
     function vueInvite(inv) {
         quitterDirect(); choisi = inv.p; D.salon = inv.salon; D.invite = inv;
-        preparerSalon((inv.de || "Un ami") + " t'attend !", "Vous allez jouer en direct au quizz sur les " + inv.p.nom + ". Mêmes questions, en même temps, 20 secondes pour répondre.", { nom: true, rejoindre: true });
+        preparerSalon(T("{0} t'attend !", inv.de || T("Un ami")), T("Vous allez jouer en direct au quizz sur les {0}. Mêmes questions, en même temps, 20 secondes pour répondre.", inv.p.nom), { nom: true, rejoindre: true });
     }
     function rejoindre() {
+        $("langues").hidden = true;
         $("salon-rejoindre").hidden = true;
-        entrer("Connexion…");
+        entrer(T("Connexion…"));
     }
     function entrer(message) {
         const essai = D.essai; etat(message);
@@ -597,9 +754,9 @@
             if (essai !== D.essai) return;
             D.canal = ouvrirCanal("quizz-salon-" + D.salon, () => ({ h: D.hote }), recevoirSalon, presenceSalon);
             D.canal.pret = () => { saluer(false); if (D.enJeu && !D.hote) dire({ t: "ou" }); };
-            if (!D.hote && !D.enJeu) { etat("On cherche " + (D.hasard ? "ton adversaire" : (D.invite && D.invite.de) || "ton ami") + "…"); D.t.seul = setTimeout(() => { if (!D.autre) D.hasard ? chercher() : etat("Personne pour l'instant. Demande à ton ami de garder la page du quizz ouverte."); }, 12000); }
+            if (!D.hote && !D.enJeu) { etat(T("On cherche {0}…", D.hasard ? T("ton adversaire") : (D.invite && D.invite.de) || T("ton ami"))); D.t.seul = setTimeout(() => { if (!D.autre) D.hasard ? chercher() : etat(T("Personne pour l'instant. Demande à ton ami de garder la page du quizz ouverte.")); }, 12000); }
             if (D.hote && D.hasard) D.t.seul = setTimeout(() => { if (!D.autre) chercher(); }, 12000);
-        }).catch(() => { if (essai === D.essai) etat("Connexion impossible. Vérifie ton réseau, puis réessaie."); });
+        }).catch(() => { if (essai === D.essai) etat(T("Connexion impossible. Vérifie ton réseau, puis réessaie.")); });
     }
     const saluer = (rep) => dire({ t: "coucou", h: D.hote, rep, nom: D.hasard ? "" : nomPropre($("nom-direct").value) });
 
@@ -611,9 +768,9 @@
         else if (D.autre) D.t.parti = setTimeout(() => autreParti(false), D.enJeu ? 9000 : 1500);
     }
     function autreParti(expres) {
-        if (D.enJeu) { $("absent-texte").textContent = nomAutre() + (expres ? " a quitté la partie." : " n'est plus connecté."); $("absent").hidden = false; }
-        else if (D.fini) { $("revanche").disabled = true; $("revanche-etat").textContent = nomAutre() + " est parti."; $("revanche-etat").hidden = false; }
-        else { D.autre = null; stop("debut"); if (D.hasard) chercher(); else etat(D.hote ? "En attente de ton ami…" : "Ton ami est parti. On l'attend…"); }
+        if (D.enJeu) { $("absent-texte").textContent = T(expres ? "{0} a quitté la partie." : "{0} n'est plus connecté.", nomAutre()); $("absent").hidden = false; }
+        else if (D.fini) { $("revanche").disabled = true; $("revanche-etat").textContent = T("{0} est parti.", nomAutre()); $("revanche-etat").hidden = false; }
+        else { D.autre = null; stop("debut"); if (D.hasard) chercher(); else etat(T(D.hote ? "En attente de ton ami…" : "Ton ami est parti. On l'attend…")); }
     }
     function recevoirSalon(m) {
         if (m.t === "coucou") {
@@ -622,12 +779,12 @@
             D.autre = { id: m.de, nom: nomPropre(m.nom) }; D.la = true; stop("parti"); stop("seul");
             if (!m.rep) saluer(true);
             if (!D.enJeu && !D.fini) {
-                etat(nomAutre() + " est là ! Ça commence…", true); $("salon-secours").hidden = true;
+                etat(T("{0} est là ! Ça commence…", nomAutre()), true); $("salon-secours").hidden = true;
                 if (D.hote && !D.t.debut) D.t.debut = setTimeout(() => { stop("debut"); demarrer(); }, 2500);
             }
             return;
         }
-        if (m.t === "complet") { if (m.a === D.moi) { const p = choisi; quitterDirect(); choisi = p; preparerSalon("La partie a déjà commencé", "Il y a déjà deux joueurs. Tu peux lancer ta propre partie.", {}); $("salon-secours").hidden = false; } return; }
+        if (m.t === "complet") { if (m.a === D.moi) { const p = choisi; quitterDirect(); choisi = p; preparerSalon(T("La partie a déjà commencé"), T("Il y a déjà deux joueurs. Tu peux lancer ta propre partie."), {}); $("salon-secours").hidden = false; } return; }
         if (!D.autre || m.de !== D.autre.id) return;
         if (m.t === "nom") { D.autre.nom = nomPropre(m.nom); $("nom-autre").textContent = nomAutre(); }
         else if (m.t === "partir") { stop("parti"); D.la = false; autreParti(true); }
@@ -641,15 +798,15 @@
             D.pts = m.score; D.ms = m.ms; D.rep[m.i] = true; verifier();
         }
         else if (m.t === "pret" && D.enJeu && m.i === partie.i) { D.pretAutre = true; if (D.hote && D.pretMoi) suivante(); }
-        else if (m.t === "revanche" && D.fini) { D.revAutre = true; $("revanche-etat").textContent = nomAutre() + " veut sa revanche !"; $("revanche-etat").hidden = false; revancheSiDeux(); }
+        else if (m.t === "revanche" && D.fini) { D.revAutre = true; $("revanche-etat").textContent = T("{0} veut sa revanche !", nomAutre()); $("revanche-etat").hidden = false; revancheSiDeux(); }
     }
 
     // ---- Au hasard : tout le monde attend au même endroit ; le plus ancien propose au suivant.
     function chercher() {
         const p = choisi; quitterDirect(); choisi = p; D.hasard = true;
-        preparerSalon("On cherche quelqu'un", "Dès qu'une autre personne arrive, la partie commence. Le peuple est tiré au sort entre vos deux choix.", {});
-        etat("Recherche en cours…"); const essai = D.essai, arrive = Date.now(); let liste = [], propose = null, pris = false;
-        D.t.long = setTimeout(() => { etat("Personne pour l'instant. On continue de chercher tant que tu restes ici."); $("salon-secours").hidden = false; }, 15000);
+        preparerSalon(T("On cherche quelqu'un"), T("Dès qu'une autre personne arrive, la partie commence. Le peuple est tiré au sort entre vos deux choix."), {});
+        etat(T("Recherche en cours…")); const essai = D.essai, arrive = Date.now(); let liste = [], propose = null, pris = false;
+        D.t.long = setTimeout(() => { etat(T("Personne pour l'instant. On continue de chercher tant que tu restes ici.")); $("salon-secours").hidden = false; }, 15000);
         charger().then(() => {
             if (essai !== D.essai) return;
             const c = D.attente = ouvrirCanal("quizz-hasard", () => ({ t: arrive, p: p.id }), (m) => {
@@ -659,7 +816,7 @@
                 else if (m.t === "accepte" && propose && m.salon === propose.salon && m.de === propose.a) { pris = true; partir(m.salon, q, true); }
             }, (s) => { liste = Object.entries(s).map(([id, v]) => ({ id, t: Number(v[0] && v[0].t) || 0, p: v[0] && v[0].p })).sort((a, b) => a.t - b.t || (a.id < b.id ? -1 : 1)); apparier(); });
             const envoyer = (m) => c.send({ type: "broadcast", event: "m", payload: { ...m, de: D.moi } });
-            const partir = (salon, q, hote) => { if (essai !== D.essai) return; stop("long"); stop("paire"); fermer(D.attente); D.attente = null; choisi = q; D.salon = salon; D.hote = hote; entrer("Quelqu'un est là ! Connexion…"); };
+            const partir = (salon, q, hote) => { if (essai !== D.essai) return; stop("long"); stop("paire"); fermer(D.attente); D.attente = null; choisi = q; D.salon = salon; D.hote = hote; entrer(T("Quelqu'un est là ! Connexion…")); };
             function apparier() {
                 if (pris || essai !== D.essai) return;
                 const k = liste.findIndex(x => x.id === D.moi), v = k >= 0 && k % 2 === 0 ? liste[k + 1] : null;
@@ -668,7 +825,7 @@
                 propose = { a: v.id, salon: code(12), quand: Date.now() }; envoyer({ t: "propose", a: v.id, salon: propose.salon, p: q.id });
             }
             D.t.paire = setInterval(apparier, 2000);
-        }).catch(() => { if (essai === D.essai) { etat("Connexion impossible. Vérifie ton réseau, puis réessaie."); $("salon-secours").hidden = false; } });
+        }).catch(() => { if (essai === D.essai) { etat(T("Connexion impossible. Vérifie ton réseau, puis réessaie.")); $("salon-secours").hidden = false; } });
     }
 
     // ---- La partie en direct
@@ -700,7 +857,7 @@
         D.choix = bouton; stop("temps");
         [...$("choix").children].forEach(b => { b.disabled = true; if (b === bouton) b.classList.add("choisi"); });
         dire({ t: "rep", i: partie.i, score: partie.score, ms: partie.ms });
-        if (!D.rep[partie.i]) { $("attend-autre").textContent = "On attend la réponse de " + (D.hasard ? "ton adversaire" : (D.autre && D.autre.nom) || "ton ami") + "…"; $("attend-autre").hidden = false; }
+        if (!D.rep[partie.i]) { $("attend-autre").textContent = T("On attend la réponse de {0}…", toiAutre()); $("attend-autre").hidden = false; }
         verifier();
     }
     function verifier() {
@@ -708,17 +865,17 @@
         D.revele = true; stop("secours"); $("attend-autre").hidden = true; $("temps").firstElementChild.style.transform = "scaleX(0)";
         corriger(D.choix, partie.questions[partie.i], partie.suivi[partie.i]); majPoints();
         const der = partie.i + 1 >= NB; let s = LECTURE / 1000;
-        const mot = () => { if (!D.pretMoi) $("suite").textContent = (der ? "Voir le résultat" : "Question suivante") + " (" + s + ")"; };
+        const mot = () => { if (!D.pretMoi) $("suite").textContent = T(der ? "Voir le résultat" : "Question suivante") + " (" + s + ")"; };
         mot(); D.t.suite = setInterval(() => { s--; mot(); if (s <= 0) { stop("suite"); der ? finirDirect() : D.hote ? suivante() : attendreHote(); } }, 1000);
     }
     function attendreHote() {
-        $("suite").disabled = true; $("suite").textContent = "On attend " + (D.hasard ? "ton adversaire" : (D.autre && D.autre.nom) || "ton ami") + "…";
+        $("suite").disabled = true; $("suite").textContent = T("On attend {0}…", toiAutre());
         dire({ t: "ou" }); D.t.attend = setTimeout(() => { if (D.enJeu && D.revele) autreParti(false); }, 9000);
     }
     function pretDirect() {
         if (!D.revele || D.pretMoi) return;
         if (partie.i + 1 >= NB) return finirDirect();
-        D.pretMoi = true; $("suite").disabled = true; $("suite").textContent = "On attend " + (D.hasard ? "ton adversaire" : (D.autre && D.autre.nom) || "ton ami") + "…";
+        D.pretMoi = true; $("suite").disabled = true; $("suite").textContent = T("On attend {0}…", toiAutre());
         dire({ t: "pret", i: partie.i }); if (D.hote && D.pretAutre) suivante();
     }
     function suivante() { const i = partie.i + 1; dire({ t: "question", i }); avancer(i); }
@@ -733,18 +890,18 @@
     }
     function finirDirect() {
         ["temps", "secours", "suite", "attend", "parti"].forEach(stop); D.enJeu = false; D.fini = true;
-        defi = { p: partie.p, questions: partie.questions, score: D.pts, de: D.hasard ? "Ton adversaire" : D.autre && D.autre.nom };
+        defi = { p: partie.p, questions: partie.questions, score: D.pts, de: D.hasard ? T("Ton adversaire") : D.autre && D.autre.nom };
         finir(); defi = null;
         if (partie.score === D.pts && Math.abs(partie.ms - D.ms) >= 100) {
-            const gagne = partie.ms < D.ms; $("fin-titre").textContent = fr(gagne ? "Tu as gagné !" : nomAutre() + " a gagné !");
-            $("fin-mot").textContent = "Même score, mais " + (gagne ? "tu as" : (D.hasard ? "ton adversaire a" : ((D.autre && D.autre.nom) || "ton ami") + " a")) + " répondu plus vite.";
+            const gagne = partie.ms < D.ms; $("fin-titre").textContent = fr(gagne ? T("Tu as gagné !") : T("{0} a gagné !", nomAutre()));
+            $("fin-mot").textContent = gagne ? T("Même score, mais tu as répondu plus vite.") : T("Même score, mais {0} a répondu plus vite.", toiAutre());
             $("fin-duel").children[gagne ? 0 : 1].className = "gagne";
         }
-        $("bloc-partage").hidden = true; $("bloc-revanche").hidden = false; $("rejouer").className = ""; $("rejouer").textContent = "Jouer seul"; $("revanche").disabled = !D.la; $("revanche").textContent = "Revanche"; $("revanche-etat").hidden = D.la;
-        if (!D.la) $("revanche-etat").textContent = nomAutre() + " est parti.";
+        $("bloc-partage").hidden = true; $("bloc-revanche").hidden = false; $("rejouer").className = ""; $("rejouer").textContent = T("Jouer seul"); $("revanche").disabled = !D.la; $("revanche").textContent = T("Revanche"); $("revanche-etat").hidden = D.la;
+        if (!D.la) $("revanche-etat").textContent = T("{0} est parti.", nomAutre());
     }
     function demanderRevanche() {
-        D.revMoi = true; $("revanche").disabled = true; $("revanche").textContent = "Revanche demandée…"; dire({ t: "revanche" }); revancheSiDeux();
+        D.revMoi = true; $("revanche").disabled = true; $("revanche").textContent = T("Revanche demandée…"); dire({ t: "revanche" }); revancheSiDeux();
     }
     function revancheSiDeux() { if (D.revMoi && D.revAutre && D.hote) demarrer(); }
 
@@ -771,8 +928,8 @@
     $("pseudo").addEventListener("input", majPartage);
     $("copier").addEventListener("click", async () => {
         const l = lienDefi();
-        try { await navigator.clipboard.writeText(l); $("copier").textContent = "Lien copié ✓"; }
-        catch (e) { window.prompt("Copie ce lien :", l); }
+        try { await navigator.clipboard.writeText(l); $("copier").textContent = T("Lien copié ✓"); }
+        catch (e) { window.prompt(T("Copie ce lien :"), l); }
     });
     $("ouvrir-signaler").addEventListener("click", () => {
         const f = $("signaler"); f.hidden = !f.hidden; $("ouvrir-signaler").setAttribute("aria-expanded", String(!f.hidden)); $("merci").hidden = true;
@@ -794,7 +951,7 @@
     $("nom-direct").addEventListener("input", majInvitation);
     $("salon-copier").addEventListener("click", async () => {
         const l = lienSalon();
-        try { await navigator.clipboard.writeText(l); $("salon-copier").textContent = "Lien copié ✓"; } catch (e) { window.prompt("Copie ce lien :", l); }
+        try { await navigator.clipboard.writeText(l); $("salon-copier").textContent = T("Lien copié ✓"); } catch (e) { window.prompt(T("Copie ce lien :"), l); }
     });
     $("absent-seul").addEventListener("click", finirSeul);
     $("absent-quitter").addEventListener("click", vueChoix);
@@ -807,15 +964,29 @@
             const c = new AbortController(), t = setTimeout(() => c.abort(), 8000);
             try {
                 const r = await fetch("/quizz-questions.json", { signal: c.signal });
-                if (r.ok) { peuples = (await r.json()).peuples; clearTimeout(t); return ouvrir(); }
+                if (r.ok) { base = (await r.json()).peuples; clearTimeout(t); await choisirLangue(langueDepart()); return ouvrir(); }
             } catch (e) { /* on réessaie */ }
             clearTimeout(t); await new Promise(f => setTimeout(f, 700 * (i + 1)));
         }
-        $("etat").textContent = "Les questions n'ont pas pu se charger. Vérifie ta connexion. ";
-        const b = document.createElement("button"); b.type = "button"; b.textContent = "Réessayer";
-        b.addEventListener("click", () => { $("etat").textContent = "Chargement…"; chargerQuestions(); });
+        $("etat").textContent = T("Les questions n'ont pas pu se charger. Vérifie ta connexion.") + " ";
+        const b = document.createElement("button"); b.type = "button"; b.textContent = T("Réessayer");
+        b.addEventListener("click", () => { $("etat").textContent = T("Chargement…"); chargerQuestions(); });
         $("etat").append(b);
     }
+    function langueDepart() {
+        const l = new URLSearchParams(location.search).get("l");
+        if (l) return l;
+        if (memoire.langue) return memoire.langue;
+        const n = (navigator.languages || [navigator.language || "fr"]).map(x => String(x).slice(0, 2));
+        return n.includes("fr") || !n.includes("en") ? "fr" : "en";
+    }
+    document.querySelectorAll("#langues button").forEach(b => b.addEventListener("click", async () => {
+        const vue = VUES.find(v => !$(v).hidden); await choisirLangue(b.dataset.l); memoire.langue = langue; retenir();
+        if (location.search) history.replaceState(null, "", location.pathname + location.hash);
+        const id = choisi && choisi.id;
+        if (vue === "vue-mode") vueMode(peuples.find(p => p.id === id));
+        else if (vue === "vue-choix") vueChoix(); else ouvrir();
+    }));
     chargerQuestions();
 })();
 </script>
