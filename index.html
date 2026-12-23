@@ -295,6 +295,13 @@
             <!-- VUE 1 : ACCUEIL & CONFIGURATION -->
             <main id="view-home" class="w-full max-w-4xl mx-auto flex-1 p-4 sm:p-6 space-y-5 bg-cream">
 
+                <!-- QUIZZ : jouable seul, même si personne n'est en ligne -->
+                <section class="bg-peach-light rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony space-y-3">
+                    <h2 class="font-serif text-2xl sm:text-3xl font-black leading-tight" id="quizz-titre">Teste tes connaissances pour mieux connaître l'Afrique</h2>
+                    <p id="quizz-texte" class="text-sm font-semibold text-ebony-soft leading-relaxed">10 questions sur les Soninkés, les Peuls, les Bambaras, les Dioulas, les Fons ou les Wolofs. Joue seul, ou en direct contre quelqu'un.</p>
+                    <a href="/quizz.html" id="lien-quizz" class="block w-full px-5 py-3.5 rounded-xl bg-terracotta hover:bg-[#b24b26] text-white text-center text-base font-black border-2 border-ebony shadow-ebony-sm transition-all cursor-pointer">Jouer au quizz</a>
+                </section>
+
                 <!-- 2. BANNIÈRE PRINCIPALE AVEC PHOTO PERSONNELLE INTACTE (SANS FILTRE) -->
                 <section class="relative w-full min-h-[340px] sm:min-h-[450px] lg:min-h-[520px] rounded-2xl border-2 border-ebony shadow-ebony overflow-hidden flex flex-col justify-end bg-stone-200">
                     <picture><source srcset="hero.webp" type="image/webp"><img src="hero.jpg" width="1000" height="1333" fetchpriority="high" decoding="async" alt="Baobab, palmier, soleil et mer" class="absolute inset-0 w-full h-full object-cover object-center"></picture>
@@ -306,11 +313,9 @@
                     </div>
                 </section>
 
-                <!-- QUIZZ : jouable seul, même si personne n'est en ligne -->
-                <section class="bg-peach-light rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony space-y-3">
-                    <h2 class="font-serif text-2xl sm:text-3xl font-black leading-tight" id="quizz-titre">Teste tes connaissances pour mieux connaître l'Afrique</h2>
-                    <p id="quizz-texte" class="text-sm font-semibold text-ebony-soft leading-relaxed">10 questions sur les Soninkés, les Peuls, les Bambaras, les Dioulas, les Fons ou les Wolofs. Joue seul, ou en direct contre quelqu'un.</p>
-                    <a href="/quizz.html" id="lien-quizz" class="inline-block px-4 py-2 rounded-xl bg-ebony text-ivory-card text-sm font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">Jouer au quizz</a>
+                <!-- RENDEZ-VOUS QUOTIDIEN : pour que les gens se croisent (heure calculée par texteRendezVous) -->
+                <section class="bg-emerald-50 rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony">
+                    <p class="rendez-vous text-sm font-extrabold text-ebony leading-relaxed">🌳 L'arbre à palabre : rendez-vous tous les soirs à 20 h (heure de Paris).</p>
                 </section>
 
                 <!-- 3. ÉTAPE 1 : TON PSEUDO (OPTIONNEL) -->
@@ -531,11 +536,19 @@
                     <button type="button" onclick="reportPartner()" class="px-3 py-1 rounded-lg bg-red-700 text-white text-xs font-black border border-ebony hover:brightness-110 transition-all cursor-pointer" data-bloc="signaler">🚨 Signaler</button>
                 </div>
 
+                <!-- Quizz proposé pendant l'attente : dans un cadre, car quitter la page ferait perdre sa place dans la file -->
+                <div id="attente" class="hidden px-4 pb-3 space-y-3 bg-cream">
+                    <p id="attente-texte" class="text-sm font-bold text-ebony leading-relaxed">Personne pour l'instant ? Joue au quizz en attendant. Tu gardes ta place et on t'affiche la discussion dès que quelqu'un arrive.</p>
+                    <button type="button" id="attente-bouton" onclick="basculerQuizzAttente()" class="block w-full px-5 py-3.5 rounded-xl bg-terracotta hover:bg-[#b24b26] text-white text-center text-base font-black border-2 border-ebony shadow-ebony-sm transition-all cursor-pointer">Jouer au quizz en attendant</button>
+                    <p class="rendez-vous text-xs font-bold text-ebony-soft leading-relaxed"></p>
+                </div>
+                <div id="attente-cadre" class="hidden flex-1"></div>
+
                 <!-- Zone des messages -->
                 <div id="chatMessages" role="log" aria-live="polite" class="flex-1 overflow-y-auto p-4 sm:p-5 space-y-3 custom-scroll bg-cream"></div>
 
                 <!-- Raccourcis d'accroches culturelles en 1 clic & Formulaire d'envoi -->
-                <div class="bg-ivory-card border-t-2 border-ebony p-3 sm:p-4 space-y-2.5">
+                <div id="barre-envoi" class="bg-ivory-card border-t-2 border-ebony p-3 sm:p-4 space-y-2.5">
                     <div class="flex flex-wrap items-center gap-1.5">
                         <button
                             type="button"
@@ -1157,6 +1170,7 @@
             "On cherche un frère ou une sœur connecté en ce moment… Garde cette page ouverte à l'écran.": "Looking for a brother or sister online right now… Keep this page open on your screen.",
             "Connexion sécurisée impossible pour le moment. Vérifie ta connexion puis réessaie.": "Secure connection not possible for now. Check your connection, then try again.",
             "Oups, la recherche a échoué. Réessaie dans un instant.": "Oops, the search failed. Try again in a moment.",
+            "Quelqu'un est arrivé : on a fermé le quizz pour vous laisser discuter.": "Someone has arrived: we closed the quiz so you can chat.",
             "Connecté en direct": "Connected live",
             "En train d'écrire…": "Typing…",
             "Discussion terminée": "Chat ended",
@@ -1202,6 +1216,7 @@
             document.getElementById("quizz-titre").textContent = en ? "Test your knowledge and get to know Africa better" : "Teste tes connaissances pour mieux connaître l'Afrique";
             document.getElementById("quizz-texte").textContent = en ? "10 questions on the Soninke, the Fulani, the Bambara, the Dyula, the Fon or the Wolof. Play alone, or live against someone." : "10 questions sur les Soninkés, les Peuls, les Bambaras, les Dioulas, les Fons ou les Wolofs. Joue seul, ou en direct contre quelqu'un.";
             document.getElementById("lien-quizz").textContent = en ? "Play the quiz" : "Jouer au quizz";
+            textesAttente();
             const t = UI_STRINGS[lang];
 
             document.getElementById("ui-subtitle").textContent = t.subtitle;
@@ -1497,6 +1512,61 @@
             });
         }
 
+        // ===== Pendant l'attente : rendez-vous du soir et quizz =====
+        // Rendez-vous à 20 h, heure de Paris. Dakar, Bamako et Abidjan sont à l'heure GMT toute l'année.
+        const HEURE_RDV = 20;
+        function texteRendezVous() {
+            const now = new Date();
+            const paris = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", hourCycle: "h23" }).format(now));
+            const gmt = HEURE_RDV - ((paris - now.getUTCHours() + 24) % 24);
+            if (paris === HEURE_RDV) return currentLang === "en"
+                ? "🌳 It's palaver tree time: start a chat now!"
+                : "🌳 C'est l'heure de l'arbre à palabre : lance la discussion maintenant !";
+            return currentLang === "en"
+                ? `🌳 The palaver tree: meet every evening at ${HEURE_RDV}:00 in Paris, ${gmt}:00 in Dakar, Bamako and Abidjan: come at the same time to find someone to talk to.`
+                : `🌳 L'arbre à palabre : rendez-vous tous les soirs à ${HEURE_RDV} h à Paris, ${gmt} h à Dakar, Bamako et Abidjan : venez à la même heure pour trouver quelqu'un avec qui discuter.`;
+        }
+        function textesAttente() {
+            const en = currentLang === "en", joue = !!document.querySelector("#attente-cadre iframe");
+            document.querySelectorAll(".rendez-vous").forEach(p => { p.textContent = texteRendezVous(); });
+            document.getElementById("attente-texte").textContent = joue
+                ? (en ? "We are still looking for someone. The chat will open by itself." : "On cherche toujours quelqu'un. La discussion s'affichera toute seule.")
+                : (en ? "No one yet? Play the quiz while you wait. You keep your place and the chat opens as soon as someone arrives." : "Personne pour l'instant ? Joue au quizz en attendant. Tu gardes ta place et on t'affiche la discussion dès que quelqu'un arrive.");
+            document.getElementById("attente-bouton").textContent = joue
+                ? (en ? "Close the quiz" : "Fermer le quizz")
+                : (en ? "Play the quiz while waiting" : "Jouer au quizz en attendant");
+        }
+        setInterval(() => document.querySelectorAll(".rendez-vous").forEach(p => { p.textContent = texteRendezVous(); }), 60000);
+        function basculerQuizzAttente() {
+            const cadre = document.getElementById("attente-cadre");
+            if (cadre.firstChild) { fermerQuizzAttente(); textesAttente(); return; }
+            const f = document.createElement("iframe");
+            f.src = "/quizz.html?l=" + currentLang; // langue précisée même en français, sinon celle du navigateur s'applique
+            f.title = "Quizz";
+            f.allow = "clipboard-write";
+            f.style.cssText = "display:block;width:100%;height:75vh;min-height:480px;border:0";
+            cadre.appendChild(f);
+            cadre.classList.remove("hidden");
+            document.getElementById("chatMessages").classList.add("hidden");
+            document.getElementById("barre-envoi").classList.add("hidden");
+            textesAttente();
+            cadre.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        function fermerQuizzAttente() {
+            const cadre = document.getElementById("attente-cadre"), ouvert = !!cadre.firstChild;
+            cadre.replaceChildren();
+            cadre.classList.add("hidden");
+            document.getElementById("chatMessages").classList.remove("hidden");
+            document.getElementById("barre-envoi").classList.remove("hidden");
+            return ouvert;
+        }
+        function montrerAttente(oui) {
+            const ouvert = fermerQuizzAttente();
+            document.getElementById("attente").classList.toggle("hidden", !oui);
+            textesAttente();
+            return ouvert;
+        }
+
         function startChatWithGreeting() { startChat(true); }
 
         async function startChat(sendInitialGreeting) {
@@ -1525,6 +1595,7 @@
             window.scrollTo({ top: 0, behavior: "smooth" });
             const chatBox = document.getElementById("chatMessages");
             chatBox.innerHTML = "";
+            montrerAttente(false);
             currentPartner = null; currentRoom = null;
             // Quitter proprement l'ancien salon : le partenaire est prévenu et on ne reçoit plus ses messages.
             stopSearch();
@@ -1556,6 +1627,7 @@
             if (first === "joined") return;
             // En file d'attente : on surveille l'arrivée d'un partenaire
             queuePoll = setInterval(pollQueue, 2000);
+            montrerAttente(true);
         }
 
         // ===== Recherche d'un partenaire =====
@@ -1618,6 +1690,7 @@
             const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
             const partnerEth = ETHNICITIES.find(e => e.id === partnerEthId) || myEth;
             currentRoom = roomId;
+            if (montrerAttente(false)) { window.scrollTo({ top: 0, behavior: "smooth" }); appendSystem("Quelqu'un est arrivé : on a fermé le quizz pour vous laisser discuter."); }
             currentPartner = { id: partnerId || null, name: partnerPseudo || "Cousin", city: "", eth: partnerEth };
             document.getElementById("partner-name").innerHTML = `<span>${escapeHtml(currentPartner.name)} • ${partnerEth.name}</span> ${renderFlags(partnerEth.flags)}`;
             document.getElementById("partner-city").textContent = TL("Connecté en direct");
@@ -1760,6 +1833,7 @@
 
         async function leaveChat() {
             stopSearch();
+            montrerAttente(false);
             if (sb) {
                 if (msgChannel) { sb.removeChannel(msgChannel); msgChannel = null; }
                 await sb.from("queue").delete().eq("id", myId);
