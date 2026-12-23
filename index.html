@@ -1085,7 +1085,7 @@
 
         function renderFlags(codes, serre) {
             if (!Array.isArray(codes)) return "";
-            return `<span class="inline-flex items-center flex-wrap ${serre ? "gap-0.5 text-xs" : "gap-1 text-sm"} sm:gap-1 sm:text-base leading-none">${codes.map(c => `<span>${FLAG_EMOJIS[c] || c}</span>`).join("")}</span>`;
+            return `<span class="inline-flex items-center flex-wrap ${serre ? "gap-0.5 text-xs" : "gap-1 text-sm"} sm:gap-1 sm:text-base leading-none">${(serre ? codes.slice(0, 4) : codes).map(c => `<span>${FLAG_EMOJIS[c] || c}</span>`).join("")}${serre && codes.length > 4 ? `<span style="font-size:10px;font-weight:700">+${codes.length - 4}</span>` : ""}</span>`;
         }
 
         // =========================================================================

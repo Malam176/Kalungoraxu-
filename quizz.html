@@ -61,12 +61,12 @@
         .retour { min-height: 40px; padding: 6px 12px; font-size: 14px; border-radius: 12px; }
 
         /* Choix du peuple */
-        #peuples { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 8px; margin-top: 18px; }
-        .peuple { flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 10px; text-align: left; min-height: 72px; padding: 10px 8px; box-shadow: 0 4px 0 0 var(--noir); }
+        #peuples { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 8px; margin-top: 24px; }
+        .peuple { flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 10px; text-align: left; position: relative; min-height: 0; padding: 15px 8px 12px; box-shadow: 0 4px 0 0 var(--noir); }
         .peuple .nom { font-family: Fraunces, Georgia, serif; font-weight: 900; font-size: clamp(13.5px, 3.9vw, 22px); line-height: 1.1; }
         .peuple .bas { font-size: 12px; line-height: 1.35; font-weight: 700; color: var(--brun); width: 100%; }
         .peuple .drapeaux { font-size: 14px; line-height: 1; letter-spacing: 1px; display: block; white-space: nowrap; }
-        .peuple .drapeaux:not(:last-child) { margin-bottom: 6px; }
+        .peuple .record { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); padding: 1px 6px; border: 2px solid var(--noir); border-radius: 999px; background: var(--foret); color: #fff; font-size: clamp(8.6px, 2.45vw, 10.5px); line-height: 1.3; font-weight: 800; white-space: nowrap; }
         .regles { margin: 24px 0 0; padding: 16px 0 0; border-top: 2px solid var(--bord); display: grid; gap: 10px; }
         .regles b { font-weight: 800; }
 
@@ -145,7 +145,7 @@
         #annonce { background: var(--peche); border: 2px solid var(--noir); border-radius: 14px; padding: 18px; }
         #annonce h1 { margin-bottom: 8px; }
         @media (max-width: 349px) { #peuples { grid-template-columns: 1fr 1fr; } }
-        @media (min-width: 560px) { #peuples { gap: 12px; } .peuple { padding: 14px; } .peuple .bas { font-size: 13px; } .peuple .drapeaux { font-size: 17px; letter-spacing: 2px; } .pile.deux { grid-template-columns: 1fr 1fr; } main { padding-top: 32px; } }
+        @media (min-width: 560px) { #peuples { gap: 22px 12px; } .peuple { padding: 16px 14px 14px; } .peuple .bas { font-size: 13px; } .peuple .record { font-size: 12px; } .peuple .drapeaux { font-size: 17px; letter-spacing: 2px; } .pile.deux { grid-template-columns: 1fr 1fr; } main { padding-top: 32px; } }
         @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
         /* Affiché dans la page d'attente du chat : pas de liens vers l'accueil, la personne est déjà dans la file */
     .integre header, .integre a.bouton[href="/"] { display: none !important; }
@@ -566,7 +566,7 @@
             const bas = document.createElement("span"); bas.className = "bas";
             const d = document.createElement("span"); d.className = "drapeaux"; d.setAttribute("aria-hidden", "true"); d.textContent = p.drapeaux.map(c => DRAPEAUX[c] || "").join("");
             const r = memoire.record[p.id];
-            bas.append(d); if (r !== undefined) { const s = document.createElement("span"); s.textContent = T("Ton record : {0}/10", r); bas.append(s); }
+            bas.append(d); if (r !== undefined) { const s = document.createElement("span"); s.className = "record"; s.textContent = T("Ton record : {0}/10", r); b.append(s); }
             b.append(nom, bas); b.addEventListener("click", () => vueMode(p));
             zone.append(b);
         });
