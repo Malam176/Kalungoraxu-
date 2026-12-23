@@ -1,0 +1,2819 @@
+{
+ "_lire": "Ne jamais renuméroter : les défis déjà envoyés utilisent ces numéros. Une question retirée garde sa place avec \"retiree\": true. Les nouvelles s'ajoutent à la fin.",
+ "peuples": [
+  {
+   "id": "soninkes",
+   "nom": "Soninkés",
+   "drapeaux": [
+    "ML",
+    "SN",
+    "MR",
+    "GM"
+   ],
+   "video": "gTMJwwPNS9k",
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Quel grand empire les Soninkés ont-ils fondé ?",
+     "bonne": "L'empire du Ghana",
+     "fausses": [
+      "L'empire songhaï",
+      "Le royaume ashanti",
+      "L'empire du Kanem"
+     ],
+     "info": "Il se trouvait entre le Mali et la Mauritanie d'aujourd'hui, pas dans le Ghana actuel.",
+     "source": "https://en.wikipedia.org/wiki/History_of_the_Soninke_people",
+     "pas_avec": [
+      2,
+      16,
+      28
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Quel est l'autre nom de l'empire du Ghana ?",
+     "bonne": "Wagadou",
+     "fausses": [
+      "Manden",
+      "Macina",
+      "Djolof"
+     ],
+     "info": "C'est le nom que lui donnent les Soninkés.",
+     "source": "https://en.wikipedia.org/wiki/History_of_the_Soninke_people",
+     "pas_avec": [
+      1,
+      3
+     ]
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Selon la légende, quel animal protégeait le Wagadou ?",
+     "bonne": "Un serpent",
+     "fausses": [
+      "Un lion",
+      "Un crocodile",
+      "Un aigle"
+     ],
+     "info": "Il s'appelait Bida. En échange d'une jeune fille, il donnait l'or et la pluie.",
+     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "pas_avec": [
+      2,
+      4,
+      22
+     ]
+    },
+    {
+     "n": 4,
+     "niveau": "Moyen",
+     "q": "Combien de têtes avait le serpent Bida, selon la légende ?",
+     "bonne": "Sept",
+     "fausses": [
+      "Une",
+      "Trois",
+      "Douze"
+     ],
+     "info": "Plusieurs récits de griots parlent d'un serpent à sept têtes.",
+     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "pas_avec": [
+      3
+     ]
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "Comment s'appelle l'ancêtre légendaire des Soninkés ?",
+     "bonne": "Dinga",
+     "fausses": [
+      "Soundiata",
+      "Biton",
+      "Ndiadiane"
+     ],
+     "info": "Selon la tradition, son fils Diabé Cissé a fait alliance avec Bida.",
+     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "pas_avec": []
+    },
+    {
+     "n": 6,
+     "niveau": "Moyen",
+     "q": "« Soninké » est un singulier. Quel est le pluriel en soninké ?",
+     "bonne": "Soninko",
+     "fausses": [
+      "Soninkara",
+      "Soninkaw",
+      "Soninkan"
+     ],
+     "info": "On dit un Soninké, des Soninko.",
+     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "pas_avec": []
+    },
+    {
+     "n": 7,
+     "niveau": "Moyen",
+     "q": "Comment les Bambaras appellent-ils les Soninkés ?",
+     "bonne": "Maraka",
+     "fausses": [
+      "Fula",
+      "Wangara",
+      "Wakoré"
+     ],
+     "info": "Chaque voisin a son nom pour eux : Wangara chez les Malinkés, Wakoré chez les Songhaïs.",
+     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "pas_avec": [
+      8
+     ]
+    },
+    {
+     "n": 8,
+     "niveau": "Moyen",
+     "q": "Quel peuple appelle les Soninkés « Sarakolés » ?",
+     "bonne": "Les Wolofs",
+     "fausses": [
+      "Les Bambaras",
+      "Les Malinkés",
+      "Les Songhaïs"
+     ],
+     "info": "Les Bambaras disent Maraka. Eux-mêmes se disent Soninkés.",
+     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "pas_avec": [
+      7
+     ]
+    },
+    {
+     "n": 9,
+     "niveau": "Moyen",
+     "q": "Pour quelle teinture les femmes soninkées sont-elles célèbres ?",
+     "bonne": "L'indigo",
+     "fausses": [
+      "Le henné",
+      "La boue",
+      "Le safran"
+     ],
+     "info": "À Kaédi, en Mauritanie, les teinturières soninkées sont connues depuis longtemps.",
+     "source": "https://www.soninkara.com/forums/art-soninke/l-art-de-la-teinture-chez-les-femmes-soninkees-682.html",
+     "pas_avec": [
+      10,
+      19
+     ]
+    },
+    {
+     "n": 10,
+     "niveau": "Rare",
+     "q": "Que veut dire « gara » en soninké ?",
+     "bonne": "L'indigo",
+     "fausses": [
+      "Le henné",
+      "Le coton",
+      "Le savon"
+     ],
+     "info": "Plusieurs langues mandé ont ce mot pour l'indigo et sa teinture.",
+     "source": "https://humanitiesacrossborders.org/node/339",
+     "pas_avec": [
+      9,
+      19,
+      20
+     ]
+    },
+    {
+     "n": 11,
+     "niveau": "Moyen",
+     "q": "Quel titre portait le roi du Galam, aussi appelé Gajaaga ?",
+     "bonne": "Tunka",
+     "fausses": [
+      "Damel",
+      "Almami",
+      "Fama"
+     ],
+     "info": "Le Galam se trouvait autour de Bakel, au Sénégal.",
+     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "pas_avec": [
+      23
+     ]
+    },
+    {
+     "n": 12,
+     "niveau": "Moyen",
+     "q": "Quel marabout soninké a combattu les Français vers 1886 ?",
+     "bonne": "Mamadou Lamine Dramé",
+     "fausses": [
+      "Samory Touré",
+      "Lat Dior",
+      "El Hadj Oumar Tall"
+     ],
+     "info": "Bakel a été l'un des lieux de cet affrontement.",
+     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "pas_avec": []
+    },
+    {
+     "n": 13,
+     "niveau": "Rare",
+     "q": "L'azer est un parler soninké presque disparu. Où le parlait-on ?",
+     "bonne": "À Tichitt et Oualata, en Mauritanie",
+     "fausses": [
+      "À Bakel et Matam, au Sénégal",
+      "À Kayes et Yélimané, au Mali",
+      "À Banjul et Basse, en Gambie"
+     ],
+     "info": "Il avait beaucoup pris à l'arabe et au berbère.",
+     "source": "https://www.sorosoro.org/le-soninke/",
+     "pas_avec": []
+    },
+    {
+     "n": 14,
+     "niveau": "Rare",
+     "q": "Quelles langues sont les plus proches du soninké ?",
+     "bonne": "Les langues bozo",
+     "fausses": [
+      "Le wolof et le sérère",
+      "Le peul",
+      "Le touareg"
+     ],
+     "info": "Les Bozos sont les grands pêcheurs du fleuve Niger.",
+     "source": "https://www.sorosoro.org/le-soninke/",
+     "pas_avec": []
+    },
+    {
+     "n": 15,
+     "niveau": "Rare",
+     "q": "Dans l'ancienne société soninkée, qui étaient les « hooro » ?",
+     "bonne": "Les hommes libres",
+     "fausses": [
+      "Les griots",
+      "Les forgerons",
+      "Les cordonniers"
+     ],
+     "info": "Les artisans et les griots formaient un autre groupe, les ñaxamala.",
+     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "pas_avec": []
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Quelle ville en ruine est associée à la capitale de l'empire du Ghana ?",
+     "bonne": "Koumbi Saleh",
+     "fausses": [
+      "Tombouctou",
+      "Gao",
+      "Djenné"
+     ],
+     "info": "Elle se trouve dans le sud-est de la Mauritanie.",
+     "source": "https://en.wikipedia.org/wiki/History_of_the_Soninke_people",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 17,
+     "niveau": "Rare",
+     "q": "Dans les années 1970, quelle part des émigrés d'Afrique subsaharienne en France était soninkée ?",
+     "bonne": "Près de 70 %",
+     "fausses": [
+      "Environ 10 %",
+      "Environ 25 %",
+      "Environ 40 %"
+     ],
+     "info": "Une grande diaspora vit en région parisienne depuis la fin des années 1950.",
+     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "pas_avec": []
+    },
+    {
+     "n": 18,
+     "niveau": "Rare",
+     "q": "Que célèbre-t-on le 25 septembre chez les Soninkés ?",
+     "bonne": "La langue soninké",
+     "fausses": [
+      "La fin de l'empire du Ghana",
+      "La récolte du mil",
+      "La fête des griots"
+     ],
+     "info": "La première journée internationale de la langue soninké a été célébrée à l'UNESCO, à Paris.",
+     "source": "https://www.seneplus.com/node/204725",
+     "pas_avec": []
+    },
+    {
+     "n": 19,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que le « doroké khoré » ?",
+     "bonne": "Un grand boubou de femme, souvent indigo",
+     "fausses": [
+      "Une grande fête après les récoltes de mil",
+      "Un tambour joué pour les mariages",
+      "Une réunion des anciens du village"
+     ],
+     "info": "Le nom veut dire « grand vêtement ».",
+     "source": "https://www.wikiwand.com/fr/Sonink%C3%A9s",
+     "pas_avec": [
+      9,
+      10
+     ]
+    },
+    {
+     "n": 20,
+     "niveau": "Facile",
+     "q": "Dans quel groupe de langues range-t-on le soninké ?",
+     "bonne": "Les langues mandé",
+     "fausses": [
+      "Les langues bantoues",
+      "Les langues berbères",
+      "Les langues gour"
+     ],
+     "info": "Comme le bambara et le soussou.",
+     "source": "https://www.sorosoro.org/le-soninke/",
+     "pas_avec": [
+      10
+     ]
+    },
+    {
+     "n": 21,
+     "niveau": "Facile",
+     "q": "Près de quel fleuve vivent beaucoup de Soninkés ?",
+     "bonne": "Le fleuve Sénégal",
+     "fausses": [
+      "Le Nil",
+      "Le Congo",
+      "Le Zambèze"
+     ],
+     "info": "Leur pays est à cheval sur le Mali, le Sénégal et la Mauritanie.",
+     "source": "https://en.wikipedia.org/wiki/Soninke_people",
+     "pas_avec": []
+    },
+    {
+     "n": 22,
+     "niveau": "Rare",
+     "q": "À quelle richesse le nom du royaume de Galam est-il lié ?",
+     "bonne": "L'or",
+     "fausses": [
+      "Le sel",
+      "Le fer",
+      "Le mil"
+     ],
+     "info": "C'est l'autre nom du Gajaaga, un royaume soninké surnommé le pays de l'or.",
+     "source": "https://en.wikipedia.org/wiki/Gajaaga",
+     "pas_avec": [
+      3,
+      24
+     ]
+    },
+    {
+     "n": 23,
+     "niveau": "Rare",
+     "q": "Comment devenait-on roi de tout le Gajaaga ?",
+     "bonne": "En étant le plus âgé des chefs",
+     "fausses": [
+      "En étant le fils aîné du roi",
+      "En gagnant un combat",
+      "En étant choisi par les marchands"
+     ],
+     "info": "Deux provinces avaient chacune leur tunka. Le plus âgé dirigeait l'ensemble.",
+     "source": "https://en.wikipedia.org/wiki/Gajaaga",
+     "pas_avec": [
+      11,
+      24
+     ]
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Quelle famille a régné sur le Gajaaga ?",
+     "bonne": "Les Bathily",
+     "fausses": [
+      "Les Ndiaye",
+      "Les Coulibaly",
+      "Les Ouattara"
+     ],
+     "info": "On écrit aussi Bacili.",
+     "source": "https://en.wikipedia.org/wiki/Gajaaga",
+     "pas_avec": [
+      22,
+      23
+     ]
+    },
+    {
+     "n": 25,
+     "niveau": "Rare",
+     "q": "Lequel de ces villages était une capitale du Gajaaga ?",
+     "bonne": "Tuabou",
+     "fausses": [
+      "Tivaouane",
+      "Touba",
+      "Timbo"
+     ],
+     "info": "On écrit aussi Tiyabu. L'autre capitale était Makhana.",
+     "source": "https://www.seneplus.com/node/10461",
+     "pas_avec": []
+    },
+    {
+     "n": 26,
+     "niveau": "Rare",
+     "q": "Dans un mariage soninké, qu'est-ce que le « futtu » ?",
+     "bonne": "L'accord définitif du mariage",
+     "fausses": [
+      "La robe blanche de la mariée",
+      "Le grand repas du soir",
+      "La danse des oncles du marié"
+     ],
+     "info": "Il met fin aux fiançailles. Avant lui, le mariage n'est pas encore légitime.",
+     "source": "https://lesoleil.sn/actualites/societe-fait-divers/mariage-en-pays-soninke-une-alliance-matrimoniale-menacee-par-la-modernite-et-les-prejuges/",
+     "pas_avec": []
+    },
+    {
+     "n": 27,
+     "niveau": "Rare",
+     "q": "Qui sont les « khoussoumanta » dans un mariage soninké ?",
+     "bonne": "Les conseillers des jeunes mariés",
+     "fausses": [
+      "Les cuisinières",
+      "Les musiciens",
+      "Les enfants d'honneur"
+     ],
+     "info": "Le mari a un conseiller, la femme a une conseillère.",
+     "source": "https://en.wikipedia.org/wiki/Soninke_people",
+     "pas_avec": []
+    },
+    {
+     "n": 28,
+     "niveau": "Rare",
+     "q": "Les villages de pierre de Tichitt seraient liés aux ancêtres des Soninkés. Quel âge ont les plus vieux ?",
+     "bonne": "Plus de 3 500 ans",
+     "fausses": [
+      "Environ 500 ans",
+      "Environ 1 000 ans",
+      "Environ 1 500 ans"
+     ],
+     "info": "Ils se trouvent en Mauritanie, bien avant l'empire du Ghana.",
+     "source": "https://en.wikipedia.org/wiki/Soninke_people",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le « fondé », mangé le matin ?",
+     "bonne": "Une bouillie de mil",
+     "fausses": [
+      "Un poisson grillé",
+      "Un gâteau de riz",
+      "Une soupe de viande"
+     ],
+     "info": "On y ajoute du lait et du sucre.",
+     "source": "https://en.wikipedia.org/wiki/Soninke_people",
+     "pas_avec": []
+    },
+    {
+     "n": 30,
+     "niveau": "Rare",
+     "q": "Avec quoi prépare-t-on le « demba tere » ?",
+     "bonne": "Du riz et des arachides",
+     "fausses": [
+      "Du manioc et du miel",
+      "Du maïs et du mouton",
+      "De l'igname et du poisson"
+     ],
+     "info": "C'est un plat courant à midi.",
+     "source": "https://en.wikipedia.org/wiki/Soninke_people",
+     "pas_avec": []
+    }
+   ]
+  },
+  {
+   "id": "peuls",
+   "nom": "Peuls",
+   "drapeaux": [
+    "SN",
+    "GN",
+    "ML",
+    "NG"
+   ],
+   "video": "W708bvulkrE",
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Quel animal est au centre de la vie peule ?",
+     "bonne": "La vache",
+     "fausses": [
+      "Le mouton",
+      "Le chameau",
+      "Le cheval"
+     ],
+     "info": "Le zébu compte surtout pour son lait et pour le prestige.",
+     "source": "https://fr.wikipedia.org/wiki/Peuls",
+     "pas_avec": [
+      5,
+      21
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Moyen",
+     "q": "Comment dit-on « les Peuls » en langue peule ?",
+     "bonne": "Fulɓe",
+     "fausses": [
+      "Pullo",
+      "Fulani",
+      "Pulaar"
+     ],
+     "info": "Un seul Peul se dit Pullo.",
+     "source": "https://fr.wikipedia.org/wiki/Peuls",
+     "pas_avec": []
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Qu'est-ce que le « pulaaku » ?",
+     "bonne": "Un code de conduite",
+     "fausses": [
+      "Une danse",
+      "Un plat",
+      "Une coiffure"
+     ],
+     "info": "Il demande de la retenue, de la sagesse et de l'honnêteté.",
+     "source": "https://fr.wikipedia.org/wiki/Peuls",
+     "pas_avec": []
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Quels sont les quatre noms de famille peuls d'origine, selon la tradition ?",
+     "bonne": "Diallo, Bâ, Barry, Sow",
+     "fausses": [
+      "Diop, Fall, Ndiaye, Guèye",
+      "Traoré, Diarra, Keïta, Coulibaly",
+      "Cissé, Touré, Dramé, Sylla"
+     ],
+     "info": "Quatre ancêtres auraient donné ces quatre clans.",
+     "source": "https://fr.wikipedia.org/wiki/Peuls",
+     "pas_avec": [
+      5
+     ]
+    },
+    {
+     "n": 5,
+     "niveau": "Rare",
+     "q": "Selon une tradition, chaque nom peul a une couleur de vache. Laquelle pour les Diallo ?",
+     "bonne": "Le jaune",
+     "fausses": [
+      "Le noir",
+      "Le blanc",
+      "Le rouge"
+     ],
+     "info": "Bâ a le rouge, Barry le blanc et Sow le noir.",
+     "source": "https://webouest.ca/genealogie-famille-diallo-ouest-canadien-martine-bordeleau/",
+     "pas_avec": [
+      1,
+      4
+     ]
+    },
+    {
+     "n": 6,
+     "niveau": "Moyen",
+     "q": "Qui a inventé l'alphabet adlam pour écrire le peul ?",
+     "bonne": "Deux jeunes frères guinéens",
+     "fausses": [
+      "Un roi du Macina",
+      "Un linguiste français",
+      "Un marabout de Sokoto"
+     ],
+     "info": "Ibrahima et Abdoulaye Barry l'ont créé à partir de 1989.",
+     "source": "https://en.wikipedia.org/wiki/Adlam_script",
+     "pas_avec": [
+      7
+     ]
+    },
+    {
+     "n": 7,
+     "niveau": "Rare",
+     "q": "Que signifie le nom de l'alphabet adlam ?",
+     "bonne": "L'alphabet qui protège les peuples de la disparition",
+     "fausses": [
+      "L'alphabet des bergers qui suivent les étoiles",
+      "L'écriture offerte par les anciens du Macina",
+      "La parole qui voyage avec les troupeaux"
+     ],
+     "info": "A, D, L, M sont les premières lettres de cette phrase, et de l'alphabet.",
+     "source": "https://en.wikipedia.org/wiki/Adlam_script",
+     "pas_avec": [
+      6
+     ]
+    },
+    {
+     "n": 8,
+     "niveau": "Moyen",
+     "q": "À la fête du Geerewol, qui se maquille et danse pour séduire ?",
+     "bonne": "Les jeunes hommes",
+     "fausses": [
+      "Les femmes mariées",
+      "Les jeunes filles",
+      "Les grands-mères"
+     ],
+     "info": "C'est un concours de beauté masculine. Des jeunes femmes choisissent les plus beaux.",
+     "source": "https://en.wikipedia.org/wiki/Gu%C3%A9rewol",
+     "pas_avec": [
+      27
+     ]
+    },
+    {
+     "n": 9,
+     "niveau": "Moyen",
+     "q": "Quel groupe peul est connu pour la fête du Geerewol ?",
+     "bonne": "Les Wodaabe",
+     "fausses": [
+      "Les Toucouleurs",
+      "Les Peuls du Fouta-Djalon",
+      "Les Denianké"
+     ],
+     "info": "Ils vivent surtout au Niger et au Tchad.",
+     "source": "https://fr.wikipedia.org/wiki/Peuls",
+     "pas_avec": [
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "n": 10,
+     "niveau": "Moyen",
+     "q": "Que fête-t-on au Yaaral et au Degal ?",
+     "bonne": "La traversée du fleuve par les troupeaux",
+     "fausses": [
+      "La fin de la récolte du riz",
+      "Le mariage des chefs de village",
+      "La naissance des premiers veaux"
+     ],
+     "info": "L'UNESCO a reconnu cette fête du delta du Niger, au Mali.",
+     "source": "https://ich.unesco.org/ar/RL/-00132?RL=00132",
+     "pas_avec": [
+      12
+     ]
+    },
+    {
+     "n": 11,
+     "niveau": "Rare",
+     "q": "Quel jour ont toujours lieu les fêtes du Yaaral et du Degal ?",
+     "bonne": "Le samedi",
+     "fausses": [
+      "Le lundi",
+      "Le jeudi",
+      "Le vendredi"
+     ],
+     "info": "C'est un jour de chance dans la croyance populaire peule.",
+     "source": "https://ich.unesco.org/ar/RL/-00132?RL=00132",
+     "pas_avec": []
+    },
+    {
+     "n": 12,
+     "niveau": "Moyen",
+     "q": "Dans quel pays se trouve Diafarabé, village de la grande traversée des bœufs ?",
+     "bonne": "Au Mali",
+     "fausses": [
+      "En Guinée",
+      "Au Niger",
+      "Au Sénégal"
+     ],
+     "info": "Les troupeaux y passent le fleuve pour rejoindre les pâturages.",
+     "source": "https://en.wikipedia.org/wiki/Diafarab%C3%A9",
+     "pas_avec": [
+      10
+     ]
+    },
+    {
+     "n": 13,
+     "niveau": "Facile",
+     "q": "Dans quel pays se trouve le Fouta-Djalon ?",
+     "bonne": "En Guinée",
+     "fausses": [
+      "Au Tchad",
+      "Au Bénin",
+      "Au Niger"
+     ],
+     "info": "Un État musulman peul y est né au XVIIIe siècle.",
+     "source": "https://fr.wikipedia.org/wiki/Peuls",
+     "pas_avec": [
+      29
+     ]
+    },
+    {
+     "n": 14,
+     "niveau": "Rare",
+     "q": "En quelle année est né l'imamat du Fouta-Djalon ?",
+     "bonne": "1725",
+     "fausses": [
+      "1625",
+      "1818",
+      "1885"
+     ],
+     "info": "Celui du Fouta-Toro, au Sénégal, date de 1776.",
+     "source": "https://fr.wikipedia.org/wiki/Peuls",
+     "pas_avec": []
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "Qui a fondé l'empire peul du Macina en 1818 ?",
+     "bonne": "Sékou Amadou",
+     "fausses": [
+      "Usman dan Fodio",
+      "Koli Tenguella",
+      "Samory Touré"
+     ],
+     "info": "L'empire a duré jusqu'en 1862.",
+     "source": "https://fr.wikipedia.org/wiki/Peuls",
+     "pas_avec": [
+      16
+     ]
+    },
+    {
+     "n": 16,
+     "niveau": "Rare",
+     "q": "Quelle était la capitale de l'empire du Macina ?",
+     "bonne": "Hamdallaye",
+     "fausses": [
+      "Tombouctou",
+      "Labé",
+      "Sokoto"
+     ],
+     "info": "Sékou Amadou y dirigeait la Dina, son État musulman.",
+     "source": "https://voice4thought.org/fr/s-o-s-diafarabe/",
+     "pas_avec": [
+      15
+     ]
+    },
+    {
+     "n": 17,
+     "niveau": "Facile",
+     "q": "Quel écrivain peul a écrit « Amkoullel, l'enfant peul » ?",
+     "bonne": "Amadou Hampâté Bâ",
+     "fausses": [
+      "Léopold Sédar Senghor",
+      "Camara Laye",
+      "Mariama Bâ"
+     ],
+     "info": "Il a passé sa vie à recueillir les traditions orales.",
+     "source": "https://fr.wikipedia.org/wiki/Peuls",
+     "pas_avec": []
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Quel Peul a fondé l'empire de Sokoto ?",
+     "bonne": "Usman dan Fodio",
+     "fausses": [
+      "Sékou Amadou",
+      "Souleymane Baal",
+      "Alfa Yaya"
+     ],
+     "info": "Sokoto se trouve dans le nord du Nigeria.",
+     "source": "https://fr.wikipedia.org/wiki/Peuls",
+     "pas_avec": []
+    },
+    {
+     "n": 19,
+     "niveau": "Moyen",
+     "q": "Comment appelle-t-on la langue peule au Cameroun ?",
+     "bonne": "Le fulfulde",
+     "fausses": [
+      "Le pulaar",
+      "Le wolof",
+      "Le haoussa"
+     ],
+     "info": "À l'ouest, on dit plutôt pulaar.",
+     "source": "https://fr.wikipedia.org/wiki/Peuls",
+     "pas_avec": []
+    },
+    {
+     "n": 20,
+     "niveau": "Rare",
+     "q": "De quelle langue vient le mot français « Peul » ?",
+     "bonne": "Du wolof",
+     "fausses": [
+      "De l'arabe",
+      "Du haoussa",
+      "Du portugais"
+     ],
+     "info": "Il vient du mot wolof « pël ».",
+     "source": "https://fr.wikipedia.org/wiki/Peuls",
+     "pas_avec": []
+    },
+    {
+     "n": 21,
+     "niveau": "Facile",
+     "q": "Qu'est-ce que le « kossam » ?",
+     "bonne": "Le lait",
+     "fausses": [
+      "Le miel",
+      "Le thé",
+      "La viande séchée"
+     ],
+     "info": "Le mot désigne le lait frais et le lait caillé.",
+     "source": "https://en.wikipedia.org/wiki/Fula_people",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "Dans le pulaaku, que veut dire « munyal » ?",
+     "bonne": "La patience",
+     "fausses": [
+      "La richesse",
+      "La vitesse",
+      "La colère"
+     ],
+     "info": "C'est aussi la maîtrise de soi.",
+     "source": "https://en.wikipedia.org/wiki/Fula_people",
+     "pas_avec": []
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le « hoddu » ?",
+     "bonne": "Un luth",
+     "fausses": [
+      "Un tambour",
+      "Une flûte",
+      "Une cloche"
+     ],
+     "info": "Il a plusieurs cordes que l'on pince, et une caisse couverte de peau.",
+     "source": "https://en.wikipedia.org/wiki/Fula_people",
+     "pas_avec": []
+    },
+    {
+     "n": 24,
+     "niveau": "Rare",
+     "q": "Quel instrument peul n'a qu'une corde et se joue avec un archet ?",
+     "bonne": "Le riti",
+     "fausses": [
+      "Le hoddu",
+      "La kora",
+      "Le balafon"
+     ],
+     "info": "Il ressemble à un petit violon.",
+     "source": "https://en.wikipedia.org/wiki/Fula_people",
+     "pas_avec": []
+    },
+    {
+     "n": 25,
+     "niveau": "Facile",
+     "q": "Quel grand chanteur du Sénégal chante en pulaar ?",
+     "bonne": "Baaba Maal",
+     "fausses": [
+      "Youssou N'Dour",
+      "Alpha Blondy",
+      "Salif Keïta"
+     ],
+     "info": "Il a fait connaître cette langue dans le monde entier.",
+     "source": "https://en.wikipedia.org/wiki/Fula_people",
+     "pas_avec": []
+    },
+    {
+     "n": 26,
+     "niveau": "Rare",
+     "q": "Que veut dire le nom « Wodaabe » ?",
+     "bonne": "Les gens du tabou",
+     "fausses": [
+      "Les gens du lait",
+      "Les gens du désert",
+      "Les gens du matin"
+     ],
+     "info": "Il vient de « woda », le tabou.",
+     "source": "https://en.wikipedia.org/wiki/Wodaabe",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "Chez les Wodaabe, que montrent les hommes pour prouver leur beauté ?",
+     "bonne": "Leurs yeux et leurs dents",
+     "fausses": [
+      "Leurs mains et leurs bras",
+      "Leur barbe et leur front",
+      "Leurs pieds et leur cou"
+     ],
+     "info": "Ils roulent les yeux et sourient très fort pendant la danse.",
+     "source": "https://en.wikipedia.org/wiki/Wodaabe",
+     "pas_avec": [
+      8,
+      9
+     ]
+    },
+    {
+     "n": 28,
+     "niveau": "Rare",
+     "q": "Quel est l'objet le plus précieux d'une famille wodaabe ?",
+     "bonne": "Un grand lit en bois",
+     "fausses": [
+      "Un tambour",
+      "Une épée",
+      "Une selle de cheval"
+     ],
+     "info": "Au campement, on l'entoure de paravents.",
+     "source": "https://en.wikipedia.org/wiki/Wodaabe",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Quelle était la capitale politique du Fouta-Djalon ?",
+     "bonne": "Timbo",
+     "fausses": [
+      "Conakry",
+      "Kankan",
+      "Hamdallaye"
+     ],
+     "info": "Le Fouta-Djalon se trouve au centre de la Guinée.",
+     "source": "https://en.wikipedia.org/wiki/Fula_people",
+     "pas_avec": [
+      13
+     ]
+    },
+    {
+     "n": 30,
+     "niveau": "Rare",
+     "q": "Chez certains Peuls, qu'est-ce que le « sharo » ?",
+     "bonne": "Une épreuve de courage avant le mariage",
+     "fausses": [
+      "Un concours de lait",
+      "Une prière pour la pluie",
+      "Un marché aux bœufs"
+     ],
+     "info": "Le jeune homme reçoit des coups de fouet et ne doit pas crier. Tous les Peuls ne le font pas.",
+     "source": "https://en.wikipedia.org/wiki/Fula_people",
+     "pas_avec": []
+    }
+   ]
+  },
+  {
+   "id": "bambaras",
+   "nom": "Bambaras",
+   "drapeaux": [
+    "ML",
+    "CI",
+    "BF"
+   ],
+   "video": "RPGyWR6pZ7M",
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Dans quel pays vivent la plupart des Bambaras ?",
+     "bonne": "Au Mali",
+     "fausses": [
+      "Au Bénin",
+      "Au Tchad",
+      "Au Togo"
+     ],
+     "info": "Leur langue y sert à presque tout le monde pour se comprendre.",
+     "source": "https://fr.wikipedia.org/wiki/Bambaras",
+     "pas_avec": [
+      17
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Avec quoi teint-on le bogolan ?",
+     "bonne": "De la boue",
+     "fausses": [
+      "De l'indigo",
+      "Du henné",
+      "Du charbon"
+     ],
+     "info": "La boue fermentée noircit le tissu préparé avec des feuilles.",
+     "source": "https://folklife.si.edu/malian-bogolan/smithsonian",
+     "pas_avec": [
+      3
+     ]
+    },
+    {
+     "n": 3,
+     "niveau": "Moyen",
+     "q": "Que veut dire « bogo » dans le mot bogolan ?",
+     "bonne": "La terre, la boue",
+     "fausses": [
+      "Le tissu, le fil",
+      "Le soleil, le jour",
+      "Le fleuve, l'eau"
+     ],
+     "info": "« Lan » veut dire « avec ».",
+     "source": "https://folklife.si.edu/malian-bogolan/smithsonian",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Quel animal représente le masque ciwara ?",
+     "bonne": "Une antilope",
+     "fausses": [
+      "Un éléphant",
+      "Un crocodile",
+      "Un lion"
+     ],
+     "info": "C'est une coiffe liée au travail des champs.",
+     "source": "https://fr.wikipedia.org/wiki/Bambaras",
+     "pas_avec": []
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "Quelle ville était la capitale du grand royaume bambara ?",
+     "bonne": "Ségou",
+     "fausses": [
+      "Bobo-Dioulasso",
+      "Abomey",
+      "Saint-Louis"
+     ],
+     "info": "Elle se trouve au bord du Niger.",
+     "source": "https://fr.wikipedia.org/wiki/S%C3%A9gou_(ville)",
+     "pas_avec": [
+      6,
+      9,
+      10,
+      15,
+      18
+     ]
+    },
+    {
+     "n": 6,
+     "niveau": "Moyen",
+     "q": "Qui a fondé le royaume de Ségou au XVIIIe siècle ?",
+     "bonne": "Biton Coulibaly",
+     "fausses": [
+      "Soundiata Keïta",
+      "Da Monzon",
+      "Samory Touré"
+     ],
+     "info": "On peut voir son tombeau à Ségoukoro.",
+     "source": "https://fr.wikipedia.org/wiki/S%C3%A9gou_(ville)",
+     "pas_avec": [
+      5,
+      15
+     ]
+    },
+    {
+     "n": 7,
+     "niveau": "Rare",
+     "q": "Que veut dire le nom Coulibaly, selon la tradition ?",
+     "bonne": "Sans pirogue",
+     "fausses": [
+      "Fils du lion",
+      "Maître du champ",
+      "Celui qui chante"
+     ],
+     "info": "Il vient de « kulun-bali ».",
+     "source": "https://fr.wikipedia.org/wiki/Bambaras",
+     "pas_avec": []
+    },
+    {
+     "n": 8,
+     "niveau": "Rare",
+     "q": "Dans la légende, quel animal aide deux frères à traverser le Niger ?",
+     "bonne": "Un silure",
+     "fausses": [
+      "Un hippopotame",
+      "Un crocodile",
+      "Une tortue"
+     ],
+     "info": "Niangolo et Baramangolo n'avaient pas de pirogue. Ils ont ensuite fondé des royaumes.",
+     "source": "https://fr.wikipedia.org/wiki/Bambaras",
+     "pas_avec": []
+    },
+    {
+     "n": 9,
+     "niveau": "Rare",
+     "q": "Qu'était Ngolo Diarra avant de devenir roi de Ségou ?",
+     "bonne": "Un captif",
+     "fausses": [
+      "Un griot",
+      "Un forgeron",
+      "Un pêcheur"
+     ],
+     "info": "Son village l'avait donné à Ségou comme tribut.",
+     "source": "https://en.wikipedia.org/wiki/Ngolo_Diarra",
+     "pas_avec": [
+      5
+     ]
+    },
+    {
+     "n": 10,
+     "niveau": "Moyen",
+     "q": "Quel explorateur écossais a atteint Ségou en 1796 ?",
+     "bonne": "Mungo Park",
+     "fausses": [
+      "René Caillié",
+      "David Livingstone",
+      "Louis-Gustave Binger"
+     ],
+     "info": "Il y est arrivé le 20 juillet 1796.",
+     "source": "https://fr.wikipedia.org/wiki/S%C3%A9gou_(ville)",
+     "pas_avec": [
+      5
+     ]
+    },
+    {
+     "n": 11,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le koteba ?",
+     "bonne": "Un théâtre traditionnel",
+     "fausses": [
+      "Un plat de fonio",
+      "Un vêtement de chef",
+      "Un instrument à cordes"
+     ],
+     "info": "On y joue de petites comédies qui se moquent des défauts du village.",
+     "source": "https://dictionnaire.artcena.fr/print/pdf/node/7966",
+     "pas_avec": []
+    },
+    {
+     "n": 12,
+     "niveau": "Moyen",
+     "q": "Comment s'appelle le Dieu suprême dans la religion traditionnelle bambara ?",
+     "bonne": "Maa Ngala",
+     "fausses": [
+      "Faro",
+      "Bida",
+      "Dan"
+     ],
+     "info": "Le nom veut dire « maître de tout ».",
+     "source": "https://fr.wikipedia.org/wiki/Bambaras",
+     "pas_avec": []
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le Komo ?",
+     "bonne": "Une société d'initiation secrète",
+     "fausses": [
+      "Une danse de mariage",
+      "Un marché",
+      "Un tissu"
+     ],
+     "info": "Son plus haut titre est Komotigui.",
+     "source": "https://fr.wikipedia.org/wiki/Bambaras",
+     "pas_avec": []
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "Que voudrait dire le nom « Bambara », selon une explication connue ?",
+     "bonne": "Ceux qui ont refusé de se soumettre",
+     "fausses": [
+      "Les gens du fleuve",
+      "Les grands chasseurs",
+      "Les fils de l'est"
+     ],
+     "info": "Il existe d'autres explications.",
+     "source": "https://fr.wikipedia.org/wiki/Bambaras",
+     "pas_avec": []
+    },
+    {
+     "n": 15,
+     "niveau": "Rare",
+     "q": "À Ségou, qu'était le « ton » dirigé par Biton Coulibaly ?",
+     "bonne": "Une association de jeunes du même âge",
+     "fausses": [
+      "Un tambour réservé aux rois",
+      "Un impôt payé après la récolte",
+      "Une prière avant la guerre"
+     ],
+     "info": "Il en a fait la base de son armée.",
+     "source": "https://books.openedition.org/irdeditions/60193?lang=fr",
+     "pas_avec": [
+      5,
+      6
+     ]
+    },
+    {
+     "n": 16,
+     "niveau": "Rare",
+     "q": "Pourquoi le roi Ali Coulibaly a-t-il été renversé ?",
+     "bonne": "Il voulait imposer l'islam et interdire la bière de mil",
+     "fausses": [
+      "Il avait perdu une guerre et cédé la moitié du royaume",
+      "Il voulait vendre la ville de Ségou aux Peuls",
+      "Il refusait de se marier et d'avoir un héritier"
+     ],
+     "info": "Il a régné environ deux ans, vers 1757-1759.",
+     "source": "https://en.wikipedia.org/wiki/Ali_Coulibaly",
+     "pas_avec": []
+    },
+    {
+     "n": 17,
+     "niveau": "Facile",
+     "q": "Au Mali, de quel plat accuse-t-on les Coulibaly pour les taquiner ?",
+     "bonne": "Les haricots",
+     "fausses": [
+      "Le riz",
+      "Le mil",
+      "Le poisson"
+     ],
+     "info": "C'est une blague classique du cousinage à plaisanterie.",
+     "source": "https://afrique.le360.ma/societe/mali-le-cousinage-a-plaisanterie-pour-que-regne-la-paix-sociale_AY5RYYXVLNAZ3PHN3ODP7RSCLQ/",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Avec quel nom les Diarra plaisantent-ils depuis des siècles ?",
+     "bonne": "Traoré",
+     "fausses": [
+      "Diallo",
+      "Ndiaye",
+      "Mendy"
+     ],
+     "info": "Ce lien serait né après des conflits au royaume de Ségou.",
+     "source": "https://www.unige.ch/campus/numeros/118/dossier5/",
+     "pas_avec": [
+      5
+     ]
+    },
+    {
+     "n": 19,
+     "niveau": "Rare",
+     "q": "Dans l'ancienne société bambara, qui étaient les « nyamakala » ?",
+     "bonne": "Les gens de métier, comme les artisans",
+     "fausses": [
+      "Les rois et leur famille proche",
+      "Les captifs pris à la guerre",
+      "Les étrangers de passage au village"
+     ],
+     "info": "Les nobles s'appelaient horon.",
+     "source": "https://fr.wikipedia.org/wiki/Bambaras",
+     "pas_avec": []
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "Quel chef a voulu convertir les Bambaras à l'islam au XIXe siècle ?",
+     "bonne": "El Hadj Oumar Tall",
+     "fausses": [
+      "Samory Touré",
+      "Lat Dior",
+      "Béhanzin"
+     ],
+     "info": "Les Bambaras lui ont résisté. Leur royaume est tombé en 1861.",
+     "source": "https://fr.wikipedia.org/wiki/Bambaras",
+     "pas_avec": []
+    },
+    {
+     "n": 21,
+     "niveau": "Rare",
+     "q": "Que veut dire le mot « ciwara » ?",
+     "bonne": "L'animal sauvage qui travaille",
+     "fausses": [
+      "Le roi des champs",
+      "Le masque de la nuit",
+      "Le fils du fleuve"
+     ],
+     "info": "« Ci » parle du travail et « wara » de l'animal sauvage.",
+     "source": "https://en.wikipedia.org/wiki/Chiwara",
+     "pas_avec": []
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "Dans la légende, qu'est-ce que Ciwara a appris aux hommes ?",
+     "bonne": "À cultiver la terre",
+     "fausses": [
+      "À forger le fer",
+      "À pêcher",
+      "À écrire"
+     ],
+     "info": "On le fête au moment des semailles et des récoltes.",
+     "source": "https://en.wikipedia.org/wiki/Chiwara",
+     "pas_avec": []
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "Les danseurs ciwara vont toujours par deux. Lesquels ?",
+     "bonne": "Un mâle et une femelle",
+     "fausses": [
+      "Un vieux et un jeune",
+      "Un roi et un captif",
+      "Deux frères"
+     ],
+     "info": "La femelle porte souvent un petit sur le dos.",
+     "source": "https://en.wikipedia.org/wiki/Chiwara",
+     "pas_avec": []
+    },
+    {
+     "n": 24,
+     "niveau": "Rare",
+     "q": "Quel animal qui creuse la terre retrouve-t-on dans la forme du ciwara ?",
+     "bonne": "L'oryctérope",
+     "fausses": [
+      "Le lièvre",
+      "Le phacochère",
+      "Le hérisson"
+     ],
+     "info": "Cet animal, aussi appelé cochon de terre, creuse comme un cultivateur.",
+     "source": "https://en.wikipedia.org/wiki/Chiwara",
+     "pas_avec": []
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "Qui a inventé l'alphabet n'ko en 1949 ?",
+     "bonne": "Solomana Kanté",
+     "fausses": [
+      "Amadou Hampâté Bâ",
+      "Seydou Keïta",
+      "Cheikh Anta Diop"
+     ],
+     "info": "Il sert à écrire le bambara, le malinké et le dioula.",
+     "source": "https://en.wikipedia.org/wiki/Bambara_language",
+     "pas_avec": [
+      26
+     ]
+    },
+    {
+     "n": 26,
+     "niveau": "Rare",
+     "q": "Que veut dire « n'ko » ?",
+     "bonne": "Je dis",
+     "fausses": [
+      "Je suis",
+      "J'écris",
+      "Je viens"
+     ],
+     "info": "Le sens est le même dans toutes les langues mandingues.",
+     "source": "https://en.wikipedia.org/wiki/Bambara_language",
+     "pas_avec": [
+      25
+     ]
+    },
+    {
+     "n": 27,
+     "niveau": "Rare",
+     "q": "En 1930, un homme de la région de Nioro a commencé à créer une écriture pour le bambara. Laquelle ?",
+     "bonne": "Le masaba",
+     "fausses": [
+      "L'adlam",
+      "Le vaï",
+      "Le tifinagh"
+     ],
+     "info": "Son inventeur s'appelait Woyo Couloubayi.",
+     "source": "https://en.wikipedia.org/wiki/Bambara_language",
+     "pas_avec": []
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "Que veut dire « sabali » en bambara ?",
+     "bonne": "La patience",
+     "fausses": [
+      "Le courage",
+      "L'amitié",
+      "La chance"
+     ],
+     "info": "On l'entend aussi pour dire « calme-toi ».",
+     "source": "https://en.wikipedia.org/wiki/Bambara_language",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Environ quelle part des Maliens parle bambara ?",
+     "bonne": "80 %",
+     "fausses": [
+      "20 %",
+      "40 %",
+      "55 %"
+     ],
+     "info": "Pour beaucoup, ce n'est pas la première langue.",
+     "source": "https://en.wikipedia.org/wiki/Bambara_language",
+     "pas_avec": []
+    },
+    {
+     "n": 30,
+     "niveau": "Facile",
+     "q": "Que veut dire « dooni dooni » ?",
+     "bonne": "Un peu, petit à petit",
+     "fausses": [
+      "Très vite",
+      "Pour toujours",
+      "À demain"
+     ],
+     "info": "« N bè bamanankan mèn dooni dooni » : je comprends un peu le bambara.",
+     "source": "https://en.wikipedia.org/wiki/Bambara_language",
+     "pas_avec": []
+    }
+   ]
+  },
+  {
+   "id": "dioulas",
+   "nom": "Dioulas",
+   "drapeaux": [
+    "CI",
+    "BF",
+    "ML"
+   ],
+   "video": null,
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Que veut dire « dioula » en langue mandingue ?",
+     "bonne": "Marchand",
+     "fausses": [
+      "Guerrier",
+      "Chasseur",
+      "Pêcheur"
+     ],
+     "info": "C'est à la fois un métier, une langue et un peuple.",
+     "source": "https://fr.wikipedia.org/wiki/Dioulas",
+     "pas_avec": [
+      20
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Dans quel pays se trouve la ville de Kong ?",
+     "bonne": "En Côte d'Ivoire",
+     "fausses": [
+      "Au Ghana",
+      "En Guinée",
+      "Au Mali"
+     ],
+     "info": "Elle est dans le nord du pays.",
+     "source": "https://fr.wikipedia.org/wiki/Dioulas",
+     "pas_avec": []
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Qui a fondé le royaume dioula de Kong ?",
+     "bonne": "Sékou Ouattara",
+     "fausses": [
+      "Samory Touré",
+      "Biton Coulibaly",
+      "Soundiata Keïta"
+     ],
+     "info": "Il a pris le pouvoir au début du XVIIIe siècle.",
+     "source": "https://fr.wikipedia.org/wiki/Empire_de_Kong",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 4,
+     "niveau": "Moyen",
+     "q": "Vers quelle année est né le royaume de Kong ?",
+     "bonne": "1710",
+     "fausses": [
+      "1510",
+      "1610",
+      "1850"
+     ],
+     "info": "Il a duré près de deux siècles.",
+     "source": "https://fr.wikipedia.org/wiki/Empire_de_Kong",
+     "pas_avec": []
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "En quoi sont faites les vieilles mosquées de Kong ?",
+     "bonne": "En terre",
+     "fausses": [
+      "En pierre",
+      "En métal",
+      "En béton"
+     ],
+     "info": "C'est le style dit soudanais.",
+     "source": "https://whc.unesco.org/document/218505",
+     "pas_avec": []
+    },
+    {
+     "n": 6,
+     "niveau": "Moyen",
+     "q": "Combien de mosquées de Kong sont au patrimoine mondial de l'UNESCO ?",
+     "bonne": "Deux",
+     "fausses": [
+      "Une",
+      "Cinq",
+      "Dix"
+     ],
+     "info": "Elles font partie d'un groupe de huit mosquées du nord ivoirien, classées en 2021.",
+     "source": "https://whc.unesco.org/document/218505",
+     "pas_avec": []
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "Dans quel pays se trouve Bobo-Dioulasso ?",
+     "bonne": "Au Burkina Faso",
+     "fausses": [
+      "Au Togo",
+      "Au Niger",
+      "Au Bénin"
+     ],
+     "info": "Le nom veut dire « la maison des Bobo-Dioula ».",
+     "source": "https://fr.wikipedia.org/wiki/Dioulas",
+     "pas_avec": []
+    },
+    {
+     "n": 8,
+     "niveau": "Rare",
+     "q": "Quel est l'ancien nom de Bobo-Dioulasso ?",
+     "bonne": "Sya",
+     "fausses": [
+      "Kong",
+      "Gwiriko",
+      "Darsalamy"
+     ],
+     "info": "Le nom Bobo-Dioulasso a été donné en 1904, sous la colonisation.",
+     "source": "https://fr.wikipedia.org/wiki/Bobo-Dioulasso",
+     "pas_avec": []
+    },
+    {
+     "n": 9,
+     "niveau": "Rare",
+     "q": "Quel royaume la famille Ouattara a-t-elle créé autour de Bobo-Dioulasso ?",
+     "bonne": "Le Gwiriko",
+     "fausses": [
+      "Le Kaarta",
+      "Le Cayor",
+      "Le Galam"
+     ],
+     "info": "Famara Ouattara, frère de Sékou, a pris la ville.",
+     "source": "https://fr.wikipedia.org/wiki/Empire_de_Kong",
+     "pas_avec": [
+      3
+     ]
+    },
+    {
+     "n": 10,
+     "niveau": "Rare",
+     "q": "À Kong, qui étaient les Sonangui ?",
+     "bonne": "Les guerriers",
+     "fausses": [
+      "Les tisserands",
+      "Les griots",
+      "Les teinturiers"
+     ],
+     "info": "D'après les historiens, ils étaient dispensés de prier, tout en restant musulmans.",
+     "source": "https://shs.hal.science/halshs-02343009/document",
+     "pas_avec": [
+      11
+     ]
+    },
+    {
+     "n": 11,
+     "niveau": "Rare",
+     "q": "À Kong, que faisaient les « mori » ?",
+     "bonne": "Ils étudiaient et enseignaient l'islam",
+     "fausses": [
+      "Ils faisaient la guerre",
+      "Ils travaillaient le fer",
+      "Ils élevaient les chevaux"
+     ],
+     "info": "Les guerriers avaient besoin de leur soutien.",
+     "source": "https://shs.hal.science/halshs-02343009/document",
+     "pas_avec": [
+      10
+     ]
+    },
+    {
+     "n": 12,
+     "niveau": "Moyen",
+     "q": "Qui a détruit la ville de Kong à la fin du XIXe siècle ?",
+     "bonne": "Samory Touré",
+     "fausses": [
+      "Louis-Gustave Binger",
+      "El Hadj Oumar Tall",
+      "Babemba Traoré"
+     ],
+     "info": "La ville a été rasée vers 1897.",
+     "source": "https://fr.wikipedia.org/wiki/Dioulas",
+     "pas_avec": [
+      25
+     ]
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "Quel produit de la forêt les Dioulas vendaient-ils jusqu'au Sahel ?",
+     "bonne": "La noix de cola",
+     "fausses": [
+      "La datte",
+      "La gomme arabique",
+      "Le beurre de karité"
+     ],
+     "info": "Ils échangeaient aussi l'or, le sel et les tissus.",
+     "source": "https://fr.wikipedia.org/wiki/Dioulas",
+     "pas_avec": []
+    },
+    {
+     "n": 14,
+     "niveau": "Rare",
+     "q": "Quel village est devenu le refuge des érudits dioulas au XIXe siècle ?",
+     "bonne": "Darsalamy",
+     "fausses": [
+      "Kaédi",
+      "Diafarabé",
+      "Ouidah"
+     ],
+     "info": "Il se trouve près de Bobo-Dioulasso.",
+     "source": "https://fr.wikipedia.org/wiki/Dioulas",
+     "pas_avec": []
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "Les Dioulas et les Diolas, est-ce le même peuple ?",
+     "bonne": "Non, leurs langues n'ont rien à voir",
+     "fausses": [
+      "Oui, c'est le même mot",
+      "Oui, mais dans deux pays",
+      "Non, l'un a donné naissance à l'autre"
+     ],
+     "info": "Les Diolas vivent surtout en Casamance, en Gambie et en Guinée-Bissau.",
+     "source": "https://fr.wikipedia.org/wiki/Dioulas",
+     "pas_avec": []
+    },
+    {
+     "n": 16,
+     "niveau": "Rare",
+     "q": "À Kong, quelle famille est liée au pouvoir religieux ?",
+     "bonne": "Saganogo",
+     "fausses": [
+      "Ouattara",
+      "Diallo",
+      "Mendy"
+     ],
+     "info": "Les Ouattara, eux, ont le pouvoir coutumier.",
+     "source": "https://fr.wikipedia.org/wiki/Dioulas",
+     "pas_avec": []
+    },
+    {
+     "n": 17,
+     "niveau": "Facile",
+     "q": "De quelle famille de langues vient le dioula ?",
+     "bonne": "Les langues mandingues",
+     "fausses": [
+      "Les langues bantoues",
+      "Les langues berbères",
+      "Les langues krou"
+     ],
+     "info": "Un Bambara et un Dioula se comprennent bien.",
+     "source": "https://fr.wikipedia.org/wiki/Dioulas",
+     "pas_avec": []
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Quel explorateur français a visité Kong en 1888 ?",
+     "bonne": "Louis-Gustave Binger",
+     "fausses": [
+      "René Caillié",
+      "Mungo Park",
+      "Pierre Savorgnan de Brazza"
+     ],
+     "info": "Son livre contient des gravures de la ville.",
+     "source": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_de_Kong-1892.jpg",
+     "pas_avec": [
+      30
+     ]
+    },
+    {
+     "n": 19,
+     "niveau": "Rare",
+     "q": "Qu'est-ce qui a fait de Kong une petite ville au XXe siècle ?",
+     "bonne": "Le chemin de fer est passé à 70 km de là",
+     "fausses": [
+      "Un tremblement de terre",
+      "Une inondation",
+      "La fermeture du marché aux chevaux"
+     ],
+     "info": "Le commerce a suivi le train.",
+     "source": "https://fr.wikipedia.org/wiki/Empire_de_Kong",
+     "pas_avec": []
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "Dans plusieurs régions, que voulait dire « dioula » en plus de marchand ?",
+     "bonne": "Musulman",
+     "fausses": [
+      "Étranger",
+      "Riche",
+      "Forgeron"
+     ],
+     "info": "Les Dioulas ont répandu l'islam en faisant du commerce.",
+     "source": "https://fr.wikipedia.org/wiki/Dioulas",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Qui danse le kouroubi ?",
+     "bonne": "Les jeunes filles",
+     "fausses": [
+      "Les chasseurs",
+      "Les vieux chefs",
+      "Les tisserands"
+     ],
+     "info": "Cette fête existe à Kong, Bondoukou et Bouna.",
+     "source": "https://revues.acaref.net/wp-content/uploads/sites/3/2022/03/OUATTARA-Diakaridja.pdf",
+     "pas_avec": [
+      22,
+      26
+     ]
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "Pendant quelle période fête-t-on le kouroubi ?",
+     "bonne": "Le ramadan",
+     "fausses": [
+      "La récolte du coton",
+      "Le Nouvel An",
+      "La saison des pluies"
+     ],
+     "info": "Le grand kouroubi a lieu autour de la 27e nuit.",
+     "source": "https://revues.acaref.net/wp-content/uploads/sites/3/2022/03/OUATTARA-Diakaridja.pdf",
+     "pas_avec": [
+      21
+     ]
+    },
+    {
+     "n": 23,
+     "niveau": "Rare",
+     "q": "Qu'enseignait Salim Souaré, un savant très respecté des Dioulas ?",
+     "bonne": "Vivre en paix avec les non-musulmans",
+     "fausses": [
+      "Faire la guerre sainte",
+      "Refuser le commerce",
+      "Ne jamais voyager"
+     ],
+     "info": "Il a vécu bien avant le royaume de Kong.",
+     "source": "https://en.wikipedia.org/wiki/Dyula_people",
+     "pas_avec": []
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Quelle couleur domine dans les pagnes traditionnels de Kong ?",
+     "bonne": "Le bleu",
+     "fausses": [
+      "Le rouge",
+      "Le vert",
+      "Le violet"
+     ],
+     "info": "Les tisserands assemblent d'étroites bandes de coton.",
+     "source": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2022-12/010075008.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 25,
+     "niveau": "Rare",
+     "q": "Quelle princesse a négocié pour protéger Bobo-Dioulasso contre Samory ?",
+     "bonne": "Guimbi Ouattara",
+     "fausses": [
+      "Ndaté Yalla",
+      "Tassi Hangbé",
+      "Abla Pokou"
+     ],
+     "info": "Une maternité de la ville porte son nom.",
+     "source": "https://en.wikipedia.org/wiki/Guimbi_Ouattara",
+     "pas_avec": [
+      12
+     ]
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "Dans quelle ville ivoirienne des Dioulas venus de Begho se sont-ils installés ?",
+     "bonne": "Bondoukou",
+     "fausses": [
+      "Abidjan",
+      "Man",
+      "San-Pédro"
+     ],
+     "info": "La ville existait déjà. Ils en ont fait un grand marché et un centre religieux.",
+     "source": "https://iwh.icesco.org/?p=1822",
+     "pas_avec": [
+      21,
+      27
+     ]
+    },
+    {
+     "n": 27,
+     "niveau": "Rare",
+     "q": "Dans quel pays actuel se trouvait Begho, ancienne ville de commerce des Dioulas ?",
+     "bonne": "Le Ghana",
+     "fausses": [
+      "Le Mali",
+      "Le Niger",
+      "La Guinée"
+     ],
+     "info": "L'or de la forêt passait par là.",
+     "source": "https://en.wikipedia.org/wiki/Dyula_people",
+     "pas_avec": [
+      26
+     ]
+    },
+    {
+     "n": 28,
+     "niveau": "Rare",
+     "q": "Chez les marchands dioulas, qu'était le « lu » ?",
+     "bonne": "Une famille qui fait du commerce ensemble",
+     "fausses": [
+      "Une monnaie de fer venue du Ghana",
+      "Un âne qui guide la caravane",
+      "Une taxe payée au roi de Kong"
+     ],
+     "info": "Le père, ses fils et d'autres hommes se partageaient les routes.",
+     "source": "https://en.wikipedia.org/wiki/Dyula_people",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Rare",
+     "q": "Jusqu'à quelle vieille ville du Mali les Ouattara contrôlaient-ils les routes du commerce ?",
+     "bonne": "Djenné",
+     "fausses": [
+      "Kayes",
+      "Sikasso",
+      "Kita"
+     ],
+     "info": "C'était au milieu du XVIIIe siècle, au temps de la puissance de Kong.",
+     "source": "https://fr.wikipedia.org/wiki/Dioulas",
+     "pas_avec": []
+    },
+    {
+     "n": 30,
+     "niveau": "Rare",
+     "q": "Avant 1888, que montraient par erreur les cartes d'Europe près de Kong ?",
+     "bonne": "De grandes montagnes",
+     "fausses": [
+      "Une mer",
+      "Un désert de sel",
+      "Un volcan"
+     ],
+     "info": "Les « montagnes de Kong » n'ont jamais existé. Binger l'a constaté sur place.",
+     "source": "https://fr.wikipedia.org/wiki/Louis-Gustave_Binger",
+     "pas_avec": [
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fons",
+   "nom": "Fons",
+   "drapeaux": [
+    "BJ",
+    "TG"
+   ],
+   "video": null,
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Dans quel pays vivent la plupart des Fons ?",
+     "bonne": "Au Bénin",
+     "fausses": [
+      "Au Ghana",
+      "Au Cameroun",
+      "Au Mali"
+     ],
+     "info": "Ils vivent surtout dans le sud du pays.",
+     "source": "https://fr.wikipedia.org/wiki/Royaume_de_Dahomey",
+     "pas_avec": [
+      11,
+      16,
+      19,
+      26,
+      27
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Quelle ville était la capitale du royaume du Danhomè ?",
+     "bonne": "Abomey",
+     "fausses": [
+      "Porto-Novo",
+      "Ouidah",
+      "Cotonou"
+     ],
+     "info": "Ses palais sont au patrimoine mondial de l'UNESCO.",
+     "source": "https://fr.wikipedia.org/wiki/Royaume_de_Dahomey",
+     "pas_avec": [
+      9,
+      11,
+      17,
+      18,
+      29
+     ]
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Qui étaient les Agojié ?",
+     "bonne": "Des femmes guerrières",
+     "fausses": [
+      "Des prêtres",
+      "Des tisserands",
+      "Des pêcheurs"
+     ],
+     "info": "Les Européens les appelaient les Amazones.",
+     "source": "https://fr.wikipedia.org/wiki/Royaume_de_Dahomey",
+     "pas_avec": []
+    },
+    {
+     "n": 4,
+     "niveau": "Moyen",
+     "q": "Que veut dire « Mino », l'autre nom des guerrières ?",
+     "bonne": "Nos mères",
+     "fausses": [
+      "Les lionnes",
+      "Les immortelles",
+      "Les filles du roi"
+     ],
+     "info": "Les soldats du royaume les appelaient ainsi.",
+     "source": "https://en.wikipedia.org/wiki/Dahomey_Amazons",
+     "pas_avec": []
+    },
+    {
+     "n": 5,
+     "niveau": "Moyen",
+     "q": "Que voudrait dire « Danhomè », selon la légende ?",
+     "bonne": "Dans le ventre de Dan",
+     "fausses": [
+      "La terre du lion",
+      "Le palais rouge",
+      "La mère des rois"
+     ],
+     "info": "Dan était un chef local. Des historiens doutent de cette explication.",
+     "source": "https://fr.wikipedia.org/wiki/Royaume_de_Dahomey",
+     "pas_avec": []
+    },
+    {
+     "n": 6,
+     "niveau": "Moyen",
+     "q": "Quel animal est l'emblème du roi Glèlè ?",
+     "bonne": "Le lion",
+     "fausses": [
+      "Le requin",
+      "Le caméléon",
+      "Le buffle"
+     ],
+     "info": "On le voit sur les murs de son palais.",
+     "source": "https://www.endangeredalphabets.net/?p=4764",
+     "pas_avec": []
+    },
+    {
+     "n": 7,
+     "niveau": "Rare",
+     "q": "Quel roi avait un ananas pour emblème ?",
+     "bonne": "Agonglo",
+     "fausses": [
+      "Béhanzin",
+      "Akaba",
+      "Ghézo"
+     ],
+     "info": "L'idée : la foudre frappe le palmier, mais l'ananas y échappe.",
+     "source": "https://www.endangeredalphabets.net/?p=4764",
+     "pas_avec": []
+    },
+    {
+     "n": 8,
+     "niveau": "Rare",
+     "q": "Quel est l'emblème du roi Tegbessou ?",
+     "bonne": "Un buffle habillé d'une tunique",
+     "fausses": [
+      "Un oiseau au fusil",
+      "Un poisson",
+      "Un éléphant"
+     ],
+     "info": "L'idée : un buffle habillé est difficile à déshabiller.",
+     "source": "https://www.endangeredalphabets.net/?p=4764",
+     "pas_avec": []
+    },
+    {
+     "n": 9,
+     "niveau": "Rare",
+     "q": "Quel roi a été effacé de l'histoire officielle d'Abomey ?",
+     "bonne": "Adandozan",
+     "fausses": [
+      "Agadja",
+      "Glèlè",
+      "Houégbadja"
+     ],
+     "info": "Son demi-frère Ghézo l'a renversé en 1818.",
+     "source": "https://fr.wikipedia.org/wiki/Adandozan",
+     "pas_avec": [
+      2,
+      10
+     ]
+    },
+    {
+     "n": 10,
+     "niveau": "Rare",
+     "q": "Dans quel pays a-t-on gardé un trône d'Adandozan pendant 200 ans ?",
+     "bonne": "Au Brésil",
+     "fausses": [
+      "En France",
+      "Au Portugal",
+      "À Cuba"
+     ],
+     "info": "Il a brûlé en 2018 dans l'incendie du musée national de Rio.",
+     "source": "https://www.museunacional.ufrj.br/see/objetos_zinkpo.html",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 11,
+     "niveau": "Moyen",
+     "q": "Combien d'œuvres royales la France a-t-elle rendues au Bénin en 2021 ?",
+     "bonne": "26",
+     "fausses": [
+      "5",
+      "100",
+      "1 000"
+     ],
+     "info": "Des troupes coloniales les avaient prises à Abomey en 1892.",
+     "source": "https://fr.wikipedia.org/wiki/Royaume_de_Dahomey",
+     "pas_avec": [
+      1,
+      2
+     ]
+    },
+    {
+     "n": 12,
+     "niveau": "Moyen",
+     "q": "Où le roi Béhanzin a-t-il été exilé ?",
+     "bonne": "En Martinique",
+     "fausses": [
+      "Au Gabon",
+      "À Madagascar",
+      "En Guyane"
+     ],
+     "info": "Son successeur Agoli-Agbo a, lui, été envoyé au Gabon.",
+     "source": "https://en.wikipedia.org/wiki/Royal_Palaces_of_Abomey",
+     "pas_avec": []
+    },
+    {
+     "n": 13,
+     "niveau": "Rare",
+     "q": "Qui était Tassi Hangbé ?",
+     "bonne": "La sœur jumelle du roi Akaba",
+     "fausses": [
+      "La mère de Béhanzin",
+      "Une prêtresse de Ouidah",
+      "La femme de Ghézo"
+     ],
+     "info": "Elle a dirigé le royaume environ trois ans après la mort de son frère.",
+     "source": "https://memoires.usenghor-francophonie.org/memoires/cul/1517/SewanouHouanye.pdf",
+     "pas_avec": [
+      30
+     ]
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "Chez les Fons, que fabrique-t-on quand un jumeau meurt ?",
+     "bonne": "Une statuette",
+     "fausses": [
+      "Un tambour",
+      "Un masque",
+      "Un collier de perles"
+     ],
+     "info": "La famille en prend soin comme d'un enfant vivant.",
+     "source": "https://www.afrik.com/symbolisme-des-jumeaux-entre-adoration-et-crainte",
+     "pas_avec": []
+    },
+    {
+     "n": 15,
+     "niveau": "Rare",
+     "q": "Qui reçoit le prénom Dossou chez les Fons ?",
+     "bonne": "Le premier garçon né après des jumeaux",
+     "fausses": [
+      "Le fils aîné du roi",
+      "L'enfant né un lundi",
+      "Le plus jeune de la famille"
+     ],
+     "info": "Le roi Agadja s'appelait d'abord ainsi.",
+     "source": "https://en.wikipedia.org/wiki/Agaja",
+     "pas_avec": []
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Depuis une loi de 2024, quand le Bénin fête-t-il le vodoun ?",
+     "bonne": "Le deuxième vendredi de janvier",
+     "fausses": [
+      "Le premier lundi d'août",
+      "Le dernier samedi de mai",
+      "Le troisième dimanche de juin"
+     ],
+     "info": "Avant, la fête tombait toujours le 10 janvier. Elle est très suivie à Ouidah.",
+     "source": "https://lanouvelletribune.info/2026/01/fete-du-vodun-au-benin-de-la-journee-unique-a-un-format-elargi/",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 17,
+     "niveau": "Moyen",
+     "q": "Comment fait-on les célèbres tentures d'Abomey ?",
+     "bonne": "On coud des morceaux de tissu découpés",
+     "fausses": [
+      "On peint avec de la boue",
+      "On tisse des perles",
+      "On brode au fil d'or"
+     ],
+     "info": "On y voit les emblèmes des rois.",
+     "source": "https://memoires.usenghor-francophonie.org/memoires/cul/1517/SewanouHouanye.pdf",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 18,
+     "niveau": "Facile",
+     "q": "Que racontent les bas-reliefs des palais d'Abomey ?",
+     "bonne": "L'histoire des rois",
+     "fausses": [
+      "Les recettes de la cour",
+      "Le calendrier des marchés",
+      "Les contes pour enfants"
+     ],
+     "info": "Ils sont faits en terre sur les murs.",
+     "source": "https://fr.wikipedia.org/wiki/Royaume_de_Dahomey",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 19,
+     "niveau": "Facile",
+     "q": "Comment s'appelait le Bénin jusqu'en 1975 ?",
+     "bonne": "Le Dahomey",
+     "fausses": [
+      "La Haute-Volta",
+      "Le Soudan français",
+      "La Gold Coast"
+     ],
+     "info": "Le nom venait du royaume fon.",
+     "source": "https://fr.wikipedia.org/wiki/Royaume_de_Dahomey",
+     "pas_avec": [
+      1,
+      28
+     ]
+    },
+    {
+     "n": 20,
+     "niveau": "Rare",
+     "q": "À quel empire le Danhomè a-t-il longtemps payé un tribut ?",
+     "bonne": "L'empire d'Oyo",
+     "fausses": [
+      "L'empire du Mali",
+      "L'empire ashanti",
+      "L'empire du Djolof"
+     ],
+     "info": "Ghézo y a mis fin en 1823.",
+     "source": "https://fr.wikipedia.org/wiki/Royaume_de_Dahomey",
+     "pas_avec": []
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Que représente la jarre percée du roi Ghézo ?",
+     "bonne": "L'union du peuple",
+     "fausses": [
+      "La fin du royaume",
+      "La sécheresse",
+      "La richesse"
+     ],
+     "info": "Si chacun bouche un trou avec son doigt, l'eau reste dans la jarre.",
+     "source": "https://takamtikou.bnf.fr/print/pdf/node/4022",
+     "pas_avec": []
+    },
+    {
+     "n": 22,
+     "niveau": "Moyen",
+     "q": "Quels sont les emblèmes du roi Béhanzin ?",
+     "bonne": "Le requin et l'œuf",
+     "fausses": [
+      "Le lion et l'épée",
+      "L'ananas et l'éclair",
+      "L'éléphant et le tambour"
+     ],
+     "info": "L'idée : le monde tient l'œuf que la terre désire.",
+     "source": "https://www.endangeredalphabets.net/?p=4764",
+     "pas_avec": []
+    },
+    {
+     "n": 23,
+     "niveau": "Rare",
+     "q": "Quel animal lent mais patient est lié au roi Akaba ?",
+     "bonne": "Le caméléon",
+     "fausses": [
+      "La tortue",
+      "L'escargot",
+      "Le python"
+     ],
+     "info": "L'idée : doucement, le caméléon arrive en haut du grand arbre.",
+     "source": "https://www.endangeredalphabets.net/?p=4764",
+     "pas_avec": []
+    },
+    {
+     "n": 24,
+     "niveau": "Rare",
+     "q": "Dans une tradition fon, qui est la mère de Mawu-Lisa ?",
+     "bonne": "Nana Buluku",
+     "fausses": [
+      "Yemoja",
+      "Tassi Hangbé",
+      "Agontimé"
+     ],
+     "info": "Elle est à l'origine de l'univers.",
+     "source": "https://en.wikipedia.org/wiki/Fon_people",
+     "pas_avec": []
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "Qui est Legba dans la religion vodoun ?",
+     "bonne": "Un dieu rusé",
+     "fausses": [
+      "Le premier roi d'Abomey",
+      "Un dragon de mer",
+      "Un héros de guerre"
+     ],
+     "info": "Des missionnaires l'ont confondu à tort avec le diable.",
+     "source": "https://en.wikipedia.org/wiki/Fon_people",
+     "pas_avec": []
+    },
+    {
+     "n": 26,
+     "niveau": "Facile",
+     "q": "Quelle chanteuse née au Bénin a gagné plusieurs Grammy Awards ?",
+     "bonne": "Angélique Kidjo",
+     "fausses": [
+      "Oumou Sangaré",
+      "Miriam Makeba",
+      "Cesária Évora"
+     ],
+     "info": "Elle chante souvent en fon.",
+     "source": "https://en.wikipedia.org/wiki/Fon_people",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 27,
+     "niveau": "Rare",
+     "q": "Selon la tradition orale, de quelle ville viennent les ancêtres des Fons ?",
+     "bonne": "Tado",
+     "fausses": [
+      "Kong",
+      "Ségou",
+      "Kano"
+     ],
+     "info": "Tado se trouve près de la frontière entre le Togo et le Bénin.",
+     "source": "https://en.wikipedia.org/wiki/Fon_people",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 28,
+     "niveau": "Facile",
+     "q": "Dans quel pays des Caraïbes la religion doit-elle beaucoup aux Fons ?",
+     "bonne": "Haïti",
+     "fausses": [
+      "La Barbade",
+      "Les Bahamas",
+      "Aruba"
+     ],
+     "info": "Le vodou haïtien garde des éléments venus du Dahomey.",
+     "source": "https://en.wikipedia.org/wiki/Fon_people",
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 29,
+     "niveau": "Rare",
+     "q": "Quel était le premier métier des Hountondji, artisans des rois d'Abomey ?",
+     "bonne": "Forgerons",
+     "fausses": [
+      "Potiers",
+      "Tisserands",
+      "Pêcheurs"
+     ],
+     "info": "Ils sont ensuite devenus les bijoutiers de la cour.",
+     "source": "https://dspace.uac.bj/bitstreams/eddaa849-5e7e-4f81-b075-ba735587a6cd/download",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "Comment dit-on « jumeaux » en fon ?",
+     "bonne": "Hoho",
+     "fausses": [
+      "Dossou",
+      "Mino",
+      "Legba"
+     ],
+     "info": "Le même mot désigne les statuettes qui les représentent.",
+     "source": "https://www.memoireonline.com/11/21/12402/m_La-cour-royale-du-Danxome-un-vecteur-d-eclosion-des-arts4.html",
+     "pas_avec": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wolofs",
+   "nom": "Wolofs",
+   "drapeaux": [
+    "SN",
+    "GM",
+    "MR"
+   ],
+   "video": null,
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Dans quel pays vivent la plupart des Wolofs ?",
+     "bonne": "Au Sénégal",
+     "fausses": [
+      "Au Mali",
+      "En Guinée",
+      "Au Togo"
+     ],
+     "info": "On en trouve aussi en Gambie et en Mauritanie.",
+     "source": "https://fr.wikipedia.org/wiki/Wolofs",
+     "pas_avec": [
+      5,
+      7,
+      13,
+      19,
+      25
+     ]
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Que veut dire « teranga » ?",
+     "bonne": "L'hospitalité",
+     "fausses": [
+      "La richesse",
+      "Le courage",
+      "La prière"
+     ],
+     "info": "C'est l'art de bien recevoir.",
+     "source": "https://fr.wikipedia.org/wiki/Wolofs",
+     "pas_avec": []
+    },
+    {
+     "n": 3,
+     "niveau": "Facile",
+     "q": "Quel empire a réuni plusieurs royaumes wolofs ?",
+     "bonne": "Le Djolof",
+     "fausses": [
+      "Le Ghana",
+      "Le Songhaï",
+      "Le Kongo"
+     ],
+     "info": "Il comprenait notamment le Waalo, le Cayor et le Baol.",
+     "source": "https://fr.wikipedia.org/wiki/Empire_du_Djolof",
+     "pas_avec": [
+      4,
+      20,
+      29
+     ]
+    },
+    {
+     "n": 4,
+     "niveau": "Moyen",
+     "q": "Qui est le fondateur légendaire du Djolof ?",
+     "bonne": "Ndiadiane Ndiaye",
+     "fausses": [
+      "Lat Dior",
+      "Alboury Ndiaye",
+      "Kocc Barma"
+     ],
+     "info": "Les traditions wolofs et sérères parlent toutes les deux de lui.",
+     "source": "https://fr.wikipedia.org/wiki/Empire_du_Djolof",
+     "pas_avec": [
+      3,
+      5
+     ]
+    },
+    {
+     "n": 5,
+     "niveau": "Moyen",
+     "q": "Selon la légende, où Ndiadiane Ndiaye a-t-il vécu ?",
+     "bonne": "Dans le fleuve Sénégal",
+     "fausses": [
+      "Dans un baobab",
+      "Dans le désert",
+      "Dans une grotte"
+     ],
+     "info": "En colère après le remariage de sa mère, il aurait sauté dans l'eau.",
+     "source": "https://fr.wikipedia.org/wiki/Empire_du_Djolof",
+     "pas_avec": [
+      1,
+      4,
+      13
+     ]
+    },
+    {
+     "n": 6,
+     "niveau": "Moyen",
+     "q": "Quel animal est le totem des Ndiaye ?",
+     "bonne": "Le lion",
+     "fausses": [
+      "Le singe",
+      "Le varan",
+      "Le lièvre"
+     ],
+     "info": "C'est un symbole de royauté.",
+     "source": "https://fr.wikipedia.org/wiki/Ndiadiane_Ndiaye",
+     "pas_avec": []
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "Que veut dire « ceebu jën » ?",
+     "bonne": "Riz au poisson",
+     "fausses": [
+      "Mil au lait",
+      "Viande grillée",
+      "Sauce arachide"
+     ],
+     "info": "C'est le plat national du Sénégal.",
+     "source": "https://ich.unesco.org/fr/RL/le-ceebu-jen-art-culinaire-au-senegal-01748",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 8,
+     "niveau": "Moyen",
+     "q": "De quelle ville vient le ceebu jën ?",
+     "bonne": "Saint-Louis",
+     "fausses": [
+      "Dakar",
+      "Touba",
+      "Ziguinchor"
+     ],
+     "info": "Il est né dans les quartiers de pêcheurs.",
+     "source": "https://ich.unesco.org/fr/RL/le-ceebu-jen-art-culinaire-au-senegal-01748",
+     "pas_avec": []
+    },
+    {
+     "n": 9,
+     "niveau": "Moyen",
+     "q": "Quelle cuisinière aurait inventé le ceebu jën ?",
+     "bonne": "Penda Mbaye",
+     "fausses": [
+      "Ndaté Yalla",
+      "Mame Diarra",
+      "Aline Sitoé"
+     ],
+     "info": "Son nom est dans le dossier envoyé à l'UNESCO.",
+     "source": "https://ich.unesco.org/doc/src/49117-FR.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 10,
+     "niveau": "Rare",
+     "q": "Quand on mange le ceebu jën au bol, de quelle main le tient-on ?",
+     "bonne": "La main gauche",
+     "fausses": [
+      "La main droite",
+      "Les deux mains",
+      "On n'y touche jamais"
+     ],
+     "info": "On ne doit pas non plus s'asseoir avec un genou levé, ni faire tomber de riz.",
+     "source": "https://ich.unesco.org/fr/RL/le-ceebu-jen-art-culinaire-au-senegal-01748",
+     "pas_avec": []
+    },
+    {
+     "n": 11,
+     "niveau": "Rare",
+     "q": "Comment dit-on 6 en wolof ?",
+     "bonne": "Cinq-un",
+     "fausses": [
+      "Trois-trois",
+      "Deux fois trois",
+      "Dix moins quatre"
+     ],
+     "info": "« Juróom » veut dire 5 et « juróom-benn » 6.",
+     "source": "https://senego.com/services/dictionnaire-wolof",
+     "pas_avec": []
+    },
+    {
+     "n": 12,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce qu'une linguère ?",
+     "bonne": "Une reine ou une grande dame de la cour",
+     "fausses": [
+      "Une danseuse qui ouvre les fêtes",
+      "Une potière du bord du fleuve",
+      "Une femme qui soigne par les plantes"
+     ],
+     "info": "Le titre existait dans les royaumes wolofs.",
+     "source": "https://fr.wikipedia.org/wiki/Wolofs",
+     "pas_avec": []
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "Quelle reine a dirigé le Waalo au XIXe siècle ?",
+     "bonne": "Ndaté Yalla",
+     "fausses": [
+      "Tassi Hangbé",
+      "Pokou",
+      "Guimbi Ouattara"
+     ],
+     "info": "Le Waalo se trouvait à l'embouchure du fleuve Sénégal.",
+     "source": "https://fr.wikipedia.org/wiki/Waalo",
+     "pas_avec": [
+      1,
+      5
+     ]
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "Qui sont les géwël ?",
+     "bonne": "Les griots",
+     "fausses": [
+      "Les pêcheurs",
+      "Les rois",
+      "Les tisserands"
+     ],
+     "info": "Certains étaient attachés à la cour des rois.",
+     "source": "https://fr.wikipedia.org/wiki/Wolofs",
+     "pas_avec": []
+    },
+    {
+     "n": 15,
+     "niveau": "Rare",
+     "q": "Quel est le métier traditionnel des tëgg ?",
+     "bonne": "Forgeron et bijoutier",
+     "fausses": [
+      "Tisserand",
+      "Cordonnier",
+      "Sculpteur sur bois"
+     ],
+     "info": "Les laobés travaillent le bois et les wuude le cuir.",
+     "source": "https://fr.wikipedia.org/wiki/Wolofs",
+     "pas_avec": []
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Que désigne le « jom » ?",
+     "bonne": "Le sens de l'honneur et le courage",
+     "fausses": [
+      "Le respect dû aux invités",
+      "La beauté et l'élégance",
+      "La chance dans les affaires"
+     ],
+     "info": "C'est une valeur centrale de l'éducation wolof.",
+     "source": "https://fr.wikipedia.org/wiki/Wolofs",
+     "pas_avec": []
+    },
+    {
+     "n": 17,
+     "niveau": "Facile",
+     "q": "Que demande-t-on avec « Nanga def ? »",
+     "bonne": "Comment vas-tu ?",
+     "fausses": [
+      "Où vas-tu ?",
+      "Quel est ton nom ?",
+      "As-tu mangé ?"
+     ],
+     "info": "On répond « Maangi fi rekk », je suis là seulement.",
+     "source": "https://senego.com/services/dictionnaire-wolof",
+     "pas_avec": []
+    },
+    {
+     "n": 18,
+     "niveau": "Moyen",
+     "q": "Que désigne le « kal » chez les Wolofs ?",
+     "bonne": "La parenté à plaisanterie",
+     "fausses": [
+      "L'accueil des étrangers",
+      "Le partage des récoltes",
+      "Le baptême d'un enfant"
+     ],
+     "info": "Les Ndiaye et les Diop, par exemple, se taquinent.",
+     "source": "https://www.seneplus.com/node/155607",
+     "pas_avec": []
+    },
+    {
+     "n": 19,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que le « taaxuraan » ?",
+     "bonne": "Un spectacle de danses et de poésies chantées",
+     "fausses": [
+      "Une course de pirogues entre deux villages",
+      "Un voile brodé porté par la mariée",
+      "Une soirée de prières et de lectures"
+     ],
+     "info": "Le Sénégal l'a inscrit à son patrimoine culturel.",
+     "source": "https://ich.unesco.org/doc/src/47673-FR.pdf",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 20,
+     "niveau": "Rare",
+     "q": "Qui a été le dernier roi du Djolof indépendant ?",
+     "bonne": "Alboury Ndiaye",
+     "fausses": [
+      "Lat Dior",
+      "Ndiadiane Ndiaye",
+      "Barka Bo"
+     ],
+     "info": "Il a régné de 1875 à 1890 et il est mort au Niger.",
+     "source": "https://en.wikipedia.org/wiki/Alboury_Ndiaye",
+     "pas_avec": [
+      3
+     ]
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Qui était Kocc Barma Fall ?",
+     "bonne": "Un philosophe du Cayor",
+     "fausses": [
+      "Un roi du Saloum",
+      "Un lutteur",
+      "Un navigateur"
+     ],
+     "info": "Il a vécu au XVIIe siècle. On lui attribue des milliers de maximes.",
+     "source": "https://fr.wikipedia.org/wiki/Kocc_Barma_Fall",
+     "pas_avec": [
+      22
+     ]
+    },
+    {
+     "n": 22,
+     "niveau": "Rare",
+     "q": "Combien de touffes de cheveux gardait Kocc Barma ?",
+     "bonne": "Quatre",
+     "fausses": [
+      "Une",
+      "Deux",
+      "Sept"
+     ],
+     "info": "Il disait que chacune cachait une vérité.",
+     "source": "https://fr.wikipedia.org/wiki/Kocc_Barma_Fall",
+     "pas_avec": [
+      21
+     ]
+    },
+    {
+     "n": 23,
+     "niveau": "Rare",
+     "q": "Que rappelle « Talaatay Nder », le mardi de Nder ?",
+     "bonne": "Le sacrifice de femmes qui refusaient l'esclavage",
+     "fausses": [
+      "Le mariage d'une reine avec un roi voisin",
+      "Une grande crue du fleuve Sénégal",
+      "La fondation de l'empire du Djolof"
+     ],
+     "info": "Cela s'est passé dans le Waalo, en 1820 selon la date la plus citée.",
+     "source": "https://www.ndarinfo.com/Nder-7-mars-1820-Le-jour-ou-les-femmes-ecrivirent-l-histoire-par-le-courage_a40492.html",
+     "pas_avec": []
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Comment joue-t-on du sabar ?",
+     "bonne": "Avec une main et une baguette",
+     "fausses": [
+      "Avec deux baguettes",
+      "Avec un archet",
+      "Avec les pieds"
+     ],
+     "info": "La baguette s'appelle « galan ».",
+     "source": "https://en.wikipedia.org/wiki/Sabar",
+     "pas_avec": []
+    },
+    {
+     "n": 25,
+     "niveau": "Facile",
+     "q": "Quel maître du sabar est connu dans le monde entier ?",
+     "bonne": "Doudou Ndiaye Rose",
+     "fausses": [
+      "Toumani Diabaté",
+      "Mory Kanté",
+      "Ali Farka Touré"
+     ],
+     "info": "C'était un très grand tambour-major du Sénégal.",
+     "source": "https://en.wikipedia.org/wiki/Sabar",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "Qui étaient les « badolo » ?",
+     "bonne": "Les gens libres du peuple",
+     "fausses": [
+      "Les princes",
+      "Les griots",
+      "Les captifs du roi"
+     ],
+     "info": "Le mot voudrait dire « sans pouvoir ».",
+     "source": "https://en.wikipedia.org/wiki/Wolof_people",
+     "pas_avec": []
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "Que désigne le « meen » ?",
+     "bonne": "La famille du côté de la mère",
+     "fausses": [
+      "La famille du côté du père",
+      "Les voisins",
+      "Les ancêtres du roi"
+     ],
+     "info": "Le côté du père s'appelle « geño ».",
+     "source": "https://fr.wikipedia.org/wiki/Wolofs",
+     "pas_avec": []
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "Quel titre portait le roi du Waalo ?",
+     "bonne": "Brak",
+     "fausses": [
+      "Tunka",
+      "Almami",
+      "Fama"
+     ],
+     "info": "Chaque royaume avait son propre titre.",
+     "source": "https://au-senegal.com/les-femmes-de-nder-resistantes-senegalaises-a-l-esclavage,1624.html",
+     "pas_avec": [
+      29
+     ]
+    },
+    {
+     "n": 29,
+     "niveau": "Moyen",
+     "q": "Quel titre portait le roi du Cayor ?",
+     "bonne": "Damel",
+     "fausses": [
+      "Tunka",
+      "Mansa",
+      "Bourba"
+     ],
+     "info": "Bourba était le titre du roi du Djolof.",
+     "source": "https://fr.wikipedia.org/wiki/Kocc_Barma_Fall",
+     "pas_avec": [
+      3,
+      28
+     ]
+    },
+    {
+     "n": 30,
+     "niveau": "Rare",
+     "q": "Au XVIe siècle, comment les Espagnols appelaient-ils les Wolofs ?",
+     "bonne": "Jelofes",
+     "fausses": [
+      "Mandingas",
+      "Guineos",
+      "Fulos"
+     ],
+     "info": "Des Wolofs déportés sont arrivés dans les Caraïbes dès 1522.",
+     "source": "https://en.wikipedia.org/wiki/Wolof_people",
+     "pas_avec": []
+    }
+   ]
+  }
+ ]
+}

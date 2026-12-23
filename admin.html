@@ -59,6 +59,12 @@
         <div id="reports"></div>
     </div>
 
+    <div class="card hidden" id="quizz-card">
+        <h2>Quizz : informations fausses signalées</h2>
+        <p class="muted">Messages anonymes. Supprime un message une fois la question vérifiée. Ils s'effacent seuls après 6 mois.</p>
+        <div id="quizz"></div>
+    </div>
+
     <div class="card hidden" id="blocks-card">
         <h2>Blocages actifs</h2>
         <p class="muted">Un blocage empêche deux personnes d'être de nouveau mises en relation. Il est supprimé automatiquement après 6 mois.</p>
@@ -137,6 +143,22 @@
             </div>`).join("") : '<p class="muted">Aucun blocage.</p>';
 
         show("reports-card", true); show("blocks-card", true);
+        loadQuizz();
+    }
+
+    // Séparé du reste : si la table du quizz n'existe pas encore, la page marche quand même.
+    async function loadQuizz() {
+        const { data, error } = await sb.from("quizz_erreurs").select("id, created_at, question, intitule, message").order("created_at", { ascending: false });
+        if (error) { show("quizz-card", false); return; }
+        $("quizz").innerHTML = data.length ? data.map(r => `
+            <div class="row">
+                <div style="min-width:0;overflow-wrap:anywhere">
+                    <div class="who">${esc(r.message)}</div>
+                    <div class="meta">${esc(r.question)} — ${esc(r.intitule)}<br>${when(r.created_at)}</div>
+                </div>
+                <button class="light" type="button" data-quizz="${r.id}">Supprimer</button>
+            </div>`).join("") : '<p class="muted">Aucune erreur signalée.</p>';
+        show("quizz-card", true);
     }
 
     document.addEventListener("click", async (e) => {
@@ -146,6 +168,10 @@
             if (!confirm("Supprimer ce signalement ? Le blocage associé reste actif.")) return;
             const { error } = await sb.from("reports").delete().eq("id", t.dataset.report);
             if (error) say("Suppression impossible : " + error.message); else loadData();
+        } else if (t.dataset.quizz) {
+            if (!confirm("Supprimer ce message ?")) return;
+            const { error } = await sb.from("quizz_erreurs").delete().eq("id", t.dataset.quizz);
+            if (error) say("Suppression impossible : " + error.message); else loadQuizz();
         } else if (t.dataset.blocker) {
             if (!confirm("Lever ce blocage ? Ces deux personnes pourront de nouveau être mises en relation.")) return;
             const { error } = await sb.from("blocks").delete().eq("blocker", t.dataset.blocker).eq("blocked", t.dataset.blocked);

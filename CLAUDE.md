@@ -1,6 +1,8 @@
 # Kalungoraxu — consignes de travail
 
-Site statique (un seul `index.html`) hébergé sur Vercel, chat en direct via Supabase.
+Site statique (`index.html`) hébergé sur Vercel, chat en direct via Supabase.
+Quizz : `quizz.html` (styles dans la page, n'utilise pas `styles.css`) et `quizz-questions.json`.
+Ne jamais renuméroter une question : les défis déjà envoyés utilisent son numéro (`n`).
 Langue du propriétaire : français. Réponses courtes, il lit sur téléphone.
 
 ## Styles (obligatoire)
