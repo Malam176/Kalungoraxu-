@@ -308,9 +308,9 @@
 
                 <!-- QUIZZ : jouable seul, même si personne n'est en ligne -->
                 <section class="bg-peach-light rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony space-y-3">
-                    <h2 class="font-serif text-2xl sm:text-3xl font-black leading-tight">Teste tes connaissances pour mieux connaître l'Afrique</h2>
-                    <p class="text-sm font-semibold text-ebony-soft leading-relaxed">10 questions sur les Soninkés, les Peuls, les Bambaras, les Dioulas, les Fons ou les Wolofs. Joue seul, ou en direct contre quelqu'un.</p>
-                    <a href="/quizz.html" class="inline-block px-4 py-2 rounded-xl bg-ebony text-ivory-card text-sm font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">Jouer au quizz</a>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-black leading-tight" id="quizz-titre">Teste tes connaissances pour mieux connaître l'Afrique</h2>
+                    <p id="quizz-texte" class="text-sm font-semibold text-ebony-soft leading-relaxed">10 questions sur les Soninkés, les Peuls, les Bambaras, les Dioulas, les Fons ou les Wolofs. Joue seul, ou en direct contre quelqu'un.</p>
+                    <a href="/quizz.html" id="lien-quizz" class="inline-block px-4 py-2 rounded-xl bg-ebony text-ivory-card text-sm font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">Jouer au quizz</a>
                 </section>
 
                 <!-- 3. ÉTAPE 1 : TON PSEUDO (OPTIONNEL) -->
@@ -481,7 +481,7 @@
                             <p><strong>Conservation :</strong> les messages transitent par notre prestataire technique (Supabase) pour l'affichage en direct, ne sont pas exploités à d'autres fins et sont supprimés automatiquement après 7 jours ; pendant la discussion, seules les deux personnes concernées y ont accès. Les données de mise en relation (pseudo, ethnie choisie) sont supprimées sous 24 heures. L'identifiant de session anonyme est supprimé après 30 jours d'inactivité. En cas de signalement, l'identifiant anonyme, le pseudo et l'ethnie des deux personnes sont conservés 6 mois, sans les messages, pour examiner le signalement et empêcher une nouvelle mise en relation. Les données techniques sont conservées par nos hébergeurs pour la sécurité et la prévention des abus.</p>
                             <p><strong>Destinataires et transferts :</strong> nous ne vendons aucune donnée. Elles sont traitées par nos prestataires techniques : Vercel Inc. (hébergement du site, États-Unis), Supabase (chat en direct) et Cloudflare (vérification anti-robots Turnstile, sans cookie publicitaire ni de suivi). Elles peuvent être transmises aux autorités si la loi l'exige.</p>
                             <p><strong>Tes droits :</strong> accès, rectification, effacement, limitation, opposition et retrait du consentement, en écrivant à kalungoraxu@gmail.com. Tu peux aussi saisir l'autorité de protection des données de ton pays (en France, la CNIL).</p>
-                            <p><strong>Cookies :</strong> Kalungoraxu n'utilise aucun cookie publicitaire ni de suivi. Seul un stockage local technique est conservé sur ton appareil : un identifiant de session anonyme, nécessaire au fonctionnement du chat, et, si tu joues au quizz, les questions déjà vues et ton meilleur score.</p>
+                            <p><strong>Cookies :</strong> Kalungoraxu n'utilise aucun cookie publicitaire ni de suivi. Seul un stockage local technique est conservé sur ton appareil : un identifiant de session anonyme, nécessaire au fonctionnement du chat, et, si tu joues au quizz, les questions déjà vues, ton meilleur score et la langue choisie.</p>
                             <p><strong>Quizz :</strong> tes réponses et ton score ne sont pas envoyés au site. Si tu signales une information fausse, ton message est anonyme et supprimé automatiquement après 6 mois. Si tu défies un ami, le lien contient ton score et le pseudo que tu choisis d'y mettre. En direct, ton score et ton pseudo (facultatif, jamais échangé au hasard) passent par Supabase jusqu'à l'autre joueur et ne sont pas enregistrés.</p>
                             <p><strong>Sécurité :</strong> connexion HTTPS et accès limité aux données. Aucun système n'étant infaillible, ne partage jamais d'informations sensibles dans le chat.</p>
                             <p><strong>Mentions légales :</strong> éditeur : Kalungoraxu (projet personnel), contact kalungoraxu@gmail.com. Hébergeur : Vercel Inc., États-Unis. Chat en direct : Supabase.</p>
@@ -1153,6 +1153,11 @@
             if (!UI_STRINGS[lang]) return;
             currentLang = lang;
             document.documentElement.lang = lang;
+            document.getElementById("lien-quizz").href = "/quizz.html" + (lang === "fr" ? "" : "?l=" + lang);
+            const en = lang === "en";
+            document.getElementById("quizz-titre").textContent = en ? "Test your knowledge and get to know Africa better" : "Teste tes connaissances pour mieux connaître l'Afrique";
+            document.getElementById("quizz-texte").textContent = en ? "10 questions on the Soninke, the Fulani, the Bambara, the Dyula, the Fon or the Wolof. Play alone, or live against someone." : "10 questions sur les Soninkés, les Peuls, les Bambaras, les Dioulas, les Fons ou les Wolofs. Joue seul, ou en direct contre quelqu'un.";
+            document.getElementById("lien-quizz").textContent = en ? "Play the quiz" : "Jouer au quizz";
             const t = UI_STRINGS[lang];
 
             document.getElementById("ui-subtitle").textContent = t.subtitle;

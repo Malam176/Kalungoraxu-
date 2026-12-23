@@ -2,6 +2,7 @@
 
 Site statique (`index.html`) hébergé sur Vercel, chat en direct via Supabase.
 Quizz : `quizz.html` (styles dans la page, n'utilise pas `styles.css`) et `quizz-questions.json`.
+Anglais : `quizz-questions-en.json`, mêmes numéros `n`. Toute question modifiée ou ajoutée en français doit l'être aussi en anglais. Ne pas publier de traduction wolof, pulaar, bambara ou soninké sans relecteur.
 Ne jamais renuméroter une question : les défis déjà envoyés utilisent son numéro (`n`).
 Quizz en direct : canaux Supabase Realtime `quizz-salon-<code>` et `quizz-hasard` (messages éphémères, rien en base). Au hasard, ne jamais échanger de pseudo ni de texte libre.
 Langue du propriétaire : français. Réponses courtes, il lit sur téléphone.
