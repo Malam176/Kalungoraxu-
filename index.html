@@ -315,7 +315,7 @@
 
                 <!-- RENDEZ-VOUS QUOTIDIEN : pour que les gens se croisent (heure calculée par texteRendezVous) -->
                 <section class="bg-emerald-50 rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony">
-                    <p class="rendez-vous text-sm font-extrabold text-ebony leading-relaxed">🌳 L'arbre à palabre : rendez-vous tous les soirs à 20 h (heure de Paris).</p>
+                    <p class="rendez-vous text-sm font-extrabold text-ebony leading-relaxed">🌳 L'arbre à palabre : rendez-vous tous les soirs à 21 h (heure de Paris).</p>
                 </section>
 
                 <!-- 3. ÉTAPE 1 : TON PSEUDO (OPTIONNEL) -->
@@ -1513,8 +1513,8 @@
         }
 
         // ===== Pendant l'attente : rendez-vous du soir et quizz =====
-        // Rendez-vous à 20 h, heure de Paris. Dakar, Bamako et Abidjan sont à l'heure GMT toute l'année.
-        const HEURE_RDV = 20;
+        // Rendez-vous à 21 h, heure de Paris. Dakar, Bamako et Abidjan sont à l'heure GMT toute l'année.
+        const HEURE_RDV = 21;
         function texteRendezVous() {
             const now = new Date();
             const paris = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", hourCycle: "h23" }).format(now));
