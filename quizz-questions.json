@@ -947,12 +947,7 @@
   {
    "id": "peuls",
    "nom": "Peuls",
-   "drapeaux": [
-    "SN",
-    "GN",
-    "ML",
-    "NG"
-   ],
+   "drapeaux": ["SN", "GN", "ML", "NG", "CM", "MR", "BF"],
    "video": "W708bvulkrE",
    "questions": [
     {
@@ -5639,11 +5634,7 @@
   {
    "id": "mandinkas",
    "nom": "Mandinkas",
-   "drapeaux": [
-    "GM",
-    "SN",
-    "GW"
-   ],
+   "drapeaux": ["GM", "SN", "ML", "GW"],
    "video": "8KFJG1HGihA",
    "questions": [
     {
@@ -7052,11 +7043,7 @@
   {
    "id": "malinkes",
    "nom": "Malinkés",
-   "drapeaux": [
-    "GN",
-    "ML",
-    "CI"
-   ],
+   "drapeaux": ["GN", "ML", "CI", "SN"],
    "video": "8KFJG1HGihA",
    "questions": [
     {
