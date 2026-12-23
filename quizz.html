@@ -295,6 +295,20 @@
     "use strict";
     const SUPABASE_URL = "https://amonxnflbvdjwoffcvpx.supabase.co";
     const SUPABASE_ANON_KEY = "sb_publishable_Co-l7VGy7VJnTNp74TZWxA_LPrFuYyC"; // clé publique, comme sur l'accueil
+
+    // ---- Compteur anonyme du quizz : ouvertures, parties commencées et terminées,
+    // thème joué (jamais l'origine du joueur), score et mode (seul ou en direct). Aucun pseudo, aucune adresse IP,
+    // aucun identifiant n'est envoyé. Si l'envoi échoue, le jeu continue sans rien dire.
+    function compterQuizz(evenement, champs) {
+        try {
+            fetch(SUPABASE_URL + "/rest/v1/quiz_events", {
+                method: "POST",
+                headers: { "Content-Type": "application/json", apikey: SUPABASE_ANON_KEY, Authorization: "Bearer " + SUPABASE_ANON_KEY, Prefer: "return=minimal" },
+                body: JSON.stringify(Object.assign({ evenement: evenement }, champs || {})),
+                keepalive: true
+            }).catch(() => {});
+        } catch (e) { /* le compteur ne doit jamais gêner le jeu */ }
+    }
     const NB = 10, DOSAGE = { Facile: 2, Moyen: 4, Rare: 4 };
     const NIVEAUX = { Facile: "Facile", Moyen: "Moyen", Rare: "Peu connu" };
     const DRAPEAUX = { ML: "🇲🇱", SN: "🇸🇳", MR: "🇲🇷", GM: "🇬🇲", GN: "🇬🇳", NG: "🇳🇬", CI: "🇨🇮", BF: "🇧🇫", BJ: "🇧🇯", TG: "🇹🇬" };
@@ -532,7 +546,8 @@
 
     // ---- 2. Partie
     function lancer(p, questions) {
-        partie = { p, questions, i: 0, score: 0, suivi: [] };
+        partie = { p, questions, i: 0, score: 0, suivi: [], mode: "seul" };
+        compterQuizz("commencee", { ethnie: p.id, mode: "seul" });
         poser();
     }
     const rangerSignal = () => { $("reponse").append($("signaler"), $("merci")); $("signaler").hidden = true; $("merci").hidden = true; $("erreur").value = ""; };
@@ -595,6 +610,7 @@
     }
     function finir() {
         const { p, score } = partie;
+        if (!partie.comptee) { partie.comptee = true; compterQuizz("terminee", { ethnie: p.id, score: score, mode: partie.mode || "seul" }); }
         memoire.record[p.id] = Math.max(score, memoire.record[p.id] ?? 0); retenir();
         const n = $("fin-note"); n.textContent = score; const s = document.createElement("small"); s.textContent = "/10"; n.append(s);
         const d = $("fin-duel"); d.textContent = "";
@@ -837,7 +853,8 @@
         const q = tirer(choisi); dire({ t: "debut", p: choisi.id, n: q.map(x => x.n) }); commencer(choisi, q);
     }
     function commencer(p, questions) {
-        choisi = p; defi = null; partie = { p, questions, i: 0, score: 0, suivi: [], ms: 0 };
+        choisi = p; defi = null; partie = { p, questions, i: 0, score: 0, suivi: [], ms: 0, mode: "direct" };
+        compterQuizz("commencee", { ethnie: p.id, mode: "direct" });
         Object.assign(D, { enJeu: true, fini: false, pts: 0, ms: 0, rep: [], revMoi: false, revAutre: false });
         if (location.hash) history.replaceState(null, "", location.pathname);
         $("nom-autre").textContent = nomAutre(); poserDirect();
@@ -990,6 +1007,7 @@
         if (vue === "vue-mode") vueMode(peuples.find(p => p.id === id));
         else if (vue === "vue-choix") vueChoix(); else ouvrir();
     }));
+    compterQuizz("ouvert");
     chargerQuestions();
 })();
 </script>

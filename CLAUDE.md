@@ -26,7 +26,7 @@ avec `index.html`. Ne jamais modifier `styles.css` à la main.
   tester sur une copie, prévoir un retour arrière.
 - Ne jamais recréer de règle d'accès ouverte (`using (true)`) sur `queue`, `messages` ou `reports`.
 - Les durées de conservation (messages 7 j, file 24 h, signalements et blocages 6 mois,
-  sessions anonymes 30 j d'inactivité) doivent rester identiques à la politique
+  sessions anonymes 30 j d'inactivité, compteur du quizz 12 mois) doivent rester identiques à la politique
   de confidentialité affichée sur le site.
 
 ## GitHub
