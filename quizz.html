@@ -801,9 +801,22 @@
     $("revanche").addEventListener("click", demanderRevanche);
     window.addEventListener("hashchange", () => { if (peuples.length && location.hash) ouvrir(); });
 
-    fetch("/quizz-questions.json").then(r => { if (!r.ok) throw 0; return r.json(); })
-        .then(d => { peuples = d.peuples; ouvrir(); })
-        .catch(() => { $("etat").textContent = "Les questions n'ont pas pu se charger. Vérifie ta connexion, puis recharge la page."; });
+    // Réseau faible : on réessaie tout seul avant d'afficher un message.
+    async function chargerQuestions() {
+        for (let i = 0; i < 4; i++) {
+            const c = new AbortController(), t = setTimeout(() => c.abort(), 8000);
+            try {
+                const r = await fetch("/quizz-questions.json", { signal: c.signal });
+                if (r.ok) { peuples = (await r.json()).peuples; clearTimeout(t); return ouvrir(); }
+            } catch (e) { /* on réessaie */ }
+            clearTimeout(t); await new Promise(f => setTimeout(f, 700 * (i + 1)));
+        }
+        $("etat").textContent = "Les questions n'ont pas pu se charger. Vérifie ta connexion. ";
+        const b = document.createElement("button"); b.type = "button"; b.textContent = "Réessayer";
+        b.addEventListener("click", () => { $("etat").textContent = "Chargement…"; chargerQuestions(); });
+        $("etat").append(b);
+    }
+    chargerQuestions();
 })();
 </script>
 </body>
