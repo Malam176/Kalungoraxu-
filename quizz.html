@@ -397,7 +397,7 @@
         "Défie un ami": "Challenge a friend",
         "Il aura les mêmes 10 questions que toi. Le meilleur gagne.": "They will get the same 10 questions as you. The best one wins.",
         "Rejouer avec d'autres questions": "Play again with other questions",
-        "Voir une vidéo des {0}": "Watch a video about the {0} (in French)",
+        "Voir une vidéo sur les {0}": "Watch a video about the {0} (in French)",
         "Source : ": "Source: ",
         "Voir nos vidéos sur YouTube": "Watch our videos on YouTube (in French)",
         "Trouvée": "Found",
@@ -663,7 +663,7 @@
         $("bloc-revanche").hidden = true; $("bloc-partage").hidden = false; $("rejouer").className = "plein";
         remplirRevue();
         $("video").href = p.video ? "https://www.youtube.com/shorts/" + p.video : "https://www.youtube.com/@Kalungoraxu";
-        $("video").textContent = p.video ? T("Voir une vidéo des {0}", p.nom) : T("Voir nos vidéos sur YouTube");
+        $("video").textContent = p.video ? T("Voir une vidéo sur les {0}", p.nom) : T("Voir nos vidéos sur YouTube");
         $("copier").textContent = T("Copier le lien");
         majPartage(); montrer("vue-fin"); $("fin-titre").focus({ preventScroll: true });
     }
