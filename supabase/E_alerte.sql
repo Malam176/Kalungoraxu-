@@ -1,7 +1,7 @@
 -- =====================================================================
 -- Kalungoraxu — E_alerte.sql : alerte e-mail à chaque signalement.
--- Prérequis : la fonction Edge « alerte-signalement » déployée, avec les secrets
--- RESEND_API_KEY et ALERTE_EMAIL. Une alerte qui échoue ne bloque JAMAIS
+-- Prérequis : la fonction Edge « alerte-signalement » déployée, avec l'adresse
+-- du webhook Zapier. Une alerte qui échoue ne bloque JAMAIS
 -- l'enregistrement du signalement.
 -- =====================================================================
 create extension if not exists pg_net;
