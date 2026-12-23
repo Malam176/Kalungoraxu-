@@ -364,7 +364,7 @@
                         </span>
                     </div>
 
-                    <div id="originGrid" class="grid grid-cols-2 min-[350px]:grid-cols-3 md:grid-cols-4 gap-1.5 sm:gap-2 max-h-[245px] sm:max-h-[285px] overflow-y-auto pr-1 custom-scroll"></div>
+                    <div id="originGrid" style="grid-auto-flow:dense" class="grid grid-cols-2 min-[350px]:grid-cols-3 md:grid-cols-4 gap-1.5 sm:gap-2 max-h-[245px] sm:max-h-[285px] overflow-y-auto pr-1 custom-scroll"></div>
                 </section>
 
                 <!-- 5. ÉTAPE 3 : AVEC QUI VEUX-TU DISCUTER ? (SURPRISE + 37 ETHNIES CÔTE À CÔTE) -->
@@ -376,7 +376,7 @@
                         </h2>
                     </div>
 
-                    <div id="targetGrid" class="grid grid-cols-2 min-[350px]:grid-cols-3 md:grid-cols-4 gap-1.5 sm:gap-2 max-h-[245px] sm:max-h-[285px] overflow-y-auto pr-1 custom-scroll"></div>
+                    <div id="targetGrid" style="grid-auto-flow:dense" class="grid grid-cols-2 min-[350px]:grid-cols-3 md:grid-cols-4 gap-1.5 sm:gap-2 max-h-[245px] sm:max-h-[285px] overflow-y-auto pr-1 custom-scroll"></div>
                 </section>
 
                 <!-- 6. ENCART DYNAMIQUE « LE MOT QUI NOUS RASSEMBLE » -->
@@ -1085,7 +1085,7 @@
 
         function renderFlags(codes, serre) {
             if (!Array.isArray(codes)) return "";
-            return `<span class="inline-flex items-center flex-wrap ${serre ? "gap-0.5 text-xs" : "gap-1 text-sm"} sm:gap-1 sm:text-base leading-none">${(serre ? codes.slice(0, 4) : codes).map(c => `<span>${FLAG_EMOJIS[c] || c}</span>`).join("")}${serre && codes.length > 4 ? `<span style="font-size:10px;font-weight:700">+${codes.length - 4}</span>` : ""}</span>`;
+            return `<span class="inline-flex items-center flex-wrap ${serre ? "gap-0.5 text-xs" : "gap-1 text-sm"} sm:gap-1 sm:text-base leading-none">${codes.map(c => `<span>${FLAG_EMOJIS[c] || c}</span>`).join("")}</span>`;
         }
 
         // =========================================================================
@@ -1267,7 +1267,7 @@
                 return `
                     <button
                         type="button"
-                        onclick="selectMyEthnicity('${eth.id}')"
+                        onclick="selectMyEthnicity('${eth.id}')"${eth.flags.length > 4 ? ' style="grid-column:span 2"' : ""}
                         class="w-full min-w-0 px-1.5 sm:px-2.5 py-2 rounded-xl border-2 text-left flex flex-col items-start justify-between gap-1.5 transition-all cursor-pointer ${
                             isSelected
                                 ? "bg-ebony text-ivory-card border-ebony shadow-ebony-sm"
@@ -1310,7 +1310,7 @@
                 return `
                     <button
                         type="button"
-                        onclick="selectTargetEthnicity('${eth.id}')"
+                        onclick="selectTargetEthnicity('${eth.id}')"${eth.flags.length > 4 ? ' style="grid-column:span 2"' : ""}
                         class="w-full min-w-0 px-1.5 sm:px-2.5 py-2 rounded-xl border-2 text-left flex flex-col items-start justify-between gap-1.5 transition-all cursor-pointer ${
                             isSelected
                                 ? "bg-forest text-white border-ebony shadow-ebony-sm"
