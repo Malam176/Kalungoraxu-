@@ -36,6 +36,7 @@ recréer à l'identique sur un projet neuf.
 | `C_nettoyage_optionnel.sql` | Nettoyage automatique quotidien (extension `pg_cron`). |
 | `D_admin.sql` | Page privée `admin.html` : accès aux signalements réservé à l'adresse inscrite dans `public.admins`. |
 | `E_alerte.sql` + `functions/alerte-signalement` | Alerte e-mail à chaque signalement (Resend), sans donnée personnelle dans l'e-mail. |
+| `F_quizz.sql` | Quizz : messages « Signaler une information fausse » (table `quizz_erreurs`, fonction `signaler_question`). **Pas encore appliqué en production.** |
 
 En production, A, B et C ont été appliqués le 21 décembre 2026 ; les tables de
 base existaient déjà.

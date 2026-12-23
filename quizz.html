@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="color-scheme" content="only light">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le quizz des peuples d'Afrique — Kalungoraxu</title>
+    <meta name="description" content="Tu connais bien les Soninkés, les Peuls, les Bambaras, les Dioulas, les Fons ou les Wolofs ? 10 questions, seul ou contre un ami.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Kalungoraxu">
+    <meta property="og:title" content="Tu connais bien les peuples d'Afrique ? Le quizz Kalungoraxu">
+    <meta property="og:description" content="10 questions, seul ou contre un ami. Tu vas apprendre des choses que peu de gens savent.">
+    <meta property="og:url" content="https://kalungoraxu.vercel.app/quizz.html">
+    <meta property="og:image" content="https://kalungoraxu.vercel.app/partage.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://kalungoraxu.vercel.app/quizz.html">
+    <meta name="theme-color" content="#FAF6F0">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+    <link rel="icon" href="/icons/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Mêmes couleurs que l'accueil. Page autonome : elle n'utilise pas styles.css. */
+        :root {
+            color-scheme: only light;
+            --noir: #1D1611; --brun: #4F4238; --creme: #FAF6F0; --ivoire: #FFFDF9; --peche: #FCEEE8;
+            --ocre: #D97724; --terre: #C85A32; --terre-fonce: #A94722; --foret: #1E7A4F; --bord: #DFD3C3; --rouge: #B3261E;
+        }
+        * { box-sizing: border-box; }
+        html, body { margin: 0; min-height: 100%; background: var(--noir); color: var(--noir); }
+        body { font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-weight: 600; font-size: 16px; line-height: 1.5; -webkit-text-size-adjust: 100%; }
+        [hidden] { display: none !important; }
+        #cadre { min-height: 100vh; min-height: 100dvh; padding: 8px; background: #2B1D14 url(/quizz-fond.webp) 0 0 / 360px 360px; display: flex; }
+        #page { flex: 1; min-width: 0; background: var(--creme); border: 2.5px solid var(--noir); border-radius: 16px; display: flex; flex-direction: column; overflow: hidden; }
+        .colonne { width: 100%; max-width: 620px; margin: 0 auto; padding-left: 16px; padding-right: 16px; }
+        header { border-bottom: 2px solid var(--noir); }
+        header .colonne { display: flex; align-items: center; gap: 12px; padding-top: 10px; padding-bottom: 10px; }
+        header img { width: 40px; height: 40px; border-radius: 11px; border: 2px solid var(--noir); display: block; }
+        header .marque { flex: 1; min-width: 0; font-family: Fraunces, Georgia, serif; font-weight: 900; font-size: 20px; color: inherit; text-decoration: none; }
+        main { flex: 1; padding-top: 22px; padding-bottom: 30px; }
+        h1, h2 { font-family: Fraunces, Georgia, serif; font-weight: 900; line-height: 1.14; margin: 0; text-wrap: balance; }
+        h1 { font-size: clamp(29px, 8.4vw, 42px); letter-spacing: -.01em; }
+        p { margin: 0; }
+        .doux { color: var(--brun); }
+        .petit { font-size: 14px; }
+
+        button, .bouton { font: inherit; font-weight: 800; color: var(--noir); background: var(--ivoire); border: 2px solid var(--noir); border-radius: 14px; padding: 12px 18px; min-height: 48px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; text-align: center; gap: 8px; box-shadow: 0 3px 0 0 var(--noir); transition: transform .08s, box-shadow .08s; }
+        button:active, .bouton:active { transform: translateY(3px); box-shadow: 0 0 0 0 var(--noir); }
+        button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--ocre); outline-offset: 2px; }
+        .plein { background: var(--terre-fonce); color: #fff; }
+        .vert { background: #128C4B; color: #fff; }
+        .large { width: 100%; }
+        .lien { background: none; border: 0; box-shadow: none; min-height: 44px; padding: 8px 4px; font-weight: 700; font-size: 14px; color: var(--brun); text-decoration: underline; text-underline-offset: 3px; }
+        .lien:active { transform: none; }
+        .retour { min-height: 40px; padding: 6px 12px; font-size: 14px; border-radius: 12px; }
+
+        /* Choix du peuple */
+        #peuples { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
+        .peuple { flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 14px; text-align: left; min-height: 112px; padding: 14px; box-shadow: 0 4px 0 0 var(--noir); }
+        .peuple .nom { font-family: Fraunces, Georgia, serif; font-weight: 900; font-size: 22px; line-height: 1.05; }
+        .peuple .bas { font-size: 13px; font-weight: 700; color: var(--brun); width: 100%; }
+        .peuple .drapeaux { font-size: 17px; line-height: 1; letter-spacing: 2px; display: block; margin-bottom: 7px; }
+        .regles { margin: 24px 0 0; padding: 16px 0 0; border-top: 2px solid var(--bord); display: grid; gap: 10px; }
+        .regles b { font-weight: 800; }
+
+        /* Partie */
+        .avance { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+        .pastilles { flex: 1; display: flex; gap: 4px; }
+        .pastilles i { flex: 1; height: 9px; border-radius: 5px; background: var(--bord); }
+        .pastilles i.oui { background: var(--foret); }
+        .pastilles i.non { background: var(--rouge); }
+        .pastilles i.ici { background: var(--noir); }
+        .compte { font-weight: 800; font-size: 14px; font-variant-numeric: tabular-nums; }
+        #question { font-size: clamp(23px, 6.4vw, 31px); outline: none; }
+        .niveau { display: block; font-size: 13px; font-weight: 700; color: var(--terre-fonce); margin-bottom: 6px; }
+        #choix { display: grid; gap: 11px; margin-top: 20px; }
+        #choix button { justify-content: space-between; text-align: left; width: 100%; min-height: 56px; font-weight: 700; line-height: 1.35; }
+        #choix .signe { font-size: 13px; font-weight: 800; flex: none; }
+        #choix button:disabled { cursor: default; color: inherit; opacity: 1; box-shadow: none; transform: none; border-color: var(--bord); color: var(--brun); }
+        #choix button.bon { background: var(--foret); color: #fff; border-color: var(--noir); }
+        #choix button.faux { background: #FBE4E1; color: #7C1812; border-color: var(--rouge); }
+        #reponse { margin-top: 20px; padding-top: 18px; border-top: 2px solid var(--bord); }
+        #verdict { font-family: Fraunces, Georgia, serif; font-weight: 900; font-size: 22px; line-height: 1.2; }
+        #info { margin: 6px 0 16px; }
+        .outils { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; margin-top: 8px; }
+
+        /* Signaler */
+        #signaler { margin-top: 10px; background: var(--peche); border-radius: 14px; padding: 16px; }
+        label { display: block; font-weight: 800; margin-bottom: 6px; }
+        input[type=text], textarea { font: inherit; font-size: 16px; width: 100%; padding: 12px; color: var(--noir); background: #fff; border: 2px solid var(--brun); border-radius: 12px; }
+        textarea { min-height: 96px; resize: vertical; }
+        .rang { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+
+        /* Résultat */
+        .note { font-family: Fraunces, Georgia, serif; font-weight: 900; font-size: clamp(76px, 25vw, 124px); line-height: .95; font-variant-numeric: lining-nums; color: var(--terre-fonce); }
+        .note small { font-size: .42em; color: var(--brun); }
+        .duel { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0; }
+        .duel div { background: var(--ivoire); border: 2px solid var(--bord); border-radius: 14px; padding: 14px; min-width: 0; }
+        .duel div.gagne { border-color: var(--noir); background: var(--peche); }
+        .duel span { display: block; font-size: 14px; font-weight: 700; overflow-wrap: anywhere; }
+        .duel b { font-family: Fraunces, Georgia, serif; font-weight: 900; font-size: 42px; line-height: 1.1; font-variant-numeric: lining-nums; }
+        .bloc { margin-top: 26px; padding-top: 22px; border-top: 2px solid var(--bord); }
+        .bloc h2 { font-size: 23px; margin-bottom: 6px; }
+        .pile { display: grid; gap: 11px; margin-top: 14px; }
+        #merci { margin-top: 12px; font-size: 15px; }
+        #merci a { color: var(--terre-fonce); }
+        #annonce { background: var(--peche); border: 2px solid var(--noir); border-radius: 14px; padding: 18px; }
+        #annonce h1 { margin-bottom: 8px; }
+        @media (min-width: 560px) { #peuples { grid-template-columns: 1fr 1fr 1fr; } .pile.deux { grid-template-columns: 1fr 1fr; } main { padding-top: 32px; } }
+        @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+    </style>
+</head>
+<body>
+<div id="cadre"><div id="page">
+    <header><div class="colonne">
+        <img src="/icons/apple-touch-icon.png" alt="" width="40" height="40">
+        <a class="marque" href="/">Kalungoraxu</a>
+        <a class="bouton retour" id="haut-retour" href="/">Accueil</a>
+    </div></header>
+
+    <main class="colonne">
+        <p id="etat" role="status">Chargement des questions…</p>
+
+        <!-- 1. Choisir un peuple -->
+        <section id="vue-choix" hidden>
+            <h1>Tu connais bien les peuples d'Afrique&nbsp;?</h1>
+            <p class="doux" style="margin-top:10px">Choisis un peuple et réponds à 10 questions.</p>
+            <div id="peuples"></div>
+            <div class="regles petit doux">
+                <p><b>Seul :</b> les questions changent à chaque partie.</p>
+                <p><b>Contre un ami :</b> joue d'abord, puis envoie-lui le lien. Il aura les mêmes questions que toi.</p>
+            </div>
+        </section>
+
+        <!-- 2. Un ami t'a défié -->
+        <section id="vue-defi" hidden>
+            <div id="annonce">
+                <h1 id="defi-titre"></h1>
+                <p id="defi-texte"></p>
+            </div>
+            <div class="pile">
+                <button type="button" class="plein large" id="defi-jouer">Relever le défi</button>
+                <button type="button" class="lien" id="defi-non">Choisir un autre quizz</button>
+            </div>
+        </section>
+
+        <!-- 3. La partie -->
+        <section id="vue-jeu" hidden>
+            <div class="avance"><div class="pastilles" id="pastilles" aria-hidden="true"></div><span class="compte" id="compte"></span></div>
+            <span class="niveau" id="niveau"></span>
+            <h1 id="question" tabindex="-1"></h1>
+            <div id="choix"></div>
+            <div id="reponse" hidden>
+                <div aria-live="polite"><p id="verdict"></p><p id="info"></p></div>
+                <button type="button" class="plein large" id="suite"></button>
+                <div class="outils">
+                    <button type="button" class="lien" id="ouvrir-signaler" aria-expanded="false" aria-controls="signaler">Signaler une information fausse</button>
+                    <a class="bouton lien" id="source" target="_blank" rel="noopener">Voir la source</a>
+                </div>
+                <form id="signaler" hidden>
+                    <label for="erreur">Qu'est-ce qui est faux ?</label>
+                    <textarea id="erreur" maxlength="600" required placeholder="Exemple : chez nous, ce mot veut dire autre chose…"></textarea>
+                    <p class="petit doux" style="margin-top:6px">Ton message est anonyme. N'écris pas de nom ni de numéro de téléphone.</p>
+                    <div class="rang"><button type="submit" class="plein" id="envoyer-erreur">Envoyer</button></div>
+                </form>
+                <p id="merci" class="petit" role="status" hidden></p>
+            </div>
+        </section>
+
+        <!-- 4. Le résultat -->
+        <section id="vue-fin" hidden>
+            <h1 id="fin-titre" tabindex="-1" style="outline:none"></h1>
+            <p class="note" id="fin-note" style="margin-top:12px"></p>
+            <div class="duel" id="fin-duel" hidden></div>
+            <p id="fin-mot" style="margin-top:10px"></p>
+            <div class="bloc">
+                <h2 id="partage-titre"></h2>
+                <p class="doux" id="partage-texte"></p>
+                <div style="margin-top:14px">
+                    <label for="pseudo">Ton prénom ou ton pseudo</label>
+                    <input type="text" id="pseudo" maxlength="20" autocomplete="off" placeholder="Facultatif">
+                </div>
+                <div class="pile deux">
+                    <a class="bouton vert" id="whatsapp" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+                    <button type="button" id="copier">Copier le lien</button>
+                </div>
+            </div>
+            <div class="bloc">
+                <h2>Et maintenant ?</h2>
+                <div class="pile">
+                    <button type="button" class="plein" id="rejouer"></button>
+                    <button type="button" id="autre">Choisir un autre peuple</button>
+                    <a class="bouton" id="video" target="_blank" rel="noopener"></a>
+                    <a class="bouton" href="/">Discuter avec d'autres peuples d'Afrique</a>
+                </div>
+            </div>
+        </section>
+    </main>
+</div></div>
+
+<script>
+(function () {
+    "use strict";
+    const SUPABASE_URL = "https://amonxnflbvdjwoffcvpx.supabase.co";
+    const SUPABASE_ANON_KEY = "sb_publishable_Co-l7VGy7VJnTNp74TZWxA_LPrFuYyC"; // clé publique, comme sur l'accueil
+    const NB = 10, DOSAGE = { Facile: 2, Moyen: 4, Rare: 4 };
+    const NIVEAUX = { Facile: "Facile", Moyen: "Moyen", Rare: "Peu connu" };
+    const DRAPEAUX = { ML: "🇲🇱", SN: "🇸🇳", MR: "🇲🇷", GM: "🇬🇲", GN: "🇬🇳", NG: "🇳🇬", CI: "🇨🇮", BF: "🇧🇫", BJ: "🇧🇯", TG: "🇹🇬" };
+    const $ = (id) => document.getElementById(id);
+    const VUES = ["vue-choix", "vue-defi", "vue-jeu", "vue-fin"];
+    let peuples = [], partie = null, defi = null;
+
+    // Petite mémoire sur l'appareil : questions déjà vues et meilleur score. Le jeu marche aussi sans.
+    const CLE = "kalungoraxu-quizz";
+    let memoire = { vues: {}, record: {} };
+    try { const m = JSON.parse(localStorage.getItem(CLE)); if (m && m.vues && m.record) memoire = m; } catch (e) {}
+    const retenir = () => { try { localStorage.setItem(CLE, JSON.stringify(memoire)); } catch (e) {} };
+
+    const melanger = (t) => { t = t.slice(); for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
+    const montrer = (vue) => { VUES.forEach(v => $(v).hidden = v !== vue); $("etat").hidden = true; window.scrollTo(0, 0); };
+    // Espaces insécables : jamais de « ? » ou de « : » seul en début de ligne.
+    const fr = (t) => String(t).replace(/ ([:;?!»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
+    const nomPropre = (s) => String(s || "").replace(/[\u0000-\u001f\u007f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 20);
+
+    // ---- Tirage : 10 questions, du plus facile au moins connu, jamais deux qui se donnent la réponse,
+    //      en gardant de préférence celles qu'on n'a pas encore vues.
+    function tirer(p) {
+        const dispo = p.questions.filter(q => !q.retiree);
+        let vues = new Set(memoire.vues[p.id] || []), mieux = null;
+        for (let essai = 0; essai < 250; essai++) {
+            const pris = [];
+            for (const niveau of Object.keys(DOSAGE)) {
+                const lot = melanger(dispo.filter(q => q.niveau === niveau)).sort((a, b) => vues.has(a.n) - vues.has(b.n));
+                let reste = DOSAGE[niveau];
+                for (const q of lot) {
+                    if (!reste) break;
+                    if (pris.some(x => q.pas_avec.includes(x.n) || x.pas_avec.includes(q.n))) continue;
+                    pris.push(q); reste--;
+                }
+            }
+            if (pris.length < NB) continue;
+            const deja = pris.filter(q => vues.has(q.n)).length;
+            if (!mieux || deja < mieux.deja) mieux = { pris, deja };
+            if (!deja) break;
+        }
+        return mieux.pris;
+    }
+
+    // ---- Défi : tout est dans la partie du lien après « # », qui n'est jamais envoyée au site.
+    function lireDefi() {
+        const m = new URLSearchParams(location.hash.slice(1));
+        const [id, nums] = String(m.get("defi") || "").split(".");
+        const p = peuples.find(x => x.id === id);
+        if (!p || !nums) return null;
+        const n = nums.split("-").map(Number);
+        if (n.length !== NB || new Set(n).size !== NB) return null;
+        const questions = n.map(k => p.questions.find(q => q.n === k));
+        const score = Number(m.get("score"));
+        if (questions.some(q => !q) || !Number.isInteger(score) || score < 0 || score > NB) return null;
+        return { p, questions, score, de: nomPropre(m.get("de")) };
+    }
+    function lienDefi() {
+        const m = new URLSearchParams();
+        m.set("defi", partie.p.id + "." + partie.questions.map(q => q.n).join("-"));
+        m.set("score", partie.score);
+        const de = nomPropre($("pseudo").value);
+        if (de) m.set("de", de);
+        return location.origin + location.pathname + "#" + m.toString();
+    }
+
+    // ---- 1. Choix
+    function vueChoix() {
+        defi = null; partie = null;
+        if (location.hash) history.replaceState(null, "", location.pathname);
+        const zone = $("peuples"); zone.textContent = "";
+        peuples.forEach(p => {
+            const b = document.createElement("button"); b.type = "button"; b.className = "peuple";
+            const nom = document.createElement("span"); nom.className = "nom"; nom.textContent = p.nom;
+            const bas = document.createElement("span"); bas.className = "bas";
+            const d = document.createElement("span"); d.className = "drapeaux"; d.setAttribute("aria-hidden", "true"); d.textContent = p.drapeaux.map(c => DRAPEAUX[c] || "").join("");
+            const r = memoire.record[p.id];
+            bas.append(d, r === undefined ? "Pas encore joué" : "Ton record : " + r + "/10");
+            b.append(nom, bas); b.addEventListener("click", () => lancer(p, tirer(p)));
+            zone.append(b);
+        });
+        montrer("vue-choix");
+    }
+    function vueDefi() {
+        $("defi-titre").textContent = fr((defi.de || "Un ami") + " te défie !");
+        $("defi-texte").textContent = fr("Le quizz : les " + defi.p.nom + ". Son score : " + defi.score + "/10. Tu vas avoir les mêmes 10 questions. Tu fais mieux ?");
+        montrer("vue-defi");
+    }
+
+    // ---- 2. Partie
+    function lancer(p, questions) {
+        partie = { p, questions, i: 0, score: 0, suivi: [] };
+        poser();
+    }
+    function poser() {
+        const q = partie.questions[partie.i];
+        const pa = $("pastilles"); pa.textContent = "";
+        partie.questions.forEach((_, k) => { const i = document.createElement("i"); i.className = k < partie.i ? (partie.suivi[k] ? "oui" : "non") : k === partie.i ? "ici" : ""; pa.append(i); });
+        $("compte").textContent = (partie.i + 1) + "/10";
+        $("niveau").textContent = "Les " + partie.p.nom + " · " + NIVEAUX[q.niveau];
+        $("question").textContent = fr(q.q);
+        const zone = $("choix"); zone.textContent = "";
+        melanger([q.bonne, ...q.fausses]).forEach(t => {
+            const b = document.createElement("button"); b.type = "button";
+            const s = document.createElement("span"); s.textContent = fr(t);
+            b.append(s); b.dataset.t = t; b.addEventListener("click", () => repondre(b, q)); zone.append(b);
+        });
+        $("reponse").hidden = true; $("signaler").hidden = true; $("merci").hidden = true; $("erreur").value = "";
+        $("ouvrir-signaler").hidden = false; $("ouvrir-signaler").setAttribute("aria-expanded", "false");
+        montrer("vue-jeu");
+        $("question").focus({ preventScroll: true });
+    }
+    function repondre(bouton, q) {
+        if (partie.suivi.length > partie.i) return;
+        const juste = bouton.dataset.t === q.bonne;
+        partie.suivi.push(juste); if (juste) partie.score++;
+        [...$("choix").children].forEach(b => {
+            b.disabled = true;
+            const bon = b.dataset.t === q.bonne;
+            if (bon || b === bouton) {
+                b.classList.add(bon ? "bon" : "faux");
+                const s = document.createElement("span"); s.className = "signe"; s.textContent = bon ? "✓ Bonne réponse" : "✗ Ta réponse"; b.append(s);
+            }
+        });
+        $("pastilles").children[partie.i].className = juste ? "oui" : "non";
+        $("verdict").textContent = fr(juste ? "Bravo !" : "Raté !");
+        $("info").textContent = fr(q.info);
+        $("source").href = q.source;
+        $("suite").textContent = partie.i + 1 < NB ? "Question suivante" : "Voir mon score";
+        $("reponse").hidden = false;
+        const vues = memoire.vues[partie.p.id] = (memoire.vues[partie.p.id] || []).filter(n => n !== q.n);
+        vues.push(q.n);
+        // Presque tout a été vu : on oublie les plus anciennes pour qu'elles puissent revenir.
+        if (vues.length > partie.p.questions.length - NB) vues.splice(0, vues.length - (partie.p.questions.length - NB));
+        retenir();
+        const bas = $("suite").getBoundingClientRect().bottom - window.innerHeight + 24;
+        if (bas > 0) window.scrollBy({ top: bas, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    }
+
+    // ---- 3. Résultat
+    function mot(s, nom) {
+        if (s === 10) return "Sans faute ! Même les anciens seraient fiers.";
+        if (s >= 8) return "Très fort. Tu connais bien les " + nom + ".";
+        if (s >= 5) return "Bien joué. Rejoue : il te reste des choses à découvrir.";
+        return "Tu viens d'apprendre plein de choses sur les " + nom + ". Retente ta chance !";
+    }
+    function finir() {
+        const { p, score } = partie;
+        memoire.record[p.id] = Math.max(score, memoire.record[p.id] ?? 0); retenir();
+        const n = $("fin-note"); n.textContent = score; const s = document.createElement("small"); s.textContent = "/10"; n.append(s);
+        const d = $("fin-duel"); d.textContent = "";
+        n.hidden = !!defi; d.hidden = !defi;
+        if (defi) {
+            const autre = defi.de || "Ton ami";
+            $("fin-titre").textContent = fr(score > defi.score ? "Tu as gagné !" : score < defi.score ? autre + " a gagné !" : "Égalité !");
+            [["Toi", score, defi.score], [autre, defi.score, score]].forEach(([qui, a, b]) => {
+                const c = document.createElement("div"); if (a > b) c.className = "gagne";
+                const x = document.createElement("span"); x.textContent = qui; const y = document.createElement("b"); y.textContent = a + "/10"; c.append(x, y); d.append(c);
+            });
+            $("partage-titre").textContent = "Envoie-lui ton score";
+            $("partage-texte").textContent = "Tu peux aussi défier quelqu'un d'autre avec les mêmes questions.";
+        } else {
+            $("fin-titre").textContent = fr("Les " + p.nom + " : ton score");
+            $("partage-titre").textContent = "Défie un ami";
+            $("partage-texte").textContent = "Il aura les mêmes 10 questions que toi. Le meilleur gagne.";
+        }
+        $("fin-mot").textContent = fr(mot(score, p.nom));
+        $("rejouer").textContent = "Rejouer avec d'autres questions";
+        $("video").href = p.video ? "https://www.youtube.com/shorts/" + p.video : "https://www.youtube.com/@Kalungoraxu";
+        $("video").textContent = p.video ? "Voir la vidéo sur les " + p.nom : "Voir nos vidéos sur YouTube";
+        $("copier").textContent = "Copier le lien";
+        majPartage(); montrer("vue-fin"); $("fin-titre").focus({ preventScroll: true });
+    }
+    function majPartage() {
+        if (!partie) return;
+        const t = "J'ai fait " + partie.score + "/10 au quizz sur les " + partie.p.nom + ". Tu fais mieux ? " + lienDefi();
+        $("whatsapp").href = "https://wa.me/?text=" + encodeURIComponent(t);
+    }
+
+    // ---- Signaler une information fausse
+    async function envoyerErreur(e) {
+        e.preventDefault();
+        const texte = $("erreur").value.trim(); if (texte.length < 3) { $("erreur").focus(); return; }
+        const q = partie.questions[partie.i], ref = partie.p.id + "-" + q.n, b = $("envoyer-erreur"), merci = $("merci");
+        b.disabled = true; b.textContent = "Envoi…";
+        let ok = false;
+        try {
+            const r = await fetch(SUPABASE_URL + "/rest/v1/rpc/signaler_question", {
+                method: "POST", headers: { "Content-Type": "application/json", apikey: SUPABASE_ANON_KEY },
+                body: JSON.stringify({ p_question: ref, p_intitule: q.q, p_message: texte })
+            });
+            ok = r.ok;
+        } catch (err) {}
+        b.disabled = false; b.textContent = "Envoyer"; merci.textContent = ""; merci.hidden = false;
+        if (ok) {
+            merci.textContent = "Merci ! On vérifie, puis on corrige si besoin.";
+            $("signaler").hidden = true; $("ouvrir-signaler").hidden = true;
+        } else {
+            const a = document.createElement("a");
+            a.href = "mailto:kalungoraxu@gmail.com?subject=" + encodeURIComponent("Quizz : erreur à la question " + ref) + "&body=" + encodeURIComponent("Question : " + q.q + "\n\nCe qui est faux : " + texte);
+            a.textContent = "envoie-le par e-mail";
+            merci.append("L'envoi n'a pas marché. Ton message est toujours là : réessaie, ou ", a, ".");
+        }
+    }
+
+    // ---- Boutons
+    $("suite").addEventListener("click", () => { partie.i++; partie.i < NB ? poser() : finir(); });
+    $("defi-jouer").addEventListener("click", () => lancer(defi.p, defi.questions));
+    $("defi-non").addEventListener("click", vueChoix);
+    $("autre").addEventListener("click", vueChoix);
+    $("rejouer").addEventListener("click", () => { const p = partie.p; defi = null; if (location.hash) history.replaceState(null, "", location.pathname); lancer(p, tirer(p)); });
+    $("pseudo").addEventListener("input", majPartage);
+    $("copier").addEventListener("click", async () => {
+        const l = lienDefi();
+        try { await navigator.clipboard.writeText(l); $("copier").textContent = "Lien copié ✓"; }
+        catch (e) { window.prompt("Copie ce lien :", l); }
+    });
+    $("ouvrir-signaler").addEventListener("click", () => {
+        const f = $("signaler"); f.hidden = !f.hidden; $("ouvrir-signaler").setAttribute("aria-expanded", String(!f.hidden)); $("merci").hidden = true;
+        if (!f.hidden) $("erreur").focus();
+    });
+    $("signaler").addEventListener("submit", envoyerErreur);
+    const ouvrir = () => { defi = lireDefi(); defi ? vueDefi() : vueChoix(); };
+    window.addEventListener("hashchange", () => { if (peuples.length && location.hash) ouvrir(); });
+
+    fetch("/quizz-questions.json").then(r => { if (!r.ok) throw 0; return r.json(); })
+        .then(d => { peuples = d.peuples; ouvrir(); })
+        .catch(() => { $("etat").textContent = "Les questions n'ont pas pu se charger. Vérifie ta connexion, puis recharge la page."; });
+})();
+</script>
+</body>
+</html>
