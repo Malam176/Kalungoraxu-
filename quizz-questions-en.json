@@ -667,6 +667,270 @@
 ],
 "info": "The young man is whipped and must not cry out. Not all Fulani practise it.",
 "n": 30
+},
+{
+"q": "Which Fulani object is called “tingande”?",
+"bonne": "A hat",
+"fausses": [
+"A drum",
+"A bed",
+"A boat"
+],
+"info": "Baaba Maal often wears one at his concerts.",
+"n": 31
+},
+{
+"q": "Which Fulani region of Guinea is nicknamed the “water tower of West Africa”?",
+"bonne": "Futa Jallon",
+"fausses": [
+"Masina",
+"Adamawa",
+"Ferlo"
+],
+"info": "The Gambia River and a branch of the Senegal River rise there.",
+"n": 32
+},
+{
+"q": "At the Gerewol festival, who picks the most handsome dancers?",
+"bonne": "The women",
+"fausses": [
+"The elders",
+"The children",
+"The chiefs"
+],
+"info": "The men wear make-up and dance for hours.",
+"n": 33
+},
+{
+"q": "Which languages of Senegal are related to Fula?",
+"bonne": "Wolof and Serer",
+"fausses": [
+"Soninke and Bambara",
+"Malinke and Susu",
+"Arabic and Berber"
+],
+"info": "The Fula language is thought to have been born around the Senegal River.",
+"n": 34
+},
+{
+"q": "How old were the Barry brothers when they began creating the Adlam alphabet?",
+"bonne": "10 and 14",
+"fausses": [
+"18 and 20",
+"25 and 30",
+"40 and 45"
+],
+"info": "It was in 1990. They drew the letters after school.",
+"n": 35
+},
+{
+"q": "At the Yaaral, what do Fulani herders recite after months of travel?",
+"bonne": "Poems about their adventures",
+"fausses": [
+"Price lists",
+"Riddles for children",
+"Cooking recipes"
+],
+"info": "Young women cheer them with songs.",
+"n": 36
+},
+{
+"q": "Which scholar launched the 1776 revolution in Futa Toro?",
+"bonne": "Thierno Souleymane Baal",
+"fausses": [
+"Seydou Nourou Tall",
+"Alboury Ndiaye",
+"Lat Dior Diop"
+],
+"info": "The leaders chosen afterwards bore the title of almamy.",
+"n": 37
+},
+{
+"q": "Who was Nana Asma'u, daughter of Usman dan Fodio?",
+"bonne": "A poet and teacher",
+"fausses": [
+"A warrior queen",
+"A famous herder",
+"A salt trader"
+],
+"info": "She was born in 1793, in present-day northern Nigeria.",
+"n": 38
+},
+{
+"q": "In which town of Mali was the writer Amadou Hampate Ba born?",
+"bonne": "Bandiagara",
+"fausses": [
+"Sikasso",
+"Kayes",
+"Segou"
+],
+"info": "He died in Abidjan in 1991.",
+"n": 39
+},
+{
+"q": "Which region is named after the Fulani leader Modibo Adama?",
+"bonne": "Adamawa",
+"fausses": [
+"Borno",
+"Kordofan",
+"Darfur"
+],
+"info": "Yola, in Nigeria, was his capital.",
+"n": 40
+},
+{
+"q": "Which Fulani kingdom did Alpha Molo found in Upper Casamance?",
+"bonne": "Fuladu",
+"fausses": [
+"Bundu",
+"Waalo",
+"Cayor"
+],
+"info": "The town of Kolda lies at the heart of this land.",
+"n": 41
+},
+{
+"q": "What does “Daande Lenol”, the name of Baaba Maal's band, mean?",
+"bonne": "The voice of the people",
+"fausses": [
+"The morning milk",
+"The river road",
+"The evening friends"
+],
+"info": "He formed it in Dakar in 1985.",
+"n": 42
+},
+{
+"q": "Which country's first president was Ahmadou Ahidjo, of Fulani origin?",
+"bonne": "Cameroon",
+"fausses": [
+"Gabon",
+"Kenya",
+"Angola"
+],
+"info": "Three heads of state of Nigeria were also of Fulani origin.",
+"n": 43
+},
+{
+"q": "What is the traditional Fulani flute of Futa Jallon called?",
+"bonne": "The tambin",
+"fausses": [
+"The bolon",
+"The sabar",
+"The balafon"
+],
+"info": "It is played sideways and has only three holes.",
+"n": 44
+},
+{
+"q": "In an old Fulani tradition, where did the first cattle come from?",
+"bonne": "A river",
+"fausses": [
+"A mountain",
+"A baobab",
+"A star"
+],
+"info": "The first Fulani family is said to have come out of the water with them.",
+"n": 45
+},
+{
+"q": "How many letters did the first version of the Adlam alphabet have?",
+"bonne": "28",
+"fausses": [
+"12",
+"19",
+"45"
+],
+"info": "It is written from right to left, like Arabic.",
+"n": 46
+},
+{
+"q": "How many provinces did the Fulani state of Futa Jallon have?",
+"bonne": "Nine",
+"fausses": [
+"Two",
+"Five",
+"Twenty"
+],
+"info": "Each kept a large degree of autonomy.",
+"n": 47
+},
+{
+"q": "In which town were the almamys of Futa Jallon installed?",
+"bonne": "Fugumba",
+"fausses": [
+"Conakry",
+"Boke",
+"Kindia"
+],
+"info": "They then ruled from Timbo.",
+"n": 48
+},
+{
+"q": "Which families competed for power in Futa Jallon?",
+"bonne": "The Alfaya and the Soriya",
+"fausses": [
+"The Bathily and the Diawara",
+"The Massassi and the Diarra",
+"The Guelwar and the Fall"
+],
+"info": "The former descend from Karamoko Alfa, the latter from Ibrahima Sori.",
+"n": 49
+},
+{
+"q": "Besides Fula, in which languages did Nana Asma'u write?",
+"bonne": "Arabic and Hausa",
+"fausses": [
+"French and English",
+"Wolof and Bambara",
+"Portuguese and Latin"
+],
+"info": "She used the Arabic script for all three.",
+"n": 50
+},
+{
+"q": "What is “Kaidara”, published by Amadou Hampate Ba?",
+"bonne": "A Fulani initiation tale",
+"fausses": [
+"A footballer's life",
+"A boat trip to New York",
+"The story of a hotel"
+],
+"info": "Kaidara comes from the tales of Fulani herders.",
+"n": 51
+},
+{
+"q": "How far, it is said, did the drum of the Fulani king Moussa Molo carry?",
+"bonne": "50 kilometres",
+"fausses": [
+"500 metres",
+"3 kilometres",
+"300 kilometres"
+],
+"info": "It was used to send announcements. A piece of it is still kept in a village.",
+"n": 52
+},
+{
+"q": "Where do very old paintings show herders who recall the Fulani?",
+"bonne": "In the Tassili, in the Sahara",
+"fausses": [
+"In a cave in Congo",
+"On an island in Lake Victoria",
+"In a pyramid"
+],
+"info": "Some may be several thousand years old.",
+"n": 53
+},
+{
+"q": "In Futa Jallon, what is a “bowal”?",
+"bonne": "A hard-soiled plateau",
+"fausses": [
+"A small market",
+"A zebu horn",
+"A thatched roof"
+],
+"info": "Fulani herds find grass there.",
+"n": 54
 }
 ]
 },
@@ -1002,6 +1266,358 @@
 ],
 "info": "“N bè bamanankan mèn dooni dooni”: I understand a little Bambara.",
 "n": 30
+},
+{
+"q": "Which tree is the symbol of the town of Segou?",
+"bonne": "The balanzan",
+"fausses": [
+"The coconut tree",
+"The fir",
+"The date palm"
+],
+"info": "It is a large acacia.",
+"n": 31
+},
+{
+"q": "On which great river does Segou stand?",
+"bonne": "The Niger",
+"fausses": [
+"The Nile",
+"The Congo",
+"The Limpopo"
+],
+"info": "A large festival takes place there every February.",
+"n": 32
+},
+{
+"q": "What is the Bambara language called in Bambara?",
+"bonne": "Bamanankan",
+"fausses": [
+"Pulaar",
+"Wolof",
+"Fongbe"
+],
+"info": "It is one of the Mande languages.",
+"n": 33
+},
+{
+"q": "Among the Bambara, what can be offered to a visitor as an honour?",
+"bonne": "A kola nut",
+"fausses": [
+"A red flower",
+"A candle",
+"A glass necklace"
+],
+"info": "They are also given water and a place to sit.",
+"n": 34
+},
+{
+"q": "Which cereal is the basis of Bambara cooking in the countryside?",
+"bonne": "Millet",
+"fausses": [
+"Wheat",
+"Oats",
+"Rye"
+],
+"info": "It is made into porridge, couscous and to.",
+"n": 35
+},
+{
+"q": "What is the Bambara “dege”?",
+"bonne": "A drink of millet and sour milk",
+"fausses": [
+"A green chilli sauce",
+"A sun-dried fish",
+"A bread baked in ashes"
+],
+"info": "Water and sugar are added.",
+"n": 36
+},
+{
+"q": "What is a “ngomi”?",
+"bonne": "A fried millet pancake",
+"fausses": [
+"A small stool",
+"An iron hoe",
+"A travel bag"
+],
+"info": "It is fried in shea butter.",
+"n": 37
+},
+{
+"q": "In the epic of Segou, who was Bakari Jan Kone?",
+"bonne": "A great war chief",
+"fausses": [
+"A salt merchant",
+"A blind fisherman",
+"A king of Morocco"
+],
+"info": "He led the warriors of King Da Monzon.",
+"n": 38
+},
+{
+"q": "Which famous band is named after the founder of Segou?",
+"bonne": "Super Biton",
+"fausses": [
+"Bembeya Jazz",
+"Orchestra Baobab",
+"Poly-Rythmo"
+],
+"info": "It often represented the Segou region.",
+"n": 39
+},
+{
+"q": "Besides Segou, what was the other great Bambara kingdom?",
+"bonne": "Kaarta",
+"fausses": [
+"Waalo",
+"Kaabu",
+"Sine"
+],
+"info": "It lay to the west, around Nioro.",
+"n": 40
+},
+{
+"q": "How many great initiation societies do the Bambara have?",
+"bonne": "Six",
+"fausses": [
+"Two",
+"Fifteen",
+"Thirty"
+],
+"info": "Komo and Ciwara are among them.",
+"n": 41
+},
+{
+"q": "Which initiation society first welcomes young Bambara boys?",
+"bonne": "N'domo",
+"fausses": [
+"Kore",
+"Komo",
+"Nama"
+],
+"info": "They learn where human beings come from and where they are going.",
+"n": 42
+},
+{
+"q": "In Bambara religion, what is Faro linked to?",
+"bonne": "Water",
+"fausses": [
+"Iron",
+"The moon",
+"Sand"
+],
+"info": "He brings order to the world.",
+"n": 43
+},
+{
+"q": "Which celebration in Markala, Mali, is listed by UNESCO?",
+"bonne": "The coming forth of masks and puppets",
+"fausses": [
+"The great canoe race",
+"The first millet festival",
+"The night of drums"
+],
+"info": "Bambara people take part, along with the Bozo, Marka and Somono.",
+"n": 44
+},
+{
+"q": "What do people traditionally do before entering a Bambara house?",
+"bonne": "Take off their shoes",
+"fausses": [
+"Beat a drum",
+"Pour milk",
+"Light a fire"
+],
+"info": "Most often, visitors are received in the courtyard.",
+"n": 45
+},
+{
+"q": "Where is the tomb of Biton Kulubali?",
+"bonne": "Near Segou, by the Niger",
+"fausses": [
+"In Timbuktu, in the desert",
+"In Paris, in a museum",
+"In Kayes, under the station"
+],
+"info": "You can also see his rebuilt council room there.",
+"n": 46
+},
+{
+"q": "According to tradition, who followed Biton when he left his village?",
+"bonne": "The young men of his age group",
+"fausses": [
+"The salt merchants",
+"The king's priests",
+"French soldiers"
+],
+"info": "Together they formed the core of his army.",
+"n": 47
+},
+{
+"q": "In Bambara tradition, who wove cotton?",
+"bonne": "The men",
+"fausses": [
+"The women",
+"The children",
+"The visitors"
+],
+"info": "The women spun the cotton.",
+"n": 48
+},
+{
+"q": "Who ended the Bambara kingdom of Kaarta in 1854?",
+"bonne": "El Hadj Umar Tall",
+"fausses": [
+"Samori Ture",
+"Sundiata Keita",
+"Lat Dior Diop"
+],
+"info": "He took Nioro. Later he also took Segou.",
+"n": 49
+},
+{
+"q": "Under which kings was Segou at its most powerful?",
+"bonne": "Monzon and Da Monzon",
+"fausses": [
+"Sundiata and Mansa Musa",
+"Ghezo and Glele",
+"Tieba and Babemba"
+],
+"info": "They were the son and grandson of Ngolo Jara.",
+"n": 50
+},
+{
+"q": "What is special about the balanzan, Segou's tree?",
+"bonne": "It loses its leaves in the rainy season",
+"fausses": [
+"It flowers only at night",
+"It grows under water",
+"It bears blue fruit"
+],
+"info": "It does the opposite of almost every other tree.",
+"n": 51
+},
+{
+"q": "In the epic, who was Tinyetigiba Dante?",
+"bonne": "Da Monzon's griot",
+"fausses": [
+"Biton's brother",
+"Ngolo's doctor",
+"The king's horse"
+],
+"info": "His name is still as famous as those of the warriors.",
+"n": 52
+},
+{
+"q": "Which family ruled Kaarta?",
+"bonne": "The Massassi",
+"fausses": [
+"The Bathily",
+"The Ouattara",
+"The Guelwar"
+],
+"info": "According to legend, their ancestor was the brother of the ancestor of the kings of Segou.",
+"n": 53
+},
+{
+"q": "How often are the Kore ceremonies held?",
+"bonne": "Every seven years",
+"fausses": [
+"Every year",
+"Every twenty years",
+"Every hundred years"
+],
+"info": "It is the last of the initiation societies.",
+"n": 54
+},
+{
+"q": "Which animal does the Komo mask represent?",
+"bonne": "The hyena",
+"fausses": [
+"The giraffe",
+"The rooster",
+"The tortoise"
+],
+"info": "Its jaws suggest the power of knowledge.",
+"n": 55
+},
+{
+"q": "In the Bambara creation story, who is Musso Koroni?",
+"bonne": "The first woman",
+"fausses": [
+"The queen of Segou",
+"The daughter of the sun",
+"The keeper of the market"
+],
+"info": "Her name means “little old woman”.",
+"n": 56
+},
+{
+"q": "In Bambara religion, who is Ndomadyiri?",
+"bonne": "The blacksmith of the sky",
+"fausses": [
+"The king of fish",
+"The shepherd of the stars",
+"The master of salt"
+],
+"info": "He is the ancestor of all blacksmiths.",
+"n": 57
+},
+{
+"q": "In a Bambara village, what is the “dasiri”?",
+"bonne": "The place of the protective spirit",
+"fausses": [
+"The blacksmith's house",
+"The millet granary",
+"The market square"
+],
+"info": "It can be a tree, a rock or a grove.",
+"n": 58
+},
+{
+"q": "In Bambara, “so” means “house”. Said with a lower tone, what does it mean?",
+"bonne": "Horse",
+"fausses": [
+"Moon",
+"River",
+"Knife"
+],
+"info": "Bambara is a tone language.",
+"n": 59
+},
+{
+"q": "Which were the traditional rest days of the Bambara?",
+"bonne": "Monday or Thursday",
+"fausses": [
+"Saturday or Sunday",
+"Tuesday or Wednesday",
+"Friday only"
+],
+"info": "During the farming season, no one worked the fields that day.",
+"n": 60
+},
+{
+"q": "Among the Bambara of Senegal, who is Marba Yassa?",
+"bonne": "A spirit who guards against misfortune",
+"fausses": [
+"A 15th-century king",
+"A horse market",
+"A wrestling champion"
+],
+"info": "The pact with this spirit is on Senegal's heritage list.",
+"n": 61
+},
+{
+"q": "In which year did UNESCO list the masks and puppets of Markala?",
+"bonne": "In 2014",
+"fausses": [
+"In 1960",
+"In 1985",
+"In 2023"
+],
+"info": "Each animal stands for a quality of society.",
+"n": 62
 }
 ]
 },
@@ -1137,7 +1753,7 @@
 "El Hadj Umar Tall",
 "Babemba Traoré"
 ],
-"info": "The town was razed around 1897.",
+"info": "The great mosque was later rebuilt by the inhabitants.",
 "n": 12
 },
 {
@@ -1337,6 +1953,369 @@
 ],
 "info": "The “Mountains of Kong” never existed. Binger found this out on the spot.",
 "n": 30
+},
+{
+"q": "What is the religion of the Dyula?",
+"bonne": "Islam",
+"fausses": [
+"Buddhism",
+"Hinduism",
+"Judaism"
+],
+"info": "Among them, trade and Islam travelled together.",
+"n": 31
+},
+{
+"q": "Which Ivorian reggae star also sings in Dyula?",
+"bonne": "Alpha Blondy",
+"fausses": [
+"Bob Marley",
+"Lucky Dube",
+"Burning Spear"
+],
+"info": "He also sings in French and English.",
+"n": 32
+},
+{
+"q": "What does “Bobo-Dioulasso” mean?",
+"bonne": "The house of the Bobo and the Dyula",
+"fausses": [
+"The market by the sea",
+"The town of three rivers",
+"The king's village"
+],
+"info": "The town was given this name in 1904.",
+"n": 33
+},
+{
+"q": "Which language does a Dyula speaker understand effortlessly?",
+"bonne": "Bambara",
+"fausses": [
+"Arabic",
+"Swahili",
+"Portuguese"
+],
+"info": "The two languages are very close.",
+"n": 34
+},
+{
+"q": "Besides trade, which craft were the Dyula famous for?",
+"bonne": "Weaving",
+"fausses": [
+"Sea fishing",
+"Diamond cutting",
+"Pottery"
+],
+"info": "Their fine cloths were sold to all their neighbours.",
+"n": 35
+},
+{
+"q": "What does a Dyula family often eat in the evening?",
+"bonne": "To with okra sauce",
+"fausses": [
+"Chips with fish",
+"Bread with cheese",
+"Pasta with tomato"
+],
+"info": "To is a paste made of maize or millet.",
+"n": 36
+},
+{
+"q": "From which great empire do the Dyula say they come?",
+"bonne": "The Mali Empire",
+"fausses": [
+"The Zulu Empire",
+"The Kongo Empire",
+"The Ottoman Empire"
+],
+"info": "Their ancestors are said to have left Manden to trade.",
+"n": 37
+},
+{
+"q": "What were the first traders from Mali looking for in what is now northern Ghana?",
+"bonne": "New sources of gold",
+"fausses": [
+"Wild horses",
+"Sea pearls",
+"Coal"
+],
+"info": "They also began to sell kola nuts.",
+"n": 38
+},
+{
+"q": "How can a Dyula neighbourhood easily be recognised?",
+"bonne": "By its many looms",
+"fausses": [
+"By its red roofs",
+"By its stone walls",
+"By its lion statues"
+],
+"info": "Weaving is part of their history.",
+"n": 39
+},
+{
+"q": "What do the Dyula call the host who takes in a travelling trader?",
+"bonne": "The diatigi",
+"fausses": [
+"The jeli",
+"The damel",
+"The tunka"
+],
+"info": "He looks after the stranger for as long as he stays.",
+"n": 40
+},
+{
+"q": "Among the Dyula, what does “donba”, the “big dance”, celebrate?",
+"bonne": "The birth of the Prophet",
+"fausses": [
+"The first rain",
+"The cotton harvest",
+"The arrival of a king"
+],
+"info": "It is an especially joyful celebration.",
+"n": 41
+},
+{
+"q": "In a Dyula village, when are the year's weddings traditionally held?",
+"bonne": "All on the same day",
+"fausses": [
+"One a week",
+"Only at night",
+"During Ramadan"
+],
+"info": "That way the whole village celebrates together.",
+"n": 42
+},
+{
+"q": "At a Dyula wedding, what is unwrapped in front of the witnesses?",
+"bonne": "A bundle of kola nuts",
+"fausses": [
+"A bag of sand",
+"An old book",
+"A block of salt"
+],
+"info": "Then everyone blesses the marriage.",
+"n": 43
+},
+{
+"q": "What name does a Dyula often give a first child?",
+"bonne": "His own father's or mother's",
+"fausses": [
+"The name of the day",
+"The village chief's",
+"His best friend's"
+],
+"info": "Out of respect, he then avoids saying the name aloud.",
+"n": 44
+},
+{
+"q": "In the past, what was the favourite sport of Dyula boys?",
+"bonne": "Wrestling",
+"fausses": [
+"Tennis",
+"Swimming",
+"Fencing"
+],
+"info": "Neighbourhoods competed. Football has taken its place.",
+"n": 45
+},
+{
+"q": "How is a Dyula cloth made?",
+"bonne": "Narrow strips are sewn together",
+"fausses": [
+"A goatskin is painted",
+"Leaves are glued",
+"Bark is braided"
+],
+"info": "The patterns must line up from one strip to the next.",
+"n": 46
+},
+{
+"q": "In Dyula, what does “mobili”, a word taken from French, mean?",
+"bonne": "A car",
+"fausses": [
+"A watch",
+"A chair",
+"A bottle"
+],
+"info": "Many Dyula words come from French or Arabic.",
+"n": 47
+},
+{
+"q": "From which town in Mali does the style of northern Ivory Coast's old mosques come?",
+"bonne": "Djenne",
+"fausses": [
+"Kidal",
+"Gao",
+"Kayes"
+],
+"info": "It travelled south with traders and scholars.",
+"n": 48
+},
+{
+"q": "How many small mosques in northern Ivory Coast did UNESCO list together?",
+"bonne": "Eight",
+"fausses": [
+"One",
+"Three",
+"Fifty"
+],
+"info": "Two of them are in Kong.",
+"n": 49
+},
+{
+"q": "What does “kogodugu”, meaning north, literally mean in Dyula?",
+"bonne": "The land of salt",
+"fausses": [
+"The land of wind",
+"The land of camels",
+"The land of dunes"
+],
+"info": "Salt came from the Sahara, in the north.",
+"n": 50
+},
+{
+"q": "What does “worodugu”, meaning south, literally mean in Dyula?",
+"bonne": "The land of kola",
+"fausses": [
+"The land of rain",
+"The land of monkeys",
+"The land of the sea"
+],
+"info": "Kola grows in the forest, in the south.",
+"n": 51
+},
+{
+"q": "Which empire to the south-east did Kong's army hold off?",
+"bonne": "The Ashanti Empire",
+"fausses": [
+"The Ethiopian Empire",
+"The Kanem Empire",
+"The Benin Empire"
+],
+"info": "To the north, it reached the Niger River.",
+"n": 52
+},
+{
+"q": "In the past, what was the “lo” for young men of Dyula warrior families?",
+"bonne": "A secret initiation society",
+"fausses": [
+"A night market",
+"A kola tax",
+"A card game"
+],
+"info": "It has disappeared: many felt it went against Islam.",
+"n": 53
+},
+{
+"q": "How long did initiation into the “lo” last?",
+"bonne": "Seven years",
+"fausses": [
+"One day",
+"Three weeks",
+"Thirty years"
+],
+"info": "Some masks were shown only to initiates.",
+"n": 54
+},
+{
+"q": "Among the Dyula, what is the “jamu”?",
+"bonne": "The family name",
+"fausses": [
+"The morning meal",
+"The market chief",
+"The dry season"
+],
+"info": "Kone, Toure and Ouattara are examples.",
+"n": 55
+},
+{
+"q": "In a Dyula village, what is a “kabila”?",
+"bonne": "The neighbourhood of a single clan",
+"fausses": [
+"A weaving school",
+"A very deep well",
+"A flock of sheep"
+],
+"info": "A large village can have about twenty.",
+"n": 56
+},
+{
+"q": "What is celebrated at the “Kurana jigi”?",
+"bonne": "A boy who can recite the whole Quran",
+"fausses": [
+"A trader back from a journey",
+"A baby's first steps",
+"A field finally harvested"
+],
+"info": "Some then continued their studies for several years.",
+"n": 57
+},
+{
+"q": "Unlike other Mande peoples, what do the Dyula not have?",
+"bonne": "Professional griots",
+"fausses": [
+"Clan names",
+"Festive weddings",
+"Markets"
+],
+"info": "At celebrations, it is young people and women who sing.",
+"n": 58
+},
+{
+"q": "What does the Dyula bride do during the “konyo mina”?",
+"bonne": "She dances around the village",
+"fausses": [
+"She sleeps under a tree",
+"She weaves her cloth",
+"She counts kola nuts"
+],
+"info": "She is proud, but a little sad to leave her youth behind.",
+"n": 59
+},
+{
+"q": "What is sometimes placed on top of the old mosques of northern Ivory Coast?",
+"bonne": "Ostrich eggs",
+"fausses": [
+"Bronze bells",
+"Zebu horns",
+"Mirrors"
+],
+"info": "Others carry pottery.",
+"n": 60
+},
+{
+"q": "How many old mosques of this style are left in Ivory Coast?",
+"bonne": "About twenty",
+"fausses": [
+"Only one",
+"About a thousand",
+"More than five thousand"
+],
+"info": "There were several hundred at the start of the 20th century.",
+"n": 61
+},
+{
+"q": "Until 1954, what was Bobo-Dioulasso for travellers from Abidjan?",
+"bonne": "The end of the railway line",
+"fausses": [
+"The arrival port",
+"The main airport",
+"The Malian border"
+],
+"info": "The line then went on towards Ouagadougou.",
+"n": 62
+},
+{
+"q": "In Dyula, what does “wakati”, a word from Arabic, mean?",
+"bonne": "Time",
+"fausses": [
+"Market",
+"Road",
+"Rain"
+],
+"info": "The names of the days of the week also come from Arabic.",
+"n": 63
 }
 ]
 },
@@ -1672,6 +2651,259 @@
 ],
 "info": "The same word is used for the small statues that represent them.",
 "n": 30
+},
+{
+"q": "Which animal is revered in a famous temple in Ouidah?",
+"bonne": "The python",
+"fausses": [
+"The crocodile",
+"The elephant",
+"The owl"
+],
+"info": "In the Fon language it is called Dangbe.",
+"n": 31
+},
+{
+"q": "In Vodun, who is the goddess of the sea?",
+"bonne": "Mami Wata",
+"fausses": [
+"Gou",
+"Legba",
+"Aziza"
+],
+"info": "Her worship came to Ouidah from Ghana.",
+"n": 32
+},
+{
+"q": "Which people of Togo and Ghana are the Fon close to?",
+"bonne": "The Ewe",
+"fausses": [
+"The Zulu",
+"The Fulani",
+"The Tuareg"
+],
+"info": "Their languages and their gods are similar.",
+"n": 33
+},
+{
+"q": "Which town in Benin is Angelique Kidjo's home town?",
+"bonne": "Ouidah",
+"fausses": [
+"Parakou",
+"Natitingou",
+"Kandi"
+],
+"info": "She is a great ambassador for the music of Benin.",
+"n": 34
+},
+{
+"q": "In Vodun, who is the master of thunder?",
+"bonne": "Heviosso",
+"fausses": [
+"Sakpata",
+"Tohossou",
+"Fa"
+],
+"info": "His name is also written Xevioso.",
+"n": 35
+},
+{
+"q": "In Vodun, what is Gou the god of?",
+"bonne": "Iron",
+"fausses": [
+"Rain",
+"Sleep",
+"Honey"
+],
+"info": "Blacksmiths hold him in great respect.",
+"n": 36
+},
+{
+"q": "In Vodun, what does Sakpata connect people to?",
+"bonne": "The earth",
+"fausses": [
+"Fire",
+"The wind",
+"The sea"
+],
+"info": "He watches over the fields.",
+"n": 37
+},
+{
+"q": "In the pair Mawu-Lisa, what is Lisa associated with?",
+"bonne": "The day",
+"fausses": [
+"The night",
+"Winter",
+"Silence"
+],
+"info": "Mawu is associated with the night.",
+"n": 38
+},
+{
+"q": "What is Fa used for?",
+"bonne": "To learn one's destiny",
+"fausses": [
+"To heal horses",
+"To count harvests",
+"To build canoes"
+],
+"info": "It is an art of divination, with its own philosophy.",
+"n": 39
+},
+{
+"q": "Which king of Abomey conquered Ouidah in 1727?",
+"bonne": "Agaja",
+"fausses": [
+"Behanzin",
+"Glele",
+"Ghezo"
+],
+"info": "The kingdom thus gained access to the sea.",
+"n": 40
+},
+{
+"q": "Which product did King Ghezo develop as the slave trade declined?",
+"bonne": "Palm oil",
+"fausses": [
+"Cocoa",
+"Cotton",
+"Coffee"
+],
+"info": "It came from the kingdom's plantations.",
+"n": 41
+},
+{
+"q": "In which year were the royal palaces of Abomey listed by UNESCO?",
+"bonne": "In 1985",
+"fausses": [
+"In 1900",
+"In 1945",
+"In 2015"
+],
+"info": "King Ghezo's palace became a museum.",
+"n": 42
+},
+{
+"q": "In Ouidah, what stands right opposite the python temple?",
+"bonne": "A Catholic basilica",
+"fausses": [
+"A football stadium",
+"A railway station",
+"A horse market"
+],
+"info": "It is a symbol of harmony between religions.",
+"n": 43
+},
+{
+"q": "How many laws is King Houegbadja said to have given his kingdom?",
+"bonne": "41",
+"fausses": [
+"7",
+"12",
+"100"
+],
+"info": "They are called “the forty-one laws of Houegbadja”.",
+"n": 44
+},
+{
+"q": "According to legend, which animal do the kings of Abomey descend from?",
+"bonne": "A leopard",
+"fausses": [
+"A falcon",
+"A buffalo",
+"A monkey"
+],
+"info": "His son Agassou is said to have been born of a daughter of the King of Tado.",
+"n": 45
+},
+{
+"q": "Which town did Prince Te-Agbanlin found?",
+"bonne": "Porto-Novo",
+"fausses": [
+"Cotonou",
+"Lome",
+"Parakou"
+],
+"info": "He had fought his two brothers for the throne of Allada.",
+"n": 46
+},
+{
+"q": "What is the priest who consults Fa called?",
+"bonne": "The bokono",
+"fausses": [
+"The damel",
+"The tunka",
+"The jeli"
+],
+"info": "He reads the signs for the person who comes to see him.",
+"n": 47
+},
+{
+"q": "According to an Ouidah story, where does “zodjague”, the Fon name for a white man, come from?",
+"bonne": "A cry: “Fire is on the coast!”",
+"fausses": [
+"The name of a Portuguese ship",
+"A fishermen's song",
+"A white fish"
+],
+"info": "A farmer is said to have shouted it on seeing Europeans arrive.",
+"n": 48
+},
+{
+"q": "Which king succeeded Behanzin on the throne of Abomey?",
+"bonne": "Agoli-Agbo",
+"fausses": [
+"Akaba",
+"Tegbessou",
+"Kpengla"
+],
+"info": "France already dominated the kingdom.",
+"n": 49
+},
+{
+"q": "In the kingdom of Dahomey, who was the “gaou”?",
+"bonne": "The head of the army",
+"fausses": [
+"The king's cook",
+"The python's keeper",
+"The head of the fishermen"
+],
+"info": "He led the wars against neighbouring kingdoms.",
+"n": 50
+},
+{
+"q": "What did the kingdom of Abomey regularly do from 1680?",
+"bonne": "Count its population",
+"fausses": [
+"Print books",
+"Elect its king",
+"Hold boat races"
+],
+"info": "It helped to know who could become a soldier.",
+"n": 51
+},
+{
+"q": "In Fon tradition, who are the “aziza”?",
+"bonne": "Little beings of the forest",
+"fausses": [
+"Queens of the palace",
+"Shooting stars",
+"Sacred drums"
+],
+"info": "They are said to have given magical secrets to humans.",
+"n": 52
+},
+{
+"q": "After Martinique, to which country was Behanzin sent?",
+"bonne": "Algeria",
+"fausses": [
+"Gabon",
+"India",
+"Canada"
+],
+"info": "He never saw his kingdom again.",
+"n": 53
 }
 ]
 },
@@ -2007,6 +3239,314 @@
 ],
 "info": "Deported Wolof people arrived in the Caribbean as early as 1522.",
 "n": 30
+},
+{
+"q": "Which red drink is much loved by the Wolof?",
+"bonne": "Bissap",
+"fausses": [
+"Coconut milk",
+"Orange juice",
+"Coffee"
+],
+"info": "It is said to help digestion.",
+"n": 31
+},
+{
+"q": "What is mafe sauce made with?",
+"bonne": "Peanut paste",
+"fausses": [
+"Chocolate",
+"Mustard",
+"Cheese"
+],
+"info": "Meat and vegetables are added.",
+"n": 32
+},
+{
+"q": "Which traditional Wolof sport is called “lamb”?",
+"bonne": "Wrestling",
+"fausses": [
+"Running",
+"Swimming",
+"Archery"
+],
+"info": "Wrestlers dance around the ring before the fight.",
+"n": 33
+},
+{
+"q": "In the “simb”, which animal does a performer dress up as?",
+"bonne": "A lion",
+"fausses": [
+"A monkey",
+"A snake",
+"An elephant"
+],
+"info": "It is the false lion game, a very popular street show.",
+"n": 34
+},
+{
+"q": "Which mbalax star sings in Wolof all over the world?",
+"bonne": "Youssou N'Dour",
+"fausses": [
+"Salif Keita",
+"Alpha Blondy",
+"Fela Kuti"
+],
+"info": "Mbalax comes from sabar rhythms.",
+"n": 35
+},
+{
+"q": "How many glasses are served during “ataya”, the tea ritual?",
+"bonne": "Three",
+"fausses": [
+"One",
+"Five",
+"Ten"
+],
+"info": "Each glass is sweeter than the last.",
+"n": 36
+},
+{
+"q": "What is “lakh”?",
+"bonne": "Millet paste with milk",
+"fausses": [
+"Smoked fish",
+"Honey cake",
+"Herb soup"
+],
+"info": "It is a traditional breakfast.",
+"n": 37
+},
+{
+"q": "Which small Wolof drum is held under the arm?",
+"bonne": "The tama",
+"fausses": [
+"The balafon",
+"The djembe",
+"The bombolong"
+],
+"info": "By squeezing it, the musician changes the pitch.",
+"n": 38
+},
+{
+"q": "What is the “xalam”?",
+"bonne": "A traditional guitar",
+"fausses": [
+"A gold necklace",
+"A woollen cap",
+"A fishing boat"
+],
+"info": "Its body is a calabash covered with skin.",
+"n": 39
+},
+{
+"q": "Which French project did Lat Dior oppose?",
+"bonne": "The Dakar-Saint-Louis railway",
+"fausses": [
+"The port of Dakar",
+"The river dam",
+"The Goree tower"
+],
+"info": "He knew the train would help France control his country.",
+"n": 40
+},
+{
+"q": "Lat Dior compared himself to a bow that can be bent. What can it not be?",
+"bonne": "Broken",
+"fausses": [
+"Sold",
+"Painted",
+"Hidden"
+],
+"info": "He fought the French conquest all his life.",
+"n": 41
+},
+{
+"q": "What is the name Cayor said to mean?",
+"bonne": "Those of the sand",
+"fausses": [
+"Those of the sea",
+"Those of the lion",
+"Those of iron"
+],
+"info": "This kingdom ran along the coast, between Saint-Louis and Dakar.",
+"n": 42
+},
+{
+"q": "With which king did Lat Dior take refuge in 1884?",
+"bonne": "Alboury Ndiaye",
+"fausses": [
+"Samori Ture",
+"El Hadj Umar Tall",
+"Behanzin"
+],
+"info": "He was the king of Jolof.",
+"n": 43
+},
+{
+"q": "Which French governor did Queen Ndate Yalla fight in 1855?",
+"bonne": "Faidherbe",
+"fausses": [
+"Dodds",
+"Archinard",
+"Gallieni"
+],
+"info": "Waalo was the first kingdom to be attacked.",
+"n": 44
+},
+{
+"q": "In 1521, on which island did Wolof people revolt against slavery?",
+"bonne": "Santo Domingo (Hispaniola)",
+"fausses": [
+"Goree",
+"Madagascar",
+"Zanzibar"
+],
+"info": "It is the first known slave revolt in the Americas.",
+"n": 45
+},
+{
+"q": "Among the Wolof, what is handed out to announce a marriage?",
+"bonne": "Kola nuts",
+"fausses": [
+"White feathers",
+"Seashells",
+"Candles"
+],
+"info": "The bride's parents give them.",
+"n": 46
+},
+{
+"q": "How long can Wolof greetings last?",
+"bonne": "10 to 15 minutes",
+"fausses": [
+"5 seconds",
+"2 hours",
+"A whole day"
+],
+"info": "People ask after the whole family.",
+"n": 47
+},
+{
+"q": "What do people often reply to “Nanga def?”, how are you?",
+"bonne": "Maa ngi fi rekk",
+"fausses": [
+"Abaraka",
+"An ka taa",
+"Akwaba"
+],
+"info": "It means: “I am here, simply.”",
+"n": 48
+},
+{
+"q": "What is the “xaxaar”?",
+"bonne": "A festive welcome for the bride",
+"fausses": [
+"A prayer for rain",
+"A horse race",
+"A royal tax"
+],
+"info": "It is on Senegal's cultural heritage list.",
+"n": 49
+},
+{
+"q": "In which year did the Jolof Empire break apart?",
+"bonne": "In 1549",
+"fausses": [
+"In 1235",
+"In 1700",
+"In 1886"
+],
+"info": "Cayor, Waalo and Baol then became independent.",
+"n": 50
+},
+{
+"q": "What title did the ruler of Baol bear?",
+"bonne": "Teigne",
+"fausses": [
+"Tunka",
+"Almamy",
+"Mansa"
+],
+"info": "Lat Dior held it as well as that of damel.",
+"n": 51
+},
+{
+"q": "How old was Lat Dior when he became damel?",
+"bonne": "20",
+"fausses": [
+"8",
+"45",
+"70"
+],
+"info": "He was born in 1842 and enthroned in 1862.",
+"n": 52
+},
+{
+"q": "What was Queen Ndate Yalla smoking when Abbe Boilat portrayed her in 1850?",
+"bonne": "Her pipe of honour",
+"fausses": [
+"A Cuban cigar",
+"A Turkish water pipe",
+"Nothing at all"
+],
+"info": "More than five hundred women surrounded her.",
+"n": 53
+},
+{
+"q": "Who ruled Waalo just before Ndate Yalla?",
+"bonne": "Her sister Djeumbeut",
+"fausses": [
+"Her father Lat Dior",
+"Her husband Faidherbe",
+"Her mother Aline"
+],
+"info": "Ndate succeeded her in 1846.",
+"n": 54
+},
+{
+"q": "What did Kocc Barma's tufts of hair stand for?",
+"bonne": "Moral truths",
+"fausses": [
+"His four houses",
+"His four horses",
+"The four seasons"
+],
+"info": "Only his wife knew his secret.",
+"n": 55
+},
+{
+"q": "Who is the “selbe” among the Wolof?",
+"bonne": "The big brother of newly circumcised boys",
+"fausses": [
+"The party cook",
+"The keeper of the well",
+"The village judge"
+],
+"info": "He tells them about heroes and legends.",
+"n": 56
+},
+{
+"q": "When was the “gaajo” danced in Jolof?",
+"bonne": "Before going to war",
+"fausses": [
+"After fishing",
+"During eclipses",
+"At the birth of a calf"
+],
+"info": "The king and his warriors took part.",
+"n": 57
+},
+{
+"q": "In a Wolof joke, who is waiting for Neil Armstrong on the Moon?",
+"bonne": "A Wolof salesman",
+"fausses": [
+"A king of Cayor",
+"A fisherman from Kayar",
+"A lion"
+],
+"info": "He offers to sell him something! The Wolof are known as great traders.",
+"n": 58
 }
 ]
 },
