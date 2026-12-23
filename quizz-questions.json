@@ -23,11 +23,19 @@
       "L'empire du Kanem"
      ],
      "info": "Il se trouvait entre le Mali et la Mauritanie d'aujourd'hui, pas dans le Ghana actuel.",
-     "source": "https://en.wikipedia.org/wiki/History_of_the_Soninke_people",
+     "source": "https://www.universalis.fr/encyclopedie/soninke-sarakhole/",
      "pas_avec": [
       2,
       16,
-      28
+      28,
+      32,
+      34,
+      35,
+      39,
+      40,
+      49,
+      50,
+      58
      ]
     },
     {
@@ -41,10 +49,11 @@
       "Djolof"
      ],
      "info": "C'est le nom que lui donnent les Soninkés.",
-     "source": "https://en.wikipedia.org/wiki/History_of_the_Soninke_people",
+     "source": "https://www.sorosoro.org/le-soninke/",
      "pas_avec": [
       1,
-      3
+      3,
+      54
      ]
     },
     {
@@ -57,12 +66,13 @@
       "Un crocodile",
       "Un aigle"
      ],
-     "info": "Il s'appelait Bida. En échange d'une jeune fille, il donnait l'or et la pluie.",
-     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "info": "Il s'appelait Bida. En échange d'une jeune fille, il donnait la pluie et la richesse.",
+     "source": "https://www.persee.fr/doc/homig_1142-852x_1990_num_1131_1_1448",
      "pas_avec": [
       2,
       4,
-      22
+      22,
+      41
      ]
     },
     {
@@ -76,7 +86,7 @@
       "Douze"
      ],
      "info": "Plusieurs récits de griots parlent d'un serpent à sept têtes.",
-     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "source": "https://takamtikou.bnf.fr/print/pdf/node/578",
      "pas_avec": [
       3
      ]
@@ -91,9 +101,11 @@
       "Biton Coulibaly",
       "Ndiadiane Ndiaye"
      ],
-     "info": "On dit aussi Dinga. Selon la tradition, son fils Diabé Cissé a fait alliance avec Bida.",
-     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
-     "pas_avec": []
+     "info": "On dit aussi Dinga. Selon la légende, son fils Makan Diabé a fait alliance avec Bida.",
+     "source": "https://www.persee.fr/doc/homig_1142-852x_1990_num_1131_1_1448",
+     "pas_avec": [
+      48
+     ]
     },
     {
      "n": 6,
@@ -106,7 +118,7 @@
       "Soninkan"
      ],
      "info": "On dit un Soninké, des Soninko.",
-     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "source": "https://www.universalis.fr/encyclopedie/soninke-sarakhole/",
      "pas_avec": []
     },
     {
@@ -123,7 +135,8 @@
      "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
      "pas_avec": [
       8
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 8,
@@ -135,10 +148,10 @@
       "Les Malinkés",
       "Les Songhaïs"
      ],
-     "info": "Les Bambaras disent Maraka. Eux-mêmes se disent Soninkés.",
-     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "info": "Eux-mêmes se disent Soninkés.",
+     "source": "https://www.universalis.fr/encyclopedie/soninke-sarakhole/",
      "pas_avec": [
-      7
+      9
      ]
     },
     {
@@ -151,11 +164,11 @@
       "La boue",
       "Le safran"
      ],
-     "info": "À Kaédi, en Mauritanie, les teinturières soninkées sont connues depuis longtemps.",
-     "source": "https://www.soninkara.com/forums/art-soninke/l-art-de-la-teinture-chez-les-femmes-soninkees-682.html",
+     "info": "Au Sénégal, les femmes wolofs et soninkées en sont les spécialistes.",
+     "source": "https://au-senegal.com/memoire-de-l-indigo-au-senegal-au-dela-des-apparences,2157.html",
      "pas_avec": [
-      10,
-      19
+      8,
+      10
      ]
     },
     {
@@ -172,7 +185,6 @@
      "source": "https://humanitiesacrossborders.org/node/339",
      "pas_avec": [
       9,
-      19,
       20
      ]
     },
@@ -187,9 +199,9 @@
       "Fama"
      ],
      "info": "Le Galam se trouvait autour de Bakel, au Sénégal.",
-     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "source": "https://www.persee.fr/doc/cea_0008-0055_1971_num_11_43_2797",
      "pas_avec": [
-      23
+      39
      ]
     },
     {
@@ -202,8 +214,8 @@
       "Lat Dior",
       "El Hadj Oumar Tall"
      ],
-     "info": "Bakel a été l'un des lieux de cet affrontement.",
-     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "info": "Il est né près de Kayes, au Mali d'aujourd'hui.",
+     "source": "https://www.persee.fr/doc/cea_0008-0055_1969_num_9_33_3154",
      "pas_avec": []
     },
     {
@@ -218,7 +230,9 @@
      ],
      "info": "Il avait beaucoup pris à l'arabe et au berbère.",
      "source": "https://www.sorosoro.org/le-soninke/",
-     "pas_avec": []
+     "pas_avec": [
+      34
+     ]
     },
     {
      "n": 14,
@@ -244,8 +258,8 @@
       "Les forgerons",
       "Les cordonniers"
      ],
-     "info": "Les artisans et les griots formaient un autre groupe, les ñaxamala.",
-     "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
+     "info": "Les artisans et les griots formaient un autre groupe.",
+     "source": "https://shs.hal.science/halshs-02264645v1",
      "pas_avec": []
     },
     {
@@ -258,10 +272,11 @@
       "Gao",
       "Djenné"
      ],
-     "info": "Elle se trouve dans le sud-est de la Mauritanie.",
-     "source": "https://en.wikipedia.org/wiki/History_of_the_Soninke_people",
+     "info": "Elle se trouve dans le sud de la Mauritanie, près du Mali.",
+     "source": "https://www.sorosoro.org/le-soninke/",
      "pas_avec": [
-      1
+      1,
+      34
      ]
     },
     {
@@ -276,7 +291,8 @@
      ],
      "info": "Une grande diaspora vit en région parisienne depuis la fin des années 1950.",
      "source": "https://fr.wikipedia.org/wiki/Sonink%C3%A9s",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 18,
@@ -288,8 +304,8 @@
       "La récolte du mil",
       "La fête des griots"
      ],
-     "info": "La première journée internationale de la langue soninké a été célébrée à l'UNESCO, à Paris.",
-     "source": "https://www.seneplus.com/node/204725",
+     "info": "L'UNESCO a fixé cette date en 2023. La première fête a eu lieu en 2024.",
+     "source": "https://fr.apanews.net/society/mali-le-soninke-celebre-autour-de-la-mediation-traditionnelle/",
      "pas_avec": []
     },
     {
@@ -307,7 +323,8 @@
      "pas_avec": [
       9,
       10
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 20,
@@ -336,8 +353,10 @@
       "Le Zambèze"
      ],
      "info": "Leur pays est à cheval sur le Mali, le Sénégal et la Mauritanie.",
-     "source": "https://en.wikipedia.org/wiki/Soninke_people",
-     "pas_avec": []
+     "source": "https://www.lexilogos.com/soninke_dictionnaire.htm",
+     "pas_avec": [
+      34
+     ]
     },
     {
      "n": 22,
@@ -349,11 +368,13 @@
       "Le fer",
       "Le mil"
      ],
-     "info": "C'est l'autre nom du Gajaaga, un royaume soninké surnommé le pays de l'or.",
-     "source": "https://en.wikipedia.org/wiki/Gajaaga",
+     "info": "C'est l'autre nom du Gajaaga. Un historien, Abdoulaye Bathily, en a fait un livre : « Les portes de l'or ».",
+     "source": "https://www.persee.fr/doc/outre_0300-9513_1991_num_78_291_2889_t1_0291_0000_3",
      "pas_avec": [
       3,
-      24
+      24,
+      32,
+      39
      ]
     },
     {
@@ -371,7 +392,8 @@
      "pas_avec": [
       11,
       24
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 24,
@@ -384,10 +406,9 @@
       "Les Ouattara"
      ],
      "info": "On écrit aussi Bacili.",
-     "source": "https://en.wikipedia.org/wiki/Gajaaga",
+     "source": "https://www.persee.fr/doc/cea_0008-0055_1971_num_11_43_2797",
      "pas_avec": [
-      22,
-      23
+      22
      ]
     },
     {
@@ -402,7 +423,8 @@
      ],
      "info": "On écrit aussi Tiyabu. L'autre capitale était Makhana.",
      "source": "https://www.seneplus.com/node/10461",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 26,
@@ -430,22 +452,24 @@
      ],
      "info": "Le mari a un conseiller, la femme a une conseillère.",
      "source": "https://en.wikipedia.org/wiki/Soninke_people",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 28,
      "niveau": "Rare",
-     "q": "Les villages de pierre de Tichitt seraient liés aux ancêtres des Soninkés. Quel âge ont les plus vieux ?",
+     "q": "Quel âge ont les plus vieux villages de pierre de Tichitt, en Mauritanie ?",
      "bonne": "Plus de 3 500 ans",
      "fausses": [
       "Environ 500 ans",
       "Environ 1 000 ans",
       "Environ 1 500 ans"
      ],
-     "info": "Ils se trouvent en Mauritanie, bien avant l'empire du Ghana.",
-     "source": "https://en.wikipedia.org/wiki/Soninke_people",
+     "info": "Des archéologues y cherchent les débuts de l'histoire qui mène à l'empire du Ghana.",
+     "source": "https://link.springer.com/article/10.1007/s10437-023-09554-5",
      "pas_avec": [
-      1
+      1,
+      34
      ]
     },
     {
@@ -460,7 +484,8 @@
      ],
      "info": "On y ajoute du lait et du sucre.",
      "source": "https://en.wikipedia.org/wiki/Soninke_people",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 30,
@@ -474,7 +499,448 @@
      ],
      "info": "C'est un plat courant à midi.",
      "source": "https://en.wikipedia.org/wiki/Soninke_people",
+     "pas_avec": [],
+     "retiree": true
+    },
+    {
+     "n": 31,
+     "niveau": "Facile",
+     "q": "Comment dit-on « un » en soninké ?",
+     "bonne": "Baane",
+     "fausses": [
+      "Fillo",
+      "Sikko",
+      "Tanmu"
+     ],
+     "info": "Deux se dit « fillo », trois « sikko » et dix « tanmu ».",
+     "source": "https://www.languagesandnumbers.com/how-to-count-in-soninke/en/snk/",
+     "pas_avec": [
+      40
+     ]
+    },
+    {
+     "n": 32,
+     "niveau": "Facile",
+     "q": "Quel surnom les auteurs arabes donnaient-ils à l'empire du Ghana ?",
+     "bonne": "Le pays de l'or",
+     "fausses": [
+      "Le pays du sel",
+      "Le pays des rois",
+      "Le pays du fleuve"
+     ],
+     "info": "Le savant al-Fazari l'écrivait déjà à la fin du VIIIe siècle.",
+     "source": "https://courses.lumenlearning.com/suny-worldhistory/chapter/the-ghana-empire/",
+     "pas_avec": [
+      1,
+      22,
+      35,
+      39,
+      49
+     ]
+    },
+    {
+     "n": 33,
+     "niveau": "Facile",
+     "q": "Dans quels pays le soninké a-t-il le statut de langue nationale ?",
+     "bonne": "Mali, Sénégal et Mauritanie",
+     "fausses": [
+      "Ghana, Togo et Bénin",
+      "Maroc, Algérie et Tunisie",
+      "Niger, Tchad et Nigeria"
+     ],
+     "info": "Il est aussi beaucoup parlé dans l'est de la Gambie : il y est reconnu comme langue nationale au sens culturel et communautaire, mais sans statut officiel.",
+     "source": "https://www.sorosoro.org/le-soninke/",
+     "pas_avec": [
+      34
+     ]
+    },
+    {
+     "n": 34,
+     "niveau": "Facile",
+     "q": "Dans quel pays se trouve la ville de Sélibaby, au cœur du Guidimakha soninké ?",
+     "bonne": "La Mauritanie",
+     "fausses": [
+      "La Côte d'Ivoire",
+      "Le Niger",
+      "La Guinée-Bissau"
+     ],
+     "info": "Le Guidimakha est l'un des grands pays soninkés.",
+     "source": "https://www.sorosoro.org/le-soninke/",
+     "pas_avec": [
+      1,
+      13,
+      16,
+      21,
+      28,
+      33
+     ]
+    },
+    {
+     "n": 35,
+     "niveau": "Facile",
+     "q": "Contre quelle marchandise du Sahara échangeait-on l'or, au temps de l'empire du Ghana ?",
+     "bonne": "Le sel",
+     "fausses": [
+      "Le café",
+      "Le pétrole",
+      "Le cacao"
+     ],
+     "info": "Les caravanes l'apportaient à dos de chameau.",
+     "source": "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century",
+     "pas_avec": [
+      1,
+      32,
+      39
+     ]
+    },
+    {
+     "n": 36,
+     "niveau": "Facile",
+     "q": "Quel pays moderne a repris le nom de l'empire soninké du Ghana ?",
+     "bonne": "L'ancienne Gold Coast",
+     "fausses": [
+      "L'ancienne Haute-Volta",
+      "L'ancien Dahomey",
+      "L'ancien Soudan français"
+     ],
+     "info": "C'était en 1957, avec Kwame Nkrumah. Le pays n'est pas au même endroit que l'empire.",
+     "source": "https://www.sorosoro.org/le-soninke/",
      "pas_avec": []
+    },
+    {
+     "n": 37,
+     "niveau": "Moyen",
+     "q": "Au Mali, sous quel autre nom connaît-on beaucoup de Soninkés commerçants ?",
+     "bonne": "Marka",
+     "fausses": [
+      "Bozo",
+      "Dogon",
+      "Songhaï"
+     ],
+     "info": "On dit aussi Maraka.",
+     "source": "https://www.universalis.fr/encyclopedie/soninke-sarakhole/",
+     "pas_avec": []
+    },
+    {
+     "n": 38,
+     "niveau": "Moyen",
+     "q": "Au XIe siècle, que portaient les chiens du roi du Ghana ?",
+     "bonne": "Des colliers d'or et d'argent",
+     "fausses": [
+      "Des manteaux de laine",
+      "Des masques de bois",
+      "Des ceintures de cauris"
+     ],
+     "info": "C'est le savant al-Bakri qui raconte les richesses de cette cour.",
+     "source": "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century",
+     "pas_avec": []
+    },
+    {
+     "n": 39,
+     "niveau": "Moyen",
+     "q": "Que veut dire « kaya-magan », titre du roi de l'empire du Ghana ?",
+     "bonne": "Maître de l'or",
+     "fausses": [
+      "Père du fleuve",
+      "Grand chasseur",
+      "Ami du lion"
+     ],
+     "info": "Il portait aussi le titre de tunka.",
+     "source": "https://www.universalis.fr/encyclopedie/empire-du-ghana/2-un-empire-militaire/",
+     "pas_avec": [
+      1,
+      11,
+      22,
+      32,
+      35,
+      49
+     ]
+    },
+    {
+     "n": 40,
+     "niveau": "Moyen",
+     "q": "Selon le savant al-Bakri, de combien de villes était faite la capitale de l'empire du Ghana ?",
+     "bonne": "Deux",
+     "fausses": [
+      "Quatre",
+      "Sept",
+      "Douze"
+     ],
+     "info": "L'une pour le roi, l'autre pour les marchands musulmans.",
+     "source": "https://courses.lumenlearning.com/suny-worldhistory/chapter/the-ghana-empire/",
+     "pas_avec": [
+      1,
+      31
+     ]
+    },
+    {
+     "n": 41,
+     "niveau": "Moyen",
+     "q": "Dans la légende, qui tue le serpent Bida ?",
+     "bonne": "Le fiancé de la jeune fille",
+     "fausses": [
+      "Le père de la jeune fille",
+      "Un roi venu du nord",
+      "Un griot aveugle"
+     ],
+     "info": "On l'appelle Mamadou le Taciturne. Avec la mort de Bida, le malheur tombe sur le pays.",
+     "source": "https://www.persee.fr/doc/homig_1142-852x_1990_num_1131_1_1448",
+     "pas_avec": [
+      3
+     ]
+    },
+    {
+     "n": 42,
+     "niveau": "Moyen",
+     "q": "Lequel de ces noms de famille est d'origine soninkée ?",
+     "bonne": "Cissé",
+     "fausses": [
+      "Ndiaye",
+      "Sow",
+      "Sambou"
+     ],
+     "info": "Sylla et Touré viennent aussi des Soninkés.",
+     "source": "https://www.universalis.fr/encyclopedie/empire-du-ghana/3-l-or-et-le-commerce/",
+     "pas_avec": []
+    },
+    {
+     "n": 43,
+     "niveau": "Moyen",
+     "q": "Dans un mariage soninké, sur quoi la mariée s'assoit-elle pour le bain rituel ?",
+     "bonne": "Un mortier",
+     "fausses": [
+      "Un tabouret doré",
+      "Une peau de lion",
+      "Un tambour"
+     ],
+     "info": "À la fin, elle le fait tomber d'un coup de pied.",
+     "source": "https://lesoleil.sn/actualites/societe-fait-divers/mariage-en-pays-soninke-une-alliance-matrimoniale-menacee-par-la-modernite-et-les-prejuges/",
+     "pas_avec": []
+    },
+    {
+     "n": 44,
+     "niveau": "Moyen",
+     "q": "Que distribue la mère de la fiancée le jour des fiançailles soninkées ?",
+     "bonne": "Des noix de cola",
+     "fausses": [
+      "Des bracelets de fer",
+      "Des œufs peints",
+      "Des pièces d'argent"
+     ],
+     "info": "Ces fiançailles s'appellent « tamma ».",
+     "source": "https://lesoleil.sn/actualites/societe-fait-divers/mariage-en-pays-soninke-une-alliance-matrimoniale-menacee-par-la-modernite-et-les-prejuges/",
+     "pas_avec": []
+    },
+    {
+     "n": 45,
+     "niveau": "Moyen",
+     "q": "En pays soninké, que donne-t-on aux années de famine pour s'en souvenir ?",
+     "bonne": "Un nom",
+     "fausses": [
+      "Un tambour",
+      "Une statue",
+      "Un drapeau"
+     ],
+     "info": "Certains enfants nés ces années-là portent aussi un prénom particulier.",
+     "source": "https://shs.hal.science/halshs-00696679v1",
+     "pas_avec": []
+    },
+    {
+     "n": 46,
+     "niveau": "Moyen",
+     "q": "Dans quelle ville est née, en 1988, la revue bilingue « Sooninkara » ?",
+     "bonne": "Paris",
+     "fausses": [
+      "Dakar",
+      "Bamako",
+      "Nouakchott"
+     ],
+     "info": "Elle a eu une quinzaine de numéros.",
+     "source": "https://www.sorosoro.org/le-soninke/",
+     "pas_avec": []
+    },
+    {
+     "n": 47,
+     "niveau": "Moyen",
+     "q": "Chez les Soninkés, quelle culture est traditionnellement l'affaire des femmes ?",
+     "bonne": "Le riz",
+     "fausses": [
+      "Le mil",
+      "Le tabac",
+      "La canne à sucre"
+     ],
+     "info": "Les hommes, eux, travaillent ensemble dans les autres champs.",
+     "source": "https://www.universalis.fr/encyclopedie/soninke-sarakhole/",
+     "pas_avec": []
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "Selon la légende, qui Igo Khassé Dingka a-t-il épousé près de Nioro ?",
+     "bonne": "Les trois filles d'un génie",
+     "fausses": [
+      "La sœur du roi du Mali",
+      "Une princesse d'Égypte",
+      "La reine des fleuves"
+     ],
+     "info": "Il avait d'abord vaincu ce génie, avec l'aide d'un devin.",
+     "source": "https://www.persee.fr/doc/homig_1142-852x_1990_num_1131_1_1448",
+     "pas_avec": [
+      5
+     ]
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "D'où venait une grande partie de l'or vendu par l'empire du Ghana ?",
+     "bonne": "Du Bambouk, au sud",
+     "fausses": [
+      "De Tombouctou, à l'est",
+      "Du Hoggar, au nord",
+      "Des îles du Cap-Vert"
+     ],
+     "info": "L'or n'était pas creusé sur les terres de l'empire. Il venait de mines plus au sud.",
+     "source": "https://www.universalis.fr/encyclopedie/empire-du-ghana/3-l-or-et-le-commerce/",
+     "pas_avec": [
+      1,
+      32,
+      39
+     ]
+    },
+    {
+     "n": 50,
+     "niveau": "Rare",
+     "q": "Quel royaume soninké du Mali a compté après la chute de l'empire du Ghana ?",
+     "bonne": "Le Diara",
+     "fausses": [
+      "Le Waalo",
+      "Le Kaabu",
+      "Le Fouta-Djalon"
+     ],
+     "info": "On l'appelle aussi le Kingi.",
+     "source": "https://www.universalis.fr/encyclopedie/empire-du-ghana/4-les-almoravides-et-la-chute-du-ghana/",
+     "pas_avec": [
+      1,
+      51
+     ]
+    },
+    {
+     "n": 51,
+     "niveau": "Rare",
+     "q": "Quelle famille a dirigé le Kingi, au Mali, du XVe siècle à 1862 ?",
+     "bonne": "Les Diawara",
+     "fausses": [
+      "Les Ouattara",
+      "Les Mansaré",
+      "Les Bathily"
+     ],
+     "info": "El Hadj Oumar Tall a mis fin à leur pouvoir.",
+     "source": "https://www.persee.fr/doc/cea_0008-0055_1990_num_30_118_1621",
+     "pas_avec": [
+      50
+     ]
+    },
+    {
+     "n": 52,
+     "niveau": "Rare",
+     "q": "En Casamance, que veut dire « soninké » dans la langue mandingue ?",
+     "bonne": "Animiste",
+     "fausses": [
+      "Marchand",
+      "Voyageur",
+      "Forgeron"
+     ],
+     "info": "C'est un souvenir de l'ancienne religion des Soninkés.",
+     "source": "https://www.sorosoro.org/le-soninke/",
+     "pas_avec": []
+    },
+    {
+     "n": 53,
+     "niveau": "Rare",
+     "q": "En Côte d'Ivoire, quelle confrérie musulmane a gardé le soninké comme langue commune ?",
+     "bonne": "Celle de Yacouba Sylla",
+     "fausses": [
+      "Celle d'Ahmadou Bamba",
+      "Celle de Seydou Nourou Tall",
+      "Celle d'Ousmane dan Fodio"
+     ],
+     "info": "Les membres qui ne sont pas soninkés apprennent la langue en y entrant.",
+     "source": "https://www.sorosoro.org/le-soninke/",
+     "pas_avec": []
+    },
+    {
+     "n": 54,
+     "niveau": "Rare",
+     "q": "Quelle région du Mali s'appelle encore aujourd'hui « Wagadou » ?",
+     "bonne": "Celle de Nara et Goumbou",
+     "fausses": [
+      "Celle de Sikasso",
+      "Celle de Gao",
+      "Celle de Kidal"
+     ],
+     "info": "Elle est juste au sud des ruines de la capitale de l'empire.",
+     "source": "https://www.sorosoro.org/le-soninke/",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 55,
+     "niveau": "Rare",
+     "q": "Dans un mariage soninké, qu'est-ce que le « murundé » ?",
+     "bonne": "La recherche de la fiancée",
+     "fausses": [
+      "Le repas des anciens",
+      "La danse des sœurs",
+      "Le départ du marié"
+     ],
+     "info": "C'est la toute première étape. Le jeune homme parle d'abord à ses parents.",
+     "source": "https://lesoleil.sn/actualites/societe-fait-divers/mariage-en-pays-soninke-une-alliance-matrimoniale-menacee-par-la-modernite-et-les-prejuges/",
+     "pas_avec": []
+    },
+    {
+     "n": 56,
+     "niveau": "Rare",
+     "q": "Quelle plante oubliée une historienne a-t-elle retrouvée grâce à un proverbe soninké ?",
+     "bonne": "Le sésame",
+     "fausses": [
+      "Le coton",
+      "Le gingembre",
+      "Le palmier"
+     ],
+     "info": "Monique Chastanet a mis plusieurs années à l'identifier.",
+     "source": "https://shs.hal.science/halshs-00696680v1",
+     "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Rare",
+     "q": "Dans quel pays lointain la langue peule garde-t-elle beaucoup de mots proches du soninké ?",
+     "bonne": "Le Cameroun",
+     "fausses": [
+      "Le Kenya",
+      "L'Égypte",
+      "Madagascar"
+     ],
+     "info": "Un linguiste l'a remarqué en lisant un dictionnaire soninké.",
+     "source": "https://shs.hal.science/halshs-01079897v1",
+     "pas_avec": []
+    },
+    {
+     "n": 58,
+     "niveau": "Rare",
+     "q": "Au XIe siècle, qui devenait roi de l'empire du Ghana ?",
+     "bonne": "Le neveu, par la famille de la mère",
+     "fausses": [
+      "Le fils aîné du roi",
+      "Le plus riche marchand",
+      "Le chef de l'armée"
+     ],
+     "info": "En 1061, le roi Bassi a ainsi été remplacé par son neveu.",
+     "source": "https://www.universalis.fr/encyclopedie/soninke-sarakhole/",
+     "pas_avec": [
+      1
+     ]
     }
    ]
   },
@@ -5114,7 +5580,7 @@
       "40"
      ],
      "info": "C'est à la fois une harpe et un luth.",
-     "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+     "source": "https://au-senegal.com/instruments-de-musique-et-danses-traditionnels,3634.html",
      "pas_avec": []
     },
     {
@@ -5128,7 +5594,7 @@
       "Une marmite en fer"
      ],
      "info": "On la recouvre d'une peau de vache.",
-     "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+     "source": "https://au-senegal.com/instruments-de-musique-et-danses-traditionnels,3634.html",
      "pas_avec": []
     },
     {
@@ -5142,7 +5608,7 @@
       "Numu"
      ],
      "info": "Le pluriel est « jalolu ».",
-     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "source": "https://accessgambia.com/information/mandinka.html",
      "pas_avec": [
       61
      ]
@@ -5243,7 +5709,8 @@
       67,
       68,
       69
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 10,
@@ -5260,7 +5727,8 @@
      "pas_avec": [
       29,
       68
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 11,
@@ -5273,7 +5741,7 @@
       "« Une si longue lettre »"
      ],
      "info": "L'Américain Alex Haley l'a publié en 1976.",
-     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malinke",
      "pas_avec": [
       57,
       58
@@ -5387,7 +5855,8 @@
      ],
      "info": "C'est le jour de la fête du baptême.",
      "source": "https://en.wikipedia.org/wiki/Mandinka_people",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 19,
@@ -5401,7 +5870,8 @@
      ],
      "info": "S'ils les acceptent, les fiançailles peuvent commencer.",
      "source": "https://en.wikipedia.org/wiki/Mandinka_people",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 20,
@@ -5421,7 +5891,8 @@
       57,
       70,
       72
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 21,
@@ -5548,8 +6019,7 @@
      "info": "C'est un rite d'initiation mandingue.",
      "source": "https://ich.unesco.org/fr/listes?display1=regionIDs&multinational=3",
      "pas_avec": [
-      7,
-      9
+      7
      ]
     },
     {
@@ -5563,16 +6033,17 @@
       "Le Macina"
      ],
      "info": "On l'écrit aussi Gabou.",
-     "source": "https://en.wikipedia.org/wiki/Kaabu",
+     "source": "https://archives.au.int/bitstream/handle/123456789/6326/Kaabu%20oral%20history%20project%20proposal_E.pdf",
      "pas_avec": [
-      9,
-      10,
       30,
-      31,
       33,
       44,
       45,
-      74
+      74,
+      77,
+      78,
+      82,
+      84
      ]
     },
     {
@@ -5586,10 +6057,9 @@
       "Kahone"
      ],
      "info": "Elle se trouvait dans l'actuelle Guinée-Bissau.",
-     "source": "https://en.wikipedia.org/wiki/Kaabu",
+     "source": "https://archives.au.int/bitstream/handle/123456789/6326/Kaabu%20oral%20history%20project%20proposal_E.pdf",
      "pas_avec": [
       29,
-      43,
       44
      ]
     },
@@ -5607,7 +6077,8 @@
      "source": "https://en.wikipedia.org/wiki/Kaabu",
      "pas_avec": [
       29
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 32,
@@ -5635,7 +6106,7 @@
       "Lat Dior Diop"
      ],
      "info": "Une tradition fait de lui le fondateur du Kaabu.",
-     "source": "https://en.wikipedia.org/wiki/Kaabu",
+     "source": "https://archives.au.int/bitstream/handle/123456789/6326/Kaabu%20oral%20history%20project%20proposal_E.pdf",
      "pas_avec": [
       29
      ]
@@ -5651,7 +6122,7 @@
       "En fil de coton"
      ],
      "info": "Aujourd'hui, on utilise surtout du nylon.",
-     "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+     "source": "https://www.pastemagazine.com/music/the-kora-a-primer/",
      "pas_avec": []
     },
     {
@@ -5665,7 +6136,7 @@
       "Yandé Codou Sène"
      ],
      "info": "La kora se transmettait surtout de père en fils.",
-     "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+     "source": "https://worldliteraturetoday.org/node/6357",
      "pas_avec": [
       66
      ]
@@ -5715,10 +6186,8 @@
       "Un sac de cauris"
      ],
      "info": "Son chef est le « kafu-tigi ».",
-     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
-     "pas_avec": [
-      20
-     ]
+     "source": "https://courses.lumenlearning.com/suny-worldhistory/chapter/the-ghana-empire/",
+     "pas_avec": []
     },
     {
      "n": 39,
@@ -5800,7 +6269,8 @@
      "pas_avec": [
       30,
       44
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 44,
@@ -5813,11 +6283,10 @@
       "Fodé Kaba Doumbouya"
      ],
      "info": "Il est mort à la bataille de Kansala.",
-     "source": "https://en.wikipedia.org/wiki/Kaabu",
+     "source": "https://archives.au.int/bitstream/handle/123456789/6326/Kaabu%20oral%20history%20project%20proposal_E.pdf",
      "pas_avec": [
       29,
-      30,
-      43
+      30
      ]
     },
     {
@@ -5831,7 +6300,7 @@
       "Par la lignée du griot"
      ],
      "info": "C'est rare chez les peuples mandingues, où l'on suit d'habitude le père.",
-     "source": "https://en.wikipedia.org/wiki/Kaabu",
+     "source": "https://archives.au.int/bitstream/handle/123456789/6326/Kaabu%20oral%20history%20project%20proposal_E.pdf",
      "pas_avec": [
       29
      ]
@@ -5850,7 +6319,8 @@
      "source": "https://en.wikipedia.org/wiki/Kaabu",
      "pas_avec": [
       9
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 47,
@@ -5881,7 +6351,8 @@
      ],
      "info": "Les solos improvisés s'appellent « birimintingo ».",
      "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 49,
@@ -5911,7 +6382,7 @@
       "Ibn Battuta"
      ],
      "info": "C'est la plus ancienne mention européenne connue.",
-     "source": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+     "source": "https://accessgambia.com/information/griots-kora.html",
      "pas_avec": []
     },
     {
@@ -5939,9 +6410,9 @@
       "Une longue pirogue"
      ],
      "info": "Ce plat mandinka est très aimé dans toute la Gambie.",
-     "source": "https://en.wikipedia.org/wiki/Gambian_cuisine",
+     "source": "https://accessgambia.com/information/food-recipes.html",
      "pas_avec": [
-      9
+      76
      ]
     },
     {
@@ -5955,7 +6426,7 @@
       "Asante"
      ],
      "info": "« Jërëjëf », c'est merci en wolof.",
-     "source": "https://en.wikipedia.org/wiki/Mandinka_language",
+     "source": "https://accessgambia.com/information/traditional-phrases.html",
      "pas_avec": []
     },
     {
@@ -5971,7 +6442,6 @@
      "info": "Le pays d'aujourd'hui porte le nom de ce fleuve.",
      "source": "https://www.universalis.fr/encyclopedie/gambie/3-l-histoire-des-royaumes-mandinguesa-la-republique-moderne/",
      "pas_avec": [
-      9,
       62,
       69
      ]
@@ -5987,10 +6457,8 @@
       "Conakry"
      ],
      "info": "Elle est à l'embouchure du fleuve.",
-     "source": "https://fr.wikipedia.org/wiki/Banjul",
-     "pas_avec": [
-      9
-     ]
+     "source": "https://www.universalis.fr/encyclopedie/gambie/",
+     "pas_avec": []
     },
     {
      "n": 56,
@@ -6004,10 +6472,7 @@
      ],
      "info": "Il vient souvent de la famille qui a fondé le village.",
      "source": "https://accessgambia.com/information/village.html",
-     "pas_avec": [
-      9,
-      20
-     ]
+     "pas_avec": []
     },
     {
      "n": 57,
@@ -6020,17 +6485,15 @@
       "Mbissel"
      ],
      "info": "Les visiteurs y rencontrent encore la famille Kinteh.",
-     "source": "https://www.worldheritagesite.org/list/Kunta+Kinteh+Island",
+     "source": "https://accessgambia.com/information/gambia-river-info.html",
      "pas_avec": [
-      9,
-      11,
-      20
+      11
      ]
     },
     {
      "n": 58,
      "niveau": "Moyen",
-     "q": "Depuis 2011, quel nom porte l'ancienne île James, en Gambie ?",
+     "q": "Quel nom porte aujourd'hui l'ancienne île James, en Gambie ?",
      "bonne": "L'île Kunta Kinteh",
      "fausses": [
       "L'île Mansa Moussa",
@@ -6038,9 +6501,8 @@
       "L'île de Gorée"
      ],
      "info": "Des captifs y étaient enfermés avant la traversée de l'Atlantique.",
-     "source": "https://en.wikipedia.org/wiki/Kunta_Kinteh_Island",
+     "source": "https://accessgambia.com/information/fort-james-island.html",
      "pas_avec": [
-      9,
       11,
       73
      ]
@@ -6058,8 +6520,7 @@
      "info": "Elle est sur une île, au milieu du fleuve.",
      "source": "https://thepoint.gm/africa/gambia/article/janjanbureh-museum-at-finishing-stage",
      "pas_avec": [
-      7,
-      9
+      7
      ]
     },
     {
@@ -6091,8 +6552,7 @@
      "info": "En mandinka, « jaliba » veut dire grand griot.",
      "source": "https://www.musicinafrica.net/node/8807",
      "pas_avec": [
-      4,
-      9
+      4
      ]
     },
     {
@@ -6106,9 +6566,8 @@
       "Le Buganda"
      ],
      "info": "Il se trouvait sur la rive nord du fleuve.",
-     "source": "https://en.wikipedia.org/wiki/Kingdom_of_Wuli",
+     "source": "https://accessgambia.com/information/serer.html",
      "pas_avec": [
-      9,
       54
      ]
     },
@@ -6123,10 +6582,8 @@
       "Léopold Sédar Senghor"
      ],
      "info": "Avant la politique, il était vétérinaire.",
-     "source": "https://en.wikipedia.org/wiki/Dawda_Jawara",
-     "pas_avec": [
-      9
-     ]
+     "source": "https://accessgambia.com/information/mandinka.html",
+     "pas_avec": []
     },
     {
      "n": 64,
@@ -6139,10 +6596,8 @@
       "En 1990"
      ],
      "info": "C'était le 18 février.",
-     "source": "https://fr.wikipedia.org/wiki/Gambie",
-     "pas_avec": [
-      9
-     ]
+     "source": "https://accessgambia.com/information/government.html",
+     "pas_avec": []
     },
     {
      "n": 65,
@@ -6156,7 +6611,9 @@
      ],
      "info": "Ce sont surtout les femmes et les filles qui la dansent.",
      "source": "https://omeka-s.grinnell.edu/s/MusicalInstruments/page/tantango",
-     "pas_avec": []
+     "pas_avec": [
+      79
+     ]
     },
     {
      "n": 66,
@@ -6171,7 +6628,6 @@
      "info": "Elle porte le nom de son grand-père, Amadu Bansang Jobarteh.",
      "source": "https://worldliteraturetoday.org/node/6357",
      "pas_avec": [
-      9,
       35
      ]
     },
@@ -6186,10 +6642,8 @@
       "D'un chant de marins anglais"
      ],
      "info": "Il s'inspire du chant « Foday Kaba Dumbuya ».",
-     "source": "https://en.wikipedia.org/wiki/Music_of_the_Gambia",
-     "pas_avec": [
-      9
-     ]
+     "source": "https://accessgambia.com/information/national-anthem.html",
+     "pas_avec": []
     },
     {
      "n": 68,
@@ -6202,11 +6656,8 @@
       "Au Walo"
      ],
      "info": "Elle touche la Gambie et la Guinée-Bissau.",
-     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
-     "pas_avec": [
-      9,
-      10
-     ]
+     "source": "https://au-senegal.com/patrimoine-et-produits-culturels-de-kolda-au-peigne-fin,6760.html",
+     "pas_avec": []
     },
     {
      "n": 69,
@@ -6219,11 +6670,9 @@
       "Le Fouta-Djalon"
      ],
      "info": "On l'appelait aussi royaume de Barra.",
-     "source": "https://en.wikipedia.org/wiki/Kingdom_of_Niumi",
+     "source": "https://accessgambia.com/information/barra-point.html",
      "pas_avec": [
-      9,
-      54,
-      75
+      54
      ]
     },
     {
@@ -6240,7 +6689,8 @@
      "source": "https://en.wikipedia.org/wiki/Foday_Musa_Suso",
      "pas_avec": [
       20
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 71,
@@ -6268,9 +6718,7 @@
      ],
      "info": "Plusieurs clans forment un village.",
      "source": "https://accessgambia.com/information/village.html",
-     "pas_avec": [
-      20
-     ]
+     "pas_avec": []
     },
     {
      "n": 73,
@@ -6318,7 +6766,176 @@
      "source": "https://en.wikipedia.org/wiki/Kingdom_of_Niumi",
      "pas_avec": [
       69
+     ],
+     "retiree": true
+    },
+    {
+     "n": 76,
+     "niveau": "Facile",
+     "q": "Quelle est la grande culture vendue à l'étranger par les paysans mandinkas ?",
+     "bonne": "L'arachide",
+     "fausses": [
+      "Le café",
+      "La pomme",
+      "Le raisin"
+     ],
+     "info": "Pour se nourrir, ils cultivent aussi le riz et le mil.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mandinka",
+     "pas_avec": [
+      52
      ]
+    },
+    {
+     "n": 77,
+     "niveau": "Moyen",
+     "q": "Qui étaient les « nyanchos » du Kaabu ?",
+     "bonne": "Des familles de guerriers nobles",
+     "fausses": [
+      "Des marchands de poisson",
+      "Des danseurs masqués",
+      "Des maîtres d'école"
+     ],
+     "info": "C'est parmi eux qu'on choisissait l'empereur.",
+     "source": "https://archives.au.int/bitstream/handle/123456789/6326/Kaabu%20oral%20history%20project%20proposal_E.pdf",
+     "pas_avec": [
+      29,
+      82
+     ]
+    },
+    {
+     "n": 78,
+     "niveau": "Moyen",
+     "q": "Quelle armée a détruit la capitale du Kaabu vers 1867 ?",
+     "bonne": "Celle des Peuls du Fouta-Djalon",
+     "fausses": [
+      "Celle de Samory Touré",
+      "Celle du roi Béhanzin",
+      "Celle des Zoulous"
+     ],
+     "info": "Cette bataille a mis fin à l'empire.",
+     "source": "https://archives.au.int/bitstream/handle/123456789/6326/Kaabu%20oral%20history%20project%20proposal_E.pdf",
+     "pas_avec": [
+      29
+     ]
+    },
+    {
+     "n": 79,
+     "niveau": "Moyen",
+     "q": "Dans la tradition mandinka, qui teint les tissus ?",
+     "bonne": "Les femmes",
+     "fausses": [
+      "Les chasseurs",
+      "Les enfants",
+      "Les chefs"
+     ],
+     "info": "Les hommes, eux, font le tissage.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mandinka",
+     "pas_avec": [
+      65
+     ]
+    },
+    {
+     "n": 80,
+     "niveau": "Moyen",
+     "q": "En voyage, que reçoit un Mandinka chez ceux qui portent le même nom que lui ?",
+     "bonne": "L'hospitalité",
+     "fausses": [
+      "Une amende",
+      "Un cheval",
+      "Un nouveau prénom"
+     ],
+     "info": "On pense descendre du même ancêtre.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mandinka",
+     "pas_avec": []
+    },
+    {
+     "n": 81,
+     "niveau": "Moyen",
+     "q": "Quelle région du Sénégal est reconnue pour la fabrication des koras ?",
+     "bonne": "Sédhiou",
+     "fausses": [
+      "Saint-Louis",
+      "Louga",
+      "Matam"
+     ],
+     "info": "Des familles comme les Diébaté et les Cissokho gardent ce savoir.",
+     "source": "https://au-senegal.com/le-patrimoine-culturel-immateriel-du-senegal,16090.html",
+     "pas_avec": []
+    },
+    {
+     "n": 82,
+     "niveau": "Rare",
+     "q": "Quel président et poète disait descendre d'une famille fondée par les nyanchos ?",
+     "bonne": "Léopold Sédar Senghor",
+     "fausses": [
+      "Sékou Touré",
+      "Modibo Keïta",
+      "Kwame Nkrumah"
+     ],
+     "info": "Le Kaabu a laissé des traces jusque chez les Sérères.",
+     "source": "https://archives.au.int/bitstream/handle/123456789/6326/Kaabu%20oral%20history%20project%20proposal_E.pdf",
+     "pas_avec": [
+      29,
+      77
+     ]
+    },
+    {
+     "n": 83,
+     "niveau": "Rare",
+     "q": "À la kora, qu'est-ce que le « birimintingo » ?",
+     "bonne": "Un solo qui fait « parler » l'instrument",
+     "fausses": [
+      "Une corde cassée",
+      "Un petit marteau",
+      "Une danse d'enfants"
+     ],
+     "info": "Un grand maître n'a alors plus besoin de chanter.",
+     "source": "https://accessgambia.com/information/griots-kora.html",
+     "pas_avec": []
+    },
+    {
+     "n": 84,
+     "niveau": "Rare",
+     "q": "À quel siècle le Kaabu a-t-il connu son apogée ?",
+     "bonne": "Au XVIIe siècle",
+     "fausses": [
+      "Au VIIIe siècle",
+      "Au XIe siècle",
+      "Au XXe siècle"
+     ],
+     "info": "Sa culture brillait alors autant que son armée.",
+     "source": "https://accessgambia.com/information/mandinka-history-origin.html",
+     "pas_avec": [
+      29
+     ]
+    },
+    {
+     "n": 85,
+     "niveau": "Rare",
+     "q": "Quels animaux voit-on souvent dessinés sur les tissus de boue mandinkas ?",
+     "bonne": "Des lézards, des tortues et des crocodiles",
+     "fausses": [
+      "Des chats, des chiens et des coqs",
+      "Des ours, des loups et des cerfs",
+      "Des baleines et des pieuvres"
+     ],
+     "info": "Ces animaux ont un sens symbolique.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mandinka",
+     "pas_avec": []
+    },
+    {
+     "n": 86,
+     "niveau": "Rare",
+     "q": "Chez les Mandinkas du Sénégal, quand chantait-on le « jookaa » ?",
+     "bonne": "Au travail des champs et à la bataille",
+     "fausses": [
+      "Pour endormir les bébés",
+      "Pendant les éclipses",
+      "Avant de dormir"
+     ],
+     "info": "Ce chant donnait du courage.",
+     "source": "https://au-senegal.com/le-patrimoine-culturel-immateriel-du-senegal,16090.html",
+     "pas_avec": []
     }
    ]
   },
@@ -6343,9 +6960,9 @@
       "L'empire songhaï"
      ],
      "info": "Il était malinké. Son empire est né au XIIIe siècle.",
-     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "source": "https://www.universalis.fr/encyclopedie/mali-empire-du/",
      "pas_avec": [
-      10
+      53
      ]
     },
     {
@@ -6359,8 +6976,11 @@
       "Lat Dior"
      ],
      "info": "Son voyage est resté célèbre dans le monde entier.",
-     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
-     "pas_avec": []
+     "source": "https://www.universalis.fr/encyclopedie/mali-empire-du/",
+     "pas_avec": [
+      53,
+      54
+     ]
     },
     {
      "n": 3,
@@ -6390,7 +7010,8 @@
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
      "pas_avec": [
       16
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 5,
@@ -6404,7 +7025,8 @@
      ],
      "info": "Ils gardaient aussi une grande part du savoir religieux.",
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 6,
@@ -6417,9 +7039,10 @@
       "Le bombolong"
      ],
      "info": "Il a fait le tour du monde avec les Ballets africains de Guinée.",
-     "source": "https://en.wikipedia.org/wiki/Famoudou_Konaté",
+     "source": "https://au-senegal.com/instruments-de-musique-et-danses-traditionnels,3634.html",
      "pas_avec": [
-      48
+      48,
+      51
      ]
     },
     {
@@ -6436,7 +7059,9 @@
      "source": "https://guineenews.org/2024/09/05/culture-importance-role-et-caracteristiques-de-la-mamaya-dans-le-nabaya/",
      "pas_avec": [
       26,
-      46
+      33,
+      46,
+      51
      ]
     },
     {
@@ -6450,7 +7075,7 @@
       "Nager"
      ],
      "info": "Un jour, il se lève en s'appuyant sur une barre de fer.",
-     "source": "https://www.thecollector.com/sundiata-epic/",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malinke",
      "pas_avec": []
     },
     {
@@ -6483,7 +7108,8 @@
      "source": "https://www.deezer.com/mx/artist/1399",
      "pas_avec": [
       1
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 11,
@@ -6497,7 +7123,8 @@
      ],
      "info": "Il prend sa source en Guinée.",
      "source": "https://fr.vikidia.org/wiki/Niger_(fleuve)",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 12,
@@ -6510,7 +7137,7 @@
       "Un jeu de cartes"
      ],
      "info": "Il sert à écrire le malinké et les langues sœurs.",
-     "source": "https://en.wikipedia.org/wiki/N%27Ko_script",
+     "source": "https://doi.org/10.2307/3172028",
      "pas_avec": [
       26,
       27,
@@ -6530,7 +7157,7 @@
       "La bataille de Djilass"
      ],
      "info": "Il y a battu le roi Soumaoro Kanté.",
-     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "source": "https://www.universalis.fr/encyclopedie/mali-empire-du/",
      "pas_avec": [
       14
      ]
@@ -6546,9 +7173,10 @@
       "Alfa Molo Baldé, roi du Fouladou"
      ],
      "info": "Le Sosso s'était élevé sur les ruines de l'empire du Ghana.",
-     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "source": "https://www.universalis.fr/encyclopedie/mali-empire-du/",
      "pas_avec": [
-      13
+      13,
+      55
      ]
     },
     {
@@ -6563,7 +7191,8 @@
      ],
      "info": "C'est le nom que les Peuls donnent aux habitants du Manden.",
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 16,
@@ -6576,9 +7205,9 @@
       "Entre le Ghana et le Burkina Faso"
      ],
      "info": "C'est le berceau de l'empire de Soundiata.",
-     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
      "pas_avec": [
-      4
+      51
      ]
     },
     {
@@ -6593,7 +7222,9 @@
      ],
      "info": "Il est signé Camara Laye, né à Kouroussa.",
      "source": "https://www.universalis.fr/encyclopedie/camara-laye/",
-     "pas_avec": []
+     "pas_avec": [
+      51
+     ]
     },
     {
      "n": 18,
@@ -6606,7 +7237,7 @@
       "Béhanzin"
      ],
      "info": "Il a été capturé le 29 septembre 1898.",
-     "source": "https://en.wikipedia.org/wiki/Samori_Ture",
+     "source": "https://www.universalis.fr/encyclopedie/guinee/2-histoire/",
      "pas_avec": []
     },
     {
@@ -6623,7 +7254,8 @@
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
      "pas_avec": [
       36
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 20,
@@ -6636,7 +7268,7 @@
       "De l'arabe, « grande musique »"
      ],
      "info": "« Bala » est le nom de l'instrument.",
-     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "source": "https://edutheque.philharmoniedeparis.fr/0800165-musiques-senegal-bala.aspx",
      "pas_avec": []
     },
     {
@@ -6650,10 +7282,11 @@
       "Les Konaté"
      ],
      "info": "Le Manden est aussi le berceau des griots Diabaté.",
-     "source": "https://fr.wikipedia.org/wiki/Malinkés",
+     "source": "https://ich.unesco.org/fr/RL?RL=00009",
      "pas_avec": [
       39,
-      42
+      42,
+      45
      ]
     },
     {
@@ -6681,7 +7314,7 @@
       "Tous les 25 ans"
      ],
      "info": "Tout le Manden se rassemble pour cette fête.",
-     "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
+     "source": "https://ich.unesco.org/fr/RL/la-refection-septennale-du-toit-du-kamablon-case-sacree-de-kangaba-00190",
      "pas_avec": [
       40
      ]
@@ -6697,8 +7330,10 @@
       "Le Kankurang"
      ],
      "info": "Son toit est en chaume.",
-     "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
-     "pas_avec": []
+     "source": "https://ich.unesco.org/fr/RL/la-refection-septennale-du-toit-du-kamablon-case-sacree-de-kangaba-00190",
+     "pas_avec": [
+      57
+     ]
     },
     {
      "n": 25,
@@ -6711,7 +7346,7 @@
       "Les Kabyles"
      ],
      "info": "Leurs langues sont proches : ce sont des langues mandingues.",
-     "source": "https://en.wikipedia.org/wiki/Mandinka_people",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malinke",
      "pas_avec": []
     },
     {
@@ -6725,12 +7360,13 @@
       "Mory Kanté"
      ],
      "info": "Il venait de la région de Kankan, en Guinée.",
-     "source": "https://en.wikipedia.org/wiki/N%27Ko_script",
+     "source": "https://doi.org/10.2307/3172028",
      "pas_avec": [
       7,
       9,
       12,
-      46
+      46,
+      51
      ]
     },
     {
@@ -6744,7 +7380,7 @@
       "En 2005"
      ],
      "info": "Il s'est ensuite répandu en Afrique de l'Ouest.",
-     "source": "https://en.wikipedia.org/wiki/N%27Ko_script",
+     "source": "https://doi.org/10.1017/asr.2019.59",
      "pas_avec": [
       12
      ]
@@ -6804,7 +7440,7 @@
       "Mamadou Kouyaté"
      ],
      "info": "Son père était déjà le griot du roi.",
-     "source": "https://en.wikipedia.org/wiki/Balla_Fasséké",
+     "source": "https://accessgambia.com/information/griots-kora.html",
      "pas_avec": []
     },
     {
@@ -6819,7 +7455,8 @@
      ],
      "info": "C'était un roi du Manden.",
      "source": "https://en.wikipedia.org/wiki/Epic_of_Sundiata",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 33,
@@ -6834,7 +7471,9 @@
      "info": "Elle est classée au patrimoine culturel de la Guinée.",
      "source": "https://guineenews.org/2024/09/05/culture-importance-role-et-caracteristiques-de-la-mamaya-dans-le-nabaya/",
      "pas_avec": [
-      34
+      7,
+      34,
+      51
      ]
     },
     {
@@ -6864,8 +7503,10 @@
       "Kong"
      ],
      "info": "On la situe le plus souvent dans l'actuelle Guinée.",
-     "source": "https://www.lexilogos.com/mali.htm",
-     "pas_avec": []
+     "source": "https://www.universalis.fr/encyclopedie/mali-empire-du/",
+     "pas_avec": [
+      51
+     ]
     },
     {
      "n": 36,
@@ -6881,7 +7522,8 @@
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
      "pas_avec": [
       19
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 37,
@@ -6894,7 +7536,7 @@
       "Boubacar Traoré"
      ],
      "info": "Son père Sidiki Diabaté était déjà un maître de la kora.",
-     "source": "https://en.wikipedia.org/wiki/Toumani_Diabaté",
+     "source": "https://www.musicinafrica.net/node/337007",
      "pas_avec": [
       39
      ]
@@ -6911,7 +7553,8 @@
      ],
      "info": "Les ancêtres servent de lien entre lui et les hommes.",
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 39,
@@ -6924,7 +7567,7 @@
       "Les Kanté"
      ],
      "info": "Ils y transmettent les récits du Manden.",
-     "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
+     "source": "https://whc.unesco.org/fr/listesindicatives/6280/",
      "pas_avec": [
       21,
       37,
@@ -6942,7 +7585,7 @@
       "Les mariages de l'année"
      ],
      "info": "La cérémonie comporte un rite de divination.",
-     "source": "https://fr.wikipedia.org/wiki/Kamablon_de_Kangaba",
+     "source": "https://ich.unesco.org/fr/RL/la-refection-septennale-du-toit-du-kamablon-case-sacree-de-kangaba-00190",
      "pas_avec": [
       23
      ]
@@ -6974,7 +7617,7 @@
       "Amadou Hampâté Bâ"
      ],
      "info": "Il l'a écrit d'après le récit du griot Mamadou Kouyaté.",
-     "source": "https://fr.wikipedia.org/wiki/Djibril_Tamsir_Niane",
+     "source": "https://www.universalis.fr/encyclopedie/djibril-tamsir-niane/",
      "pas_avec": [
       21,
       45
@@ -6992,7 +7635,9 @@
      ],
      "info": "Il repose dans une case ronde en terre.",
      "source": "https://ich.unesco.org/fr/RL?RL=00009",
-     "pas_avec": []
+     "pas_avec": [
+      51
+     ]
     },
     {
      "n": 44,
@@ -7023,6 +7668,7 @@
      "info": "Seul leur patriarche a le droit d'en jouer.",
      "source": "https://ich.unesco.org/fr/RL?RL=00009",
      "pas_avec": [
+      21,
       42
      ]
     },
@@ -7037,7 +7683,7 @@
       "Korhogo"
      ],
      "info": "Son créateur l'a ensuite rapporté à Kankan.",
-     "source": "https://en.wikipedia.org/wiki/N%27Ko_script",
+     "source": "https://doi.org/10.2307/3172028",
      "pas_avec": [
       7,
       12,
@@ -7055,7 +7701,7 @@
       "En rond"
      ],
      "info": "C'est aussi le sens de l'arabe.",
-     "source": "https://en.wikipedia.org/wiki/N%27Ko_script",
+     "source": "https://doi.org/10.1017/asr.2019.59",
      "pas_avec": [
       12
      ]
@@ -7071,7 +7717,7 @@
       "Ali Farka Touré"
      ],
      "info": "Il est né en 1940, près de Kouroussa.",
-     "source": "https://en.wikipedia.org/wiki/Famoudou_Konaté",
+     "source": "http://chidjembe.com/fkusatimeline.html",
      "pas_avec": [
       6
      ]
@@ -7088,7 +7734,8 @@
      ],
      "info": "C'est lui qui a le son le plus aigu.",
      "source": "https://en.wikipedia.org/wiki/Dunun",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 50,
@@ -7101,10 +7748,168 @@
       "Le 2 octobre"
      ],
      "info": "C'est la date où l'alphabet aurait été terminé.",
-     "source": "https://en.wikipedia.org/wiki/N%27Ko_script",
+     "source": "https://doi.org/10.1017/asr.2019.59",
      "pas_avec": [
       12
      ]
+    },
+    {
+     "n": 51,
+     "niveau": "Facile",
+     "q": "Dans quel pays vit le plus grand nombre de Malinkés ?",
+     "bonne": "La Guinée",
+     "fausses": [
+      "Le Tchad",
+      "Le Bénin",
+      "Le Cap-Vert"
+     ],
+     "info": "Ils y forment environ un tiers de la population.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malinke",
+     "pas_avec": [
+      6,
+      7,
+      16,
+      17,
+      26,
+      33,
+      35,
+      43
+     ]
+    },
+    {
+     "n": 52,
+     "niveau": "Facile",
+     "q": "Que place-t-on sous les lames d'un balafon ?",
+     "bonne": "Des calebasses",
+     "fausses": [
+      "Des pierres",
+      "Des cloches",
+      "Des bouteilles"
+     ],
+     "info": "Elles amplifient le son.",
+     "source": "https://edutheque.philharmoniedeparis.fr/0800165-musiques-senegal-bala.aspx",
+     "pas_avec": []
+    },
+    {
+     "n": 53,
+     "niveau": "Facile",
+     "q": "Quelle ville célèbre pour ses savants faisait partie de l'empire du Mali ?",
+     "bonne": "Tombouctou",
+     "fausses": [
+      "Lagos",
+      "Zanzibar",
+      "Marrakech"
+     ],
+     "info": "Mansa Moussa y a fait venir des érudits et des artistes.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malinke",
+     "pas_avec": [
+      1,
+      2
+     ]
+    },
+    {
+     "n": 54,
+     "niveau": "Moyen",
+     "q": "Que s'est-il passé en Égypte après la visite de Mansa Moussa ?",
+     "bonne": "Le prix de l'or a baissé",
+     "fausses": [
+      "Le Nil a débordé",
+      "Une guerre a commencé",
+      "Le roi a fui"
+     ],
+     "info": "Il aurait emporté une dizaine de tonnes d'or.",
+     "source": "https://www.universalis.fr/encyclopedie/mali-empire-du/",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 55,
+     "niveau": "Moyen",
+     "q": "Dans l'épopée, qui aide Soundiata à découvrir le secret de son ennemi ?",
+     "bonne": "Sa sœur",
+     "fausses": [
+      "Son cheval",
+      "Un marchand arabe",
+      "Un enfant perdu"
+     ],
+     "info": "Elle fait parler Soumaoro, le roi sorcier.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malinke",
+     "pas_avec": [
+      14
+     ]
+    },
+    {
+     "n": 56,
+     "niveau": "Moyen",
+     "q": "À Kangaba, qui pose le nouveau toit de la case sacrée ?",
+     "bonne": "Des jeunes de 20 à 21 ans",
+     "fausses": [
+      "Des rois voisins",
+      "Des ouvriers de Bamako",
+      "Des enfants de 7 ans"
+     ],
+     "info": "Les anciens les surveillent et les guident.",
+     "source": "https://ich.unesco.org/fr/RL/la-refection-septennale-du-toit-du-kamablon-case-sacree-de-kangaba-00190",
+     "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Rare",
+     "q": "Que veut dire « Kamablon », le nom de la case sacrée de Kangaba ?",
+     "bonne": "Vestibule de la parole",
+     "fausses": [
+      "Maison du soleil",
+      "Tombeau du lion",
+      "Grenier du roi"
+     ],
+     "info": "Elle a une forme ronde.",
+     "source": "https://ich.unesco.org/fr/RL/la-refection-septennale-du-toit-du-kamablon-case-sacree-de-kangaba-00190",
+     "pas_avec": [
+      24
+     ]
+    },
+    {
+     "n": 58,
+     "niveau": "Rare",
+     "q": "En quelle année la case sacrée de Kangaba a-t-elle été construite ?",
+     "bonne": "En 1653",
+     "fausses": [
+      "En 1235",
+      "En 1492",
+      "En 1960"
+     ],
+     "info": "Son toit est refait régulièrement depuis des siècles.",
+     "source": "https://ich.unesco.org/fr/RL/la-refection-septennale-du-toit-du-kamablon-case-sacree-de-kangaba-00190",
+     "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Rare",
+     "q": "Qui était Sakoura avant de devenir empereur du Mali ?",
+     "bonne": "Un esclave affranchi",
+     "fausses": [
+      "Un savant égyptien",
+      "Un pêcheur portugais",
+      "Un frère de Soundiata"
+     ],
+     "info": "Il a agrandi l'empire jusqu'à l'Atlantique.",
+     "source": "https://www.universalis.fr/encyclopedie/mali-empire-du/",
+     "pas_avec": []
+    },
+    {
+     "n": 60,
+     "niveau": "Rare",
+     "q": "Combien de vers peut compter l'épopée de Soundiata chantée par les griots ?",
+     "bonne": "Plus de 3 000",
+     "fausses": [
+      "Environ 20",
+      "Environ 100",
+      "Exactement 500"
+     ],
+     "info": "Les griots la transmettent de mémoire depuis des siècles.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malinke",
+     "pas_avec": []
     }
    ]
   },
@@ -7129,11 +7934,13 @@
       "En Guinée"
      ],
      "info": "On en trouve aussi en Gambie et en Mauritanie.",
-     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "source": "https://au-senegal.com/les-sereres-et-les-niominkas,3615.html",
      "pas_avec": [
       2,
-      8,
-      35
+      52,
+      53,
+      61,
+      64
      ]
     },
     {
@@ -7147,10 +7954,11 @@
       "Ousmane Sembène"
      ],
      "info": "Il a dirigé le pays de 1960 à 1980.",
-     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "source": "https://au-senegal.com/yande-codou-sene-eternelle-etoile-de-la-musique-serere,14193.html",
      "pas_avec": [
       1,
-      22
+      22,
+      62
      ]
     },
     {
@@ -7164,7 +7972,7 @@
       "Ata Emit"
      ],
      "info": "On dit aussi « Roog Sène », Roog l'immense.",
-     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "source": "https://au-senegal.com/thiamassas-la-riviere-de-la-grace-a-nianing,15913.html",
      "pas_avec": []
     },
     {
@@ -7178,7 +7986,7 @@
       "Les joueurs de tambour"
      ],
      "info": "Ils font le lien entre les vivants et Dieu.",
-     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "source": "https://au-senegal.com/thiamassas-la-riviere-de-la-grace-a-nianing,15913.html",
      "pas_avec": []
     },
     {
@@ -7192,7 +8000,7 @@
       "Un lutteur champion"
      ],
      "info": "Une femme peut aussi être initiée.",
-     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "source": "https://ich.unesco.org/fr/RL/le-xooy-une-crmonie-divinatoire-chez-les-serer-du-sngal-00878",
      "pas_avec": [
       6
      ]
@@ -7208,7 +8016,7 @@
       "Un mariage dans la famille royale"
      ],
      "info": "Les saltigués y donnent leurs prédictions toute la nuit.",
-     "source": "https://fr.wikipedia.org/wiki/Xooy",
+     "source": "https://ich.unesco.org/fr/RL/le-xooy-une-crmonie-divinatoire-chez-les-serer-du-sngal-00878",
      "pas_avec": [
       5,
       14
@@ -7225,7 +8033,7 @@
       "Le Macina et Ségou"
      ],
      "info": "Aujourd'hui, on parle de la région du Sine-Saloum.",
-     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "source": "https://au-senegal.com/le-sine-saloum,025.html",
      "pas_avec": []
     },
     {
@@ -7243,7 +8051,8 @@
      "pas_avec": [
       1,
       35
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 9,
@@ -7272,9 +8081,9 @@
       "Les Touaregs"
      ],
      "info": "Ils plaisantent aussi avec les Toucouleurs.",
-     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "source": "https://lequotidien.sn/caravane-de-la-paix-les-rois-doussouye-et-du-sine-apotres-de-la-bonne-parole/",
      "pas_avec": [
-      19
+      54
      ]
     },
     {
@@ -7288,7 +8097,7 @@
       "Un petit tambour"
      ],
      "info": "C'est un plat très aimé des Sérères.",
-     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "source": "https://accessgambia.com/information/food-recipes.html",
      "pas_avec": []
     },
     {
@@ -7303,7 +8112,8 @@
      ],
      "info": "On en fait aussi à la mer et au fleuve.",
      "source": "https://en.wikipedia.org/wiki/Serer_religion",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 13,
@@ -7316,7 +8126,7 @@
       "En 2024"
      ],
      "info": "Il est au patrimoine culturel immatériel de l'humanité.",
-     "source": "https://fr.wikipedia.org/wiki/Xooy",
+     "source": "https://ich.unesco.org/fr/RL/le-xooy-une-crmonie-divinatoire-chez-les-serer-du-sngal-00878",
      "pas_avec": []
     },
     {
@@ -7330,7 +8140,7 @@
       "Pendant la saison froide"
      ],
      "info": "On y attend surtout les prédictions sur la pluie.",
-     "source": "https://fr.wikipedia.org/wiki/Xooy",
+     "source": "https://ich.unesco.org/fr/RL/le-xooy-une-crmonie-divinatoire-chez-les-serer-du-sngal-00878",
      "pas_avec": [
       6
      ]
@@ -7361,7 +8171,8 @@
      ],
      "info": "Le roi du Sine était le « Maad a Sinig ».",
      "source": "https://en.wikipedia.org/wiki/Serer_people",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 17,
@@ -7376,7 +8187,8 @@
      "info": "Le roi y convoquait les saltigués pour le grand Xooy.",
      "source": "https://www.au-senegal.com/reflet-de-la-diversite-culturelle-de-fatick,9938.html?lang=fr",
      "pas_avec": [
-      37
+      37,
+      57
      ]
     },
     {
@@ -7391,7 +8203,8 @@
      ],
      "info": "Son rôle est aujourd'hui symbolique et culturel.",
      "source": "https://en.wikipedia.org/wiki/Serer_people",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 19,
@@ -7408,7 +8221,8 @@
      "pas_avec": [
       10,
       20
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 20,
@@ -7424,7 +8238,8 @@
      "source": "https://en.wikipedia.org/wiki/Jola_people",
      "pas_avec": [
       19
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 21,
@@ -7440,7 +8255,8 @@
      "source": "https://en.wikipedia.org/wiki/Serer_religion",
      "pas_avec": [
       36
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 22,
@@ -7456,7 +8272,8 @@
      "source": "https://www.larousse.fr/encyclopedie/personnage/Léopold_Sédar_Senghor/143907",
      "pas_avec": [
       2,
-      49
+      49,
+      62
      ]
     },
     {
@@ -7485,7 +8302,8 @@
      ],
      "info": "Le mot peut aussi vouloir dire « cœur ».",
      "source": "https://en.wikipedia.org/wiki/Serer_religion",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 25,
@@ -7498,7 +8316,7 @@
       "Les lutteurs de Joal"
      ],
      "info": "Ils sont à la fois pêcheurs et cultivateurs.",
-     "source": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/a6ca1c81-7128-4eb0-96e6-ec2d7ad0115b/content",
+     "source": "https://au-senegal.com/les-sereres-et-les-niominkas,3615.html",
      "pas_avec": []
     },
     {
@@ -7512,7 +8330,7 @@
       "La case du roi"
      ],
      "info": "Elle marque le passage à l'âge adulte.",
-     "source": "https://fr.wikipedia.org/wiki/Sérères",
+     "source": "https://au-senegal.com/yayeme-un-voyage-au-coeur-de-l-histoire-et-du-patrimoine-serere,17356.html",
      "pas_avec": []
     },
     {
@@ -7526,8 +8344,10 @@
       "Ndaté Yalla Mbodj"
      ],
      "info": "C'était une grande voix du chant sérère.",
-     "source": "https://en.wikipedia.org/wiki/Serer_people",
-     "pas_avec": []
+     "source": "https://au-senegal.com/yande-codou-sene-eternelle-etoile-de-la-musique-serere,14193.html",
+     "pas_avec": [
+      63
+     ]
     },
     {
      "n": 28,
@@ -7557,7 +8377,8 @@
      "source": "https://en.wikipedia.org/wiki/Serer_religion",
      "pas_avec": [
       38
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 30,
@@ -7601,7 +8422,8 @@
      ],
      "info": "Cette parenté à plaisanterie existe entre plusieurs familles.",
      "source": "https://fr.wikipedia.org/wiki/Sérères",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 33,
@@ -7614,7 +8436,7 @@
       "Du zoulou"
      ],
      "info": "Il a aussi beaucoup échangé avec le wolof.",
-     "source": "https://fr.wikipedia.org/wiki/Sérères",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/wolof",
      "pas_avec": []
     },
     {
@@ -7648,7 +8470,8 @@
      "pas_avec": [
       1,
       8
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 36,
@@ -7664,7 +8487,8 @@
      "source": "https://en.wikipedia.org/wiki/Serer_religion",
      "pas_avec": [
       21
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 37,
@@ -7693,10 +8517,8 @@
       "Mangool"
      ],
      "info": "En sérère, c'est souvent le début du mot qui change.",
-     "source": "https://en.wikipedia.org/wiki/Serer_religion",
-     "pas_avec": [
-      29
-     ]
+     "source": "https://au-senegal.com/thiamassas-la-riviere-de-la-grace-a-nianing,15913.html",
+     "pas_avec": []
     },
     {
      "n": 39,
@@ -7745,7 +8567,8 @@
      "source": "https://en.wikipedia.org/wiki/Serer_religion",
      "pas_avec": [
       42
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 42,
@@ -7761,7 +8584,8 @@
      "source": "https://en.wikipedia.org/wiki/Serer_religion",
      "pas_avec": [
       41
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 43,
@@ -7777,7 +8601,8 @@
      "source": "https://en.wikipedia.org/wiki/Serer_people",
      "pas_avec": [
       44
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 44,
@@ -7793,7 +8618,8 @@
      "source": "https://en.wikipedia.org/wiki/Serer_people",
      "pas_avec": [
       43
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 45,
@@ -7807,7 +8633,8 @@
      ],
      "info": "Il était maître des terres.",
      "source": "https://fr.wikipedia.org/wiki/Sérères",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 46,
@@ -7820,7 +8647,7 @@
       "Les Bacili"
      ],
      "info": "Le pouvoir s'y transmettait par la mère.",
-     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "source": "https://au-senegal.com/les-sereres-et-les-niominkas,3615.html",
      "pas_avec": [
       40
      ]
@@ -7838,7 +8665,8 @@
      "info": "Selon la tradition, Mbissel a été la première capitale du Sine.",
      "source": "https://au-senegal.com/mbissel-premiere-capitale-du-royaume-du-sine-saloum,17886.html",
      "pas_avec": [
-      40
+      40,
+      66
      ]
     },
     {
@@ -7852,7 +8680,7 @@
       "Le bonnet du prêtre"
      ],
      "info": "Il annonçait la présence du roi ou appelait le peuple.",
-     "source": "https://en.wikipedia.org/wiki/Serer_religion",
+     "source": "https://au-senegal.com/le-sine-saloum,025.html",
      "pas_avec": []
     },
     {
@@ -7866,7 +8694,7 @@
       "La maison du roi"
      ],
      "info": "Diogoye était aussi un prénom de son père.",
-     "source": "https://www.seneplus.com/article/joal-la-maison-denfance-de-senghor-tombe-dans-loubli",
+     "source": "https://au-senegal.com/musee-mbiin-ndiogoye-de-joal,2779.html",
      "pas_avec": [
       22
      ]
@@ -7884,6 +8712,272 @@
      "info": "C'était la deuxième personnalité du royaume.",
      "source": "https://lesoleil.sn/actualites/societe-fait-divers/le-diaraf-la-deuxieme-personnalite-du-royaume-4-4/",
      "pas_avec": []
+    },
+    {
+     "n": 51,
+     "niveau": "Facile",
+     "q": "Avec quoi joue-t-on surtout la musique traditionnelle des Sérères ?",
+     "bonne": "Des calebasses",
+     "fausses": [
+      "Des pianos",
+      "Des violons",
+      "Des trompettes"
+     ],
+     "info": "Elles sont posées à l'envers, et le musicien frappe avec ses dix doigts.",
+     "source": "https://au-senegal.com/instruments-de-musique-et-danses-traditionnels,3634.html",
+     "pas_avec": []
+    },
+    {
+     "n": 52,
+     "niveau": "Facile",
+     "q": "Quel sport pratique-t-on au « Njom Seereer », après les récoltes ?",
+     "bonne": "La lutte",
+     "fausses": [
+      "Le tennis",
+      "La natation",
+      "Le judo"
+     ],
+     "info": "Cette fête est classée au patrimoine immatériel du Sénégal.",
+     "source": "https://au-senegal.com/le-patrimoine-culturel-immateriel-du-senegal,16090.html",
+     "pas_avec": [
+      1,
+      56
+     ]
+    },
+    {
+     "n": 53,
+     "niveau": "Facile",
+     "q": "À part le Sénégal, dans quel pays trouve-t-on aussi des Sérères ?",
+     "bonne": "La Gambie",
+     "fausses": [
+      "Le Kenya",
+      "Le Maroc",
+      "Le Congo"
+     ],
+     "info": "Ils y sont surtout près de la côte.",
+     "source": "https://au-senegal.com/les-sereres-et-les-niominkas,3615.html",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 54,
+     "niveau": "Moyen",
+     "q": "D'où vient, selon la légende, le cousinage entre Sérères et Diolas ?",
+     "bonne": "De deux sœurs séparées sur l'eau",
+     "fausses": [
+      "D'un mariage entre deux rois",
+      "D'une guerre perdue",
+      "D'un marché très ancien"
+     ],
+     "info": "Leur pirogue s'est brisée en deux.",
+     "source": "https://lequotidien.sn/caravane-de-la-paix-les-rois-doussouye-et-du-sine-apotres-de-la-bonne-parole/",
+     "pas_avec": [
+      10,
+      67
+     ]
+    },
+    {
+     "n": 55,
+     "niveau": "Moyen",
+     "q": "Quelle était la capitale du royaume du Saloum ?",
+     "bonne": "Kahone",
+     "fausses": [
+      "Diakhao",
+      "Touba",
+      "Saint-Louis"
+     ],
+     "info": "On y voit encore un célèbre baobab.",
+     "source": "https://au-senegal.com/le-sine-saloum,025.html",
+     "pas_avec": []
+    },
+    {
+     "n": 56,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le « prim » ?",
+     "bonne": "La danse des grands lutteurs",
+     "fausses": [
+      "Un plat de poisson",
+      "Un impôt du roi",
+      "Une petite pirogue"
+     ],
+     "info": "Elle a son propre rythme.",
+     "source": "https://au-senegal.com/le-patrimoine-culturel-immateriel-du-senegal,16090.html",
+     "pas_avec": [
+      52
+     ]
+    },
+    {
+     "n": 57,
+     "niveau": "Moyen",
+     "q": "Qui pouvait porter le titre de « linguère » au royaume du Sine ?",
+     "bonne": "La sœur, la tante ou la mère du roi",
+     "fausses": [
+      "La plus jeune fille du village",
+      "Le chef des pêcheurs",
+      "La femme du forgeron"
+     ],
+     "info": "Elle avait sa propre résidence à Diakhao.",
+     "source": "https://au-senegal.com/ecomusee-de-diakhao,6462.html",
+     "pas_avec": [
+      17
+     ]
+    },
+    {
+     "n": 58,
+     "niveau": "Moyen",
+     "q": "Jusqu'à quand dure la veillée du Xooy ?",
+     "bonne": "Jusqu'à l'aube",
+     "fausses": [
+      "Jusqu'à minuit",
+      "Jusqu'au dîner",
+      "Jusqu'à midi"
+     ],
+     "info": "Les saltigués parlent chacun leur tour, au son des tambours.",
+     "source": "https://ich.unesco.org/fr/RL/le-xooy-une-crmonie-divinatoire-chez-les-serer-du-sngal-00878",
+     "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Moyen",
+     "q": "En plus de prédire l'avenir, que savent faire les saltigués ?",
+     "bonne": "Soigner avec des plantes",
+     "fausses": [
+      "Construire des navires",
+      "Tisser des tapis",
+      "Fabriquer des bijoux"
+     ],
+     "info": "Certains sont des hommes, d'autres des femmes.",
+     "source": "https://ich.unesco.org/fr/RL/le-xooy-une-crmonie-divinatoire-chez-les-serer-du-sngal-00878",
+     "pas_avec": []
+    },
+    {
+     "n": 60,
+     "niveau": "Moyen",
+     "q": "Qui était enterré autrefois dans le grand baobab de Nianing ?",
+     "bonne": "Les griots",
+     "fausses": [
+      "Les rois",
+      "Les pêcheurs",
+      "Les soldats"
+     ],
+     "info": "Aujourd'hui, ce baobab est vénéré.",
+     "source": "https://au-senegal.com/le-baobab-sacre-de-nianing-ici-reposent-les-anciens-griots-sereres,11299.html",
+     "pas_avec": [
+      62
+     ]
+    },
+    {
+     "n": 61,
+     "niveau": "Moyen",
+     "q": "Quel rang les Sérères occupent-ils au Sénégal, par leur nombre ?",
+     "bonne": "Le troisième",
+     "fausses": [
+      "Le premier",
+      "Le dixième",
+      "Le quinzième"
+     ],
+     "info": "Ils viennent après les Wolofs et les Peuls.",
+     "source": "https://au-senegal.com/les-sereres-et-les-niominkas,3615.html",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 62,
+     "niveau": "Rare",
+     "q": "Quel président a fait cesser l'enterrement des griots dans le baobab de Nianing ?",
+     "bonne": "Léopold Sédar Senghor",
+     "fausses": [
+      "Abdou Diouf",
+      "Abdoulaye Wade",
+      "Macky Sall"
+     ],
+     "info": "Il disait que les griots ne méritaient pas ce sort.",
+     "source": "https://au-senegal.com/le-baobab-sacre-de-nianing-ici-reposent-les-anciens-griots-sereres,11299.html",
+     "pas_avec": [
+      2,
+      22,
+      60
+     ]
+    },
+    {
+     "n": 63,
+     "niveau": "Rare",
+     "q": "Avec quel chanteur Yandé Codou Sène a-t-elle enregistré l'album « Gaïndé » ?",
+     "bonne": "Youssou N'Dour",
+     "fausses": [
+      "Ismaël Lô",
+      "Baaba Maal",
+      "Salif Keïta"
+     ],
+     "info": "C'était en 1995.",
+     "source": "https://au-senegal.com/yande-codou-sene-eternelle-etoile-de-la-musique-serere,14193.html",
+     "pas_avec": [
+      27
+     ]
+    },
+    {
+     "n": 64,
+     "niveau": "Rare",
+     "q": "Chez les Sérères, qu'est-ce que « A Mboy » ?",
+     "bonne": "Un rite pour les défunts âgés",
+     "fausses": [
+      "Une course de pirogues",
+      "Un marché de nuit",
+      "Un jeu de cartes"
+     ],
+     "info": "Il est classé au patrimoine immatériel du Sénégal.",
+     "source": "https://au-senegal.com/le-patrimoine-culturel-immateriel-du-senegal,16090.html",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 65,
+     "niveau": "Rare",
+     "q": "Comment s'appelle le territoire des Niominkas, dans les îles du Saloum ?",
+     "bonne": "Le Gandoul",
+     "fausses": [
+      "Le Fouta",
+      "Le Cayor",
+      "Le Boundou"
+     ],
+     "info": "On y trouve les villages de Niodior et Dionewar.",
+     "source": "https://au-senegal.com/les-sereres-et-les-niominkas,3615.html",
+     "pas_avec": []
+    },
+    {
+     "n": 66,
+     "niveau": "Rare",
+     "q": "Dans un poème, comment Senghor appelle-t-il le fondateur du royaume du Sine ?",
+     "bonne": "L'éléphant de Mbissel",
+     "fausses": [
+      "Le faucon de Joal",
+      "Le crocodile de Thiès",
+      "Le buffle de Kaolack"
+     ],
+     "info": "La tombe de ce roi est un monument historique.",
+     "source": "https://au-senegal.com/les-sereres-et-les-niominkas,3615.html",
+     "pas_avec": [
+      47
+     ]
+    },
+    {
+     "n": 67,
+     "niveau": "Rare",
+     "q": "Quels peuples seraient nés de Maan et Débo, les petites sœurs d'Aguène et Diambogne ?",
+     "bonne": "Les Lébous et les Peuls",
+     "fausses": [
+      "Les Zoulous et les Xhosas",
+      "Les Fons et les Yorubas",
+      "Les Mossis et les Dogons"
+     ],
+     "info": "C'est ce que raconte la tradition.",
+     "source": "https://au-senegal.com/festival-mbokatoor-maasir-cousinage-a-plaisanterie,8954.html",
+     "pas_avec": [
+      54
+     ]
     }
    ]
   },
@@ -7908,10 +9002,11 @@
       "Dans le Ferlo"
      ],
      "info": "On en trouve aussi en Gambie et en Guinée-Bissau.",
-     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jola",
      "pas_avec": [
       34,
-      35
+      35,
+      51
      ]
     },
     {
@@ -7925,8 +9020,11 @@
       "Le thé"
      ],
      "info": "Ils le cultivent dans des rizières inondées par la pluie.",
-     "source": "https://en.wikipedia.org/wiki/Jola_people",
-     "pas_avec": []
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jola",
+     "pas_avec": [
+      55,
+      57
+     ]
     },
     {
      "n": 3,
@@ -7939,8 +9037,10 @@
       "Une championne de lutte"
      ],
      "info": "Elle est toujours une grande héroïne pour les Diolas.",
-     "source": "https://fr.wikipedia.org/wiki/Aline_Sitoé_Diatta",
-     "pas_avec": []
+     "source": "https://au-senegal.com/aline-sitoe-diatta,1628.html",
+     "pas_avec": [
+      53
+     ]
     },
     {
      "n": 4,
@@ -7953,7 +9053,7 @@
       "Maa Ngala"
      ],
      "info": "Son nom est lié au ciel et à la pluie.",
-     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jola",
      "pas_avec": []
     },
     {
@@ -7983,7 +9083,7 @@
       "Une danse de lutte"
      ],
      "info": "On l'écrit aussi akonting.",
-     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jola",
      "pas_avec": [
       21
      ]
@@ -8002,7 +9102,8 @@
      "source": "https://fr.wikipedia.org/wiki/Kumpo",
      "pas_avec": [
       23
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 8,
@@ -8015,7 +9116,7 @@
       "Les Haoussas"
      ],
      "info": "Une légende raconte l'histoire de deux sœurs séparées en mer.",
-     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "source": "https://lequotidien.sn/caravane-de-la-paix-les-rois-doussouye-et-du-sine-apotres-de-la-bonne-parole/",
      "pas_avec": [
       49
      ]
@@ -8032,7 +9133,9 @@
      ],
      "info": "C'est la couleur du pouvoir.",
      "source": "https://www.au-senegal.com/le-roi-d-oussouye,2085.html?lang=fr",
-     "pas_avec": []
+     "pas_avec": [
+      58
+     ]
     },
     {
      "n": 10,
@@ -8045,8 +9148,10 @@
       "Le bus Thiès-Kaolack"
      ],
      "info": "Il fait la liaison depuis 2008.",
-     "source": "https://fr.wikipedia.org/wiki/Aline_Sitoé_Diatta",
-     "pas_avec": []
+     "source": "https://au-senegal.com/cosama-liaison-dakar-ziguinchor,3151.html",
+     "pas_avec": [
+      34
+     ]
     },
     {
      "n": 11,
@@ -8059,7 +9164,7 @@
       "Le lait de coco"
      ],
      "info": "En diola, on l'appelle « bunuk ».",
-     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jola",
      "pas_avec": [
       37
      ]
@@ -8076,7 +9181,8 @@
      ],
      "info": "Les Dioulas sont connus pour le commerce, les Diolas pour le riz.",
      "source": "https://fr.wikipedia.org/wiki/Malinkés",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 13,
@@ -8089,10 +9195,8 @@
       "Kafountine"
      ],
      "info": "Elle est née vers 1920.",
-     "source": "https://fr.wikipedia.org/wiki/Aline_Sitoé_Diatta",
-     "pas_avec": [
-      14
-     ]
+     "source": "https://au-senegal.com/aline-sitoe-diatta,1628.html",
+     "pas_avec": []
     },
     {
      "n": 14,
@@ -8108,7 +9212,8 @@
      "source": "https://fr.wikipedia.org/wiki/Aline_Sitoé_Diatta",
      "pas_avec": [
       13
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 15,
@@ -8121,10 +9226,8 @@
       "Mopti"
      ],
      "info": "Elle y est morte en 1944, à 24 ans.",
-     "source": "https://fr.wikipedia.org/wiki/Aline_Sitoé_Diatta",
-     "pas_avec": [
-      40
-     ]
+     "source": "https://au-senegal.com/aline-sitoe-diatta,1628.html",
+     "pas_avec": []
     },
     {
      "n": 16,
@@ -8137,7 +9240,7 @@
       "En 1960"
      ],
      "info": "L'administration coloniale l'accusait de pousser le peuple à désobéir.",
-     "source": "https://fr.wikipedia.org/wiki/Aline_Sitoé_Diatta",
+     "source": "https://au-senegal.com/aline-sitoe-diatta,1628.html",
      "pas_avec": []
     },
     {
@@ -8151,10 +9254,8 @@
       "Manjaku"
      ],
      "info": "Le mot veut dire « être humain ».",
-     "source": "https://fr.wikipedia.org/wiki/Diolas",
-     "pas_avec": [
-      36
-     ]
+     "source": "https://accessgambia.com/information/jola.html",
+     "pas_avec": []
     },
     {
      "n": 18,
@@ -8184,7 +9285,7 @@
       "Le mariage du roi"
      ],
      "info": "Elle se passe en partie dans le bois sacré.",
-     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "source": "https://au-senegal.com/le-boukout-en-pays-diola,2318.html",
      "pas_avec": [
       20
      ]
@@ -8216,10 +9317,9 @@
       "Vingt-et-une"
      ],
      "info": "C'est le luth traditionnel des Diolas.",
-     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "source": "https://au-senegal.com/instruments-de-musique-et-danses-traditionnels,3634.html",
      "pas_avec": [
-      6,
-      47
+      6
      ]
     },
     {
@@ -8233,8 +9333,10 @@
       "Une pirogue"
      ],
      "info": "Aujourd'hui, un joueur en frappe souvent plusieurs à la fois.",
-     "source": "https://en.wikipedia.org/wiki/Bougarabou",
-     "pas_avec": []
+     "source": "https://au-senegal.com/instruments-de-musique-et-danses-traditionnels,3634.html",
+     "pas_avec": [
+      48
+     ]
     },
     {
      "n": 23,
@@ -8250,7 +9352,8 @@
      "source": "https://fr.wikipedia.org/wiki/Kumpo",
      "pas_avec": [
       7
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 24,
@@ -8291,8 +9394,10 @@
       "Des cases sous la terre"
      ],
      "info": "Elles sont rares en Afrique de l'Ouest.",
-     "source": "https://www.routard.com/fr/guide/afrique/senegal/casamance/oussouye",
-     "pas_avec": []
+     "source": "https://au-senegal.com/cases-a-etage-de-mlomp,2850.html",
+     "pas_avec": [
+      59
+     ]
     },
     {
      "n": 27,
@@ -8306,7 +9411,8 @@
      ],
      "info": "C'est un outil fabriqué sur place, appelé aussi kadiandou.",
      "source": "https://en.wikipedia.org/wiki/Jola_people",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 28,
@@ -8319,13 +9425,13 @@
       "Elle n'a pas de fêtes"
      ],
      "info": "Les grandes décisions se prennent avec le conseil des anciens.",
-     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jola",
      "pas_avec": []
     },
     {
      "n": 29,
      "niveau": "Moyen",
-     "q": "Qu'est-ce que les « bakin » ?",
+     "q": "Dans la religion diola, que sont les « ukine » ?",
      "bonne": "Des esprits protecteurs",
      "fausses": [
       "Des filets de pêche",
@@ -8333,7 +9439,7 @@
       "Des chefs de guerre"
      ],
      "info": "Ils protègent les familles, les villages et les rizières.",
-     "source": "https://en.wikipedia.org/wiki/Jola_people",
+     "source": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/diola-religion",
      "pas_avec": []
     },
     {
@@ -8347,8 +9453,10 @@
       "Les Papels"
      ],
      "info": "On dit aussi Felupes.",
-     "source": "https://fr.wikipedia.org/wiki/Diolas",
-     "pas_avec": []
+     "source": "https://www.axl.cefan.ulaval.ca/afrique/senegal.htm",
+     "pas_avec": [
+      60
+     ]
     },
     {
      "n": 31,
@@ -8361,7 +9469,7 @@
       "Les Lébous"
      ],
      "info": "Les Kassa en sont une autre.",
-     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "source": "https://au-senegal.com/lexique-senegalais-wolof-diola,054.html",
      "pas_avec": []
     },
     {
@@ -8375,7 +9483,7 @@
       "Se faire encourager"
      ],
      "info": "Les villages s'affrontent par tranches d'âge.",
-     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "source": "https://au-senegal.com/le-humabel-la-fete-du-roi-d-oussouye,2071.html",
      "pas_avec": []
     },
     {
@@ -8390,7 +9498,8 @@
      ],
      "info": "C'est le parler diola le plus répandu.",
      "source": "https://en.wikipedia.org/wiki/Jola_people",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 34,
@@ -8403,9 +9512,10 @@
       "Kolda"
      ],
      "info": "Elle est au bord du fleuve Casamance.",
-     "source": "https://en.wikipedia.org/wiki/Casamance",
+     "source": "https://au-senegal.com/la-casamance,026.html",
      "pas_avec": [
-      1
+      1,
+      10
      ]
     },
     {
@@ -8419,7 +9529,7 @@
       "Toubab Dialaw"
      ],
      "info": "Elle est au bord de l'Atlantique, en Basse-Casamance.",
-     "source": "https://fr.wikipedia.org/wiki/Casamance",
+     "source": "https://au-senegal.com/la-casamance,026.html",
      "pas_avec": [
       1
      ]
@@ -8438,7 +9548,8 @@
      "source": "https://fr.wikipedia.org/wiki/Diolas",
      "pas_avec": [
       17
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 37,
@@ -8451,7 +9562,7 @@
       "Le bois sacré"
      ],
      "info": "On le récolte en haut des palmiers.",
-     "source": "https://fr.wikipedia.org/wiki/Diolas",
+     "source": "https://accessgambia.com/information/jola.html",
      "pas_avec": [
       11
      ]
@@ -8502,7 +9613,8 @@
      "source": "https://seneplus.com/node/162449",
      "pas_avec": [
       15
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 41,
@@ -8516,7 +9628,8 @@
      ],
      "info": "C'était le 17 janvier.",
      "source": "https://en.wikipedia.org/wiki/King_of_Oussouye",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 42,
@@ -8529,7 +9642,7 @@
       "De la variole"
      ],
      "info": "Cette maladie vient d'un manque de vitamine C.",
-     "source": "https://seneplus.com/node/162449",
+     "source": "https://www.bbc.com/afrique/region-53557346",
      "pas_avec": []
     },
     {
@@ -8558,7 +9671,8 @@
      ],
      "info": "Il est tissé en fibres végétales.",
      "source": "https://en.wikipedia.org/wiki/Jola_people",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 45,
@@ -8572,7 +9686,8 @@
      ],
      "info": "Le Sénégal les a proposées pour la liste de l'UNESCO.",
      "source": "https://www.worldheritagesite.org/tentative/id/2076",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 46,
@@ -8585,7 +9700,7 @@
       "Le Simb et le Sabar"
      ],
      "info": "Le Samay invite les gens du village à venir.",
-     "source": "https://data.abuledu.org/wp/?LOM=23178",
+     "source": "https://au-senegal.com/le-kumpo-une-figure-mythologique-des-peuples-de-la-foret-au-senegal,15304.html",
      "pas_avec": []
     },
     {
@@ -8602,7 +9717,8 @@
      "source": "https://en.wikipedia.org/wiki/Jola_people",
      "pas_avec": [
       21
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 48,
@@ -8615,8 +9731,10 @@
       "Un petit four"
      ],
      "info": "Il est taillé dans un tronc d'arbre.",
-     "source": "https://fr.wikipedia.org/wiki/Diolas",
-     "pas_avec": []
+     "source": "https://au-senegal.com/instruments-de-musique-et-danses-traditionnels,3634.html",
+     "pas_avec": [
+      22
+     ]
     },
     {
      "n": 49,
@@ -8629,7 +9747,7 @@
       "Abla Pokou"
      ],
      "info": "Diambogne serait celle des Sérères.",
-     "source": "https://en.wikipedia.org/wiki/Serer_people",
+     "source": "https://lequotidien.sn/caravane-de-la-paix-les-rois-doussouye-et-du-sine-apotres-de-la-bonne-parole/",
      "pas_avec": [
       8
      ]
@@ -8649,6 +9767,188 @@
      "pas_avec": [
       5
      ]
+    },
+    {
+     "n": 51,
+     "niveau": "Facile",
+     "q": "Quel plat au citron et aux oignons vient de Casamance ?",
+     "bonne": "Le yassa",
+     "fausses": [
+      "Le couscous",
+      "La pizza",
+      "Le foufou"
+     ],
+     "info": "On le fait avec du poulet ou du poisson.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jola",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 52,
+     "niveau": "Facile",
+     "q": "Que fait-on aux funérailles, dans la tradition diola ?",
+     "bonne": "On danse et on chante",
+     "fausses": [
+      "On jeûne une année",
+      "On éteint tous les feux",
+      "On se tait un mois"
+     ],
+     "info": "On célèbre ainsi la vie de la personne disparue.",
+     "source": "https://au-senegal.com/enterrement-en-pays-diola-chants-et-danse-pour,15482.html",
+     "pas_avec": []
+    },
+    {
+     "n": 53,
+     "niveau": "Moyen",
+     "q": "Quelle culture imposée par les colons Aline Sitoé Diatta refusait-elle ?",
+     "bonne": "L'arachide",
+     "fausses": [
+      "Le thé",
+      "La vigne",
+      "Le cacao"
+     ],
+     "info": "Elle défendait la culture du riz.",
+     "source": "https://au-senegal.com/aline-sitoe-diatta,1628.html",
+     "pas_avec": [
+      3
+     ]
+    },
+    {
+     "n": 54,
+     "niveau": "Moyen",
+     "q": "Combien de jours avait la semaine diola remise en usage par Aline Sitoé Diatta ?",
+     "bonne": "Six",
+     "fausses": [
+      "Trois",
+      "Dix",
+      "Douze"
+     ],
+     "info": "On travaillait cinq jours et on se reposait le sixième.",
+     "source": "https://au-senegal.com/aline-sitoe-diatta,1628.html",
+     "pas_avec": []
+    },
+    {
+     "n": 55,
+     "niveau": "Moyen",
+     "q": "Que fête-t-on au « Kamagnène », dans le Kassa ?",
+     "bonne": "La fin des récoltes de riz",
+     "fausses": [
+      "L'arrivée des pêcheurs",
+      "La naissance du roi",
+      "La première éclipse"
+     ],
+     "info": "On y présente aussi les futurs mariés de l'année.",
+     "source": "https://au-senegal.com/le-kamagnene-la-fete-des-recoltes-en-pays-kassa,6995.html",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 56,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le « Humabel » ?",
+     "bonne": "La fête du roi d'Oussouye",
+     "fausses": [
+      "Un filet de pêche",
+      "Une maison ronde",
+      "Un chant pour les bébés"
+     ],
+     "info": "On y remercie Dieu pour la pluie.",
+     "source": "https://au-senegal.com/le-humabel-la-fete-du-roi-d-oussouye,2071.html",
+     "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Moyen",
+     "q": "Autrefois, à quoi mesurait-on la richesse chez les Diolas ?",
+     "bonne": "À la quantité de riz",
+     "fausses": [
+      "Au nombre de chevaux",
+      "Au nombre de pirogues",
+      "À la taille des bijoux"
+     ],
+     "info": "Chez les Peuls, on comptait plutôt les vaches.",
+     "source": "https://accessgambia.com/information/jola.html",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 58,
+     "niveau": "Rare",
+     "q": "Que veut dire « Sibiloumbaye », le nom du roi d'Oussouye ?",
+     "bonne": "D'où vient-il ?",
+     "fausses": [
+      "Le lion dort",
+      "Père du riz",
+      "Il va pleuvoir"
+     ],
+     "info": "Avant de devenir roi, il a été mécanicien puis gardien.",
+     "source": "https://au-senegal.com/le-roi-d-oussouye,2085.html",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 59,
+     "niveau": "Rare",
+     "q": "Dans quelle ville de France un soldat de Mlomp a-t-il découvert les maisons à étage ?",
+     "bonne": "Toulon",
+     "fausses": [
+      "Lille",
+      "Strasbourg",
+      "Bordeaux"
+     ],
+     "info": "De retour chez lui, il en a bâti une en terre.",
+     "source": "https://au-senegal.com/cases-a-etage-de-mlomp,2850.html",
+     "pas_avec": [
+      26
+     ]
+    },
+    {
+     "n": 60,
+     "niveau": "Rare",
+     "q": "Qui était Sibet Diédhiou, morte en 1976 ?",
+     "bonne": "Une reine des Floups",
+     "fausses": [
+      "Une championne de lutte",
+      "Une chanteuse de Dakar",
+      "Une ministre du Sénégal"
+     ],
+     "info": "On lui prêtait le pouvoir d'appeler la pluie.",
+     "source": "https://au-senegal.com/sibet-reine-des-floup,1515.html",
+     "pas_avec": [
+      30
+     ]
+    },
+    {
+     "n": 61,
+     "niveau": "Rare",
+     "q": "Dans les contes diolas, quel animal rusé se sort de tout en parlant ?",
+     "bonne": "Le lièvre",
+     "fausses": [
+      "L'éléphant",
+      "Le crocodile",
+      "Le vautour"
+     ],
+     "info": "On raconte ses aventures avec l'hyène.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jola",
+     "pas_avec": []
+    },
+    {
+     "n": 62,
+     "niveau": "Rare",
+     "q": "Selon un proverbe diola, quel est le meilleur médicament d'une personne ?",
+     "bonne": "Une autre personne",
+     "fausses": [
+      "Un long sommeil",
+      "Le miel de la forêt",
+      "L'eau de pluie"
+     ],
+     "info": "Il parle de l'entraide entre les gens.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jola",
+     "pas_avec": []
     }
    ]
   },
@@ -8673,13 +9973,13 @@
       "De la Sierra Leone"
      ],
      "info": "Beaucoup vivent aussi au Sénégal et en Gambie.",
-     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "source": "https://www.sorosoro.org/le-manjak/",
      "pas_avec": [
       13,
       31,
       32,
       33,
-      35
+      68
      ]
     },
     {
@@ -8693,7 +9993,7 @@
       "La mer"
      ],
      "info": "C'est de là que vient le nom du peuple.",
-     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "source": "https://senego.com/le-pagne-tisse-manjak-un-art-generationnel-par-ismael-kambel_246943.html",
      "pas_avec": []
     },
     {
@@ -8707,7 +10007,7 @@
       "De l'espagnol"
      ],
      "info": "Ils datent de l'époque de la colonisation.",
-     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "source": "https://www.seneweb.com/fr/news/Societe/les-njaago-dans-la-nasse-wolof-la-stigmatisation-joyeuse_n_18041.html",
      "pas_avec": [
       33
      ]
@@ -8737,10 +10037,11 @@
       "Gaye"
      ],
      "info": "C'est le même nom des deux côtés de la frontière.",
-     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "source": "https://www.seneweb.com/fr/news/Societe/les-njaago-dans-la-nasse-wolof-la-stigmatisation-joyeuse_n_18041.html",
      "pas_avec": [
-      36,
-      45
+      29,
+      45,
+      67
      ]
     },
     {
@@ -8754,9 +10055,8 @@
       "Mbaye"
      ],
      "info": "En Gambie, on écrit aussi Mendez.",
-     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "source": "https://es.geneanet.org/apellidos/MENDES",
      "pas_avec": [
-      7,
       46
      ]
     },
@@ -8775,7 +10075,8 @@
      "pas_avec": [
       6,
       46
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 8,
@@ -8788,7 +10089,7 @@
       "Jamais, on le garde caché"
      ],
      "info": "Il accompagne la vie du début à la fin.",
-     "source": "http://pagnific.com/le-manjak-pagne-tisse-du-peuple-manjak",
+     "source": "https://au-senegal.com/pagnes-panos-les-etoffes-magnetiques-des-mandjak,1622.html",
      "pas_avec": []
     },
     {
@@ -8802,8 +10103,10 @@
       "En plastique"
      ],
      "info": "Il est doux, souple et épais.",
-     "source": "http://pagnific.com/le-manjak-pagne-tisse-du-peuple-manjak",
-     "pas_avec": []
+     "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
+     "pas_avec": [
+      55
+     ]
     },
     {
      "n": 10,
@@ -8816,10 +10119,8 @@
       "Le raisin"
      ],
      "info": "On le cultive dans des champs gagnés sur la mangrove.",
-     "source": "https://en.wikipedia.org/wiki/Manjak_people",
-     "pas_avec": [
-      26
-     ]
+     "source": "https://www.quest-journal.net/shikanda/topicalities/rel%20bk%20for%20web/e.pdf",
+     "pas_avec": []
     },
     {
      "n": 11,
@@ -8832,8 +10133,11 @@
       "Les prêtres"
      ],
      "info": "Le savoir se transmet de père en fils.",
-     "source": "http://pagnific.com/le-manjak-pagne-tisse-du-peuple-manjak",
-     "pas_avec": []
+     "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
+     "pas_avec": [
+      55,
+      58
+     ]
     },
     {
      "n": 12,
@@ -8846,8 +10150,11 @@
       "En Grèce"
      ],
      "info": "Il y en a aussi au Portugal et en Espagne.",
-     "source": "https://fr.wikipedia.org/wiki/Manjaques",
-     "pas_avec": []
+     "source": "https://www.sorosoro.org/le-manjak/",
+     "pas_avec": [
+      59,
+      61
+     ]
     },
     {
      "n": 13,
@@ -8860,9 +10167,10 @@
       "Tombali"
      ],
      "info": "C'est sur la côte, au nord du pays.",
-     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "source": "https://www.sorosoro.org/le-manjak/",
      "pas_avec": [
-      1
+      1,
+      68
      ]
     },
     {
@@ -8876,7 +10184,7 @@
       "Bignona"
      ],
      "info": "On parle aussi manjak à Mandina Manjaque et à Mpack.",
-     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "source": "https://au-senegal.com/parc-national-de-basse-casamance,2860.html",
      "pas_avec": []
     },
     {
@@ -8891,7 +10199,8 @@
      ],
      "info": "En Gambie, on écrit Prera.",
      "source": "https://fr.wikipedia.org/wiki/Manjaques",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 16,
@@ -8907,7 +10216,8 @@
      "source": "https://fr.wikipedia.org/wiki/Manjaques",
      "pas_avec": [
       30
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 17,
@@ -8921,7 +10231,8 @@
      ],
      "info": "On l'écrit aussi comme ça en Gambie.",
      "source": "https://fr.wikipedia.org/wiki/Manjaques",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 18,
@@ -8935,7 +10246,8 @@
      ],
      "info": "Un seul petit « i » de différence.",
      "source": "https://fr.wikipedia.org/wiki/Manjaques",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 19,
@@ -8951,7 +10263,8 @@
      "source": "http://pagnific.com/le-manjak-pagne-tisse-du-peuple-manjak",
      "pas_avec": [
       39
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 20,
@@ -8965,9 +10278,7 @@
      ],
      "info": "Les bandes sont étroites et tissées à la main.",
      "source": "https://fullmoonafrica.org/blog/createurs-mode-casamance",
-     "pas_avec": [
-      41
-     ]
+     "pas_avec": []
     },
     {
      "n": 21,
@@ -8981,7 +10292,9 @@
      ],
      "info": "« Sëru » veut dire pagne en wolof.",
      "source": "https://kaolackcreations.com/index.php/2019/11/16/les-tissus-africains-on-en-parle-le-pagne-mandjak/",
-     "pas_avec": []
+     "pas_avec": [
+      64
+     ]
     },
     {
      "n": 22,
@@ -8997,7 +10310,8 @@
      "source": "https://en.wikipedia.org/wiki/Manjak_people",
      "pas_avec": [
       23
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 23,
@@ -9010,10 +10324,8 @@
       "Le maître du feu"
      ],
      "info": "D'autres rois manjaks reconnaissaient son autorité.",
-     "source": "http://ceas.iscte.pt/etnografica/docs/vol_06/N1/Vol_vi_N1_93-112.pdf",
-     "pas_avec": [
-      22
-     ]
+     "source": "https://repositorio.iscte-iul.pt/bitstream/10071/6214/1/Vol_vi_N1_93-112.pdf",
+     "pas_avec": []
     },
     {
      "n": 24,
@@ -9026,7 +10338,7 @@
       "Un danseur masqué"
      ],
      "info": "Le mot s'utilise encore en Guinée-Bissau.",
-     "source": "http://ceas.iscte.pt/etnografica/docs/vol_06/N1/Vol_vi_N1_93-112.pdf",
+     "source": "https://repositorio.iscte-iul.pt/bitstream/10071/6214/1/Vol_vi_N1_93-112.pdf",
      "pas_avec": []
     },
     {
@@ -9043,7 +10355,8 @@
      "source": "https://en.wikipedia.org/wiki/Pecixe",
      "pas_avec": [
       49
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 26,
@@ -9059,7 +10372,8 @@
      "source": "https://en.wikipedia.org/wiki/Manjak_people",
      "pas_avec": [
       10
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 27,
@@ -9073,7 +10387,8 @@
      ],
      "info": "On les appelle « pitchap ».",
      "source": "https://en.wikipedia.org/wiki/Manjak_people",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 28,
@@ -9086,7 +10401,7 @@
       "Les Haoussas"
      ],
      "info": "Les Papels aussi parlent une langue proche.",
-     "source": "http://ceas.iscte.pt/etnografica/docs/vol_06/N1/Vol_vi_N1_93-112.pdf",
+     "source": "https://repositorio.iscte-iul.pt/bitstream/10071/6214/1/Vol_vi_N1_93-112.pdf",
      "pas_avec": []
     },
     {
@@ -9100,9 +10415,11 @@
       "Souleymane Cissé"
      ],
      "info": "Son film a gagné le grand prix du FESPACO en 2017.",
-     "source": "https://fr.wikipedia.org/wiki/Manjaques",
+     "source": "https://imagesfrancophones.org/actualites/alain-gomis-et-le-fespaco-une-fierte-inoubliable-1703",
      "pas_avec": [
-      45
+      5,
+      45,
+      67
      ]
     },
     {
@@ -9120,7 +10437,8 @@
      "pas_avec": [
       16,
       44
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 31,
@@ -9133,7 +10451,7 @@
       "Kwame Nkrumah"
      ],
      "info": "Il a été tué en janvier 1973, quelques mois avant l'indépendance.",
-     "source": "https://fr.wikipedia.org/wiki/Amílcar_Cabral",
+     "source": "https://www.universalis.fr/encyclopedie/amilcar-cabral/",
      "pas_avec": [
       1,
       32
@@ -9150,7 +10468,7 @@
       "En 1990"
      ],
      "info": "C'était le 24 septembre.",
-     "source": "https://uniogbis.unmissions.org/en/main-data",
+     "source": "https://www.quest-journal.net/shikanda/topicalities/rel%20bk%20for%20web/e.pdf",
      "pas_avec": [
       1,
       31
@@ -9167,7 +10485,7 @@
       "L'arabe"
      ],
      "info": "Dans la rue, on entend surtout le créole.",
-     "source": "https://fr.wikipedia.org/wiki/Guinée-Bissau",
+     "source": "https://www.universalis.fr/encyclopedie/guinee-bissau/3-chronologie-contemporaine/",
      "pas_avec": [
       1,
       3
@@ -9184,10 +10502,10 @@
       "Les cheminots"
      ],
      "info": "La police a tiré sur eux. Beaucoup de ces dockers étaient manjaks.",
-     "source": "https://en.wikipedia.org/wiki/Manjak_people",
+     "source": "https://www.universalis.fr/encyclopedie/amilcar-cabral/",
      "pas_avec": [
-      35,
-      40
+      40,
+      66
      ]
     },
     {
@@ -9206,7 +10524,8 @@
       1,
       34,
       40
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 36,
@@ -9222,7 +10541,8 @@
      "source": "https://fr.wikipedia.org/wiki/Manjaques",
      "pas_avec": [
       5
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 37,
@@ -9236,7 +10556,8 @@
      ],
      "info": "Un même nom, deux écritures.",
      "source": "https://fr.wikipedia.org/wiki/Manjaques",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 38,
@@ -9250,7 +10571,8 @@
      ],
      "info": "Un même nom, trois écritures.",
      "source": "https://fr.wikipedia.org/wiki/Manjaques",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 39,
@@ -9266,7 +10588,8 @@
      "source": "http://pagnific.com/le-manjak-pagne-tisse-du-peuple-manjak",
      "pas_avec": [
       19
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 40,
@@ -9281,8 +10604,7 @@
      "info": "Il a la forme d'un grand poing noir.",
      "source": "https://www.atlasobscura.com/places/hand-of-timba",
      "pas_avec": [
-      34,
-      35
+      34
      ]
     },
     {
@@ -9299,7 +10621,8 @@
      "source": "https://marketplace.anka.africa/article/pme-002-woven-cotton-manjak-loincloth-160-140-cm-manjak-fabric-multicolour/EASMB3E",
      "pas_avec": [
       20
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 42,
@@ -9341,9 +10664,7 @@
      ],
      "info": "Il a été président de 2014 à 2020.",
      "source": "https://www.rtp.pt/noticias/mundo/ex-pr-da-guine-bissau-jose-mario-vaz-adere-ao-movimento-para-a-alternancia-democratica_n1434755",
-     "pas_avec": [
-      30
-     ]
+     "pas_avec": []
     },
     {
      "n": 45,
@@ -9356,7 +10677,7 @@
       "Dix fois"
      ],
      "info": "Pour « Tey » en 2013 et « Félicité » en 2017.",
-     "source": "https://seneplus.com/node/98019",
+     "source": "https://imagesfrancophones.org/actualites/alain-gomis-et-le-fespaco-une-fierte-inoubliable-1703",
      "pas_avec": [
       5,
       29
@@ -9373,10 +10694,9 @@
       "Le Bayern Munich"
      ],
      "info": "Il était le gardien de but de l'équipe.",
-     "source": "https://fr.wikipedia.org/wiki/Édouard_Mendy",
+     "source": "https://africacheck.org/fr/fact-checks/meta-programme-fact-checks/football-edouard-mendy-nest-pas-le-premier-gardien-africain",
      "pas_avec": [
-      6,
-      7
+      6
      ]
     },
     {
@@ -9390,7 +10710,7 @@
       "À Lisbonne"
      ],
      "info": "L'armée coloniale avait détruit sa cour.",
-     "source": "http://ceas.iscte.pt/etnografica/docs/vol_06/N1/Vol_vi_N1_93-112.pdf",
+     "source": "https://repositorio.iscte-iul.pt/bitstream/10071/6214/1/Vol_vi_N1_93-112.pdf",
      "pas_avec": []
     },
     {
@@ -9404,7 +10724,7 @@
       "Une fête de pêche"
      ],
      "info": "Près des palais, on groupe les statues par lignée.",
-     "source": "http://ceas.iscte.pt/etnografica/docs/vol_06/N1/Vol_vi_N1_93-112.pdf",
+     "source": "https://repositorio.iscte-iul.pt/bitstream/10071/6214/1/Vol_vi_N1_93-112.pdf",
      "pas_avec": []
     },
     {
@@ -9421,7 +10741,8 @@
      "source": "https://en.wikipedia.org/wiki/Pecixe",
      "pas_avec": [
       25
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 50,
@@ -9434,8 +10755,290 @@
       "Les langues berbères"
      ],
      "info": "Le diola et le balante sont aussi dans ce groupe.",
-     "source": "http://ceas.iscte.pt/etnografica/docs/vol_06/N1/Vol_vi_N1_93-112.pdf",
+     "source": "https://repositorio.iscte-iul.pt/bitstream/10071/6214/1/Vol_vi_N1_93-112.pdf",
      "pas_avec": []
+    },
+    {
+     "n": 51,
+     "niveau": "Facile",
+     "q": "Quelle boisson les Manjaks récoltent-ils sur les palmiers ?",
+     "bonne": "Le vin de palme",
+     "fausses": [
+      "Le café",
+      "Le thé",
+      "Le lait"
+     ],
+     "info": "Il est aussi offert lors des cérémonies.",
+     "source": "https://www.quest-journal.net/shikanda/topicalities/rel%20bk%20for%20web/e.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 52,
+     "niveau": "Facile",
+     "q": "Quel océan se trouve à l'ouest du pays manjak ?",
+     "bonne": "L'océan Atlantique",
+     "fausses": [
+      "L'océan Indien",
+      "L'océan Pacifique",
+      "L'océan Arctique"
+     ],
+     "info": "Le pays manjak est entre deux fleuves et la mer.",
+     "source": "https://www.quest-journal.net/shikanda/topicalities/rel%20bk%20for%20web/e.pdf",
+     "pas_avec": [
+      68
+     ]
+    },
+    {
+     "n": 53,
+     "niveau": "Moyen",
+     "q": "Comment les Wolofs appellent-ils souvent les Manjaks ?",
+     "bonne": "Njaago",
+     "fausses": [
+      "Toubab",
+      "Lébou",
+      "Serahulé"
+     ],
+     "info": "Cela viendrait de « man njaago », « moi, je suis manjak ».",
+     "source": "https://www.seneweb.com/fr/news/Societe/les-njaago-dans-la-nasse-wolof-la-stigmatisation-joyeuse_n_18041.html",
+     "pas_avec": [
+      64
+     ]
+    },
+    {
+     "n": 54,
+     "niveau": "Moyen",
+     "q": "Dans la danse manjak, où vont les pieds et les mains ?",
+     "bonne": "Vers le bas",
+     "fausses": [
+      "Vers le ciel",
+      "Derrière le dos",
+      "Vers le soleil"
+     ],
+     "info": "C'est un signe d'humilité, explique un Manjak de Dakar.",
+     "source": "https://www.seneweb.com/fr/news/Societe/les-njaago-dans-la-nasse-wolof-la-stigmatisation-joyeuse_n_18041.html",
+     "pas_avec": []
+    },
+    {
+     "n": 55,
+     "niveau": "Moyen",
+     "q": "Autrefois, qui filait le coton des pagnes manjaks ?",
+     "bonne": "Les femmes",
+     "fausses": [
+      "Les rois",
+      "Les soldats",
+      "Les pêcheurs"
+     ],
+     "info": "Les hommes, eux, tissaient.",
+     "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
+     "pas_avec": [
+      9,
+      11,
+      65
+     ]
+    },
+    {
+     "n": 56,
+     "niveau": "Moyen",
+     "q": "Autrefois, à quoi les pagnes tissés servaient-ils aussi ?",
+     "bonne": "De monnaie d'échange",
+     "fausses": [
+      "De voiles de bateau",
+      "De papier",
+      "De filets de pêche"
+     ],
+     "info": "On les troquait contre d'autres marchandises.",
+     "source": "https://au-senegal.com/pagnes-panos-les-etoffes-magnetiques-des-mandjak,1622.html",
+     "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Moyen",
+     "q": "Chez les Manjaks, qu'est-ce qu'un « napene » ?",
+     "bonne": "Un devin et guérisseur",
+     "fausses": [
+      "Un marchand de tissu",
+      "Un chef de pirogue",
+      "Un joueur de tambour"
+     ],
+     "info": "Il devient napene après une initiation.",
+     "source": "https://repositorio.iscte-iul.pt/bitstream/10071/6216/1/article_71705.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 58,
+     "niveau": "Moyen",
+     "q": "Où se passe l'initiation des garçons manjaks ?",
+     "bonne": "Dans un bois sacré",
+     "fausses": [
+      "Sur une plage",
+      "Dans un marché",
+      "Au sommet d'une montagne"
+     ],
+     "info": "Seuls les hommes initiés peuvent y entrer.",
+     "source": "https://www.quest-journal.net/shikanda/topicalities/rel%20bk%20for%20web/e.pdf",
+     "pas_avec": [
+      11,
+      61
+     ]
+    },
+    {
+     "n": 59,
+     "niveau": "Moyen",
+     "q": "Près de quelle ville française trouve-t-on une communauté manjak très active ?",
+     "bonne": "Le Havre",
+     "fausses": [
+      "Nice",
+      "Grenoble",
+      "Perpignan"
+     ],
+     "info": "Beaucoup de Manjaks vivent aussi au Sénégal et en Gambie.",
+     "source": "https://www.sorosoro.org/le-manjak/",
+     "pas_avec": [
+      12
+     ]
+    },
+    {
+     "n": 60,
+     "niveau": "Moyen",
+     "q": "Quelle noix récolte-t-on dans les vergers manjaks ?",
+     "bonne": "La noix de cajou",
+     "fausses": [
+      "La noisette",
+      "La châtaigne",
+      "La pistache"
+     ],
+     "info": "On en fait aussi une boisson.",
+     "source": "https://www.quest-journal.net/shikanda/topicalities/rel%20bk%20for%20web/e.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 61,
+     "niveau": "Rare",
+     "q": "Tous les combien de temps a lieu l'initiation dans un bois sacré manjak ?",
+     "bonne": "Environ tous les 20 ans",
+     "fausses": [
+      "Tous les mois",
+      "Tous les 3 ans",
+      "Tous les 100 ans"
+     ],
+     "info": "Des jeunes reviennent même de France pour y participer.",
+     "source": "https://www.quest-journal.net/shikanda/topicalities/rel%20bk%20for%20web/e.pdf",
+     "pas_avec": [
+      12,
+      58
+     ]
+    },
+    {
+     "n": 62,
+     "niveau": "Rare",
+     "q": "Que veut dire « Nasin Batsi », le nom de Dieu en manjak ?",
+     "bonne": "Le roi du ciel",
+     "fausses": [
+      "Le père du riz",
+      "Le maître du feu",
+      "L'ami des hommes"
+     ],
+     "info": "D'autres esprits sont honorés dans chaque village.",
+     "source": "https://www.quest-journal.net/shikanda/topicalities/rel%20bk%20for%20web/e.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 63,
+     "niveau": "Rare",
+     "q": "Dans la tradition manjak, que vient faire « Cassara » une fois par an ?",
+     "bonne": "Chasser les sorciers",
+     "fausses": [
+      "Compter les vaches",
+      "Bénir les bateaux",
+      "Choisir le roi"
+     ],
+     "info": "C'est le messager de Dieu. Il vient en avril.",
+     "source": "https://www.quest-journal.net/shikanda/topicalities/rel%20bk%20for%20web/e.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 64,
+     "niveau": "Rare",
+     "q": "Comment dit-on « pagne tissé » en langue manjak ?",
+     "bonne": "Bëlénj",
+     "fausses": [
+      "Kente",
+      "Bogolan",
+      "Faso dan fani"
+     ],
+     "info": "Les Wolofs disent « sëru njaago ».",
+     "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
+     "pas_avec": [
+      21,
+      53
+     ]
+    },
+    {
+     "n": 65,
+     "niveau": "Rare",
+     "q": "Pour un pagne funéraire, que veut-on éviter selon la croyance ?",
+     "bonne": "Un nombre impair de bandes",
+     "fausses": [
+      "Le fil de coton",
+      "La couleur blanche",
+      "Un dessin en losange"
+     ],
+     "info": "On croit que cela rendrait malades des femmes de son clan.",
+     "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
+     "pas_avec": [
+      55
+     ]
+    },
+    {
+     "n": 66,
+     "niveau": "Rare",
+     "q": "Quel jour de 1959 les dockers de Pidjiguiti ont-ils été attaqués, à Bissau ?",
+     "bonne": "Le 3 août",
+     "fausses": [
+      "Le 1er janvier",
+      "Le 14 février",
+      "Le 25 décembre"
+     ],
+     "info": "Cinquante dockers ont été tués.",
+     "source": "https://afriquexxi.info/Amilcar-Cabral-le-militant-arme",
+     "pas_avec": [
+      34
+     ]
+    },
+    {
+     "n": 67,
+     "niveau": "Rare",
+     "q": "Dans quel film d'Alain Gomis, sorti en 2026, entend-on parler manjak ?",
+     "bonne": "Dao",
+     "fausses": [
+      "Tey",
+      "Félicité",
+      "Andalucia"
+     ],
+     "info": "Une partie se passe en Guinée-Bissau, au pays de son père.",
+     "source": "https://medias.unifrance.org/medias/164/180/308388/presse/dao-carpeta-de-prensa-frances.pdf",
+     "pas_avec": [
+      5,
+      29
+     ]
+    },
+    {
+     "n": 68,
+     "niveau": "Rare",
+     "q": "Entre quels fleuves se trouve le pays manjak ?",
+     "bonne": "Le Cacheu et le Mansoa",
+     "fausses": [
+      "Le Sénégal et le Niger",
+      "Le Congo et l'Oubangui",
+      "La Volta et le Mono"
+     ],
+     "info": "C'est au nord-ouest de la Guinée-Bissau.",
+     "source": "https://www.quest-journal.net/shikanda/topicalities/rel%20bk%20for%20web/e.pdf",
+     "pas_avec": [
+      1,
+      13,
+      52
+     ]
     }
    ]
   }
