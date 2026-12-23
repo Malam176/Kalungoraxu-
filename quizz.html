@@ -143,9 +143,12 @@
         #annonce h1 { margin-bottom: 8px; }
         @media (min-width: 560px) { #peuples { grid-template-columns: 1fr 1fr 1fr; } .pile.deux { grid-template-columns: 1fr 1fr; } main { padding-top: 32px; } }
         @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+        /* Affiché dans la page d'attente du chat : pas de liens vers l'accueil, la personne est déjà dans la file */
+    .integre header, .integre a.bouton[href="/"] { display: none !important; }
     </style>
 </head>
 <body>
+<script>if (window.self !== window.top) document.documentElement.classList.add("integre");</script>
 <div id="cadre"><div id="page">
     <header><div class="colonne">
         <img src="/icons/apple-touch-icon.png" alt="" width="40" height="40">

@@ -648,6 +648,9 @@
   .pr-1 {
     padding-right: var(--spacing);
   }
+  .pb-3 {
+    padding-bottom: calc(var(--spacing) * 3);
+  }
   .text-center {
     text-align: center;
   }
