@@ -37,14 +37,14 @@
 "n": 3
 },
 {
-"q": "How many heads did the snake Bida have, according to legend?",
+"q": "In several griot stories, how many heads does the snake Bida have?",
 "bonne": "Seven",
 "fausses": [
-"One",
-"Three",
-"Twelve"
+"Two",
+"Twenty",
+"A hundred"
 ],
-"info": "Several griot stories tell of a seven-headed snake.",
+"info": "Other versions of the legend tell it differently.",
 "n": 4
 },
 {
@@ -302,7 +302,7 @@
 },
 {
 "q": "How old are the oldest stone villages of Tichitt, in Mauritania?",
-"bonne": "More than 3,500 years",
+"bonne": "More than 3,000 years",
 "fausses": [
 "About 500 years",
 "About 1,000 years",
@@ -389,12 +389,12 @@
 "n": 35
 },
 {
-"q": "Which modern country took the name of the Soninke empire of Ghana?",
-"bonne": "The former Gold Coast",
+"q": "What was the former name of the country that took the name of the Ghana Empire?",
+"bonne": "The Gold Coast",
 "fausses": [
-"The former Upper Volta",
-"The former Dahomey",
-"The former French Sudan"
+"Upper Volta",
+"Dahomey",
+"French Sudan"
 ],
 "info": "It was in 1957, with Kwame Nkrumah. The country is not in the same place as the empire.",
 "n": 36
@@ -638,7 +638,7 @@
 "The richest merchant",
 "The head of the army"
 ],
-"info": "In 1061, King Bassi was succeeded in this way by his nephew.",
+"info": "King Bassi was succeeded in this way by his nephew, in the middle of the century.",
 "n": 58
 }
 ]
@@ -1028,7 +1028,7 @@
 "25 and 30",
 "40 and 45"
 ],
-"info": "It was in 1990. They drew the letters after school.",
+"info": "It was in 1989. They drew the letters after school.",
 "n": 35
 },
 {
@@ -1239,6 +1239,28 @@
 ],
 "info": "Fulani herds find grass there.",
 "n": 54
+},
+{
+"q": "During the shar'o ceremony, what must young Fulani men prove?",
+"bonne": "That they can bear pain",
+"fausses": [
+"That they run fast",
+"That they sing in tune",
+"That they can swim"
+],
+"info": "Showing pain is not allowed.",
+"n": 55
+},
+{
+"q": "At the koowgal, what does the father of a Fulani bride give the groom?",
+"bonne": "An animal from his herd",
+"fausses": [
+"A gold sword",
+"A cotton field",
+"An old book"
+],
+"info": "This ceremony is part of the wedding.",
+"n": 56
 }
 ]
 },
@@ -1557,11 +1579,11 @@
 "q": "About what share of Malians speak Bambara?",
 "bonne": "80%",
 "fausses": [
-"20%",
-"40%",
-"55%"
+"5%",
+"15%",
+"30%"
 ],
-"info": "For many, it is not their first language.",
+"info": "This figure includes those for whom it is not the first language.",
 "n": 29
 },
 {
@@ -2215,7 +2237,7 @@
 "Man",
 "San-Pédro"
 ],
-"info": "The town already existed. They made it a great market and a religious centre.",
+"info": "They made it a great market and a religious centre.",
 "n": 26
 },
 {
@@ -2263,7 +2285,7 @@
 "n": 30
 },
 {
-"q": "What is the religion of the Dyula?",
+"q": "What is the religion of most Dyula people?",
 "bonne": "Islam",
 "fausses": [
 "Buddhism",
@@ -2624,6 +2646,28 @@
 ],
 "info": "The names of the days of the week also come from Arabic.",
 "n": 63
+},
+{
+"q": "What does a Dyula family often eat in the morning?",
+"bonne": "Cereal porridge",
+"fausses": [
+"Honey pancakes",
+"Raw fish",
+"A cheese omelette"
+],
+"info": "It is made from corn, rice or millet.",
+"n": 64
+},
+{
+"q": "How many days after birth is a Dyula baby given a name?",
+"bonne": "Seven",
+"fausses": [
+"One",
+"Thirty",
+"A hundred"
+],
+"info": "A small ceremony is held that day.",
+"n": 65
 }
 ]
 },
@@ -2730,14 +2774,14 @@
 "n": 9
 },
 {
-"q": "In which country was a throne of Adandozan kept for 200 years?",
+"q": "In which country did a throne given by King Adandozan burn in 2018?",
 "bonne": "Brazil",
 "fausses": [
 "France",
 "Portugal",
 "Cuba"
 ],
-"info": "It burned in 2018 in the fire at the National Museum in Rio.",
+"info": "It was in the fire at the National Museum in Rio.",
 "n": 10
 },
 {
@@ -2763,14 +2807,14 @@
 "n": 12
 },
 {
-"q": "Who was Tassi Hangbé?",
+"q": "According to tradition, who was Tassi Hangbé?",
 "bonne": "The twin sister of King Akaba",
 "fausses": [
 "The mother of Behanzin",
 "A priestess from Ouidah",
 "The wife of Ghezo"
 ],
-"info": "She ruled the kingdom for about three years after her brother's death.",
+"info": "She is said to have ruled after her brother's death. Her reign is still debated.",
 "n": 13
 },
 {
@@ -2847,7 +2891,7 @@
 "The Ashanti Empire",
 "The Jolof Empire"
 ],
-"info": "Ghezo put an end to it in 1823.",
+"info": "King Ghezo put an end to it in the 19th century.",
 "n": 20
 },
 {
@@ -2873,14 +2917,14 @@
 "n": 22
 },
 {
-"q": "Which slow but patient animal is linked to King Akaba?",
+"q": "In King Akaba's motto, which animal slowly reaches the top of the tall tree?",
 "bonne": "The chameleon",
 "fausses": [
 "The tortoise",
 "The snail",
 "The python"
 ],
-"info": "The idea: slowly, the chameleon reaches the top of the tall tree.",
+"info": "It is a call for patience.",
 "n": 23
 },
 {
@@ -2979,7 +3023,7 @@
 "Legba",
 "Aziza"
 ],
-"info": "Her worship came to Ouidah from Ghana.",
+"info": "She is honoured in several countries along the coast.",
 "n": 32
 },
 {
@@ -3155,7 +3199,7 @@
 "A fishermen's song",
 "A white fish"
 ],
-"info": "A farmer is said to have shouted it on seeing Europeans arrive.",
+"info": "A farmer is said to have shouted this when he saw Europeans arrive. It is an oral tradition.",
 "n": 48
 },
 {
@@ -3373,14 +3417,14 @@
 "n": 14
 },
 {
-"q": "What is the traditional trade of the tëgg?",
-"bonne": "Blacksmith and jeweller",
+"q": "What do the tëgg traditionally make?",
+"bonne": "Jewellery",
 "fausses": [
-"Weaver",
-"Leatherworker",
-"Wood carver"
+"Fishing nets",
+"Baskets",
+"Canoes"
 ],
-"info": "The Laobe work wood and the wuude work leather.",
+"info": "The trade is passed on in the same families.",
 "n": 15
 },
 {
@@ -3659,7 +3703,7 @@
 "n": 40
 },
 {
-"q": "Lat Dior compared himself to a bow that can be bent. What can it not be?",
+"q": "According to tradition, Lat Dior compared himself to a bow that can be bent. What can it not be?",
 "bonne": "Broken",
 "fausses": [
 "Sold",
@@ -3703,14 +3747,14 @@
 "n": 44
 },
 {
-"q": "In 1521, on which island did Wolof people revolt against slavery?",
-"bonne": "Santo Domingo (Hispaniola)",
+"q": "In 1521, on which Caribbean island did Wolof people revolt against slavery?",
+"bonne": "Hispaniola",
 "fausses": [
-"Goree",
-"Madagascar",
-"Zanzibar"
+"Jamaica",
+"Barbados",
+"Cuba"
 ],
-"info": "It is the first known slave revolt in the Americas.",
+"info": "It is the first known revolt of enslaved Africans in the Americas. The island is now Haiti and the Dominican Republic.",
 "n": 45
 },
 {
@@ -3780,14 +3824,14 @@
 "n": 51
 },
 {
-"q": "How old was Lat Dior when he became damel?",
-"bonne": "20",
+"q": "About how old was Lat Dior when he became damel?",
+"bonne": "About 20",
 "fausses": [
 "8",
 "45",
 "70"
 ],
-"info": "He was born in 1842 and enthroned in 1862.",
+"info": "He was born around 1842 and took power in the early 1860s.",
 "n": 52
 },
 {
@@ -3855,6 +3899,28 @@
 ],
 "info": "He offers to sell him something! The Wolof are known as great traders.",
 "n": 58
+},
+{
+"q": "Why do many Wolof families keep a sheep at home?",
+"bonne": "To turn away the evil eye",
+"fausses": [
+"To guard the house",
+"To sell its wool",
+"To wake up the children"
+],
+"info": "People believe the evil eye falls on the animal instead of the family.",
+"n": 59
+},
+{
+"q": "In Wolof wrestling, when has a wrestler lost?",
+"bonne": "When his back touches the ground",
+"fausses": [
+"When he laughs",
+"When he loses his necklace",
+"When night falls"
+],
+"info": "In Wolof, this sport is called làmb.",
+"n": 60
 }
 ]
 },
@@ -4500,7 +4566,7 @@
 "n": 58
 },
 {
-"q": "Which Gambian town has a Kankurang museum and festival?",
+"q": "Which Gambian town holds a Kankurang festival?",
 "bonne": "Janjanbureh",
 "fausses": [
 "Banjul",
@@ -4806,6 +4872,17 @@
 ],
 "info": "This song gave people courage.",
 "n": 86
+},
+{
+"q": "Besides Casamance, in which town in Senegal does the Kankurang also appear?",
+"bonne": "Mbour",
+"fausses": [
+"Saint-Louis",
+"Matam",
+"Touba"
+],
+"info": "It is a coastal town south of Dakar.",
+"n": 87
 }
 ]
 },
@@ -5540,13 +5617,13 @@
 },
 {
 "q": "Which peoples are said to come from Maan and Debo, the younger sisters of Aguene and Diambogne?",
-"bonne": "The Lebou and the Fulani",
+"bonne": "The Lebou and the Halpulaar",
 "fausses": [
 "The Zulu and the Xhosa",
 "The Fon and the Yoruba",
 "The Mossi and the Dogon"
 ],
-"info": "This is what tradition says.",
+"info": "This is what tradition says. “Halpulaar” means a speaker of Pulaar, the Fulani language.",
 "n": 67
 }
 ]
@@ -5731,7 +5808,7 @@
 "n": 16
 },
 {
-"q": "What do the Jola call themselves?",
+"q": "What name do some Jola people give themselves?",
 "bonne": "Ajamaat",
 "fausses": [
 "Haalpulaar",
@@ -5874,7 +5951,7 @@
 "n": 29
 },
 {
-"q": "What are the Jola also called in Guinea-Bissau?",
+"q": "Which Jola group lives in Guinea-Bissau?",
 "bonne": "The Floup",
 "fausses": [
 "The Bijago",
@@ -6024,7 +6101,7 @@
 "Kangaba",
 "Tukar"
 ],
-"info": "It lies east of Oussouye.",
+"info": "The skill is passed down from mother to daughter.",
 "n": 43
 },
 {
@@ -6086,11 +6163,11 @@
 "q": "In the legend of the two sisters, who is the ancestor of the Jola?",
 "bonne": "Aguene",
 "fausses": [
-"Diambogne",
 "Yennenga",
-"Abla Pokou"
+"Abla Pokou",
+"Sogolon"
 ],
-"info": "Diambogne is said to be that of the Serer.",
+"info": "Diambogne, her sister in the version told in Senegal, is said to be that of the Serer.",
 "n": 49
 },
 {
@@ -6193,18 +6270,18 @@
 "n": 58
 },
 {
-"q": "In which French town did a soldier from Mlomp discover houses with an upper floor?",
-"bonne": "Toulon",
+"q": "In Mlomp, who brought back the idea of houses with an upper floor?",
+"bonne": "A soldier back from France",
 "fausses": [
-"Lille",
-"Strasbourg",
-"Bordeaux"
+"A Portuguese sailor",
+"A king of Mali",
+"An architect from Dakar"
 ],
 "info": "Back home, he built one out of earth.",
 "n": 59
 },
 {
-"q": "Who was Sibet Diedhiou, who died in 1976?",
+"q": "In Jola tradition, who was Sibet?",
 "bonne": "A queen of the Floup",
 "fausses": [
 "A wrestling champion",
@@ -6716,13 +6793,13 @@
 },
 {
 "q": "What political record does Jose Mario Vaz hold in Guinea-Bissau?",
-"bonne": "First elected president to finish his term",
+"bonne": "First president to finish his term",
 "fausses": [
 "Youngest president in Africa",
 "President elected seven times",
 "First king to become president"
 ],
-"info": "He was president from 2014 to 2020.",
+"info": "He was elected in 2014.",
 "n": 44
 },
 {
@@ -6825,14 +6902,14 @@
 "n": 53
 },
 {
-"q": "In Manjak dance, where do the feet and hands go?",
-"bonne": "Downwards",
+"q": "In Manjak dance, where do the feet and hands go, as a sign of humility?",
+"bonne": "Towards the ground",
 "fausses": [
 "Towards the sky",
-"Behind the back",
-"Towards the sun"
+"Towards the sun",
+"Towards the king"
 ],
-"info": "It is a sign of humility, explains a Manjak man from Dakar.",
+"info": "This is how a Manjak man from Dakar explains it.",
 "n": 54
 },
 {
@@ -6880,7 +6957,7 @@
 "n": 58
 },
 {
-"q": "Near which French city is there a very active Manjak community?",
+"q": "Around which French city is there an active Manjak community?",
 "bonne": "Le Havre",
 "fausses": [
 "Nice",
@@ -6964,7 +7041,7 @@
 "14 February",
 "25 December"
 ],
-"info": "Fifty dockworkers were killed.",
+"info": "The death toll varies between sources, from 25 to 50.",
 "n": 66
 },
 {
@@ -6988,6 +7065,39 @@
 ],
 "info": "It is in north-western Guinea-Bissau.",
 "n": 68
+},
+{
+"q": "Besides Senegal, to which small neighbouring country have many Manjak people moved?",
+"bonne": "The Gambia",
+"fausses": [
+"Togo",
+"Benin",
+"Rwanda"
+],
+"info": "They come from the coast of Guinea-Bissau.",
+"n": 69
+},
+{
+"q": "In which part of Africa is Guinea-Bissau, the home country of the Manjak?",
+"bonne": "West Africa",
+"fausses": [
+"North Africa",
+"East Africa",
+"Southern Africa"
+],
+"info": "The country was a Portuguese colony.",
+"n": 70
+},
+{
+"q": "What is the kasara among the Manjak?",
+"bonne": "A cult against witchcraft",
+"fausses": [
+"A wedding dance",
+"A rice dish",
+"A loom"
+],
+"info": "Its priests are often women.",
+"n": 71
 }
 ]
 },
@@ -7204,12 +7314,12 @@
 "n": 19
 },
 {
-"q": "Where does the word “balafon” come from?",
-"bonne": "From Malinke, “bala player”",
+"q": "Which language does the word “balafon” come from?",
+"bonne": "Malinke",
 "fausses": [
-"From French, “ball” and “sound”",
-"From Portuguese, “singing wood”",
-"From Arabic, “great music”"
+"French",
+"Portuguese",
+"Arabic"
 ],
 "info": "“Bala” is the name of the instrument.",
 "n": 20
@@ -7376,7 +7486,7 @@
 "Abomey",
 "Kong"
 ],
-"info": "It is most often placed in today's Guinea.",
+"info": "Tradition places it in Guinea. Historians still debate it.",
 "n": 35
 },
 {
@@ -7435,7 +7545,7 @@
 "n": 40
 },
 {
-"q": "What is the name of the kora record released in Mali in 1970?",
+"q": "What is the name of the famous kora record made in Mali in 1970?",
 "bonne": "“Cordes anciennes”",
 "fausses": [
 "“Nuits de Bamako”",
@@ -7512,7 +7622,7 @@
 "n": 47
 },
 {
-"q": "Which Malinke djembe master played with Les Ballets Africains from 1959 to 1985?",
+"q": "Which Malinke djembe master was a soloist with Les Ballets Africains of Guinea?",
 "bonne": "Famoudou Konate",
 "fausses": [
 "Toumani Diabate",
@@ -7644,7 +7754,7 @@
 "n": 59
 },
 {
-"q": "How many lines can the epic of Sundiata sung by griots have?",
+"q": "How many lines do some versions of the epic of Sundiata have?",
 "bonne": "More than 3,000",
 "fausses": [
 "About 20",
@@ -7854,7 +7964,7 @@
 "Ndate Yalla of Waalo",
 "Makeda of Sheba"
 ],
-"info": "She ruled in the 16th century.",
+"info": "Her story is mostly known through tradition.",
 "n": 18
 },
 {
@@ -8034,40 +8144,40 @@
 "n": 34
 },
 {
-"q": "What was the name of Queen Amina's mother, also a ruler?",
+"q": "According to tradition, what was the name of Queen Amina's mother?",
 "bonne": "Bakwa Turunku",
 "fausses": [
 "Daurama",
 "Magira",
 "Kandake"
 ],
-"info": "Her reign opened a period of expansion.",
+"info": "She too is said to have ruled Zazzau.",
 "n": 35
 },
 {
-"q": "How soon after taking power did Amina launch her first campaign?",
+"q": "According to tradition, how soon after taking power did Amina go to war?",
 "bonne": "Three months",
 "fausses": [
 "Ten years",
 "Twenty years",
 "One day"
 ],
-"info": "She asked the warriors to resharpen their weapons.",
+"info": "She is said to have asked the warriors to resharpen their weapons.",
 "n": 36
 },
 {
-"q": "What title did Amina receive at the age of 16?",
+"q": "According to tradition, what title did Amina receive at the age of 16?",
 "bonne": "Magajiya, heir to the throne",
 "fausses": [
 "Sarki, the king",
 "Waziri, the minister",
 "Imam, the religious leader"
 ],
-"info": "She became queen much later, around 1576.",
+"info": "She became queen much later.",
 "n": 37
 },
 {
-"q": "Which crop did Queen Amina encourage?",
+"q": "According to tradition, which crop did Queen Amina encourage?",
 "bonne": "The kola nut",
 "fausses": [
 "Cocoa",
@@ -8424,7 +8534,7 @@
 "n": 19
 },
 {
-"q": "Which Yoruba deity is the messenger of the gods?",
+"q": "Which Yoruba god is the messenger of the other gods?",
 "bonne": "Eshu",
 "fausses": [
 "Ogun",
@@ -8600,7 +8710,7 @@
 "n": 35
 },
 {
-"q": "In which year were thirteen metal heads found in Ife?",
+"q": "In which year were the famous metal heads of Ife found?",
 "bonne": "1938",
 "fausses": [
 "1804",
@@ -8644,11 +8754,11 @@
 "n": 39
 },
 {
-"q": "According to tradition, how many sons of Oduduwa founded kingdoms?",
+"q": "In one version of the tradition, how many sons of Oduduwa founded kingdoms?",
 "bonne": "Sixteen",
 "fausses": [
 "Two",
-"Seven",
+"Thirty",
 "A hundred"
 ],
 "info": "More than fifty kings claim descent from them.",
@@ -8880,14 +8990,14 @@
 "n": 10
 },
 {
-"q": "Which novel made Igbo writer Chimamanda Ngozi Adichie famous?",
+"q": "What is the first novel by Igbo writer Chimamanda Ngozi Adichie?",
 "bonne": "Purple Hibiscus",
 "fausses": [
 "So Long a Letter",
 "The Dark Child",
 "The Money Order"
 ],
-"info": "It was her first novel, published in 2003.",
+"info": "It was published in 2003.",
 "n": 11
 },
 {
@@ -9391,14 +9501,14 @@
 "n": 6
 },
 {
-"q": "Which dance comes from the old Kongo dance “nkumba”?",
+"q": "According to UNESCO, which dance comes from the old Kongo dance “nkumba”?",
 "bonne": "Rumba",
 "fausses": [
 "Tango",
 "Waltz",
 "Flamenco"
 ],
-"info": "Congolese rumba has been listed by UNESCO since 2021.",
+"info": "“Nkumba” means “waist” in Kikongo.",
 "n": 7
 },
 {
@@ -9688,14 +9798,14 @@
 "n": 33
 },
 {
-"q": "From which river do followers of Simon Kimbangu take holy water?",
-"bonne": "The Kamba",
+"q": "To which holy place do followers of Simon Kimbangu go on pilgrimage?",
+"bonne": "Nkamba",
 "fausses": [
-"The Jordan",
-"The Volta",
-"The Kwanza"
+"Matadi",
+"Mbwila",
+"Cabinda"
 ],
-"info": "They go there on a yearly pilgrimage.",
+"info": "It is nicknamed the New Jerusalem.",
 "n": 34
 },
 {
@@ -9798,14 +9908,14 @@
 "n": 43
 },
 {
-"q": "What were the Kongo statues called “mintadi” for?",
-"bonne": "Standing in for an absent chief",
+"q": "Where were the stone Kongo statues called “mintadi” placed?",
+"bonne": "On chiefs' graves",
 "fausses": [
-"Scaring birds away",
-"Guarding grain",
-"Measuring time"
+"At the edge of fields",
+"On canoes",
+"In the middle of the market"
 ],
-"info": "They were made of stone or wood.",
+"info": "They kept the memory of the deceased alive.",
 "n": 44
 },
 {
@@ -10052,7 +10162,7 @@
 "A fruit salad",
 "A jam"
 ],
-"info": "It always features hot red pepper.",
+"info": "The best-known kind is red and hot.",
 "n": 16
 },
 {
@@ -10100,7 +10210,7 @@
 "n": 20
 },
 {
-"q": "Which city was the emperors' capital from 1632 to 1855?",
+"q": "Which city became the emperors' capital in the 17th century?",
 "bonne": "Gondar",
 "fausses": [
 "Harar",
@@ -10188,8 +10298,8 @@
 "n": 28
 },
 {
-"q": "Roughly how many fasting days are there in a devout Amhara's year?",
-"bonne": "Over 200",
+"q": "How many fasting days are there in a devout Amhara's year?",
+"bonne": "More than 150",
 "fausses": [
 "About 10",
 "About 40",
@@ -10287,14 +10397,14 @@
 "n": 37
 },
 {
-"q": "How many characters are in the old script behind Amharic writing?",
-"bonne": "256",
+"q": "In Amharic writing, what does each sign stand for?",
+"bonne": "A syllable",
 "fausses": [
-"26",
-"50",
-"1,000"
+"A whole word",
+"A number",
+"A colour"
 ],
-"info": "Each sign stands for a syllable.",
+"info": "This script comes from ancient Geez.",
 "n": 38
 },
 {
@@ -10397,7 +10507,7 @@
 "n": 47
 },
 {
-"q": "Which favourite animal of the emperor was given a tomb in Gondar?",
+"q": "According to tradition, which emperor's animal has a tomb in Gondar?",
 "bonne": "His horse",
 "fausses": [
 "His lion",
@@ -10508,7 +10618,7 @@
 "Safari",
 "Simba"
 ],
-"info": "“Asalaam Aleikhum” is used just as often.",
+"info": "The full form is “Hujambo”.",
 "n": 7
 },
 {
@@ -10556,7 +10666,7 @@
 "n": 11
 },
 {
-"q": "Which building stands at the centre of every Swahili town?",
+"q": "Which building has a central place in Swahili towns?",
 "bonne": "The mosque",
 "fausses": [
 "The lighthouse",
@@ -10717,7 +10827,7 @@
 "Mauritius",
 "Socotra"
 ],
-"info": "He had a palace built there in 1832.",
+"info": "The sultan moved there with his court.",
 "n": 26
 },
 {
@@ -10952,7 +11062,7 @@
 "n": 47
 },
 {
-"q": "Which country opened the first consulate in Zanzibar, in 1836?",
+"q": "Which country opened the first consulate in Zanzibar, in the 1830s?",
 "bonne": "The United States",
 "fausses": [
 "France",
@@ -11012,14 +11122,14 @@
 "n": 2
 },
 {
-"q": "Which animal is most precious to Somali nomads?",
+"q": "Which animal is the wealth of Somali nomads?",
 "bonne": "The camel",
 "fausses": [
 "The dog",
 "The pig",
 "The elephant"
 ],
-"info": "It represents wealth and health.",
+"info": "A wealthy family in the north may own several hundred.",
 "n": 3
 },
 {
@@ -11034,14 +11144,14 @@
 "n": 4
 },
 {
-"q": "Which is the great historic city on the Somali coast?",
+"q": "What is the capital of Somalia?",
 "bonne": "Mogadishu",
 "fausses": [
 "Nairobi",
 "Khartoum",
 "Kampala"
 ],
-"info": "It is also the capital of Somalia.",
+"info": "It is a very old city on the coast.",
 "n": 5
 },
 {
@@ -11189,7 +11299,7 @@
 },
 {
 "q": "What is the Somali name of Mogadishu?",
-"bonne": "Xamaar",
+"bonne": "Xamar",
 "fausses": [
 "Hargeisa",
 "Berbera",
@@ -11349,7 +11459,7 @@
 "Massawa",
 "Lagos"
 ],
-"info": "It already existed about 2,000 years ago.",
+"info": "Meat and hides are also shipped from this port.",
 "n": 33
 },
 {
@@ -11397,14 +11507,14 @@
 "n": 37
 },
 {
-"q": "What did Muhammad Abdille Hassan die of in December 1920?",
-"bonne": "Influenza",
+"q": "Where had Muhammad Abdille Hassan withdrawn to at the end of his life?",
+"bonne": "Eastern Ethiopia",
 "fausses": [
-"A snake bite",
-"Drowning",
-"A fall from a horse"
+"Zanzibar",
+"Egypt",
+"Yemen"
 ],
-"info": "He had withdrawn to eastern Ethiopia.",
+"info": "He died there in December 1920.",
 "n": 38
 },
 {
@@ -11419,14 +11529,14 @@
 "n": 39
 },
 {
-"q": "Which two Somali ports were already thriving in 100 BC?",
+"q": "Which two very old ports are in the north of the Somali lands?",
 "bonne": "Zeila and Berbera",
 "fausses": [
 "Lagos and Accra",
 "Dakar and Banjul",
 "Tunis and Algiers"
 ],
-"info": "They are in the north of the Somali lands.",
+"info": "Their trade goes back a very long way.",
 "n": 40
 },
 {
@@ -11538,6 +11648,17 @@
 ],
 "info": "It means pasta, which came with colonisation.",
 "n": 50
+},
+{
+"q": "Which cereals are mainly grown in the south of the Somali lands?",
+"bonne": "Sorghum and maize",
+"fausses": [
+"Barley and rye",
+"Oats and wheat",
+"Teff and fonio"
+],
+"info": "Many families there combine farming and herding.",
+"n": 51
 }
 ]
 }

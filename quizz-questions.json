@@ -78,14 +78,14 @@
     {
      "n": 4,
      "niveau": "Moyen",
-     "q": "Combien de têtes avait le serpent Bida, selon la légende ?",
+     "q": "Dans plusieurs récits de griots, combien de têtes a le serpent Bida ?",
      "bonne": "Sept",
      "fausses": [
-      "Une",
-      "Trois",
-      "Douze"
+      "Deux",
+      "Vingt",
+      "Cent"
      ],
-     "info": "Plusieurs récits de griots parlent d'un serpent à sept têtes.",
+     "info": "D'autres versions de la légende le racontent autrement.",
      "source": "https://takamtikou.bnf.fr/print/pdf/node/578",
      "pas_avec": [
       3
@@ -305,7 +305,7 @@
       "La fête des griots"
      ],
      "info": "L'UNESCO a fixé cette date en 2023. La première fête a eu lieu en 2024.",
-     "source": "https://fr.apanews.net/society/mali-le-soninke-celebre-autour-de-la-mediation-traditionnelle/",
+     "source": "https://www.unesco.org/en/articles/international-soninke-language-day",
      "pas_avec": []
     },
     {
@@ -459,7 +459,7 @@
      "n": 28,
      "niveau": "Rare",
      "q": "Quel âge ont les plus vieux villages de pierre de Tichitt, en Mauritanie ?",
-     "bonne": "Plus de 3 500 ans",
+     "bonne": "Plus de 3 000 ans",
      "fausses": [
       "Environ 500 ans",
       "Environ 1 000 ans",
@@ -596,12 +596,12 @@
     {
      "n": 36,
      "niveau": "Facile",
-     "q": "Quel pays moderne a repris le nom de l'empire soninké du Ghana ?",
-     "bonne": "L'ancienne Gold Coast",
+     "q": "Quel était l'ancien nom du pays qui a pris le nom de l'empire du Ghana ?",
+     "bonne": "La Gold Coast",
      "fausses": [
-      "L'ancienne Haute-Volta",
-      "L'ancien Dahomey",
-      "L'ancien Soudan français"
+      "La Haute-Volta",
+      "Le Dahomey",
+      "Le Soudan français"
      ],
      "info": "C'était en 1957, avec Kwame Nkrumah. Le pays n'est pas au même endroit que l'empire.",
      "source": "https://www.sorosoro.org/le-soninke/",
@@ -936,7 +936,7 @@
       "Le plus riche marchand",
       "Le chef de l'armée"
      ],
-     "info": "En 1061, le roi Bassi a ainsi été remplacé par son neveu.",
+     "info": "Le roi Bassi a ainsi été remplacé par son neveu, au milieu du siècle.",
      "source": "https://www.universalis.fr/encyclopedie/soninke-sarakhole/",
      "pas_avec": [
       1
@@ -1010,7 +1010,7 @@
       "Cissé, Touré, Dramé, Sylla"
      ],
      "info": "Quatre ancêtres auraient donné ces quatre clans.",
-     "source": "https://webouest.ca/genealogie-famille-diallo-ouest-canadien-martine-bordeleau/",
+     "source": "https://www.lemangeur-ocha.com/wp-content/uploads/2012/05/SALAMATOU_SOW_caf_s_g_o.pdf",
      "pas_avec": []
     },
     {
@@ -1139,7 +1139,7 @@
       "Au Sénégal"
      ],
      "info": "Les troupeaux y passent le fleuve pour rejoindre les pâturages.",
-     "source": "https://voice4thought.org/fr/s-o-s-diafarabe/",
+     "source": "https://ich.unesco.org/fr/RL/lespace-culturel-du-yaaral-et-du-degal-00132",
      "pas_avec": [
       10,
       39
@@ -1513,7 +1513,7 @@
       "25 et 30 ans",
       "40 et 45 ans"
      ],
-     "info": "C'était en 1990. Ils dessinaient les lettres après l'école.",
+     "info": "C'était en 1989. Ils dessinaient les lettres après l'école.",
      "source": "https://news.microsoft.com/stories/people/adlam.html",
      "pas_avec": [
       6
@@ -1780,7 +1780,8 @@
      ],
      "info": "Il servait à envoyer des annonces. Il en reste un morceau, gardé dans un village.",
      "source": "https://au-senegal.com/patrimoine-et-produits-culturels-de-kolda-au-peigne-fin,6760.html",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 53,
@@ -1794,7 +1795,8 @@
      ],
      "info": "Certaines auraient plusieurs milliers d'années.",
      "source": "https://www.universalis.fr/encyclopedie/peuls-fulbe-fulanis/3-origine-et-histoire/",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 54,
@@ -1811,6 +1813,34 @@
      "pas_avec": [
       32
      ]
+    },
+    {
+     "n": 55,
+     "niveau": "Rare",
+     "q": "Pendant la cérémonie du « shar'o », que doivent prouver les jeunes Peuls ?",
+     "bonne": "Qu'ils supportent la douleur",
+     "fausses": [
+      "Qu'ils courent vite",
+      "Qu'ils chantent juste",
+      "Qu'ils savent nager"
+     ],
+     "info": "Montrer qu'on a mal est interdit.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/fulani",
+     "pas_avec": []
+    },
+    {
+     "n": 56,
+     "niveau": "Rare",
+     "q": "Lors du « koowgal », que donne le père de la mariée peule au marié ?",
+     "bonne": "Un animal de son troupeau",
+     "fausses": [
+      "Une épée en or",
+      "Un champ de coton",
+      "Un livre ancien"
+     ],
+     "info": "Cette cérémonie fait partie du mariage.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/fulani",
+     "pas_avec": []
     }
    ]
   },
@@ -2279,11 +2309,11 @@
      "q": "Environ quelle part des Maliens parle bambara ?",
      "bonne": "80 %",
      "fausses": [
-      "20 %",
-      "40 %",
-      "55 %"
+      "5 %",
+      "15 %",
+      "30 %"
      ],
-     "info": "Pour beaucoup, ce n'est pas la première langue.",
+     "info": "Ce chiffre compte aussi ceux dont ce n'est pas la première langue.",
      "source": "https://www.axl.cefan.ulaval.ca/afrique/mali.htm",
      "pas_avec": []
     },
@@ -3043,7 +3073,8 @@
      ],
      "info": "Les Diolas vivent surtout en Casamance, en Gambie et en Guinée-Bissau.",
      "source": "https://www.axl.cefan.ulaval.ca/afrique/senegal.htm",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 16,
@@ -3185,7 +3216,8 @@
      ],
      "info": "Les tisserands assemblent d'étroites bandes de coton.",
      "source": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2022-12/010075008.pdf",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 25,
@@ -3214,7 +3246,7 @@
       "Man",
       "San-Pédro"
      ],
-     "info": "La ville existait déjà. Ils en ont fait un grand marché et un centre religieux.",
+     "info": "Ils en ont fait un grand marché et un centre religieux.",
      "source": "https://iwh.icesco.org/?p=1822",
      "pas_avec": [
       21
@@ -3287,7 +3319,7 @@
     {
      "n": 31,
      "niveau": "Facile",
-     "q": "Quelle est la religion des Dioulas ?",
+     "q": "Quelle est la religion de la plupart des Dioulas ?",
      "bonne": "L'islam",
      "fausses": [
       "Le bouddhisme",
@@ -3781,6 +3813,34 @@
      "pas_avec": [
       54
      ]
+    },
+    {
+     "n": 64,
+     "niveau": "Moyen",
+     "q": "Que mange souvent le matin une famille dioula ?",
+     "bonne": "De la bouillie de céréales",
+     "fausses": [
+      "Des crêpes au miel",
+      "Du poisson cru",
+      "Une omelette au fromage"
+     ],
+     "info": "Elle est faite de maïs, de riz ou de mil.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
+     "pas_avec": []
+    },
+    {
+     "n": 65,
+     "niveau": "Moyen",
+     "q": "Combien de jours après la naissance un bébé dioula reçoit-il son nom ?",
+     "bonne": "Sept",
+     "fausses": [
+      "Un",
+      "Trente",
+      "Cent"
+     ],
+     "info": "Une petite cérémonie a lieu ce jour-là.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
+     "pas_avec": []
     }
    ]
   },
@@ -3943,15 +4003,15 @@
     {
      "n": 10,
      "niveau": "Rare",
-     "q": "Dans quel pays a-t-on gardé un trône d'Adandozan pendant 200 ans ?",
+     "q": "Dans quel pays un trône offert par le roi Adandozan a-t-il brûlé en 2018 ?",
      "bonne": "Au Brésil",
      "fausses": [
       "En France",
       "Au Portugal",
       "À Cuba"
      ],
-     "info": "Il a brûlé en 2018 dans l'incendie du musée national de Rio.",
-     "source": "https://www.museunacional.ufrj.br/see/objetos_zinkpo.html",
+     "info": "C'était dans l'incendie du musée national de Rio.",
+     "source": "https://www.culture.gouv.fr/presse/communiques-de-presse/Communique-de-soutien-au-ministre-de-la-Culture-et-au-peuple-Bresilien-suite-au-sinistre-du-musee-national-d-archeologie-et-d-anthropologie-de-Rio",
      "pas_avec": [
       9
      ]
@@ -3993,14 +4053,14 @@
     {
      "n": 13,
      "niveau": "Rare",
-     "q": "Qui était Tassi Hangbé ?",
+     "q": "Selon la tradition, qui était Tassi Hangbé ?",
      "bonne": "La sœur jumelle du roi Akaba",
      "fausses": [
       "La mère de Béhanzin",
       "Une prêtresse de Ouidah",
       "La femme de Ghézo"
      ],
-     "info": "Elle a dirigé le royaume environ trois ans après la mort de son frère.",
+     "info": "Elle aurait dirigé le royaume après la mort de son frère. Son règne est encore discuté.",
      "source": "https://memoires.usenghor-francophonie.org/memoires/cul/1517/SewanouHouanye.pdf",
      "pas_avec": [
       30
@@ -4017,7 +4077,7 @@
       "Un collier de perles"
      ],
      "info": "La famille en prend soin comme d'un enfant vivant.",
-     "source": "https://www.afrik.com/symbolisme-des-jumeaux-entre-adoration-et-crainte",
+     "source": "https://www.chateau-vodou.com/jumeaux-ibejis/",
      "pas_avec": []
     },
     {
@@ -4111,7 +4171,7 @@
       "L'empire ashanti",
       "L'empire du Djolof"
      ],
-     "info": "Ghézo y a mis fin en 1823.",
+     "info": "Le roi Ghézo y a mis fin au XIXe siècle.",
      "source": "https://www.universalis.fr/encyclopedie/dahomey-royaume-du/",
      "pas_avec": []
     },
@@ -4148,14 +4208,14 @@
     {
      "n": 23,
      "niveau": "Rare",
-     "q": "Quel animal lent mais patient est lié au roi Akaba ?",
+     "q": "Dans la devise du roi Akaba, quel animal arrive doucement en haut du grand arbre ?",
      "bonne": "Le caméléon",
      "fausses": [
       "La tortue",
       "L'escargot",
       "Le python"
      ],
-     "info": "L'idée : doucement, le caméléon arrive en haut du grand arbre.",
+     "info": "Elle invite à la patience.",
      "source": "https://www.endangeredalphabets.net/?p=4764",
      "pas_avec": []
     },
@@ -4269,7 +4329,7 @@
       "Legba"
      ],
      "info": "Le même mot désigne les statuettes qui les représentent.",
-     "source": "https://www.memoireonline.com/11/21/12402/m_La-cour-royale-du-Danxome-un-vecteur-d-eclosion-des-arts4.html",
+     "source": "https://www.chateau-vodou.com/jumeaux-ibejis/",
      "pas_avec": [
       13
      ]
@@ -4300,7 +4360,7 @@
       "Legba",
       "Aziza"
      ],
-     "info": "Son culte est venu à Ouidah depuis le Ghana.",
+     "info": "On l'honore dans plusieurs pays de la côte.",
      "source": "https://www.fondation-zinsou.org/en/yehwevodoun",
      "pas_avec": [
       25,
@@ -4332,7 +4392,7 @@
       "Kandi"
      ],
      "info": "C'est une grande ambassadrice de la musique du Bénin.",
-     "source": "https://www.gouv.bj/article/1055/",
+     "source": "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/kidjo-angelique",
      "pas_avec": [
       1,
       16,
@@ -4551,7 +4611,7 @@
       "D'une chanson de pêcheurs",
       "D'un poisson blanc"
      ],
-     "info": "Un paysan aurait crié cela en voyant arriver des Européens.",
+     "info": "Un paysan aurait crié cela en voyant arriver des Européens. C'est une tradition orale.",
      "source": "https://www.gouv.bj/article/1055/",
      "pas_avec": [
       34
@@ -4779,8 +4839,7 @@
      "info": "Il est né dans les quartiers de pêcheurs.",
      "source": "https://ich.unesco.org/fr/RL/le-ceebu-jen-art-culinaire-au-senegal-01748",
      "pas_avec": [
-      40,
-      42
+      40
      ]
     },
     {
@@ -4869,21 +4928,21 @@
       "Les tisserands"
      ],
      "info": "Certains étaient attachés à la cour des rois.",
-     "source": "https://accessgambia.com/information/wolof.html",
+     "source": "https://www.cambridge.org/core/books/signs-of-difference/wolof-in-senegal/BBC2FE8F124B0D147A52404D8CF0B8A6",
      "pas_avec": []
     },
     {
      "n": 15,
      "niveau": "Rare",
-     "q": "Quel est le métier traditionnel des tëgg ?",
-     "bonne": "Forgeron et bijoutier",
+     "q": "Que fabriquent traditionnellement les tëgg ?",
+     "bonne": "Des bijoux",
      "fausses": [
-      "Tisserand",
-      "Cordonnier",
-      "Sculpteur sur bois"
+      "Des filets de pêche",
+      "Des paniers",
+      "Des pirogues"
      ],
-     "info": "Les laobés travaillent le bois et les wuude le cuir.",
-     "source": "https://accessgambia.com/information/wolof.html",
+     "info": "Ce métier se transmet dans les mêmes familles.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/wolof-0",
      "pas_avec": []
     },
     {
@@ -4912,7 +4971,7 @@
       "As-tu mangé ?"
      ],
      "info": "On répond « Maangi fi rekk », je suis là seulement.",
-     "source": "https://senego.com/services/dictionnaire-wolof",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/wolof-0",
      "pas_avec": []
     },
     {
@@ -5054,7 +5113,8 @@
      ],
      "info": "Le mot voudrait dire « sans pouvoir ».",
      "source": "https://accessgambia.com/information/wolof.html",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 27,
@@ -5162,7 +5222,8 @@
      "info": "Les lutteurs dansent autour de l'arène avant le combat.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/wolof-0",
      "pas_avec": [
-      41
+      41,
+      60
      ]
     },
     {
@@ -5268,7 +5329,7 @@
     {
      "n": 41,
      "niveau": "Moyen",
-     "q": "Lat Dior se comparait à un arc que l'on peut plier. Que ne peut-on pas faire de lui ?",
+     "q": "Selon la tradition, Lat Dior se comparait à un arc qu'on peut plier. Que ne peut-on pas faire de lui ?",
      "bonne": "Le rompre",
      "fausses": [
       "Le vendre",
@@ -5295,7 +5356,8 @@
      "source": "https://au-senegal.com/lat-dior-dernier-damel-du-cayor,1567.html",
      "pas_avec": [
       8
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 43,
@@ -5332,14 +5394,14 @@
     {
      "n": 45,
      "niveau": "Moyen",
-     "q": "En 1521, sur quelle île des Wolofs se sont-ils révoltés contre l'esclavage ?",
-     "bonne": "À Saint-Domingue",
+     "q": "En 1521, sur quelle île des Caraïbes des Wolofs se sont-ils révoltés contre l'esclavage ?",
+     "bonne": "Hispaniola",
      "fausses": [
-      "À Gorée",
-      "À Madagascar",
-      "À Zanzibar"
+      "La Jamaïque",
+      "La Barbade",
+      "Cuba"
      ],
-     "info": "C'est la première révolte d'esclaves connue des Amériques.",
+     "info": "C'est la première révolte connue d'esclaves africains aux Amériques. L'île réunit aujourd'hui Haïti et la République dominicaine.",
      "source": "https://www.nbcnews.com/news/latino/spirit-resistance-marking-500-years-first-slave-revolt-americas-rcna7455",
      "pas_avec": []
     },
@@ -5436,14 +5498,14 @@
     {
      "n": 52,
      "niveau": "Rare",
-     "q": "À quel âge Lat Dior est-il devenu damel ?",
-     "bonne": "20 ans",
+     "q": "À quel âge environ Lat Dior est-il devenu damel ?",
+     "bonne": "Une vingtaine d'années",
      "fausses": [
       "8 ans",
       "45 ans",
       "70 ans"
      ],
-     "info": "Il est né en 1842 et a été intronisé en 1862.",
+     "info": "Il est né vers 1842 et a pris le pouvoir au début des années 1860.",
      "source": "https://au-senegal.com/lat-dior-dernier-damel-du-cayor,1567.html",
      "pas_avec": [
       29
@@ -5541,6 +5603,36 @@
      "info": "Il lui propose d'acheter quelque chose ! Les Wolofs ont une réputation de grands commerçants.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/wolof-0",
      "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Rare",
+     "q": "Pourquoi beaucoup de familles wolofs gardent-elles un mouton chez elles ?",
+     "bonne": "Pour détourner le mauvais œil",
+     "fausses": [
+      "Pour garder la maison",
+      "Pour vendre sa laine",
+      "Pour réveiller les enfants"
+     ],
+     "info": "Selon la croyance, le mauvais œil tombe sur l'animal et non sur la famille.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/wolof-0",
+     "pas_avec": []
+    },
+    {
+     "n": 60,
+     "niveau": "Moyen",
+     "q": "Dans la lutte wolof, quand un lutteur a-t-il perdu ?",
+     "bonne": "Quand son dos touche le sol",
+     "fausses": [
+      "Quand il rit",
+      "Quand il perd son collier",
+      "Quand la nuit tombe"
+     ],
+     "info": "En wolof, ce sport s'appelle « làmb ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/wolof-0",
+     "pas_avec": [
+      33
+     ]
     }
    ]
   },
@@ -5654,7 +5746,7 @@
       "Un grand marché de nuit"
      ],
      "info": "Il protège les jeunes pendant leur initiation.",
-     "source": "https://ich.unesco.org/fr/listes?display1=regionIDs&multinational=3",
+     "source": "https://ich.unesco.org/fr/RL/le-kankurang-rite-dinitiation-mandingue-00143",
      "pas_avec": [
       28,
       59,
@@ -6017,9 +6109,10 @@
       "Le Ghana et la Côte d'Ivoire"
      ],
      "info": "C'est un rite d'initiation mandingue.",
-     "source": "https://ich.unesco.org/fr/listes?display1=regionIDs&multinational=3",
+     "source": "https://ich.unesco.org/fr/RL/le-kankurang-rite-dinitiation-mandingue-00143",
      "pas_avec": [
-      7
+      7,
+      87
      ]
     },
     {
@@ -6187,7 +6280,8 @@
      ],
      "info": "Son chef est le « kafu-tigi ».",
      "source": "https://courses.lumenlearning.com/suny-worldhistory/chapter/the-ghana-empire/",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 39,
@@ -6485,7 +6579,7 @@
       "Mbissel"
      ],
      "info": "Les visiteurs y rencontrent encore la famille Kinteh.",
-     "source": "https://accessgambia.com/information/gambia-river-info.html",
+     "source": "https://whc.unesco.org/document/154204",
      "pas_avec": [
       11
      ]
@@ -6510,7 +6604,7 @@
     {
      "n": 59,
      "niveau": "Moyen",
-     "q": "Quelle ville de Gambie a un musée et un festival du Kankurang ?",
+     "q": "Quelle ville de Gambie organise un festival du Kankurang ?",
      "bonne": "Janjanbureh",
      "fausses": [
       "Banjul",
@@ -6518,7 +6612,7 @@
       "Bakau"
      ],
      "info": "Elle est sur une île, au milieu du fleuve.",
-     "source": "https://thepoint.gm/africa/gambia/article/janjanbureh-museum-at-finishing-stage",
+     "source": "https://www.my-gambia.com/article/experience-janjanbureh-kankurang-festival-2026/",
      "pas_avec": [
       7
      ]
@@ -6534,7 +6628,7 @@
       "De peau de crocodile"
      ],
      "info": "Il représente la discipline et la protection.",
-     "source": "https://www.my-gambia.com/article/experience-janjanbureh-kankurang-festival-2026/",
+     "source": "https://ich.unesco.org/fr/RL/le-kankurang-rite-dinitiation-mandingue-00143",
      "pas_avec": [
       7
      ]
@@ -6936,6 +7030,22 @@
      "info": "Ce chant donnait du courage.",
      "source": "https://au-senegal.com/le-patrimoine-culturel-immateriel-du-senegal,16090.html",
      "pas_avec": []
+    },
+    {
+     "n": 87,
+     "niveau": "Rare",
+     "q": "À part la Casamance, dans quelle ville du Sénégal le Kankurang sort-il aussi ?",
+     "bonne": "Mbour",
+     "fausses": [
+      "Saint-Louis",
+      "Matam",
+      "Touba"
+     ],
+     "info": "C'est une ville de la côte, au sud de Dakar.",
+     "source": "https://ich.unesco.org/fr/RL/le-kankurang-rite-dinitiation-mandingue-00143",
+     "pas_avec": [
+      28
+     ]
     }
    ]
   },
@@ -6962,6 +7072,7 @@
      "info": "Il était malinké. Son empire est né au XIIIe siècle.",
      "source": "https://www.universalis.fr/encyclopedie/mali-empire-du/",
      "pas_avec": [
+      20,
       53
      ]
     },
@@ -7041,6 +7152,7 @@
      "info": "Il a fait le tour du monde avec les Ballets africains de Guinée.",
      "source": "https://au-senegal.com/instruments-de-musique-et-danses-traditionnels,3634.html",
      "pas_avec": [
+      20,
       48,
       51
      ]
@@ -7058,6 +7170,7 @@
      "info": "Ses habitants l'appellent aussi le « Nabaya ».",
      "source": "https://guineenews.org/2024/09/05/culture-importance-role-et-caracteristiques-de-la-mamaya-dans-le-nabaya/",
      "pas_avec": [
+      20,
       26,
       33,
       46,
@@ -7139,6 +7252,7 @@
      "info": "Il sert à écrire le malinké et les langues sœurs.",
      "source": "https://doi.org/10.2307/3172028",
      "pas_avec": [
+      20,
       26,
       27,
       46,
@@ -7205,7 +7319,7 @@
       "Entre le Ghana et le Burkina Faso"
      ],
      "info": "C'est le berceau de l'empire de Soundiata.",
-     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
+     "source": "https://ich.unesco.org/fr/RL/la-charte-du-manden-proclamee-a-kouroukan-fouga-00290",
      "pas_avec": [
       51
      ]
@@ -7223,6 +7337,7 @@
      "info": "Il est signé Camara Laye, né à Kouroussa.",
      "source": "https://www.universalis.fr/encyclopedie/camara-laye/",
      "pas_avec": [
+      20,
       51
      ]
     },
@@ -7260,16 +7375,23 @@
     {
      "n": 20,
      "niveau": "Moyen",
-     "q": "D'où vient le mot « balafon » ?",
-     "bonne": "Du malinké, « joueur de bala »",
+     "q": "De quelle langue vient le mot « balafon » ?",
+     "bonne": "Du malinké",
      "fausses": [
-      "Du français, « bal » et « son »",
-      "Du portugais, « bois qui chante »",
-      "De l'arabe, « grande musique »"
+      "Du français",
+      "Du portugais",
+      "De l'arabe"
      ],
      "info": "« Bala » est le nom de l'instrument.",
      "source": "https://edutheque.philharmoniedeparis.fr/0800165-musiques-senegal-bala.aspx",
-     "pas_avec": []
+     "pas_avec": [
+      1,
+      6,
+      7,
+      12,
+      17,
+      48
+     ]
     },
     {
      "n": 21,
@@ -7300,7 +7422,7 @@
       "En 2021"
      ],
      "info": "Elle est au patrimoine culturel immatériel de l'humanité.",
-     "source": "https://ich.unesco.org/fr/listes?display1=regionIDs&multinational=3",
+     "source": "https://ich.unesco.org/fr/RL/la-charte-du-manden-proclamee-a-kouroukan-fouga-00290",
      "pas_avec": []
     },
     {
@@ -7396,7 +7518,7 @@
       "Bonne route"
      ],
      "info": "On peut lire ainsi « je dis » dans le nom même de l'écriture.",
-     "source": "https://www.endangeredalphabets.net/?p=330",
+     "source": "https://doi.org/10.2307/3172028",
      "pas_avec": []
     },
     {
@@ -7440,7 +7562,7 @@
       "Mamadou Kouyaté"
      ],
      "info": "Son père était déjà le griot du roi.",
-     "source": "https://accessgambia.com/information/griots-kora.html",
+     "source": "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_mali/sundiata-an-epic",
      "pas_avec": []
     },
     {
@@ -7502,7 +7624,7 @@
       "Abomey",
       "Kong"
      ],
-     "info": "On la situe le plus souvent dans l'actuelle Guinée.",
+     "info": "La tradition la place en Guinée. Les historiens en débattent encore.",
      "source": "https://www.universalis.fr/encyclopedie/mali-empire-du/",
      "pas_avec": [
       51
@@ -7567,7 +7689,7 @@
       "Les Kanté"
      ],
      "info": "Ils y transmettent les récits du Manden.",
-     "source": "https://whc.unesco.org/fr/listesindicatives/6280/",
+     "source": "https://ich.unesco.org/fr/RL/la-refection-septennale-du-toit-du-kamablon-case-sacree-de-kangaba-00190",
      "pas_avec": [
       21,
       37,
@@ -7593,7 +7715,7 @@
     {
      "n": 41,
      "niveau": "Rare",
-     "q": "Comment s'appelle le disque de koras sorti au Mali en 1970 ?",
+     "q": "Comment s'appelle le célèbre disque de koras enregistré au Mali en 1970 ?",
      "bonne": "« Cordes anciennes »",
      "fausses": [
       "« Nuits de Bamako »",
@@ -7709,7 +7831,7 @@
     {
      "n": 48,
      "niveau": "Rare",
-     "q": "Quel maître malinké du djembé a joué avec les Ballets africains de 1959 à 1985 ?",
+     "q": "Quel maître malinké du djembé a été soliste des Ballets africains de Guinée ?",
      "bonne": "Famoudou Konaté",
      "fausses": [
       "Toumani Diabaté",
@@ -7717,9 +7839,10 @@
       "Ali Farka Touré"
      ],
      "info": "Il est né en 1940, près de Kouroussa.",
-     "source": "http://chidjembe.com/fkusatimeline.html",
+     "source": "https://guineenews.org/2024/03/11/que-sont-ils-devenus-interview-a-batons-rompus-famodou-konate-percussionniste-des-ballets-africains-de-guinee/",
      "pas_avec": [
-      6
+      6,
+      20
      ]
     },
     {
@@ -7900,7 +8023,7 @@
     {
      "n": 60,
      "niveau": "Rare",
-     "q": "Combien de vers peut compter l'épopée de Soundiata chantée par les griots ?",
+     "q": "Combien de vers comptent certaines versions de l'épopée de Soundiata ?",
      "bonne": "Plus de 3 000",
      "fausses": [
       "Environ 20",
@@ -7954,7 +8077,7 @@
       "Ousmane Sembène"
      ],
      "info": "Il a dirigé le pays de 1960 à 1980.",
-     "source": "https://au-senegal.com/yande-codou-sene-eternelle-etoile-de-la-musique-serere,14193.html",
+     "source": "https://www.larousse.fr/encyclopedie/personnage/Léopold_Sédar_Senghor/143907",
      "pas_avec": [
       1,
       22,
@@ -8156,7 +8279,7 @@
       "À Tambacounda"
      ],
      "info": "Malango est le centre des guérisseurs traditionnels.",
-     "source": "https://www.au-senegal.com/reflet-de-la-diversite-culturelle-de-fatick,9938.html?lang=fr",
+     "source": "https://lesoleil.sn/actualites/societe-fait-divers/le-xoy-de-malangoentre-mysticisme-et-solennite/",
      "pas_avec": []
     },
     {
@@ -8436,8 +8559,10 @@
       "Du zoulou"
      ],
      "info": "Il a aussi beaucoup échangé avec le wolof.",
-     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/wolof",
-     "pas_avec": []
+     "source": "https://asjp.clld.org/languages/SEREER_2",
+     "pas_avec": [
+      67
+     ]
     },
     {
      "n": 34,
@@ -8967,15 +9092,16 @@
      "n": 67,
      "niveau": "Rare",
      "q": "Quels peuples seraient nés de Maan et Débo, les petites sœurs d'Aguène et Diambogne ?",
-     "bonne": "Les Lébous et les Peuls",
+     "bonne": "Les Lébous et les Halpulars",
      "fausses": [
       "Les Zoulous et les Xhosas",
       "Les Fons et les Yorubas",
       "Les Mossis et les Dogons"
      ],
-     "info": "C'est ce que raconte la tradition.",
+     "info": "C'est ce que raconte la tradition. « Halpular » veut dire : qui parle le peul.",
      "source": "https://au-senegal.com/festival-mbokatoor-maasir-cousinage-a-plaisanterie,8954.html",
      "pas_avec": [
+      33,
       54
      ]
     }
@@ -9246,7 +9372,7 @@
     {
      "n": 17,
      "niveau": "Moyen",
-     "q": "Comment les Diolas se nomment-ils eux-mêmes ?",
+     "q": "Quel nom certains Diolas se donnent-ils ?",
      "bonne": "Ajamaat",
      "fausses": [
       "Haalpulaar",
@@ -9380,7 +9506,7 @@
       "À nourrir ses chevaux"
      ],
      "info": "Cette récolte n'est pas à vendre.",
-     "source": "https://www.seneweb.com/fr/news/Societe/oussouye-dans-l-rsquo-antichambre-d-rsqu_n_421215.html",
+     "source": "https://au-senegal.com/le-roi-d-oussouye,2085.html",
      "pas_avec": []
     },
     {
@@ -9445,7 +9571,7 @@
     {
      "n": 30,
      "niveau": "Moyen",
-     "q": "Comment appelle-t-on aussi les Diolas en Guinée-Bissau ?",
+     "q": "Quel groupe diola vit en Guinée-Bissau ?",
      "bonne": "Les Floups",
      "fausses": [
       "Les Bijagos",
@@ -9655,8 +9781,8 @@
       "Kangaba",
       "Tukar"
      ],
-     "info": "Il se trouve à l'est d'Oussouye.",
-     "source": "https://au-senegal.com/la-casamance,026.html",
+     "info": "Le savoir-faire se transmet de mère en fille.",
+     "source": "https://au-senegal.com/les-poteries-d-edioungou,15490.html",
      "pas_avec": []
     },
     {
@@ -9742,11 +9868,11 @@
      "q": "Dans la légende des deux sœurs, qui est l'ancêtre des Diolas ?",
      "bonne": "Aguène",
      "fausses": [
-      "Diambogne",
       "Yennenga",
-      "Abla Pokou"
+      "Abla Pokou",
+      "Sogolon"
      ],
-     "info": "Diambogne serait celle des Sérères.",
+     "info": "Diambogne, sa sœur dans la version racontée au Sénégal, serait celle des Sérères.",
      "source": "https://lequotidien.sn/caravane-de-la-paix-les-rois-doussouye-et-du-sine-apotres-de-la-bonne-parole/",
      "pas_avec": [
       8
@@ -9893,12 +10019,12 @@
     {
      "n": 59,
      "niveau": "Rare",
-     "q": "Dans quelle ville de France un soldat de Mlomp a-t-il découvert les maisons à étage ?",
-     "bonne": "Toulon",
+     "q": "À Mlomp, qui a rapporté l'idée des cases à étage ?",
+     "bonne": "Un soldat revenu de France",
      "fausses": [
-      "Lille",
-      "Strasbourg",
-      "Bordeaux"
+      "Un marin portugais",
+      "Un roi du Mali",
+      "Un architecte de Dakar"
      ],
      "info": "De retour chez lui, il en a bâti une en terre.",
      "source": "https://au-senegal.com/cases-a-etage-de-mlomp,2850.html",
@@ -9909,7 +10035,7 @@
     {
      "n": 60,
      "niveau": "Rare",
-     "q": "Qui était Sibet Diédhiou, morte en 1976 ?",
+     "q": "Dans la tradition diola, qui était Sibet ?",
      "bonne": "Une reine des Floups",
      "fausses": [
       "Une championne de lutte",
@@ -9994,7 +10120,8 @@
      ],
      "info": "C'est de là que vient le nom du peuple.",
      "source": "https://senego.com/le-pagne-tisse-manjak-un-art-generationnel-par-ismael-kambel_246943.html",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 3,
@@ -10058,7 +10185,8 @@
      "source": "https://es.geneanet.org/apellidos/MENDES",
      "pas_avec": [
       46
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 7,
@@ -10291,7 +10419,7 @@
       "Wax"
      ],
      "info": "« Sëru » veut dire pagne en wolof.",
-     "source": "https://kaolackcreations.com/index.php/2019/11/16/les-tissus-africains-on-en-parle-le-pagne-mandjak/",
+     "source": "https://www.metmuseum.org/toah/works-of-art/2009.259",
      "pas_avec": [
       64
      ]
@@ -10656,14 +10784,14 @@
      "n": 44,
      "niveau": "Rare",
      "q": "Quel record politique José Mário Vaz détient-il en Guinée-Bissau ?",
-     "bonne": "Premier président élu à finir son mandat",
+     "bonne": "Premier président à finir son mandat",
      "fausses": [
       "Plus jeune président d'Afrique",
       "Président élu sept fois",
       "Premier roi devenu président"
      ],
-     "info": "Il a été président de 2014 à 2020.",
-     "source": "https://www.rtp.pt/noticias/mundo/ex-pr-da-guine-bissau-jose-mario-vaz-adere-ao-movimento-para-a-alternancia-democratica_n1434755",
+     "info": "Il a été élu en 2014.",
+     "source": "https://www.financialafrik.com/2019/06/29/guinee-bissau-lassemblee-constate-la-fin-du-mandat-du-president-vaz/",
      "pas_avec": []
     },
     {
@@ -10695,9 +10823,7 @@
      ],
      "info": "Il était le gardien de but de l'équipe.",
      "source": "https://africacheck.org/fr/fact-checks/meta-programme-fact-checks/football-edouard-mendy-nest-pas-le-premier-gardien-africain",
-     "pas_avec": [
-      6
-     ]
+     "pas_avec": []
     },
     {
      "n": 47,
@@ -10807,14 +10933,14 @@
     {
      "n": 54,
      "niveau": "Moyen",
-     "q": "Dans la danse manjak, où vont les pieds et les mains ?",
-     "bonne": "Vers le bas",
+     "q": "Dans la danse manjak, vers où vont les pieds et les mains, en signe d'humilité ?",
+     "bonne": "Vers le sol",
      "fausses": [
       "Vers le ciel",
-      "Derrière le dos",
-      "Vers le soleil"
+      "Vers le soleil",
+      "Vers le roi"
      ],
-     "info": "C'est un signe d'humilité, explique un Manjak de Dakar.",
+     "info": "C'est ce qu'explique un Manjak de Dakar.",
      "source": "https://www.seneweb.com/fr/news/Societe/les-njaago-dans-la-nasse-wolof-la-stigmatisation-joyeuse_n_18041.html",
      "pas_avec": []
     },
@@ -10884,7 +11010,7 @@
     {
      "n": 59,
      "niveau": "Moyen",
-     "q": "Près de quelle ville française trouve-t-on une communauté manjak très active ?",
+     "q": "Autour de quelle ville française trouve-t-on une communauté manjak active ?",
      "bonne": "Le Havre",
      "fausses": [
       "Nice",
@@ -10954,7 +11080,8 @@
      ],
      "info": "C'est le messager de Dieu. Il vient en avril.",
      "source": "https://www.quest-journal.net/shikanda/topicalities/rel%20bk%20for%20web/e.pdf",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 64,
@@ -10999,7 +11126,7 @@
       "Le 14 février",
       "Le 25 décembre"
      ],
-     "info": "Cinquante dockers ont été tués.",
+     "info": "Le bilan varie selon les sources : de 25 à 50 morts.",
      "source": "https://afriquexxi.info/Amilcar-Cabral-le-militant-arme",
      "pas_avec": [
       34
@@ -11039,6 +11166,48 @@
       13,
       52
      ]
+    },
+    {
+     "n": 69,
+     "niveau": "Facile",
+     "q": "En plus du Sénégal, dans quel petit pays voisin beaucoup de Manjaks ont-ils émigré ?",
+     "bonne": "La Gambie",
+     "fausses": [
+      "Le Togo",
+      "Le Bénin",
+      "Le Rwanda"
+     ],
+     "info": "Ils viennent de la côte de Guinée-Bissau.",
+     "source": "https://www.sorosoro.org/le-manjak/",
+     "pas_avec": []
+    },
+    {
+     "n": 70,
+     "niveau": "Facile",
+     "q": "Dans quelle partie de l'Afrique se trouve la Guinée-Bissau, pays des Manjaks ?",
+     "bonne": "En Afrique de l'Ouest",
+     "fausses": [
+      "En Afrique du Nord",
+      "En Afrique de l'Est",
+      "En Afrique australe"
+     ],
+     "info": "Le pays a été une colonie portugaise.",
+     "source": "https://www.universalis.fr/encyclopedie/guinee-bissau/3-chronologie-contemporaine/",
+     "pas_avec": []
+    },
+    {
+     "n": 71,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que le « kasara » chez les Manjaks ?",
+     "bonne": "Un culte contre la sorcellerie",
+     "fausses": [
+      "Une danse de mariage",
+      "Un plat de riz",
+      "Un métier à tisser"
+     ],
+     "info": "Des femmes en sont souvent les prêtresses.",
+     "source": "https://www.theses.fr/1996EHES0076",
+     "pas_avec": []
     }
    ]
   },
@@ -11314,7 +11483,7 @@
       "Ndaté Yalla du Walo",
       "Makeda de Saba"
      ],
-     "info": "Elle a régné au XVIe siècle.",
+     "info": "Son histoire est surtout connue par la tradition.",
      "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/amina-c-1533-c-1598",
      "pas_avec": []
     },
@@ -11562,49 +11731,49 @@
     {
      "n": 35,
      "niveau": "Rare",
-     "q": "Quel nom porte la mère de la reine Amina, elle aussi souveraine ?",
+     "q": "Selon la tradition, comment s'appelait la mère de la reine Amina ?",
      "bonne": "Bakwa Turunku",
      "fausses": [
       "Daurama",
       "Magira",
       "Kandaké"
      ],
-     "info": "Son règne a ouvert une période d'expansion.",
+     "info": "Elle aurait elle aussi régné sur Zazzau.",
      "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/amina-c-1533-c-1598",
      "pas_avec": []
     },
     {
      "n": 36,
      "niveau": "Rare",
-     "q": "Combien de temps après son arrivée au pouvoir Amina a-t-elle lancé sa 1re guerre ?",
+     "q": "Selon la tradition, combien de temps après son arrivée au pouvoir Amina est-elle partie en guerre ?",
      "bonne": "Trois mois",
      "fausses": [
       "Dix ans",
       "Vingt ans",
       "Un jour"
      ],
-     "info": "Elle a demandé aux guerriers d'aiguiser leurs armes.",
+     "info": "Elle aurait demandé aux guerriers d'aiguiser leurs armes.",
      "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/amina-c-1533-c-1598",
      "pas_avec": []
     },
     {
      "n": 37,
      "niveau": "Rare",
-     "q": "Quel titre Amina a-t-elle reçu à 16 ans ?",
+     "q": "Selon la tradition, quel titre Amina a-t-elle reçu à 16 ans ?",
      "bonne": "Magajiya, l'héritière du trône",
      "fausses": [
       "Sarki, le roi",
       "Waziri, le ministre",
       "Imam, le guide religieux"
      ],
-     "info": "Elle est devenue reine bien plus tard, vers 1576.",
+     "info": "Elle est devenue reine bien plus tard.",
      "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/amina-c-1533-c-1598",
      "pas_avec": []
     },
     {
      "n": 38,
      "niveau": "Rare",
-     "q": "Quelle culture la reine Amina a-t-elle encouragée ?",
+     "q": "Selon la tradition, quelle culture la reine Amina a-t-elle encouragée ?",
      "bonne": "La noix de cola",
      "fausses": [
       "Le cacao",
@@ -12113,14 +12282,14 @@
     {
      "n": 20,
      "niveau": "Moyen",
-     "q": "Quelle divinité yoruba est la messagère des autres dieux ?",
+     "q": "Quel dieu yoruba est le messager des autres dieux ?",
      "bonne": "Eshu",
      "fausses": [
       "Ogun",
       "Obatala",
       "Oduduwa"
      ],
-     "info": "C'est la plus jeune et la plus maligne.",
+     "info": "C'est le plus jeune et le plus malin.",
      "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
      "pas_avec": []
     },
@@ -12356,7 +12525,7 @@
     {
      "n": 36,
      "niveau": "Rare",
-     "q": "En quelle année treize têtes en métal ont-elles été découvertes à Ifè ?",
+     "q": "En quelle année les célèbres têtes en métal d'Ifè ont-elles été découvertes ?",
      "bonne": "1938",
      "fausses": [
       "1804",
@@ -12412,11 +12581,11 @@
     {
      "n": 40,
      "niveau": "Rare",
-     "q": "Selon la tradition, combien de fils d'Oduduwa ont fondé des royaumes ?",
+     "q": "Dans une version de la tradition, combien de fils d'Oduduwa ont fondé des royaumes ?",
      "bonne": "Seize",
      "fausses": [
       "Deux",
-      "Sept",
+      "Trente",
       "Cent"
      ],
      "info": "Plus de cinquante rois disent descendre d'eux.",
@@ -12750,14 +12919,14 @@
     {
      "n": 11,
      "niveau": "Facile",
-     "q": "Quel roman a rendu célèbre l'écrivaine igbo Chimamanda Ngozi Adichie ?",
+     "q": "Quel est le premier roman de l'écrivaine igbo Chimamanda Ngozi Adichie ?",
      "bonne": "L'Hibiscus pourpre",
      "fausses": [
       "Une si longue lettre",
       "L'Enfant noir",
       "Le Mandat"
      ],
-     "info": "C'était son premier roman, paru en 2003.",
+     "info": "Il est paru en 2003.",
      "source": "https://www.encyclopedia.com/arts/educational-magazines/adichie-chimamanda-ngozi-1977",
      "pas_avec": []
     },
@@ -13125,7 +13294,7 @@
       "La Sorbonne"
      ],
      "info": "Chinua Achebe y a enseigné.",
-     "source": "https://www.encyclopedia.com/arts/culture-magazines/things-fall-apart",
+     "source": "https://www.unn.edu.ng/",
      "pas_avec": [
       1,
       7
@@ -13498,15 +13667,15 @@
     {
      "n": 7,
      "niveau": "Facile",
-     "q": "Quelle danse vient de l'ancienne danse kongo « nkumba » ?",
+     "q": "D'après l'UNESCO, quelle danse vient de l'ancienne danse kongo « nkumba » ?",
      "bonne": "La rumba",
      "fausses": [
       "Le tango",
       "La valse",
       "Le flamenco"
      ],
-     "info": "La rumba congolaise est inscrite à l'UNESCO depuis 2021.",
-     "source": "https://ich.unesco.org/fr/listes?RL=01711",
+     "info": "« Nkumba » veut dire « taille » en kikongo.",
+     "source": "https://ich.unesco.org/fr/RL/la-rumba-congolaise-01711",
      "pas_avec": []
     },
     {
@@ -13890,7 +14059,7 @@
       "Lagos"
      ],
      "info": "La ville a ensuite retrouvé son nom.",
-     "source": "https://sahistory.org.za/node/120968",
+     "source": "https://www.worldhistory.org/trans/fr/1-18134/royaume-de-kongo/",
      "pas_avec": [
       5,
       6
@@ -13915,15 +14084,15 @@
     {
      "n": 34,
      "niveau": "Moyen",
-     "q": "Dans quelle rivière les fidèles de Simon Kimbangu prennent-ils de l'eau sacrée ?",
-     "bonne": "La Kamba",
+     "q": "Dans quel lieu saint les fidèles de Simon Kimbangu vont-ils en pèlerinage ?",
+     "bonne": "Nkamba",
      "fausses": [
-      "Le Jourdain",
-      "La Volta",
-      "Le Kwanza"
+      "Matadi",
+      "Mbwila",
+      "Cabinda"
      ],
-     "info": "Ils s'y rendent chaque année en pèlerinage.",
-     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "info": "On le surnomme la Nouvelle Jérusalem.",
+     "source": "https://www.universalis.fr/encyclopedie/simon-kimbangu/",
      "pas_avec": [
       20
      ]
@@ -13939,7 +14108,7 @@
       "Des plaques de sel"
      ],
      "info": "Une grande partie venait de l'île de Luanda.",
-     "source": "https://sahistory.org.za/node/120968",
+     "source": "https://www.worldhistory.org/trans/fr/1-18134/royaume-de-kongo/",
      "pas_avec": []
     },
     {
@@ -14048,7 +14217,7 @@
       "Médine"
      ],
      "info": "Il affrontait les Portugais.",
-     "source": "https://sahistory.org.za/node/120968",
+     "source": "https://www.metmuseum.org/toah/ht/09/afc",
      "pas_avec": [
       6
      ]
@@ -14072,15 +14241,15 @@
     {
      "n": 44,
      "niveau": "Rare",
-     "q": "À quoi servaient les statues kongos appelées « mintadi » ?",
-     "bonne": "À remplacer le chef absent",
+     "q": "Où plaçait-on les statues kongos en pierre appelées « mintadi » ?",
+     "bonne": "Sur la tombe des chefs",
      "fausses": [
-      "À faire peur aux oiseaux",
-      "À garder le grain",
-      "À mesurer le temps"
+      "Au bord des champs",
+      "Sur les pirogues",
+      "Au milieu du marché"
      ],
-     "info": "Elles étaient en pierre ou en bois.",
-     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "info": "Elles gardaient le souvenir du défunt.",
+     "source": "https://www.metmuseum.org/art/collection/search/311034",
      "pas_avec": []
     },
     {
@@ -14435,7 +14604,7 @@
       "Une salade de fruits",
       "Une confiture"
      ],
-     "info": "Il contient toujours du piment rouge.",
+     "info": "Le plus connu est rouge et pimenté.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
      "pas_avec": [
       4
@@ -14508,7 +14677,7 @@
     {
      "n": 21,
      "niveau": "Moyen",
-     "q": "Quelle ville fut la capitale des empereurs de 1632 à 1855 ?",
+     "q": "Quelle ville est devenue la capitale des empereurs au XVIIe siècle ?",
      "bonne": "Gondar",
      "fausses": [
       "Harar",
@@ -14642,8 +14811,8 @@
     {
      "n": 29,
      "niveau": "Moyen",
-     "q": "Environ combien de jours de jeûne compte l'année d'un Amhara pratiquant ?",
-     "bonne": "Plus de 200",
+     "q": "Combien de jours de jeûne compte l'année d'un Amhara pratiquant ?",
+     "bonne": "Plus de 150",
      "fausses": [
       "Environ 10",
       "Environ 40",
@@ -14698,7 +14867,7 @@
     {
      "n": 33,
      "niveau": "Moyen",
-     "q": "Que portent les prêtres sur la tête pendant la procession de Timkat ?",
+     "q": "Que portent les prêtres pendant la procession de Timkat ?",
      "bonne": "Le tabot, réplique de l'Arche d'alliance",
      "fausses": [
       "Une statue de l'empereur",
@@ -14777,14 +14946,14 @@
     {
      "n": 38,
      "niveau": "Rare",
-     "q": "Combien de caractères compte l'écriture ancienne à la base de l'amharique ?",
-     "bonne": "256",
+     "q": "Dans l'écriture amharique, que représente chaque signe ?",
+     "bonne": "Une syllabe",
      "fausses": [
-      "26",
-      "50",
-      "1 000"
+      "Un mot entier",
+      "Un chiffre",
+      "Une couleur"
      ],
-     "info": "Chaque signe représente une syllabe.",
+     "info": "Cette écriture vient de l'ancien guèze.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara-0",
      "pas_avec": [
       2
@@ -14929,7 +15098,7 @@
     {
      "n": 48,
      "niveau": "Rare",
-     "q": "Quel animal favori de l'empereur a eu son tombeau à Gondar ?",
+     "q": "Selon la tradition, quel animal d'un empereur a son tombeau à Gondar ?",
      "bonne": "Son cheval",
      "fausses": [
       "Son lion",
@@ -15098,7 +15267,7 @@
       "Safari",
       "Simba"
      ],
-     "info": "On entend aussi beaucoup « Asalaam Aleikhum ».",
+     "info": "La forme complète est « Hujambo ».",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
      "pas_avec": []
     },
@@ -15170,7 +15339,7 @@
     {
      "n": 12,
      "niveau": "Facile",
-     "q": "Quel bâtiment se trouve au centre de chaque ville swahilie ?",
+     "q": "Quel bâtiment tient une place centrale dans les villes swahilies ?",
      "bonne": "La mosquée",
      "fausses": [
       "Le phare",
@@ -15396,7 +15565,7 @@
       "Maurice",
       "Socotra"
      ],
-     "info": "Il y a fait construire un palais en 1832.",
+     "info": "Le sultan s'y est installé avec sa cour.",
      "source": "https://www.universalis.fr/encyclopedie/zanzibar/",
      "pas_avec": [
       5,
@@ -15747,7 +15916,7 @@
     {
      "n": 48,
      "niveau": "Rare",
-     "q": "Quel pays a ouvert le premier consulat à Zanzibar, en 1836 ?",
+     "q": "Quel pays a ouvert le premier consulat à Zanzibar, dans les années 1830 ?",
      "bonne": "Les États-Unis",
      "fausses": [
       "La France",
@@ -15836,15 +16005,15 @@
     {
      "n": 3,
      "niveau": "Facile",
-     "q": "Quel animal est le plus précieux pour les nomades somalis ?",
+     "q": "Quel animal fait la richesse des nomades somalis ?",
      "bonne": "Le dromadaire",
      "fausses": [
       "Le chien",
       "Le cochon",
       "L'éléphant"
      ],
-     "info": "Il représente la richesse et la santé.",
-     "source": "https://www.mnhs.org/mnopedia/search/index/place/somali-museum-minnesota",
+     "info": "Une famille aisée du nord peut en avoir plusieurs centaines.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
      "pas_avec": [
       6
      ]
@@ -15866,14 +16035,14 @@
     {
      "n": 5,
      "niveau": "Facile",
-     "q": "Quelle est la plus grande ville historique de la côte somalienne ?",
+     "q": "Quelle est la capitale de la Somalie ?",
      "bonne": "Mogadiscio",
      "fausses": [
       "Nairobi",
       "Khartoum",
       "Kampala"
      ],
-     "info": "C'est aussi la capitale de la Somalie.",
+     "info": "C'est une très ancienne ville de la côte.",
      "source": "https://www.universalis.fr/encyclopedie/mogadiscio/",
      "pas_avec": [
       19,
@@ -16083,7 +16252,7 @@
      "n": 19,
      "niveau": "Moyen",
      "q": "Quel est le nom somali de Mogadiscio ?",
-     "bonne": "Xamaar",
+     "bonne": "Xamar",
      "fausses": [
       "Hargeisa",
       "Berbera",
@@ -16260,7 +16429,7 @@
       "Le lait caillé"
      ],
      "info": "Celui des Issas est inscrit à l'UNESCO.",
-     "source": "https://ich.unesco.org/en/state/djibouti-DJ",
+     "source": "https://ich.unesco.org/en/RL/Xeer-ciise-oral-customary-laws-of-somali-issa-communities-in-ethiopia-djibouti-and-somalia-02087",
      "pas_avec": []
     },
     {
@@ -16303,7 +16472,7 @@
       "Massaoua",
       "Lagos"
      ],
-     "info": "Il existait déjà il y a environ 2 000 ans.",
+     "info": "De la viande et des peaux partent aussi par ce port.",
      "source": "https://www.universalis.fr/encyclopedie/hargeisa/",
      "pas_avec": [
       40
@@ -16374,14 +16543,14 @@
     {
      "n": 38,
      "niveau": "Rare",
-     "q": "De quoi est mort Muhammad Abdille Hassan, en décembre 1920 ?",
-     "bonne": "De la grippe",
+     "q": "Où Muhammad Abdille Hassan s'était-il replié à la fin de sa vie ?",
+     "bonne": "Dans l'est de l'Éthiopie",
      "fausses": [
-      "D'une morsure de serpent",
-      "D'une noyade",
-      "D'une chute de cheval"
+      "À Zanzibar",
+      "En Égypte",
+      "Au Yémen"
      ],
-     "info": "Il s'était replié dans l'est de l'Éthiopie.",
+     "info": "Il y est mort en décembre 1920.",
      "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/muhammad-abdille-hassan",
      "pas_avec": [
       22
@@ -16406,14 +16575,14 @@
     {
      "n": 40,
      "niveau": "Rare",
-     "q": "Quels deux ports somalis étaient déjà prospères en 100 avant J.-C. ?",
+     "q": "Quels deux ports très anciens se trouvent dans le nord du pays somali ?",
      "bonne": "Zeila et Berbera",
      "fausses": [
       "Lagos et Accra",
       "Dakar et Banjul",
       "Tunis et Alger"
      ],
-     "info": "Ils se trouvent dans le nord du pays somali.",
+     "info": "Leur commerce est très ancien.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
      "pas_avec": [
       33
@@ -16431,7 +16600,8 @@
      ],
      "info": "Les scientifiques ne l'ont prouvé que plus tard.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 42,
@@ -16562,6 +16732,20 @@
      ],
      "info": "Il désigne les pâtes, arrivées avec la colonisation.",
      "source": "https://www.axl.cefan.ulaval.ca/afrique/somalie.htm",
+     "pas_avec": []
+    },
+    {
+     "n": 51,
+     "niveau": "Rare",
+     "q": "Quelles céréales cultive-t-on surtout dans le sud du pays somali ?",
+     "bonne": "Le sorgho et le maïs",
+     "fausses": [
+      "L'orge et le seigle",
+      "L'avoine et le blé",
+      "Le teff et le fonio"
+     ],
+     "info": "Beaucoup de familles y mêlent culture et élevage.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
      "pas_avec": []
     }
    ]
