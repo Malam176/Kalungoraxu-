@@ -233,8 +233,8 @@
   .z-10 {
     z-index: 10;
   }
-  .col-span-2 {
-    grid-column: span 2 / span 2;
+  .col-span-full {
+    grid-column: 1 / -1;
   }
   .\!container {
     width: 100% !important;
@@ -406,6 +406,9 @@
   }
   .justify-end {
     justify-content: flex-end;
+  }
+  .gap-0\.5 {
+    gap: calc(var(--spacing) * 0.5);
   }
   .gap-1 {
     gap: var(--spacing);
@@ -596,6 +599,9 @@
   }
   .px-1 {
     padding-inline: var(--spacing);
+  }
+  .px-1\.5 {
+    padding-inline: calc(var(--spacing) * 1.5);
   }
   .px-2\.5 {
     padding-inline: calc(var(--spacing) * 2.5);
@@ -856,10 +862,12 @@
     --tw-translate-y: calc(var(--spacing) * 0.5);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
-  @media (width >= 40rem) {
-    .sm\:col-span-3 {
-      grid-column: span 3 / span 3;
+  @media (width >= 350px) {
+    .min-\[350px\]\:grid-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
     }
+  }
+  @media (width >= 40rem) {
     .sm\:m-4 {
       margin: calc(var(--spacing) * 4);
     }
@@ -878,14 +886,14 @@
     .sm\:max-w-\[72\%\] {
       max-width: 72%;
     }
-    .sm\:grid-cols-3 {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
     .sm\:flex-row {
       flex-direction: row;
     }
     .sm\:items-center {
       align-items: center;
+    }
+    .sm\:gap-1 {
+      gap: var(--spacing);
     }
     .sm\:gap-2 {
       gap: calc(var(--spacing) * 2);
@@ -904,6 +912,9 @@
     }
     .sm\:p-6 {
       padding: calc(var(--spacing) * 6);
+    }
+    .sm\:px-2\.5 {
+      padding-inline: calc(var(--spacing) * 2.5);
     }
     .sm\:px-6 {
       padding-inline: calc(var(--spacing) * 6);
@@ -940,9 +951,6 @@
     }
   }
   @media (width >= 48rem) {
-    .md\:col-span-4 {
-      grid-column: span 4 / span 4;
-    }
     .md\:grid-cols-4 {
       grid-template-columns: repeat(4, minmax(0, 1fr));
     }
