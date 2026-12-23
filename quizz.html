@@ -993,5 +993,11 @@
     chargerQuestions();
 })();
 </script>
+    <!-- Statistiques de visites (Vercel Web Analytics, sans cookie). On n'envoie que l'adresse de la page, sans ce qui suit ? ou # (pseudo et score d'un défi). -->
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+        window.va("beforeSend", e => ({ ...e, url: e.url.split(/[?#]/)[0] }));
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
