@@ -418,8 +418,8 @@
                 <!-- Charte de respect : case obligatoire -->
                 <label class="flex items-start gap-3 bg-ivory-card border-2 border-ebony rounded-2xl p-4 shadow-ebony-sm cursor-pointer">
                     <input type="checkbox" id="charterCheck" class="mt-1 w-5 h-5 shrink-0 accent-[#1E7A4F] cursor-pointer">
-                    <span class="text-xs sm:text-sm font-semibold text-ebony leading-relaxed">
-                        🤝 <strong>Charte de la fraternité :</strong> j'ai <strong>18 ans ou plus</strong>, j'accepte les conditions d'utilisation et j'accepte que l'ethnie que je choisis soit utilisée uniquement pour me mettre en relation. Je m'engage à respecter mon interlocuteur : harcèlement, propos haineux, racistes ou discriminatoires, insultes et contenus choquants sont <strong>strictement interdits</strong>. Tout mauvais comportement peut être signalé et entraîner un blocage.</label>
+                    <span data-bloc="charte" class="text-xs sm:text-sm font-semibold text-ebony leading-relaxed">
+                        🤝 <strong>Charte de la fraternité :</strong> j'ai <strong>18 ans ou plus</strong>, j'accepte les conditions d'utilisation et j'accepte que l'ethnie que je choisis soit utilisée uniquement pour me mettre en relation. Je m'engage à respecter mon interlocuteur : harcèlement, propos haineux, racistes ou discriminatoires, insultes et contenus choquants sont <strong>strictement interdits</strong>. Tout mauvais comportement peut être signalé et entraîner un blocage.</span></label>
 
                 <!-- 7. GRAND BOUTON D'ACTION TERRE CUITE : LANCER LA DISCUSSION -->
                 <div>
@@ -446,28 +446,28 @@
 
                 <!-- Partage : faire venir les cousins -->
                 <section class="bg-ivory-card border-2 border-ebony rounded-2xl p-4 sm:p-5 shadow-ebony-sm text-center space-y-3">
-                    <h3 class="font-serif text-base sm:text-lg font-black">🤝 Invite tes frères et sœurs !</h3>
-                    <p class="text-xs sm:text-sm font-semibold text-ebony-soft">Plus on est nombreux, plus la fraternité grandit. Partage Kalungoraxu autour de toi.</p>
+                    <h3 class="font-serif text-base sm:text-lg font-black" data-bloc="inviter">🤝 Invite tes frères et sœurs !</h3>
+                    <p class="text-xs sm:text-sm font-semibold text-ebony-soft" data-bloc="inviter2">Plus on est nombreux, plus la fraternité grandit. Partage Kalungoraxu autour de toi.</p>
                     <div class="flex flex-wrap justify-center gap-2">
-                        <a href="https://wa.me/?text=Viens%20discuter%20en%20direct%20avec%20un%20fr%C3%A8re%20ou%20une%20s%C5%93ur%20d%27une%20autre%20culture%20africaine%20sur%20Kalungoraxu%20%F0%9F%8C%8D%20https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#25D366] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">💬 WhatsApp</a>
+                        <a id="partage-wa" href="https://wa.me/?text=Viens%20discuter%20en%20direct%20avec%20un%20fr%C3%A8re%20ou%20une%20s%C5%93ur%20d%27une%20autre%20culture%20africaine%20sur%20Kalungoraxu%20%F0%9F%8C%8D%20https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#25D366] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">💬 WhatsApp</a>
                         <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#1877F2] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">📘 Facebook</a>
-                        <a href="https://twitter.com/intent/tweet?text=Viens%20discuter%20en%20direct%20avec%20un%20fr%C3%A8re%20ou%20une%20s%C5%93ur%20d%27une%20autre%20culture%20africaine%20sur%20Kalungoraxu%20%F0%9F%8C%8D&url=https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-black text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">𝕏</a>
+                        <a id="partage-x" href="https://twitter.com/intent/tweet?text=Viens%20discuter%20en%20direct%20avec%20un%20fr%C3%A8re%20ou%20une%20s%C5%93ur%20d%27une%20autre%20culture%20africaine%20sur%20Kalungoraxu%20%F0%9F%8C%8D&url=https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-black text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">𝕏</a>
                         <a href="https://www.youtube.com/@Kalungoraxu" target="_blank" rel="noopener" aria-label="Notre chaîne YouTube" class="px-4 py-2 rounded-xl bg-red-700 text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">▶️ YouTube</a>
-                        <button type="button" onclick="navigator.clipboard.writeText('https://kalungoraxu.vercel.app');this.textContent='✅ Lien copié !'" class="px-4 py-2 rounded-xl bg-ochre text-ebony text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">🔗 Copier le lien</button>
+                        <button type="button" onclick="navigator.clipboard.writeText('https://kalungoraxu.vercel.app');this.textContent=currentLang==='en'?'✅ Link copied!':'✅ Lien copié !'" class="px-4 py-2 rounded-xl bg-ochre text-ebony text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer" data-bloc="copier">🔗 Copier le lien</button>
                     </div>
                 </section>
                 <!-- Contact -->
                 <section class="bg-ivory-card border-2 border-ebony rounded-2xl p-4 sm:p-5 shadow-ebony-sm text-center space-y-3">
                     <h3 class="font-serif text-base sm:text-lg font-black">📩 Contact</h3>
-                    <p class="text-xs sm:text-sm font-semibold text-ebony-soft">Une question, une idée, un partenariat, un signalement ? Écris-nous, on te répond avec plaisir.</p>
+                    <p class="text-xs sm:text-sm font-semibold text-ebony-soft" data-bloc="contact">Une question, une idée, un partenariat, un signalement ? Écris-nous, on te répond avec plaisir.</p>
                     <a href="mailto:kalungoraxu@gmail.com?subject=Contact%20Kalungoraxu" class="inline-block px-4 py-2 rounded-xl bg-ebony text-ivory-card text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">✉️ kalungoraxu@gmail.com</a>
                 </section>
                 <!-- Mentions légales et conditions -->
                 <section class="bg-ivory-card border-2 border-ebony rounded-2xl p-4 sm:p-5 shadow-ebony-sm space-y-3">
-                    <h3 class="font-serif text-base sm:text-lg font-black text-center">⚖️ Mentions légales &amp; conditions d'utilisation</h3>
+                    <h3 class="font-serif text-base sm:text-lg font-black text-center" data-bloc="legal1">⚖️ Mentions légales &amp; conditions d'utilisation</h3>
                     <details class="text-xs sm:text-sm font-semibold text-ebony-soft space-y-2">
-                        <summary class="cursor-pointer font-black text-ebony">Lire les conditions d'utilisation et la politique de confidentialité</summary>
-                        <div class="space-y-2 pt-2 text-left leading-relaxed">
+                        <summary class="cursor-pointer font-black text-ebony" data-bloc="legal2">Lire les conditions d'utilisation et la politique de confidentialité</summary>
+                        <div data-bloc="legal3" class="space-y-2 pt-2 text-left leading-relaxed">
                             <p><strong>Conditions d'utilisation — mise à jour du 23 décembre 2026.</strong> Kalungoraxu est un service gratuit de discussion en direct qui met en relation deux personnes d'origines culturelles africaines différentes, dans l'esprit du cousinage à plaisanterie et de la fraternité. En utilisant le site, tu acceptes ces conditions.</p>
                             <p><strong>Âge minimum :</strong> service réservé aux personnes de 18 ans révolus. En cochant la Charte de la fraternité et en lançant la discussion, tu confirmes avoir 18 ans ou plus.</p>
                             <p><strong>Charte de la fraternité :</strong> sont strictement interdits le harcèlement, les menaces, les propos haineux, racistes, discriminatoires ou xénophobes (y compris contre une ethnie, une religion ou un pays), les insultes réelles — la taquinerie bienveillante du cousinage reste bienvenue mais cesse dès que l'autre dit stop —, les contenus sexuels, violents ou choquants, les sollicitations d'argent, arnaques, publicités, le partage de données personnelles d'autrui sans accord, toute activité illégale et toute tentative de perturber le service.</p>
@@ -528,7 +528,7 @@
 
                 <!-- Barre signalement -->
                 <div class="px-4 py-1.5 flex items-center justify-end bg-cream">
-                    <button type="button" onclick="reportPartner()" class="px-3 py-1 rounded-lg bg-red-700 text-white text-xs font-black border border-ebony hover:brightness-110 transition-all cursor-pointer">🚨 Signaler</button>
+                    <button type="button" onclick="reportPartner()" class="px-3 py-1 rounded-lg bg-red-700 text-white text-xs font-black border border-ebony hover:brightness-110 transition-all cursor-pointer" data-bloc="signaler">🚨 Signaler</button>
                 </div>
 
                 <!-- Zone des messages -->
@@ -943,7 +943,7 @@
                 step1Placeholder: "E.g.: Bakary, Aïssata, Mamadou...",
                 step1Hint: "Leave blank to stay Anonymous",
                 step2Title: "YOUR HOME ETHNICITY",
-                ethCount: "37 ethnic groups",
+                ethCount: "52 ethnic groups",
                 step3Title: "WHO DO YOU WANT TO CHAT WITH?",
                 surpriseTitle: "Surprise 🎲",
                 surpriseSub: "(All ethnic groups)",
@@ -967,7 +967,7 @@
                 step1Placeholder: "Misaal : Bakary, Aïssata, Modou...",
                 step1Hint: "Bàyyi ko mu nekk Anonyme",
                 step2Title: "SA XEETU COSAAN",
-                ethCount: "37 xeet",
+                ethCount: "52 xeet",
                 step3Title: "KAN NGA BËGGA WAXTAANAL ?",
                 surpriseTitle: "Surprise 🎲",
                 surpriseSub: "(Xeet yépp)",
@@ -991,7 +991,7 @@
                 step1Placeholder: "Yeru : Bakary, Aïssata, Amadou...",
                 step1Hint: "Woppu mehre ngam heddaade Anonyme",
                 step2Title: "LENYOL MAA",
-                ethCount: "37 leƴƴi",
+                ethCount: "52 leƴƴi",
                 step3Title: "E MOYI NGIƊ-ƊAA YEEWTIDDE ?",
                 surpriseTitle: "Surprise 🎲",
                 surpriseSub: "(Leƴƴi fof)",
@@ -1136,6 +1136,46 @@
         // 5. ÉTAT GLOBAL DE L'APPLICATION
         // =========================================================================
         let currentLang = "fr";
+        // Textes hors UI_STRINGS : traduits en anglais seulement. Les autres langues attendent des relecteurs.
+        const EN_BLOCS = {
+            "inviter": "🤝 Invite your brothers and sisters!",
+            "inviter2": "The more we are, the stronger the bond grows. Share Kalungoraxu around you.",
+            "copier": "🔗 Copy the link",
+            "contact": "A question, an idea, a partnership, a report? Write to us, we will be happy to reply.",
+            "legal1": "⚖️ Legal notice &amp; terms of use",
+            "legal2": "Read the terms of use and the privacy policy",
+            "signaler": "🚨 Report",
+            "charte": "🤝 <strong>Charter of fellowship:<\/strong> I am <strong>18 or older<\/strong>, I accept the terms of use and I agree that the ethnic group I choose is used only to connect me with someone. I commit to respecting the person I talk to: harassment, hateful, racist or discriminatory remarks, insults and shocking content are <strong>strictly forbidden<\/strong>. Any misconduct can be reported and lead to a block.",
+            "legal3": "<p><strong>Terms of use — updated on 23 December 2026.<\/strong> Kalungoraxu is a free live chat service that connects two people from different African cultural backgrounds, in the spirit of joking kinship and fellowship. By using the site, you accept these terms. This is a translation: if there is any difference, the French version applies.<\/p><p><strong>Minimum age:<\/strong> this service is for people aged 18 and over. By ticking the Charter of fellowship and starting the chat, you confirm that you are 18 or older.<\/p><p><strong>Charter of fellowship:<\/strong> the following are strictly forbidden: harassment, threats, hateful, racist, discriminatory or xenophobic remarks (including against an ethnic group, a religion or a country), genuine insults — the kindly teasing of joking kinship remains welcome but stops as soon as the other person says stop —, sexual, violent or shocking content, requests for money, scams, advertising, sharing other people's personal data without their agreement, any illegal activity and any attempt to disrupt the service.<\/p><p><strong>Nickname and anonymity:<\/strong> you can use the service without giving your name. Never share sensitive information (address, phone number, bank details, passwords) with someone you met on the site. We do not verify users' identities.<\/p><p><strong>Reporting and moderation:<\/strong> the “Report” button alerts the team and prevents you from being connected with that person again (the block is linked to the anonymous identifier of their browser). After a report, we may examine the available information and decide on a warning or a temporary or permanent block. To contest a block: kalungoraxu@gmail.com.<\/p><p><strong>Liability:<\/strong> the authors of messages are solely responsible for what they write. Kalungoraxu connects people, does not monitor conversations in real time and guarantees neither the continuous availability of the service nor the behaviour of users. In case of immediate danger, contact the emergency services in your country.<\/p><p><strong>Intellectual property:<\/strong> the name, logo, texts and design of the site belong to the publisher of Kalungoraxu. Traditional proverbs and greetings belong to the shared heritage of the peoples concerned.<\/p><p><strong>Changes and applicable law:<\/strong> these terms may change; the date of the last update appears above, and continuing to use the site means you accept them. They are governed by French law.<\/p><p><strong>Privacy policy — in full transparency.<\/strong> Kalungoraxu asks for no account, name, e-mail or phone number, and sells no data. To connect you, the site only uses what you choose to give: a nickname (optional), the ethnic group you select, your messages during the chat and an anonymous session identifier generated automatically. Minimal technical data (such as the IP address) is processed by our hosting providers and by the anti-robot check for security. Anonymous statistics count the number of visits and chat attempts, without identifying anyone. Data controller: the publisher of Kalungoraxu, kalungoraxu@gmail.com.<\/p><p><strong>Ethnic origin, sensitive data:<\/strong> ethnic origin is a special category of data under the GDPR. It is processed only with your explicit consent (box to tick before the chat), and only to run the matching and the suitable greetings and proverbs. You can withdraw your consent at any time by leaving the site or writing to kalungoraxu@gmail.com.<\/p><p><strong>Retention:<\/strong> messages pass through our technical provider (Supabase) for live display, are not used for any other purpose and are deleted automatically after 7 days; during the chat, only the two people concerned can access them. Matching data (nickname, chosen ethnic group) is deleted within 24 hours. The anonymous session identifier is deleted after 30 days of inactivity. If there is a report, the anonymous identifier, nickname and ethnic group of both people are kept for 6 months, without the messages, to examine the report and prevent them from being connected again. Technical data is kept by our hosting providers for security and to prevent abuse.<\/p><p><strong>Recipients and transfers:<\/strong> we sell no data. It is processed by our technical providers: Vercel Inc. (site hosting, United States), Supabase (live chat) and Cloudflare (Turnstile anti-robot check, with no advertising or tracking cookie). It may be passed on to the authorities if the law requires it.<\/p><p><strong>Your rights:<\/strong> access, rectification, erasure, restriction, objection and withdrawal of consent, by writing to kalungoraxu@gmail.com. You can also contact the data protection authority in your country (in France, the CNIL).<\/p><p><strong>Cookies:<\/strong> Kalungoraxu uses no advertising or tracking cookies. Only technical local storage is kept on your device: an anonymous session identifier, needed for the chat to work, and, if you play the quiz, the questions you have already seen, your best score and the chosen language.<\/p><p><strong>Quiz:<\/strong> your answers and score are not sent to the site. If you report wrong information, your message is anonymous and deleted automatically after 6 months. If you challenge a friend, the link contains your score and the nickname you choose to put in it. In live play, your score and nickname (optional, never shared in random games) pass through Supabase to the other player and are not stored.<\/p><p><strong>Security:<\/strong> HTTPS connection and limited access to data. As no system is infallible, never share sensitive information in the chat.<\/p><p><strong>Legal notice:<\/strong> publisher: Kalungoraxu (personal project), contact kalungoraxu@gmail.com. Host: Vercel Inc., United States. Live chat: Supabase.<\/p>"
+        };
+        const EN_DIVERS = {
+            "🌍 Choisis d'abord ton ethnie d'origine (étape 2).": "🌍 First choose your home ethnicity (step 2).",
+            "🤝 Coche d'abord la Charte de la fraternité pour lancer la discussion.": "🤝 First tick the Charter of fellowship to start the chat.",
+            "Recherche en cours…": "Searching…",
+            "En attente…": "Waiting…",
+            "Kalungoraxu : on te met en relation avec un frère ou une sœur d'une autre culture.": "Kalungoraxu: we are connecting you with a brother or sister from another culture.",
+            "On cherche un frère ou une sœur connecté en ce moment… Garde cette page ouverte à l'écran.": "Looking for a brother or sister online right now… Keep this page open on your screen.",
+            "Connexion sécurisée impossible pour le moment. Vérifie ta connexion puis réessaie.": "Secure connection not possible for now. Check your connection, then try again.",
+            "Oups, la recherche a échoué. Réessaie dans un instant.": "Oops, the search failed. Try again in a moment.",
+            "Connecté en direct": "Connected live",
+            "En train d'écrire…": "Typing…",
+            "Discussion terminée": "Chat ended",
+            "La personne a quitté la discussion. Touche « Changer » pour continuer avec quelqu'un d'autre.": "The person has left the chat. Tap “Switch partner” to continue with someone else.",
+            "Aucun partenaire à signaler pour le moment.": "There is no one to report for now.",
+            "Signaler ce partenaire et quitter la discussion ? Il ne pourra plus être mis en relation avec toi.": "Report this person and leave the chat? You will not be connected with them again.",
+            "Merci, signalement envoyé. On te cherche quelqu'un d'autre…": "Thank you, report sent. Looking for someone else for you…",
+            "Le signalement n'a pas pu être enregistré. Écris-nous à kalungoraxu@gmail.com. On te cherche quelqu'un d'autre…": "The report could not be saved. Write to us at kalungoraxu@gmail.com. Looking for someone else for you…",
+            "Pas encore de partenaire connecté : ton message partira dès la mise en relation.": "No one is connected yet: you can write as soon as you are matched.",
+            "La personne a quitté la discussion. Touche « Changer » pour continuer.": "The person has left the chat. Tap “Switch partner” to continue.",
+            "Doucement, cousin ! Laisse le temps de lire.": "Easy, cousin! Leave some time to read.",
+            "Attends la mise en relation avec un frère ou une sœur pour le saluer.": "Wait until you are connected with a brother or sister to greet them.",
+            "Attends la mise en relation avec un frère ou une sœur pour le taquiner.": "Wait until you are connected with a brother or sister to tease them.",
+            "Attends la mise en relation avec un frère ou une sœur pour partager un proverbe.": "Wait until you are connected with a brother or sister to share a proverb."
+        };
+        const TL = (t) => currentLang === "en" && EN_DIVERS[t] || t;
+        const FR_BLOCS = {};
+        document.querySelectorAll("[data-bloc]").forEach(b => { FR_BLOCS[b.dataset.bloc] = b.innerHTML; });
+        const PARTAGE = { fr: "Viens discuter en direct avec un frère ou une sœur d'une autre culture africaine sur Kalungoraxu 🌍", en: "Come and chat live with a brother or sister from another African culture on Kalungoraxu 🌍" };
         let myEthnicityId = null; // rien de coché d'avance : chacun choisit son ethnie
         let targetEthnicityId = "surprise";
         let currentPartner = null;
@@ -1155,6 +1195,10 @@
             document.documentElement.lang = lang;
             document.getElementById("lien-quizz").href = "/quizz.html" + (lang === "fr" ? "" : "?l=" + lang);
             const en = lang === "en";
+            document.querySelectorAll("[data-bloc]").forEach(b => { b.innerHTML = en ? EN_BLOCS[b.dataset.bloc] : FR_BLOCS[b.dataset.bloc]; });
+            const texte = encodeURIComponent(PARTAGE[en ? "en" : "fr"]), url = encodeURIComponent("https://kalungoraxu.vercel.app");
+            document.getElementById("partage-wa").href = "https://wa.me/?text=" + texte + "%20" + url;
+            document.getElementById("partage-x").href = "https://twitter.com/intent/tweet?text=" + texte + "&url=" + url;
             document.getElementById("quizz-titre").textContent = en ? "Test your knowledge and get to know Africa better" : "Teste tes connaissances pour mieux connaître l'Afrique";
             document.getElementById("quizz-texte").textContent = en ? "10 questions on the Soninke, the Fulani, the Bambara, the Dyula, the Fon or the Wolof. Play alone, or live against someone." : "10 questions sur les Soninkés, les Peuls, les Bambaras, les Dioulas, les Fons ou les Wolofs. Joue seul, ou en direct contre quelqu'un.";
             document.getElementById("lien-quizz").textContent = en ? "Play the quiz" : "Jouer au quizz";
@@ -1461,7 +1505,7 @@
                 origin.scrollIntoView({ behavior: "smooth", block: "center" });
                 origin.style.outline = "3px solid #C85A32";
                 setTimeout(() => origin.style.outline = "", 2000);
-                alert("🌍 Choisis d'abord ton ethnie d'origine (étape 2).");
+                alert(TL("🌍 Choisis d'abord ton ethnie d'origine (étape 2)."));
                 return;
             }
             const charter = document.getElementById("charterCheck");
@@ -1469,7 +1513,7 @@
                 charter.scrollIntoView({ behavior: "smooth", block: "center" });
                 charter.parentElement.style.outline = "3px solid #C85A32";
                 setTimeout(() => charter.parentElement.style.outline = "", 2000);
-                alert("🤝 Coche d'abord la Charte de la fraternité pour lancer la discussion.");
+                alert(TL("🤝 Coche d'abord la Charte de la fraternité pour lancer la discussion."));
                 return;
             }
             const t = UI_STRINGS[currentLang];
@@ -1496,9 +1540,9 @@
                 return;
             }
 
-            document.getElementById("partner-name").textContent = "Recherche en cours…";
-            document.getElementById("partner-city").textContent = "En attente…";
-            (document.getElementById("alliance-text")||{}).textContent = "Kalungoraxu : on te met en relation avec un frère ou une sœur d'une autre culture.";
+            document.getElementById("partner-name").textContent = TL("Recherche en cours…");
+            document.getElementById("partner-city").textContent = TL("En attente…");
+            (document.getElementById("alliance-text")||{}).textContent = TL("Kalungoraxu : on te met en relation avec un frère ou une sœur d'une autre culture.");
             appendSystem("On cherche un frère ou une sœur connecté en ce moment… Garde cette page ouverte à l'écran.");
             if (!(await ensureAnonymousAuth())) { appendSystem("Connexion sécurisée impossible pour le moment. Vérifie ta connexion puis réessaie."); return; }
             if (launch !== searchSeq) return; // retour ou nouvelle recherche entre-temps
@@ -1576,11 +1620,11 @@
             currentRoom = roomId;
             currentPartner = { id: partnerId || null, name: partnerPseudo || "Cousin", city: "", eth: partnerEth };
             document.getElementById("partner-name").innerHTML = `<span>${escapeHtml(currentPartner.name)} • ${partnerEth.name}</span> ${renderFlags(partnerEth.flags)}`;
-            document.getElementById("partner-city").textContent = "Connecté en direct";
+            document.getElementById("partner-city").textContent = TL("Connecté en direct");
             (document.getElementById("alliance-text")||{}).innerHTML = `<strong>Kalungoraxu : ${myEth.name}</strong> ${renderFlags(myEth.flags)} <span>↔</span> <strong>${partnerEth.name}</strong> ${renderFlags(partnerEth.flags)} <span>— Cousins d'alliance : taquinez-vous dans la joie et le respect !</span>`;
             const cleanWord = partnerEth.word.replace(/[«»]/g, "").trim();
             document.getElementById("quick-word-btn").textContent = `✨ Dire ${cleanWord}`;
-            appendSystem(`Tu es en relation avec ${currentPartner.name}, cousin ${partnerEth.name}. Belle discussion ! 🌍`);
+            appendSystem(currentLang === "en" ? `You are connected with ${currentPartner.name}, ${partnerEth.name} cousin. Enjoy the chat! 🌍` : `Tu es en relation avec ${currentPartner.name}, cousin ${partnerEth.name}. Belle discussion ! 🌍`);
             if (navigator.vibrate) navigator.vibrate([120, 60, 120]);
 
             if (msgChannel) sb.removeChannel(msgChannel);
@@ -1628,7 +1672,7 @@
         function showPartnerTyping() {
             if (partnerLeft || !currentRoom) return;
             const city = document.getElementById("partner-city");
-            if (city) city.textContent = "En train d'écrire…";
+            if (city) city.textContent = TL("En train d'écrire…");
             if (typingTimer) clearTimeout(typingTimer);
             typingTimer = setTimeout(hidePartnerTyping, 3500);
         }
@@ -1636,7 +1680,7 @@
             if (typingTimer) { clearTimeout(typingTimer); typingTimer = null; }
             if (partnerLeft || !currentRoom) return;
             const city = document.getElementById("partner-city");
-            if (city && city.textContent === "En train d'écrire…") city.textContent = "Connecté en direct";
+            if (city && city.textContent === TL("En train d'écrire…")) city.textContent = TL("Connecté en direct");
         }
         function notifyTyping() {
             if (!msgChannel || !currentRoom || partnerLeft) return;
@@ -1665,7 +1709,7 @@
         function showPartnerLeft() {
             partnerLeft = true;
             const city = document.getElementById("partner-city");
-            if (city) city.textContent = "Discussion terminée";
+            if (city) city.textContent = TL("Discussion terminée");
             appendSystem("La personne a quitté la discussion. Touche « Changer » pour continuer avec quelqu'un d'autre.");
             if (navigator.vibrate) navigator.vibrate(80);
         }
@@ -1680,7 +1724,7 @@
         let lastSendAt = 0;
         async function reportPartner() {
             if (!currentRoom || !currentPartner) { appendSystem("Aucun partenaire à signaler pour le moment."); return; }
-            if (!confirm("Signaler ce partenaire et quitter la discussion ? Il ne pourra plus être mis en relation avec toi.")) return;
+            if (!confirm(TL("Signaler ce partenaire et quitter la discussion ? Il ne pourra plus être mis en relation avec toi."))) return;
             let reportOk = true;
             try {
                 if (sb) { const { error } = await sb.rpc("report_partner", { p_room: currentRoom }); if (error) reportOk = false; }
@@ -1705,6 +1749,7 @@
         }
 
         function appendSystem(text) {
+            text = TL(text);
             const chatBox = document.getElementById("chatMessages");
             const div = document.createElement("div");
             div.className = "text-center text-xs font-bold text-ebony-soft px-4 py-2";
