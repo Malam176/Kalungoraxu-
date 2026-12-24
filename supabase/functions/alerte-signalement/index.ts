@@ -1,7 +1,7 @@
 // Kalungoraxu — alerte e-mail à chaque nouveau signalement.
 // Appelée par le déclencheur public.alerte_signalement (fichier E_alerte.sql).
-// Transmet la date à Zapier (« Kalungoraxu - alerte signalement »), qui envoie l'e-mail.
-// ⚠️ L'adresse Zapier n'est écrite que dans la version déployée, jamais dans ce dépôt public.
+// Transmet la date à Make (« Kalungoraxu - alerte signalement »), qui envoie l'e-mail.
+// ⚠️ L'adresse Make n'est écrite que dans la version déployée, jamais dans ce dépôt public.
 // Avant de redéployer : la remettre, ou créer le secret ALERTE_WEBHOOK_URL dans Supabase.
 // Rien de personnel n'est transmis (ni pseudo, ni ethnie, ni message).
 // Un même signalement n'est notifié qu'une fois (colonne notified_at) : appeler
