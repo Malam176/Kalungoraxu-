@@ -103,14 +103,14 @@
 "n": 9
 },
 {
-"q": "What does “gara” mean in Soninke?",
+"q": "What does “gara” mean in several Mande languages, the family Soninke belongs to?",
 "bonne": "Indigo",
 "fausses": [
 "Henna",
 "Cotton",
 "Soap"
 ],
-"info": "Several Mande languages use this word for indigo and its dye.",
+"info": "It is heard from Mali to northern Ivory Coast. People also say “gala”.",
 "n": 10
 },
 {
@@ -1363,7 +1363,7 @@
 "A blacksmith",
 "A fisherman"
 ],
-"info": "His village had given him to Ségou as tribute.",
+"info": "This captive soldier became very powerful and founded his own dynasty.",
 "n": 9
 },
 {
@@ -2994,14 +2994,14 @@
 "n": 29
 },
 {
-"q": "How do you say “twins” in Fon?",
+"q": "In Benin, what are twins, highly respected in Vodun, called?",
 "bonne": "Hoho",
 "fausses": [
 "Dossou",
 "Mino",
 "Legba"
 ],
-"info": "The same word is used for the small statues that represent them.",
+"info": "In Ouidah, their birth is celebrated with great ceremonies.",
 "n": 30
 },
 {
@@ -7096,7 +7096,7 @@
 "A rice dish",
 "A loom"
 ],
-"info": "Its priests are often women.",
+"info": "Women play a major part in it.",
 "n": 71
 }
 ]

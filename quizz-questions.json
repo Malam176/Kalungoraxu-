@@ -174,14 +174,14 @@
     {
      "n": 10,
      "niveau": "Rare",
-     "q": "Que veut dire « gara » en soninké ?",
+     "q": "Que veut dire « gara » dans plusieurs langues mandé, la famille du soninké ?",
      "bonne": "L'indigo",
      "fausses": [
       "Le henné",
       "Le coton",
       "Le savon"
      ],
-     "info": "Plusieurs langues mandé ont ce mot pour l'indigo et sa teinture.",
+     "info": "On l'entend du Mali au nord de la Côte d'Ivoire. On dit aussi « gala ».",
      "source": "https://humanitiesacrossborders.org/node/339",
      "pas_avec": [
       9,
@@ -1877,7 +1877,7 @@
       "Du charbon"
      ],
      "info": "La boue fermentée noircit le tissu préparé avec des feuilles.",
-     "source": "https://folklife.si.edu/malian-bogolan/smithsonian",
+     "source": "https://folklife.si.edu/malian-bogolan/making-bogolan/smithsonian",
      "pas_avec": [
       3
      ]
@@ -2002,8 +2002,8 @@
       "Un forgeron",
       "Un pêcheur"
      ],
-     "info": "Son village l'avait donné à Ségou comme tribut.",
-     "source": "https://www.metmuseum.org/essays/the-bamana-segou-state",
+     "info": "Ce soldat captif, devenu très puissant, a fondé sa propre dynastie.",
+     "source": "https://books.openedition.org/irdeditions/60193?lang=fr",
      "pas_avec": [
       5
      ]
@@ -4022,7 +4022,7 @@
       "1 000"
      ],
      "info": "Des troupes coloniales les avaient prises à Abomey en 1892.",
-     "source": "https://www.quaibranly.fr/fr/collections/provenances/restitution-de-26-oeuvres-a-la-republique-du-benin/",
+     "source": "https://www.elysee.fr/emmanuel-macron/2021/11/14/les-26-oeuvres-des-tresors-royaux-dabomey-sont-revenues-au-benin",
      "pas_avec": [
       1,
       2
@@ -4072,7 +4072,7 @@
       "Un collier de perles"
      ],
      "info": "La famille en prend soin comme d'un enfant vivant.",
-     "source": "https://www.chateau-vodou.com/jumeaux-ibejis/",
+     "source": "https://www.ericlafforgue.com/storage/files/pages/twins.pdf",
      "pas_avec": []
     },
     {
@@ -4316,15 +4316,15 @@
     {
      "n": 30,
      "niveau": "Moyen",
-     "q": "Comment dit-on « jumeaux » en fon ?",
+     "q": "Au Bénin, comment appelle-t-on les jumeaux, très respectés dans le vodoun ?",
      "bonne": "Hoho",
      "fausses": [
       "Dossou",
       "Mino",
       "Legba"
      ],
-     "info": "Le même mot désigne les statuettes qui les représentent.",
-     "source": "https://www.chateau-vodou.com/jumeaux-ibejis/",
+     "info": "À Ouidah, on fête leur naissance par de grandes cérémonies.",
+     "source": "https://lanouvelletribune.info/2025/01/culte-des-jumeaux-au-benin-un-phenomene-culturel-et-spirituel-profondement-ancre/",
      "pas_avec": [
       13
      ]
@@ -11192,8 +11192,8 @@
       "Un plat de riz",
       "Un métier à tisser"
      ],
-     "info": "Des femmes en sont souvent les prêtresses.",
-     "source": "https://www.theses.fr/1996EHES0076",
+     "info": "Les femmes y jouent un grand rôle.",
+     "source": "https://journals.openedition.org/africanistes/12718",
      "pas_avec": []
     }
    ]
