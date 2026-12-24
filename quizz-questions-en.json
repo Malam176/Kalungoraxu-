@@ -739,7 +739,7 @@
 "bonne": "The Wodaabe",
 "fausses": [
 "The Toucouleur",
-"The Fulani of Fouta Djallon",
+"The Fulani of Futa Jallon",
 "The Denianke"
 ],
 "info": "They live mostly in Niger and Chad.",
@@ -779,7 +779,7 @@
 "n": 12
 },
 {
-"q": "In which country is Fouta Djallon?",
+"q": "In which country is Futa Jallon?",
 "bonne": "Guinea",
 "fausses": [
 "Chad",
@@ -790,7 +790,7 @@
 "n": 13
 },
 {
-"q": "In which year was the imamate of Fouta Djallon born?",
+"q": "In which year was the imamate of Futa Jallon born?",
 "bonne": "1725",
 "fausses": [
 "1625",
@@ -955,14 +955,14 @@
 "n": 28
 },
 {
-"q": "What was the political capital of Fouta Djallon?",
+"q": "What was the political capital of Futa Jallon?",
 "bonne": "Timbo",
 "fausses": [
 "Conakry",
 "Kankan",
 "Hamdullahi"
 ],
-"info": "Fouta Djallon is in the centre of Guinea.",
+"info": "Futa Jallon is in the centre of Guinea.",
 "n": 29
 },
 {
@@ -1116,7 +1116,7 @@
 "Kenya",
 "Angola"
 ],
-"info": "Three heads of state of Nigeria were also of Fulani origin.",
+"info": "Several heads of state of Nigeria were also of Fulani origin.",
 "n": 43
 },
 {
@@ -1796,7 +1796,7 @@
 "n": 48
 },
 {
-"q": "Who ended the Bambara kingdom of Kaarta in 1854?",
+"q": "Who ended the Bambara kingdom of Kaarta in the 19th century?",
 "bonne": "El Hadj Umar Tall",
 "fausses": [
 "Samori Ture",
@@ -2028,7 +2028,7 @@
 "Niger",
 "Benin"
 ],
-"info": "The name means “the home of the Bobo-Dyula”.",
+"info": "The name means “the house of the Bobo and the Dyula”.",
 "n": 7
 },
 {
@@ -4149,7 +4149,7 @@
 },
 {
 "q": "Which Mandinka leader founded the Wassoulou Empire and resisted the French?",
-"bonne": "Samory Toure",
+"bonne": "Samori Ture",
 "fausses": [
 "El Hadj Umar Tall",
 "Lat Dior Diop",
@@ -4283,7 +4283,7 @@
 "q": "Which of Sundiata's generals is linked to the Mandinka's arrival in the west?",
 "bonne": "Tiramakhan Traore",
 "fausses": [
-"Samory Toure",
+"Samori Ture",
 "El Hadj Umar Tall",
 "Lat Dior Diop"
 ],
@@ -4734,7 +4734,7 @@
 "q": "Which warrior is the hero of one of the first tunes learned on the kora?",
 "bonne": "Kelefa Sane",
 "fausses": [
-"Samory Toure",
+"Samori Ture",
 "Lat Dior Diop",
 "Biton Coulibaly"
 ],
@@ -5256,7 +5256,7 @@
 "q": "Which leader died in 1867 while fighting the kingdom of Sine?",
 "bonne": "Maba Diakhou Ba",
 "fausses": [
-"Samory Toure",
+"Samori Ture",
 "Mansa Musa",
 "Behanzin"
 ],
@@ -5290,7 +5290,7 @@
 "bonne": "Mahecor Diouf",
 "fausses": [
 "Lat Dior Diop",
-"Samory Toure",
+"Samori Ture",
 "Mansa Musa"
 ],
 "info": "He is buried in Diakhao, in the royal house.",
@@ -7207,7 +7207,7 @@
 "q": "Which great emperor is the singer Salif Keita a descendant of?",
 "bonne": "Sundiata Keita",
 "fausses": [
-"Samory Toure",
+"Samori Ture",
 "El Hadj Umar Tall",
 "Sonni Ali Ber"
 ],
@@ -7293,7 +7293,7 @@
 },
 {
 "q": "Which Mandinka leader founded the Wassoulou Empire and resisted the French?",
-"bonne": "Samory Toure",
+"bonne": "Samori Ture",
 "fausses": [
 "El Hadj Umar Tall",
 "Lat Dior Diop",
@@ -7982,7 +7982,7 @@
 "q": "Who launched the 1804 holy war that toppled the Hausa kings?",
 "bonne": "Usman dan Fodio",
 "fausses": [
-"Samori Toure",
+"Samori Ture",
 "El Hadj Umar Tall",
 "Lat Dior"
 ],
@@ -11335,7 +11335,7 @@
 "bonne": "Muhammad Abdille Hassan",
 "fausses": [
 "Usman dan Fodio",
-"Samori Toure",
+"Samori Ture",
 "Abd el-Kader"
 ],
 "info": "He is seen as a father of Somali nationalism.",
@@ -11382,7 +11382,7 @@
 "The Niger and the Benue",
 "The Nile and the Congo"
 ],
-"info": "They flow all year round, which is rare in the region.",
+"info": "They water the south, where many families farm the land.",
 "n": 26
 },
 {

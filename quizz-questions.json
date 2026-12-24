@@ -605,7 +605,7 @@
      ],
      "info": "C'était en 1957, avec Kwame Nkrumah. Le pays n'est pas au même endroit que l'empire.",
      "source": "https://www.sorosoro.org/le-soninke/",
-     "pas_avec": []
+     "pas_avec": [1]
     },
     {
      "n": 37,
@@ -1633,7 +1633,7 @@
       "Le Kenya",
       "L'Angola"
      ],
-     "info": "Trois chefs d'État du Nigeria étaient aussi d'origine peule.",
+     "info": "Plusieurs chefs d'État du Nigeria étaient aussi d'origine peule.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/fulani-0",
      "pas_avec": [
       19
@@ -2616,7 +2616,7 @@
     {
      "n": 49,
      "niveau": "Moyen",
-     "q": "Qui a mis fin au royaume bambara du Kaarta en 1854 ?",
+     "q": "Qui a mis fin au royaume bambara du Kaarta au XIXe siècle ?",
      "bonne": "El Hadj Oumar Tall",
      "fausses": [
       "Samory Touré",
@@ -2940,7 +2940,7 @@
       "Au Niger",
       "Au Bénin"
      ],
-     "info": "Le nom veut dire « la maison des Bobo-Dioula ».",
+     "info": "Le nom veut dire « la maison des Bobos et des Dioulas ».",
      "source": "https://www.universalis.fr/encyclopedie/bobo-dioulasso/",
      "pas_avec": [
       33
@@ -5373,7 +5373,7 @@
     {
      "n": 44,
      "niveau": "Moyen",
-     "q": "Contre quel gouverneur français la reine Ndatté Yalla s'est-elle battue en 1855 ?",
+     "q": "Contre quel gouverneur français la reine Ndaté Yalla s'est-elle battue en 1855 ?",
      "bonne": "Faidherbe",
      "fausses": [
       "Dodds",
@@ -5440,7 +5440,7 @@
      ],
      "info": "Cela veut dire : « Je suis là, tout simplement. »",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/wolof-0",
-     "pas_avec": []
+     "pas_avec": [17]
     },
     {
      "n": 49,
@@ -5509,7 +5509,7 @@
     {
      "n": 53,
      "niveau": "Rare",
-     "q": "Que fumait la reine Ndatté Yalla quand l'abbé Boilat l'a représentée en 1850 ?",
+     "q": "Que fumait la reine Ndaté Yalla quand l'abbé Boilat l'a représentée en 1850 ?",
      "bonne": "Sa pipe d'honneur",
      "fausses": [
       "Un cigare de Cuba",
@@ -5525,14 +5525,14 @@
     {
      "n": 54,
      "niveau": "Rare",
-     "q": "Qui régnait sur le Waalo juste avant Ndatté Yalla ?",
+     "q": "Qui régnait sur le Waalo juste avant Ndaté Yalla ?",
      "bonne": "Sa sœur Djeumbeut",
      "fausses": [
       "Son père Lat Dior",
       "Son mari Faidherbe",
       "Sa mère Aline"
      ],
-     "info": "Ndatté lui a succédé en 1846.",
+     "info": "Ndaté lui a succédé en 1846.",
      "source": "https://au-senegal.com/ndatte-yalla-souveraine-du-waloo,1715.html",
      "pas_avec": [
       13
@@ -7035,7 +7035,7 @@
      "info": "C'est une ville de la côte, au sud de Dakar.",
      "source": "https://ich.unesco.org/fr/RL/le-kankurang-rite-dinitiation-mandingue-00143",
      "pas_avec": [
-      28
+      28, 68
      ]
     }
    ]
@@ -11166,7 +11166,7 @@
      ],
      "info": "Ils viennent de la côte de Guinée-Bissau.",
      "source": "https://www.sorosoro.org/le-manjak/",
-     "pas_avec": []
+     "pas_avec": [1, 59]
     },
     {
      "n": 70,
@@ -11180,7 +11180,7 @@
      ],
      "info": "Le pays a été une colonie portugaise.",
      "source": "https://www.universalis.fr/encyclopedie/guinee-bissau/3-chronologie-contemporaine/",
-     "pas_avec": []
+     "pas_avec": [1]
     },
     {
      "n": 71,
@@ -13663,7 +13663,7 @@
      ],
      "info": "« Nkumba » veut dire « taille » en kikongo.",
      "source": "https://ich.unesco.org/fr/RL/la-rumba-congolaise-01711",
-     "pas_avec": []
+     "pas_avec": [3]
     },
     {
      "n": 8,
@@ -14943,7 +14943,7 @@
      "info": "Cette écriture vient de l'ancien guèze.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara-0",
      "pas_avec": [
-      2
+      2, 14
      ]
     },
     {
@@ -16359,7 +16359,7 @@
       "Le Niger et la Bénoué",
       "Le Nil et le Congo"
      ],
-     "info": "Ils coulent toute l'année, ce qui est rare dans la région.",
+     "info": "Ils arrosent le sud, où beaucoup de familles cultivent la terre.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
      "pas_avec": []
     },
