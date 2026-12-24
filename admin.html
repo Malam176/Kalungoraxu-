@@ -26,6 +26,11 @@
         .meta { font-size: 12px; color: #4F4238; }
         .bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
         .hidden { display: none; }
+        .actions { display: flex; gap: 8px; align-items: center; text-align: center; flex-shrink: 0; }
+        details { margin-top: 8px; }
+        summary { font-size: 14px; font-weight: 700; cursor: pointer; padding: 8px 0; }
+        .bulle { font-size: 14px; border: 1px solid #DFD3C3; border-radius: 10px; padding: 8px 10px; margin-bottom: 6px; overflow-wrap: anywhere; background: #FFFDF9; }
+        .bulle.signalee { border: 2px solid #C85A32; }
         #msg { font-weight: 700; }
         #captcha-box { display: flex; justify-content: center; margin: 6px 0 10px; }
     </style>
@@ -59,6 +64,12 @@
         <div id="reports"></div>
     </div>
 
+    <div class="card hidden" id="exclus-card">
+        <h2>Personnes exclues du chat</h2>
+        <p class="muted">Une personne exclue ne peut plus discuter avec personne. L'exclusion se lève seule après 6 mois.</p>
+        <div id="exclus"></div>
+    </div>
+
     <div class="card hidden" id="quizz-card">
         <h2>Quizz : informations fausses signalées</h2>
         <p class="muted">Messages anonymes. Supprime un message une fois la question vérifiée. Ils s'effacent seuls après 6 mois.</p>
@@ -84,6 +95,13 @@
     const esc = (t) => String(t ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     const short = (id) => id ? String(id).slice(0, 8) : "—";
     const when = (d) => new Date(d).toLocaleString("fr-FR", { dateStyle: "medium", timeStyle: "short" });
+
+    const MOTIFS = { insultes: "Insultes", haine: "Haine ou racisme", harcelement: "Harcèlement ou menaces", sexuel: "Contenu sexuel", arnaque: "Arnaque ou argent", mineur: "Moins de 18 ans", autre: "Autre raison" };
+
+    const detail = (m) => !Array.isArray(m) || !m.length ? '<div class="meta">Aucun message enregistré</div>' : `
+        <details><summary>Voir les ${m.length} derniers messages</summary>${m.map(x => `
+            <div class="bulle${x.signalee ? " signalee" : ""}"><div class="meta">${x.signalee ? "Personne signalée" : "Personne qui signale"} — ${when(x.date)}</div>${esc(x.texte)}</div>`).join("")}
+        </details>`;
 
     const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
@@ -118,20 +136,39 @@
 
     async function loadData() {
         say("");
-        const [{ data: reports, error: e1 }, { data: blocks, error: e2 }] = await Promise.all([
-            sb.from("reports").select("id, created_at, reporter_id, reported_id, reported_pseudo, reported_eth").order("created_at", { ascending: false }),
-            sb.from("blocks").select("blocker, blocked, created_at").order("created_at", { ascending: false })
+        const [{ data: reports, error: e1 }, { data: blocks, error: e2 }, { data: exclus, error: e3 }] = await Promise.all([
+            sb.from("reports").select("id, created_at, reporter_id, reported_id, reported_pseudo, reported_eth, motif, extrait").order("created_at", { ascending: false }),
+            sb.from("blocks").select("blocker, blocked, created_at").order("created_at", { ascending: false }),
+            sb.from("exclusions").select("person, created_at").order("created_at", { ascending: false })
         ]);
-        if (e1 || e2) { say("Lecture impossible : " + (e1 || e2).message); return; }
+        if (e1 || e2 || e3) { say("Lecture impossible : " + (e1 || e2 || e3).message); return; }
+        const dejaExclu = new Set(exclus.map(x => x.person));
+        // Nombre de personnes différentes qui ont signalé la même personne.
+        const par = {};
+        reports.forEach(r => { if (r.reported_id) (par[r.reported_id] ||= new Set()).add(r.reporter_id); });
 
         $("reports").innerHTML = reports.length ? reports.map(r => `
+            <div class="row" style="flex-wrap:wrap">
+                <div style="flex:1 1 220px;min-width:0">
+                    <div class="who">${esc(r.reported_pseudo || "Anonyme")} • ${esc(r.reported_eth || "?")}</div>
+                    <div><strong>${esc(MOTIFS[r.motif] || "Motif non précisé")}</strong></div>
+                    <div class="meta">${when(r.created_at)}<br>Personne signalée : ${short(r.reported_id)}<br>Signalée par ${r.reported_id ? par[r.reported_id].size : 1} personne(s) au total</div>
+                    ${detail(r.extrait)}
+                </div>
+                <div class="actions">
+                    ${!r.reported_id ? "" : dejaExclu.has(r.reported_id) ? '<span class="meta">Déjà exclue</span>' : `<button type="button" data-exclure="${r.reported_id}">Exclure</button>`}
+                    <button class="light" type="button" data-report="${r.id}">Supprimer</button>
+                </div>
+            </div>`).join("") : '<p class="muted">Aucun signalement.</p>';
+
+        $("exclus").innerHTML = exclus.length ? exclus.map(x => `
             <div class="row">
                 <div>
-                    <div class="who">${esc(r.reported_pseudo || "Anonyme")} • ${esc(r.reported_eth || "?")}</div>
-                    <div class="meta">${when(r.created_at)} — signalé par ${short(r.reporter_id)}, personne ${short(r.reported_id)}</div>
+                    <div class="who">Personne ${short(x.person)}</div>
+                    <div class="meta">Exclue le ${when(x.created_at)}</div>
                 </div>
-                <button class="light" type="button" data-report="${r.id}">Supprimer</button>
-            </div>`).join("") : '<p class="muted">Aucun signalement.</p>';
+                <button class="light" type="button" data-reintegrer="${x.person}">Réintégrer</button>
+            </div>`).join("") : '<p class="muted">Personne n\'est exclu.</p>';
 
         $("blocks").innerHTML = blocks.length ? blocks.map(b => `
             <div class="row">
@@ -142,7 +179,7 @@
                 <button class="light" type="button" data-blocker="${b.blocker}" data-blocked="${b.blocked}">Lever</button>
             </div>`).join("") : '<p class="muted">Aucun blocage.</p>';
 
-        show("reports-card", true); show("blocks-card", true);
+        show("reports-card", true); show("exclus-card", true); show("blocks-card", true);
         loadQuizz();
     }
 
@@ -168,6 +205,14 @@
             if (!confirm("Supprimer ce signalement ? Le blocage associé reste actif.")) return;
             const { error } = await sb.from("reports").delete().eq("id", t.dataset.report);
             if (error) say("Suppression impossible : " + error.message); else loadData();
+        } else if (t.dataset.exclure) {
+            if (!confirm("Exclure cette personne du chat ? Elle ne pourra plus discuter avec personne. Tu pourras la réintégrer.")) return;
+            const { error } = await sb.rpc("exclure", { p_person: t.dataset.exclure });
+            if (error) say("Exclusion impossible : " + error.message); else loadData();
+        } else if (t.dataset.reintegrer) {
+            if (!confirm("Réintégrer cette personne ? Elle pourra de nouveau discuter.")) return;
+            const { error } = await sb.from("exclusions").delete().eq("person", t.dataset.reintegrer);
+            if (error) say("Opération impossible : " + error.message); else loadData();
         } else if (t.dataset.quizz) {
             if (!confirm("Supprimer ce message ?")) return;
             const { error } = await sb.from("quizz_erreurs").delete().eq("id", t.dataset.quizz);
