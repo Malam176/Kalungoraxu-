@@ -35,7 +35,7 @@ recréer à l'identique sur un projet neuf.
 | `B_verrouillage.sql` | Règles d'accès privées (salons) et session obligatoire. |
 | `C_nettoyage_optionnel.sql` | Nettoyage automatique quotidien (extension `pg_cron`). |
 | `D_admin.sql` | Page privée `admin.html` : accès aux signalements réservé à l'adresse inscrite dans `public.admins`. |
-| `E_alerte.sql` + `functions/alerte-signalement` | Alerte e-mail à chaque signalement (envoyée par Zapier, workflow « Kalungoraxu - alerte signalement »), sans donnée personnelle dans l'e-mail. |
+| `E_alerte.sql` + `functions/alerte-signalement` | Alerte e-mail à chaque signalement (envoyée par Make, scénario « Kalungoraxu - alerte signalement », depuis le 24 décembre 2026 ; avant : Zapier), sans donnée personnelle dans l'e-mail. |
 | `F_quizz.sql` | Quizz : messages « Signaler une information fausse » (table `quizz_erreurs`, fonction `signaler_question`). Appliqué en production le 23 décembre 2026. |
 | `G_quizz_stats.sql` + `functions/bilan-du-soir` | Compteur anonyme du quizz (table `quiz_events`, ajout seul, 12 mois) et totaux du jour pour l'e-mail du soir envoyé par Zapier (« Kalungoraxu - bilan du soir »). |
 
