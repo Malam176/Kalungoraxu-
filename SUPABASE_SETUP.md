@@ -39,6 +39,7 @@ recréer à l'identique sur un projet neuf.
 | `F_quizz.sql` | Quizz : messages « Signaler une information fausse » (table `quizz_erreurs`, fonction `signaler_question`). Appliqué en production le 23 décembre 2026. |
 | `G_quizz_stats.sql` + `functions/bilan-du-soir` | Compteur anonyme du quizz (table `quiz_events`, ajout seul, 12 mois) et totaux du jour pour l'e-mail du soir envoyé par Zapier (« Kalungoraxu - bilan du soir »). |
 | `H_motif_exclusion.sql` | Motif du signalement, 20 derniers messages de la discussion signalée (lus par l'administrateur seulement) et exclusion du chat (table `exclusions`, 6 mois). À lancer **avant** de publier le site. |
+| `I_alerte_quizz.sql` | Alerte e-mail (par Make, même fonction `alerte-signalement`) quand une erreur du quizz est signalée. 10 e-mails par jour au plus ; les messages sont tous enregistrés. Appliqué en production le 24 décembre 2026. |
 
 En production, A, B et C ont été appliqués le 21 décembre 2026 ; les tables de
 base existaient déjà.
@@ -49,7 +50,7 @@ base existaient déjà.
 2. **Authentication → Sign In / Providers** : activez **Allow anonymous sign-ins**.
 3. **SQL Editor** : exécutez, dans cet ordre et un par un,
    `0_base.sql`, `A_additif.sql`, `B_verrouillage.sql`, `C_nettoyage_optionnel.sql`, `D_admin.sql`
-   (puis inscrire l'adresse admin dans `public.admins`), `E_alerte.sql` et `H_motif_exclusion.sql`.
+   (puis inscrire l'adresse admin dans `public.admins`), `E_alerte.sql`, `F_quizz.sql`, `H_motif_exclusion.sql` et `I_alerte_quizz.sql`.
 4. **Settings → API** : copiez l'URL du projet et la clé **publishable / anon**
    (jamais la clé `service_role`) dans `index.html` (`SUPABASE_URL`, `SUPABASE_ANON_KEY`).
 5. **CAPTCHA** :
