@@ -1356,7 +1356,7 @@
 "n": 8
 },
 {
-"q": "What was Ngolo Diarra before he became king of Ségou?",
+"q": "According to tradition, what was Ngolo Diarra before he became king of Ségou?",
 "bonne": "A captive",
 "fausses": [
 "A griot",
@@ -1374,7 +1374,7 @@
 "David Livingstone",
 "Louis-Gustave Binger"
 ],
-"info": "He arrived there on 20 July 1796.",
+"info": "He returned there in 1805.",
 "n": 10
 },
 {
@@ -1407,7 +1407,7 @@
 "A market",
 "A cloth"
 ],
-"info": "Its highest title is Komotigui.",
+"info": "Its dancers wear masks.",
 "n": 13
 },
 {
@@ -1510,7 +1510,7 @@
 "n": 22
 },
 {
-"q": "Ciwara dancers always come in pairs. Which ones?",
+"q": "Ciwara dancers traditionally come in pairs. Which ones?",
 "bonne": "A male and a female",
 "fausses": [
 "An old one and a young one",
@@ -2061,7 +2061,7 @@
 "The griots",
 "The dyers"
 ],
-"info": "According to historians, they were excused from praying while remaining Muslims.",
+"info": "Unlike the scholars, they prayed and fasted irregularly.",
 "n": 10
 },
 {
@@ -2230,7 +2230,7 @@
 "n": 25
 },
 {
-"q": "In which Ivorian town did Dyula from Begho settle?",
+"q": "In which Ivorian town did Mande traders from Begho settle?",
 "bonne": "Bondoukou",
 "fausses": [
 "Abidjan",

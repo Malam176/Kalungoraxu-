@@ -1995,7 +1995,7 @@
     {
      "n": 9,
      "niveau": "Rare",
-     "q": "Qu'était Ngolo Diarra avant de devenir roi de Ségou ?",
+     "q": "Selon la tradition, qu'était Ngolo Diarra avant de devenir roi de Ségou ?",
      "bonne": "Un captif",
      "fausses": [
       "Un griot",
@@ -2003,7 +2003,7 @@
       "Un pêcheur"
      ],
      "info": "Ce soldat captif, devenu très puissant, a fondé sa propre dynastie.",
-     "source": "https://books.openedition.org/irdeditions/60193?lang=fr",
+     "source": "https://www.metmuseum.org/essays/the-bamana-segou-state",
      "pas_avec": [
       5
      ]
@@ -2018,7 +2018,7 @@
       "David Livingstone",
       "Louis-Gustave Binger"
      ],
-     "info": "Il y est arrivé le 20 juillet 1796.",
+     "info": "Il y est revenu en 1805.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bamana",
      "pas_avec": [
       5
@@ -2035,7 +2035,7 @@
       "Un instrument à cordes"
      ],
      "info": "On y joue de petites comédies qui se moquent des défauts du village.",
-     "source": "https://dictionnaire.artcena.fr/print/pdf/node/7966",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bamana",
      "pas_avec": []
     },
     {
@@ -2062,7 +2062,7 @@
       "Un marché",
       "Un tissu"
      ],
-     "info": "Son plus haut titre est Komotigui.",
+     "info": "Ses danseurs portent des masques.",
      "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/bambara-religion",
      "pas_avec": []
     },
@@ -2092,7 +2092,7 @@
       "Une prière avant la guerre"
      ],
      "info": "Il en a fait la base de son armée.",
-     "source": "https://books.openedition.org/irdeditions/60193?lang=fr",
+     "source": "https://www.metmuseum.org/essays/the-bamana-segou-state",
      "pas_avec": [
       5,
       6
@@ -2209,7 +2209,7 @@
     {
      "n": 23,
      "niveau": "Moyen",
-     "q": "Les danseurs ciwara vont toujours par deux. Lesquels ?",
+     "q": "Les danseurs ciwara vont traditionnellement par deux. Lesquels ?",
      "bonne": "Un mâle et une femelle",
      "fausses": [
       "Un vieux et un jeune",
@@ -2987,8 +2987,8 @@
       "Les griots",
       "Les teinturiers"
      ],
-     "info": "D'après les historiens, ils étaient dispensés de prier, tout en restant musulmans.",
-     "source": "https://shs.hal.science/halshs-02343009/document",
+     "info": "Contrairement aux savants, ils priaient et jeûnaient de façon irrégulière.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
      "pas_avec": [
       11
      ]
@@ -3234,7 +3234,7 @@
     {
      "n": 26,
      "niveau": "Moyen",
-     "q": "Dans quelle ville ivoirienne des Dioulas venus de Begho se sont-ils installés ?",
+     "q": "Dans quelle ville ivoirienne des marchands mandingues venus de Begho se sont-ils installés ?",
      "bonne": "Bondoukou",
      "fausses": [
       "Abidjan",
