@@ -12221,7 +12221,7 @@
     {
      "n": 17,
      "niveau": "Moyen",
-     "q": "Dans le récit de la création, comment le créateur descend-il du ciel ?",
+     "q": "Dans le récit de la création, comment Oduduwa descend-il du ciel ?",
      "bonne": "Par une chaîne",
      "fausses": [
       "Sur un aigle",
@@ -12231,6 +12231,7 @@
      "info": "Il emporte un peu de terre dans une coquille d'escargot.",
      "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
      "pas_avec": [
+      4,
       16,
       18,
       43
@@ -12246,7 +12247,7 @@
       "Le singe",
       "Le crocodile"
      ],
-     "info": "Il marche lentement pour la tester.",
+     "info": "Il la teste avant que quelqu'un y pose le pied.",
      "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
      "pas_avec": [
       16,
@@ -12429,7 +12430,7 @@
       "Garifuna"
      ],
      "info": "Leur religion y a donné naissance à la santería.",
-     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "source": "https://festival.si.edu/articles/1989/santeria",
      "pas_avec": [
       46
      ]
