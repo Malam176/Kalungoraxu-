@@ -13931,7 +13931,7 @@
       "Les amphores",
       "Les kachinas"
      ],
-     "info": "Ils contiennent des ingrédients choisis par un spécialiste.",
+     "info": "Ils contiennent des ingrédients aux pouvoirs médicinaux et magiques.",
      "source": "https://www.artic.edu/artworks/151358/power-figure-nkisi-nkondi",
      "pas_avec": [
       25,
@@ -14232,14 +14232,14 @@
      "n": 44,
      "niveau": "Rare",
      "q": "Où plaçait-on les statues kongos en pierre appelées « mintadi » ?",
-     "bonne": "Sur la tombe des chefs",
+     "bonne": "Sur les tombes",
      "fausses": [
-      "Au bord des champs",
+      "Dans les cuisines",
       "Sur les pirogues",
       "Au milieu du marché"
      ],
      "info": "Elles gardaient le souvenir du défunt.",
-     "source": "https://www.metmuseum.org/art/collection/search/311034",
+     "source": "https://www.britishmuseum.org/collection/object/E_Af1954-13-1",
      "pas_avec": []
     },
     {
