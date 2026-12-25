@@ -235,7 +235,7 @@
 "n": 21
 },
 {
-"q": "Which form of wealth is the name of the kingdom of Galam linked to?",
+"q": "What form of wealth was the kingdom of Galam famous for?",
 "bonne": "Gold",
 "fausses": [
 "Salt",
@@ -561,7 +561,7 @@
 "The Mansare",
 "The Bathily"
 ],
-"info": "El Hadj Umar Tall ended their rule.",
+"info": "Also spelled Jawara. El Hadj Umar Tall ended their rule.",
 "n": 51
 },
 {
@@ -647,7 +647,7 @@
 "nom": "Fulani",
 "questions": [
 {
-"q": "Which animal is at the heart of Fulani life?",
+"q": "Which animal is at the heart of life for Fulani herders?",
 "bonne": "The cow",
 "fausses": [
 "The sheep",
@@ -681,13 +681,13 @@
 },
 {
 "q": "According to tradition, what are the four original Fulani family names?",
-"bonne": "Diallo, Bâ, Barry, Sow",
+"bonne": "Jallo (Diallo), Ba (Bâ), Bari (Barry), Sow",
 "fausses": [
 "Diop, Fall, Ndiaye, Guèye",
 "Traoré, Diarra, Keïta, Coulibaly",
 "Cissé, Touré, Dramé, Sylla"
 ],
-"info": "Four ancestors are said to have given rise to these four clans.",
+"info": "Four ancestors are said to have given rise to these four clans. The French spelling is in brackets.",
 "n": 4
 },
 {
@@ -1010,7 +1010,7 @@
 "n": 33
 },
 {
-"q": "Which languages of Senegal are related to Fula?",
+"q": "Which languages of Senegal are in the same group as Fula?",
 "bonne": "Wolof and Serer",
 "fausses": [
 "Soninke and Bambara",

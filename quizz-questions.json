@@ -199,7 +199,7 @@
       "Fama"
      ],
      "info": "Le Galam se trouvait autour de Bakel, au Sénégal.",
-     "source": "https://www.persee.fr/doc/cea_0008-0055_1971_num_11_43_2797",
+     "source": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers21-01/010080881.pdf",
      "pas_avec": [
       39
      ]
@@ -361,7 +361,7 @@
     {
      "n": 22,
      "niveau": "Rare",
-     "q": "À quelle richesse le nom du royaume de Galam est-il lié ?",
+     "q": "Pour quelle richesse le royaume de Galam était-il célèbre ?",
      "bonne": "L'or",
      "fausses": [
       "Le sel",
@@ -406,7 +406,7 @@
       "Les Ouattara"
      ],
      "info": "On écrit aussi Bacili.",
-     "source": "https://www.persee.fr/doc/cea_0008-0055_1971_num_11_43_2797",
+     "source": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers21-01/010080881.pdf",
      "pas_avec": [
       22
      ]
@@ -834,7 +834,7 @@
       "Les Mansaré",
       "Les Bathily"
      ],
-     "info": "El Hadj Oumar Tall a mis fin à leur pouvoir.",
+     "info": "On écrit aussi Jawara. El Hadj Oumar Tall a mis fin à leur pouvoir.",
      "source": "https://www.persee.fr/doc/cea_0008-0055_1990_num_30_118_1621",
      "pas_avec": [
       50
@@ -937,7 +937,7 @@
       "Le chef de l'armée"
      ],
      "info": "Le roi Bassi a ainsi été remplacé par son neveu, au milieu du siècle.",
-     "source": "https://www.universalis.fr/encyclopedie/soninke-sarakhole/",
+     "source": "https://face2faceafrica.com/article/from-burying-kings-with-live-humans-to-exacting-justice-by-drinking-poison-here-are-four-customs-of-ancient-ghana-empire/3",
      "pas_avec": [
       1
      ]
@@ -953,7 +953,7 @@
     {
      "n": 1,
      "niveau": "Facile",
-     "q": "Quel animal est au centre de la vie peule ?",
+     "q": "Quel animal est au centre de la vie des Peuls éleveurs ?",
      "bonne": "La vache",
      "fausses": [
       "Le mouton",
@@ -998,13 +998,13 @@
      "n": 4,
      "niveau": "Facile",
      "q": "Quels sont les quatre noms de famille peuls d'origine, selon la tradition ?",
-     "bonne": "Diallo, Bâ, Barry, Sow",
+     "bonne": "Jallo (Diallo), Ba (Bâ), Bari (Barry), Sow",
      "fausses": [
       "Diop, Fall, Ndiaye, Guèye",
       "Traoré, Diarra, Keïta, Coulibaly",
       "Cissé, Touré, Dramé, Sylla"
      ],
-     "info": "Quatre ancêtres auraient donné ces quatre clans.",
+     "info": "Quatre ancêtres auraient donné ces quatre clans. Entre parenthèses, l'écriture française.",
      "source": "https://www.lemangeur-ocha.com/wp-content/uploads/2012/05/SALAMATOU_SOW_caf_s_g_o.pdf",
      "pas_avec": []
     },
@@ -1134,7 +1134,7 @@
       "Au Sénégal"
      ],
      "info": "Les troupeaux y passent le fleuve pour rejoindre les pâturages.",
-     "source": "https://ich.unesco.org/fr/RL/lespace-culturel-du-yaaral-et-du-degal-00132",
+     "source": "https://www.si.edu/object/archives/components/sova-eepa-2013-009-ref4138",
      "pas_avec": [
       10,
       39
@@ -1232,7 +1232,7 @@
       "Alfa Yaya"
      ],
      "info": "Sokoto se trouve dans le nord du Nigeria.",
-     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/fulani",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/uthman-don-fodio",
      "pas_avec": [
       38
      ]
@@ -1485,7 +1485,7 @@
     {
      "n": 34,
      "niveau": "Moyen",
-     "q": "Quelles langues du Sénégal sont parentes du peul ?",
+     "q": "Quelles langues du Sénégal sont dans le même groupe que le peul ?",
      "bonne": "Le wolof et le sérère",
      "fausses": [
       "Le soninké et le bambara",
