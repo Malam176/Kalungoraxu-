@@ -340,7 +340,7 @@
 
                     <div>
                         <input
-                            id="nicknameInput" aria-labelledby="ui-step1-title"
+                            id="nicknameInput" aria-labelledby="ui-step1-title" style="font-size:16px"
                             type="text"
                             maxlength="28"
                             oninput="updateIdentityPreview()"
@@ -594,7 +594,7 @@
 
                     <form onsubmit="handleSendMessage(event)" class="flex items-center gap-2">
                         <input
-                            id="chatInput" maxlength="1000"
+                            id="chatInput" maxlength="1000" style="font-size:16px"
                             type="text"
                             autocomplete="off"
                             placeholder="Écris ton message…"
@@ -1210,7 +1210,9 @@
             "Ton accès au chat est suspendu après un signalement. Pour contester : kalungoraxu@gmail.com": "Your access to the chat is suspended after a report. To contest: kalungoraxu@gmail.com",
             "Merci, signalement envoyé. On te cherche quelqu'un d'autre…": "Thank you, report sent. Looking for someone else for you…",
             "Le signalement n'a pas pu être enregistré. Écris-nous à kalungoraxu@gmail.com. On te cherche quelqu'un d'autre…": "The report could not be saved. Write to us at kalungoraxu@gmail.com. Looking for someone else for you…",
-            "Pas encore de partenaire connecté : ton message partira dès la mise en relation.": "No one is connected yet: you can write as soon as you are matched.",
+            "Personne n'est encore connecté : ton message reste dans la case, envoie-le dès la mise en relation.": "No one is connected yet: your message stays in the box, send it as soon as you are matched.",
+            "Non envoyé. Touche ici pour réessayer.": "Not sent. Tap here to try again.",
+            "Envoi…": "Sending…",
             "La personne a quitté la discussion. Touche « Changer » pour continuer.": "The person has left the chat. Tap “Switch partner” to continue.",
             "Doucement, cousin ! Laisse le temps de lire.": "Easy, cousin! Leave some time to read.",
             "Attends la mise en relation avec un frère ou une sœur pour le saluer.": "Wait until you are connected with a brother or sister to greet them.",
@@ -1428,7 +1430,9 @@
         };
         const sb = (SUPABASE_URL && SUPABASE_ANON_KEY && window.supabase)
             ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { storage: sessionStore } }) : null;
-        if (sb) { try { sb.from('visits').insert({}).then(()=>{},()=>{}); } catch(e){} }
+        // Robots (aperçus de Vercel à chaque mise à jour, moteurs de recherche) : ni comptés, ni connectés au chat.
+        const ROBOT = navigator.webdriver === true || (/headless|bot\b|crawler|spider|lighthouse/i.test(navigator.userAgent) && !/cubot/i.test(navigator.userAgent));
+        if (sb && !ROBOT) { try { sb.from('visits').insert({}).then(()=>{},()=>{}); } catch(e){} }
         let myId = null;
         let authReady = null;
 
@@ -1541,7 +1545,7 @@
 
         let presenceChannel = null;
         async function initPresence() {
-            if (!sb) { setLiveCount(null); return; }
+            if (!sb || ROBOT) { setLiveCount(null); return; }
             if (!(await ensureAnonymousAuth())) { setLiveCount(null); return; }
             // Page rechargée : effacer une ancienne place restée dans la file.
             if (!searching) sb.from("queue").delete().eq("id", myId).is("room_id", null).then(() => {}, () => {});
@@ -1730,7 +1734,8 @@
                 }).catch(() => {});
             } catch (e) {}
         }
-        document.addEventListener("visibilitychange", () => { if (document.hidden) leaveQueueWhenAway(); else pollQueue(); });
+        document.addEventListener("visibilitychange", () => { if (document.hidden) leaveQueueWhenAway(); else { pollQueue(); catchUpMessages(currentRoom); } });
+        window.addEventListener("online", () => catchUpMessages(currentRoom));
         window.addEventListener("pagehide", leaveQueueWhenAway);
 
         async function joinRoom(roomId, partnerPseudo, partnerEthId, sendInitialGreeting, partnerId) {
@@ -1750,20 +1755,20 @@
 
             if (msgChannel) sb.removeChannel(msgChannel);
             resetRoomPresenceState();
+            seenMessages = new Set(); lastMessageId = 0;
             const roomChannel = sb.channel("room-" + roomId, { config: { presence: { key: myId } } });
             msgChannel = roomChannel;
             roomChannel
                 .on("postgres_changes", { event: "INSERT", schema: "public", table: "messages", filter: "room_id=eq." + roomId },
-                    (payload) => {
-                        const m = payload.new;
-                        if (m.sender_id !== myId) { if (currentPartner) currentPartner.id = m.sender_id; hidePartnerTyping(); appendMessage("partner", cleanText(m.text)); if (document.hidden && navigator.vibrate) navigator.vibrate(80); }
-                    })
+                    (payload) => { if (roomId === currentRoom) receiveMessage(payload.new); })
                 .on("presence", { event: "sync" }, onRoomPresenceChange)
                 .on("broadcast", { event: "typing" }, ({ payload }) => {
                     if (payload && payload.id !== myId) showPartnerTyping();
                 })
                 .subscribe(async (status) => {
                     if (status === "SUBSCRIBED") {
+                        // L'écoute en direct ne démarre vraiment qu'un peu après : on relit plusieurs fois.
+                        [0, 2500, 6000].forEach(d => setTimeout(() => { if (msgChannel === roomChannel) catchUpMessages(roomId); }, d));
                         try { await roomChannel.track({ online_at: new Date().toISOString() }); } catch (e) {}
                         // La personne n'est jamais arrivée dans le salon : on le dit au lieu de laisser attendre.
                         if (!partnerNoShowTimer) partnerNoShowTimer = setTimeout(() => {
@@ -1870,17 +1875,78 @@
             setTimeout(() => startChat(false), 800);
         }
 
+        // Dit pourquoi on ne peut pas envoyer. Le texte de la case n'est effacé que si la réponse est oui.
+        function canSend() {
+            if (!sb || !currentRoom) { appendSystem("Personne n'est encore connecté : ton message reste dans la case, envoie-le dès la mise en relation."); return false; }
+            if (partnerLeft) { appendSystem("La personne a quitté la discussion. Touche « Changer » pour continuer."); return false; }
+            if (Date.now() - lastSendAt < 800) { appendSystem("Doucement, cousin ! Laisse le temps de lire."); return false; }
+            return true;
+        }
         async function sendRealMessage(text) {
-            if (!sb || !currentRoom) { appendSystem("Pas encore de partenaire connecté : ton message partira dès la mise en relation."); return; }
-            if (partnerLeft) { appendSystem("La personne a quitté la discussion. Touche « Changer » pour continuer."); return; }
-            const now = Date.now();
-            if (now - lastSendAt < 800) { appendSystem("Doucement, cousin ! Laisse le temps de lire."); return; }
-            lastSendAt = now;
+            if (!canSend()) return;
+            lastSendAt = Date.now();
             text = cleanText(text);
-            appendMessage("me", text);
-            const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
-            const myPseudo = document.getElementById("nicknameInput").value.trim() || "Anonyme";
-            await sb.from("messages").insert({ room_id: currentRoom, sender_id: myId, pseudo: myPseudo, eth: myEth.id, text });
+            await deliverMessage({ room: currentRoom, text, since: null, state: appendMessage("me", text) });
+        }
+        // Envoie un message déjà affiché. En cas d'échec, il est marqué « Non envoyé » et peut être renvoyé.
+        const SEND_TIMEOUT = 12000;
+        const withTimeout = (p) => Promise.race([p, new Promise(f => setTimeout(() => f({ error: { message: "timeout" } }), SEND_TIMEOUT))]);
+        async function deliverMessage(m) {
+            const slow = setTimeout(() => showMessageState(m, "Envoi…"), 1500);
+            let ok = false;
+            try {
+                // Nouvel essai : le premier envoi est peut-être arrivé sans que la réponse nous parvienne.
+                if (m.since !== null) {
+                    const { data, error } = await withTimeout(sb.from("messages").select("id").eq("room_id", m.room).eq("sender_id", myId).eq("text", m.text).gt("id", m.since).limit(1));
+                    if (error) throw error;
+                    ok = !!(data && data.length);
+                } else m.since = lastMessageId;
+                if (!ok) {
+                    const myEth = ETHNICITIES.find(e => e.id === myEthnicityId) || ETHNICITIES[0];
+                    const myPseudo = document.getElementById("nicknameInput").value.trim() || "Anonyme";
+                    const { data, error } = await withTimeout(sb.from("messages").insert({ room_id: m.room, sender_id: myId, pseudo: myPseudo, eth: myEth.id, text: m.text }).select("id"));
+                    ok = !error;
+                    if (data && data[0] && m.room === currentRoom) lastMessageId = Math.max(lastMessageId, data[0].id);
+                }
+            } catch (e) {}
+            clearTimeout(slow);
+            showMessageState(m, ok ? "" : "Non envoyé. Touche ici pour réessayer.", ok ? null : () => {
+                if (m.room !== currentRoom || partnerLeft) { appendSystem("La personne a quitté la discussion. Touche « Changer » pour continuer."); return; }
+                showMessageState(m, "Envoi…");
+                deliverMessage(m);
+            });
+        }
+        function showMessageState(m, text, onRetry) {
+            m.state.replaceChildren();
+            if (!text) return;
+            const el = document.createElement(onRetry ? "button" : "span");
+            el.style.cssText = "display:inline-block;margin-top:4px;padding:4px 6px;font-size:13px;font-weight:800;" + (onRetry ? "color:#B3261E;text-decoration:underline;cursor:pointer;" : "opacity:.7;");
+            el.textContent = (onRetry ? "⚠️ " : "") + TL(text);
+            if (onRetry) { el.type = "button"; el.addEventListener("click", onRetry, { once: true }); }
+            m.state.appendChild(el);
+            const chatBox = document.getElementById("chatMessages");
+            if (m.state.parentElement === chatBox.lastElementChild) chatBox.scrollTop = chatBox.scrollHeight;
+        }
+
+        // ===== Réception : chaque message n'est affiché qu'une fois, qu'il arrive en direct ou en rattrapage =====
+        let seenMessages = new Set(), lastMessageId = 0;
+        function receiveMessage(m) {
+            if (seenMessages.has(m.id)) return;
+            seenMessages.add(m.id);
+            if (m.id > lastMessageId) lastMessageId = m.id;
+            if (m.sender_id === myId) return;
+            if (currentPartner) currentPartner.id = m.sender_id;
+            hidePartnerTyping();
+            appendMessage("partner", cleanText(m.text));
+            if (document.hidden && navigator.vibrate) navigator.vibrate(80);
+        }
+        // Messages envoyés avant notre arrivée dans le salon, ou pendant une coupure.
+        async function catchUpMessages(roomId) {
+            if (!sb || !roomId || roomId !== currentRoom) return;
+            try {
+                const { data } = await sb.from("messages").select("id, sender_id, text").eq("room_id", roomId).order("id", { ascending: false }).limit(200);
+                if (roomId === currentRoom && data) data.reverse().forEach(receiveMessage);
+            } catch (e) {}
         }
 
         function appendSystem(text) {
@@ -1920,15 +1986,19 @@
             wrapper.innerHTML = `
                 <span class="text-[11px] font-extrabold text-ebony-soft mb-1 px-1 inline-flex items-center flex-wrap gap-1.5">${authorHtml}</span>
                 <div class="max-w-[84%] sm:max-w-[72%] px-4 py-2.5 rounded-2xl border-2 border-ebony text-xs sm:text-sm font-semibold leading-relaxed shadow-ebony-sm ${isMe ? "bg-ebony text-ivory-card rounded-br-sm" : "bg-ivory-card text-ebony rounded-bl-sm"}">${escapeHtml(text)}</div>`;
+            const state = document.createElement("div");
+            state.setAttribute("role", "status");
+            wrapper.appendChild(state);
             chatBox.appendChild(wrapper);
             chatBox.scrollTop = chatBox.scrollHeight;
+            return state;
         }
 
         function handleSendMessage(e) {
             e.preventDefault();
             const input = document.getElementById("chatInput");
             const text = input.value.trim();
-            if (!text) return;
+            if (!text || !canSend()) return;
             input.value = "";
             sendRealMessage(text);
         }
