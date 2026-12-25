@@ -3023,7 +3023,7 @@
 "Legba",
 "Aziza"
 ],
-"info": "She is honoured in several countries along the coast.",
+"info": "Vodun has many other deities.",
 "n": 32
 },
 {
@@ -3038,7 +3038,7 @@
 "n": 33
 },
 {
-"q": "Which town in Benin is Angelique Kidjo's home town?",
+"q": "In which town in Benin was Angelique Kidjo born?",
 "bonne": "Ouidah",
 "fausses": [
 "Parakou",
@@ -3067,18 +3067,18 @@
 "Sleep",
 "Honey"
 ],
-"info": "Blacksmiths hold him in great respect.",
+"info": "Also spelled Gu.",
 "n": 36
 },
 {
-"q": "In Vodun, what does Sakpata connect people to?",
+"q": "In Vodun, what is Sakpata the god of?",
 "bonne": "The earth",
 "fausses": [
 "Fire",
 "The wind",
 "The sea"
 ],
-"info": "He watches over the fields.",
+"info": "He watches over the fields. Also spelled Sagbata.",
 "n": 37
 },
 {
@@ -3133,7 +3133,7 @@
 "In 1945",
 "In 2015"
 ],
-"info": "King Ghezo's palace became a museum.",
+"info": "The palaces of Ghezo and Glele house a museum.",
 "n": 42
 },
 {

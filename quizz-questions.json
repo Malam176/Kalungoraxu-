@@ -4355,7 +4355,7 @@
       "Legba",
       "Aziza"
      ],
-     "info": "On l'honore dans plusieurs pays de la côte.",
+     "info": "Le vodoun compte beaucoup d'autres divinités.",
      "source": "https://www.fondation-zinsou.org/en/yehwevodoun",
      "pas_avec": [
       25,
@@ -4379,7 +4379,7 @@
     {
      "n": 34,
      "niveau": "Facile",
-     "q": "De quelle ville du Bénin la famille d'Angélique Kidjo est-elle originaire ?",
+     "q": "Dans quelle ville du Bénin Angélique Kidjo est-elle née ?",
      "bonne": "Ouidah",
      "fausses": [
       "Parakou",
@@ -4422,7 +4422,7 @@
       "Du sommeil",
       "Du miel"
      ],
-     "info": "Les forgerons le respectent beaucoup.",
+     "info": "On écrit aussi Gu.",
      "source": "https://www.fondation-zinsou.org/en/yehwevodoun",
      "pas_avec": [
       29
@@ -4431,15 +4431,15 @@
     {
      "n": 37,
      "niveau": "Moyen",
-     "q": "Dans le vodoun, à quoi Sakpata relie-t-il les humains ?",
-     "bonne": "À la terre",
+     "q": "Dans le vodoun, de quoi Sakpata est-il le dieu ?",
+     "bonne": "De la terre",
      "fausses": [
-      "Au feu",
-      "Au vent",
-      "À la mer"
+      "Du feu",
+      "Du vent",
+      "De la mer"
      ],
-     "info": "Il veille sur les champs.",
-     "source": "https://www.fondation-zinsou.org/en/yehwevodoun",
+     "info": "Il veille sur les champs. On écrit aussi Sagbata.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/fon-and-ewe-religion",
      "pas_avec": [
       22
      ]
@@ -4515,8 +4515,8 @@
       "En 1945",
       "En 2015"
      ],
-     "info": "Le palais du roi Ghézo est devenu un musée.",
-     "source": "https://www.universalis.fr/encyclopedie/abomey/",
+     "info": "Les palais de Ghézo et de Glèlè abritent un musée.",
+     "source": "https://whc.unesco.org/fr/list/323",
      "pas_avec": [
       2
      ]
