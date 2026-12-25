@@ -611,13 +611,13 @@
      "n": 37,
      "niveau": "Moyen",
      "q": "Au Mali, sous quel autre nom connaît-on beaucoup de Soninkés commerçants ?",
-     "bonne": "Marka",
+     "bonne": "Maraka",
      "fausses": [
       "Bozo",
       "Dogon",
       "Songhaï"
      ],
-     "info": "On dit aussi Maraka.",
+     "info": "On dit aussi Marka. Au Burkina Faso, les Marka, ou Dafing, parlent leur propre langue.",
      "source": "https://www.universalis.fr/encyclopedie/soninke-sarakhole/",
      "pas_avec": []
     },
