@@ -9407,14 +9407,14 @@
     {
      "n": 20,
      "niveau": "Moyen",
-     "q": "Combien de temps passe au moins entre deux bukut dans un village ?",
-     "bonne": "Une vingtaine d'années",
+     "q": "Combien de temps sépare en général deux bukut dans un village ?",
+     "bonne": "Une vingtaine d'années, ou plus",
      "fausses": [
       "Une seule année",
       "Environ cinq ans",
       "Plus d'un siècle"
      ],
-     "info": "Certains villages ont attendu plus de 40 ans.",
+     "info": "À Baïla, l'attente a duré 36 ans.",
      "source": "https://au-senegal.com/le-boukout-en-pays-diola,2318.html",
      "pas_avec": [
       19
@@ -9493,7 +9493,7 @@
       "À être vendu à Dakar",
       "À nourrir ses chevaux"
      ],
-     "info": "Cette récolte n'est pas à vendre.",
+     "info": "Ce sont les villageois qui cultivent ces rizières.",
      "source": "https://au-senegal.com/le-roi-d-oussouye,2085.html",
      "pas_avec": []
     },
@@ -9507,8 +9507,8 @@
       "Des tours en verre",
       "Des cases sous la terre"
      ],
-     "info": "Elles sont rares en Afrique de l'Ouest.",
-     "source": "https://au-senegal.com/cases-a-etage-de-mlomp,2850.html",
+     "info": "Elles sont inscrites au patrimoine historique du Sénégal.",
+     "source": "https://lesoleil.sn/regions/focus-hebdomadaire-sur-une-region/cases-a-etage-de-mlomp-un-patrimoine-qui-attire-les-touristes/",
      "pas_avec": [
       59
      ]
@@ -9538,7 +9538,7 @@
       "Elle n'a pas de villages",
       "Elle n'a pas de fêtes"
      ],
-     "info": "Les grandes décisions se prennent avec le conseil des anciens.",
+     "info": "Tous sont considérés comme égaux, mais les jeunes respectent les anciens.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jola",
      "pas_avec": []
     },
@@ -9546,13 +9546,13 @@
      "n": 29,
      "niveau": "Moyen",
      "q": "Dans la religion diola, que sont les « ukine » ?",
-     "bonne": "Des esprits protecteurs",
+     "bonne": "Des esprits",
      "fausses": [
       "Des filets de pêche",
       "Des grains de riz",
       "Des chefs de guerre"
      ],
-     "info": "Ils protègent les familles, les villages et les rizières.",
+     "info": "On s'adresse à eux pour la pluie, les récoltes ou la famille.",
      "source": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/diola-religion",
      "pas_avec": []
     },
@@ -9590,7 +9590,7 @@
      "n": 32,
      "niveau": "Moyen",
      "q": "Qu'est-ce qui est interdit dans la lutte diola traditionnelle ?",
-     "bonne": "Frapper avec les poings",
+     "bonne": "Frapper son adversaire",
      "fausses": [
       "Porter des bracelets",
       "Lutter entre villages",
@@ -9813,7 +9813,7 @@
       "Le Gèlèdè et le Zangbeto",
       "Le Simb et le Sabar"
      ],
-     "info": "Le Samay invite les gens du village à venir.",
+     "info": "Ils servent d'escorte au Kumpo.",
      "source": "https://au-senegal.com/le-kumpo-une-figure-mythologique-des-peuples-de-la-foret-au-senegal,15304.html",
      "pas_avec": []
     },
