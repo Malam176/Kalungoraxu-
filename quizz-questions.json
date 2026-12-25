@@ -1812,7 +1812,7 @@
     {
      "n": 55,
      "niveau": "Rare",
-     "q": "Pendant la cérémonie du « shar'o », que doivent prouver les jeunes Peuls ?",
+     "q": "Pendant la cérémonie du « sharo », que doivent prouver des jeunes hommes peuls ?",
      "bonne": "Qu'ils supportent la douleur",
      "fausses": [
       "Qu'ils courent vite",
@@ -3585,7 +3585,7 @@
     {
      "n": 49,
      "niveau": "Moyen",
-     "q": "Combien de petites mosquées du nord ivoirien l'UNESCO a-t-elle classées ensemble ?",
+     "q": "Combien de mosquées du nord ivoirien l'UNESCO a-t-elle classées ensemble ?",
      "bonne": "Huit",
      "fausses": [
       "Une",
@@ -15028,7 +15028,7 @@
      "n": 44,
      "niveau": "Rare",
      "q": "Qui sont les « buda » dans les croyances populaires amharas ?",
-     "bonne": "Des gens au mauvais œil",
+     "bonne": "Des gens soupçonnés d'avoir le mauvais œil",
      "fausses": [
       "Des anges gardiens",
       "Des juges",
@@ -15178,7 +15178,7 @@
     {
      "n": 3,
      "niveau": "Facile",
-     "q": "Quelle est la religion des Swahilis ?",
+     "q": "Quelle est la religion principale des Swahilis ?",
      "bonne": "L'islam",
      "fausses": [
       "Le bouddhisme",
@@ -15247,7 +15247,7 @@
     {
      "n": 7,
      "niveau": "Facile",
-     "q": "Quel mot swahili sert à dire bonjour dans toute l'Afrique de l'Est ?",
+     "q": "Quel mot swahili sert souvent à dire bonjour en Afrique de l'Est ?",
      "bonne": "Jambo",
      "fausses": [
       "Hakuna",

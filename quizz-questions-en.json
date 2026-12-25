@@ -1241,7 +1241,7 @@
 "n": 54
 },
 {
-"q": "During the shar'o ceremony, what must young Fulani men prove?",
+"q": "During the sharo ceremony, what must some young Fulani men prove?",
 "bonne": "That they can bear pain",
 "fausses": [
 "That they run fast",
@@ -2483,7 +2483,7 @@
 "n": 48
 },
 {
-"q": "How many small mosques in northern Ivory Coast did UNESCO list together?",
+"q": "How many mosques in northern Ivory Coast did UNESCO list together?",
 "bonne": "Eight",
 "fausses": [
 "One",
@@ -10464,7 +10464,7 @@
 },
 {
 "q": "Who are the “buda” in Amhara folk belief?",
-"bonne": "People with the evil eye",
+"bonne": "People suspected of having the evil eye",
 "fausses": [
 "Guardian angels",
 "Judges",
@@ -10567,7 +10567,7 @@
 "n": 2
 },
 {
-"q": "What is the religion of the Swahili?",
+"q": "What is the main religion of the Swahili?",
 "bonne": "Islam",
 "fausses": [
 "Buddhism",
@@ -10611,7 +10611,7 @@
 "n": 6
 },
 {
-"q": "Which Swahili word is used to say hello across East Africa?",
+"q": "Which Swahili word is often used to say hello in East Africa?",
 "bonne": "Jambo",
 "fausses": [
 "Hakuna",
