@@ -3946,7 +3946,7 @@
       "Le caméléon",
       "Le buffle"
      ],
-     "info": "On le voit sur les murs de son palais.",
+     "info": "Selon sa devise, les dents du lion font peur à tous.",
      "source": "https://www.endangeredalphabets.net/?p=4764",
      "pas_avec": []
     },
@@ -4038,8 +4038,8 @@
       "À Madagascar",
       "En Guyane"
      ],
-     "info": "Son successeur Agoli-Agbo a, lui, été envoyé au Gabon.",
-     "source": "https://www.universalis.fr/encyclopedie/dahomey-royaume-du/",
+     "info": "Il avait combattu l'armée française.",
+     "source": "https://www.universalis.fr/encyclopedie/behanzin/",
      "pas_avec": [
       49,
       53
@@ -4203,14 +4203,14 @@
     {
      "n": 23,
      "niveau": "Rare",
-     "q": "Dans la devise du roi Akaba, quel animal arrive doucement en haut du grand arbre ?",
+     "q": "Dans le proverbe du roi Akaba, quel animal arrive doucement en haut du grand arbre ?",
      "bonne": "Le caméléon",
      "fausses": [
       "La tortue",
       "L'escargot",
       "Le python"
      ],
-     "info": "Elle invite à la patience.",
+     "info": "Il invite à la patience.",
      "source": "https://www.endangeredalphabets.net/?p=4764",
      "pas_avec": []
     },
@@ -4240,7 +4240,7 @@
       "Un dragon de mer",
       "Un héros de guerre"
      ],
-     "info": "Des missionnaires l'ont confondu à tort avec le diable.",
+     "info": "C'est le plus jeune fils de Mawu.",
      "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/fon-and-ewe-religion",
      "pas_avec": [
       32
@@ -4684,7 +4684,7 @@
       "Le Canada"
      ],
      "info": "Il n'a jamais revu son royaume.",
-     "source": "https://www.universalis.fr/encyclopedie/dahomey-royaume-du/",
+     "source": "https://www.universalis.fr/encyclopedie/behanzin/",
      "pas_avec": [
       12
      ]
