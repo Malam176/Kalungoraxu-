@@ -554,14 +554,14 @@
 "n": 50
 },
 {
-"q": "Which family ruled Kingi, in Mali, from the 15th century to 1862?",
+"q": "Which family ruled Kingi, in Mali, for a long time?",
 "bonne": "The Diawara",
 "fausses": [
 "The Ouattara",
 "The Mansare",
 "The Bathily"
 ],
-"info": "Also spelled Jawara. El Hadj Umar Tall ended their rule.",
+"info": "Also spelled Jawara.",
 "n": 51
 },
 {
@@ -572,7 +572,7 @@
 "Traveller",
 "Blacksmith"
 ],
-"info": "It is a trace of the old Soninke religion.",
+"info": "In this case, the word does not refer to the Soninke people.",
 "n": 52
 },
 {
@@ -1105,7 +1105,7 @@
 "The river road",
 "The evening friends"
 ],
-"info": "He formed it in Dakar in 1985.",
+"info": "He formed it in the 1980s.",
 "n": 42
 },
 {
@@ -1261,6 +1261,17 @@
 ],
 "info": "This ceremony is part of the wedding.",
 "n": 56
+},
+{
+"q": "In which town in Senegal was the singer Baaba Maal born?",
+"bonne": "Podor",
+"fausses": [
+"Ziguinchor",
+"Kaolack",
+"Thiès"
+],
+"info": "Podor lies on the Senegal River.",
+"n": 57
 }
 ]
 },
@@ -3494,14 +3505,14 @@
 "n": 21
 },
 {
-"q": "How many tufts of hair did Kocc Barma keep?",
+"q": "In the story of Kocc Barma, how many tufts of hair each hide a truth?",
 "bonne": "Four",
 "fausses": [
 "One",
 "Two",
 "Seven"
 ],
-"info": "He used to say that each one hid a truth.",
+"info": "Depending on the version, they are on his head or on his child's.",
 "n": 22
 },
 {
@@ -3688,7 +3699,7 @@
 "A woollen cap",
 "A fishing boat"
 ],
-"info": "Its body is a calabash covered with skin.",
+"info": "Its body is carved from wood and covered with skin.",
 "n": 39
 },
 {
@@ -3857,7 +3868,7 @@
 "n": 54
 },
 {
-"q": "What did Kocc Barma's tufts of hair stand for?",
+"q": "In the story of Kocc Barma, what do the tufts of hair stand for?",
 "bonne": "Moral truths",
 "fausses": [
 "His four houses",
@@ -6312,6 +6323,17 @@
 ],
 "info": "It is about people helping one another.",
 "n": 62
+},
+{
+"q": "Which film-maker directed “Emitaï”, a film about Diola resistance?",
+"bonne": "Ousmane Sembène",
+"fausses": [
+"Djibril Diop Mambéty",
+"Souleymane Cissé",
+"Idrissa Ouédraogo"
+],
+"info": "In this 1971 film, the colonial army wants to take their rice.",
+"n": 63
 }
 ]
 },
@@ -7763,6 +7785,28 @@
 ],
 "info": "Griots have passed it on from memory for centuries.",
 "n": 60
+},
+{
+"q": "Which Malian singer is nicknamed “the golden voice of Africa”?",
+"bonne": "Salif Keita",
+"fausses": [
+"Mory Kanté",
+"Alpha Blondy",
+"Youssou N'Dour"
+],
+"info": "He was born in 1949 in Djoliba, Mali.",
+"n": 61
+},
+{
+"q": "Which Malinke writer is the author of “The Dark Child” (L'Enfant noir)?",
+"bonne": "Camara Laye",
+"fausses": [
+"Ahmadou Kourouma",
+"Amadou Hampâté Bâ",
+"Léopold Sédar Senghor"
+],
+"info": "In it he tells of his childhood in Guinea.",
+"n": 62
 }
 ]
 },
@@ -8318,6 +8362,17 @@
 ],
 "info": "People also avoid saying their parents' names.",
 "n": 50
+},
+{
+"q": "What is the nickname of Hausa-language cinema, born in Kano?",
+"bonne": "Kannywood",
+"fausses": [
+"Nollywood",
+"Bollywood",
+"Hollywood"
+],
+"info": "The word was coined in 1999, in a Hausa-language magazine.",
+"n": 51
 }
 ]
 },
@@ -8629,7 +8684,7 @@
 "Songhai",
 "Zimbabwe"
 ],
-"info": "It was at its peak in the late 17th century.",
+"info": "It was at its peak in the 17th century.",
 "n": 28
 },
 {
@@ -8873,6 +8928,17 @@
 ],
 "info": "It takes place on a square, with singers and drummers.",
 "n": 50
+},
+{
+"q": "Which musician from Yorubaland created Afrobeat?",
+"bonne": "Fela Kuti",
+"fausses": [
+"Manu Dibango",
+"Ali Farka Touré",
+"Franco"
+],
+"info": "He sang in Yoruba and in Pidgin English.",
+"n": 51
 }
 ]
 },
@@ -9428,6 +9494,28 @@
 ],
 "info": "This art was mostly practised in northern Igboland.",
 "n": 50
+},
+{
+"q": "Which Igbo leader declared the independence of Biafra in 1967?",
+"bonne": "Odumegwu Ojukwu",
+"fausses": [
+"Nnamdi Azikiwe",
+"Chinua Achebe",
+"Yakubu Gowon"
+],
+"info": "He was born in Nnewi, into a family of wealthy traders.",
+"n": 51
+},
+{
+"q": "Among the Igbo, what does a trader's apprentice receive at the end of the apprenticeship?",
+"bonne": "Help to open his own business",
+"fausses": [
+"A state diploma",
+"A crown",
+"A sacred mask"
+],
+"info": "This system is called “igba boi”.",
+"n": 52
 }
 ]
 },
@@ -9508,7 +9596,7 @@
 "Waltz",
 "Flamenco"
 ],
-"info": "“Nkumba” means “waist” in Kikongo.",
+"info": "Congolese rumba has been on UNESCO's heritage list since 2021.",
 "n": 7
 },
 {

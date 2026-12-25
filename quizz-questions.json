@@ -890,14 +890,14 @@
     {
      "n": 51,
      "niveau": "Rare",
-     "q": "Quelle famille a dirigé le Kingi, au Mali, du XVe siècle à 1862 ?",
+     "q": "Quelle famille a longtemps dirigé le Kingi, au Mali ?",
      "bonne": "Les Diawara",
      "fausses": [
       "Les Ouattara",
       "Les Mansaré",
       "Les Bathily"
      ],
-     "info": "On écrit aussi Jawara. El Hadj Oumar Tall a mis fin à leur pouvoir.",
+     "info": "On écrit aussi Jawara.",
      "source": "https://www.persee.fr/doc/cea_0008-0055_1990_num_30_118_1621",
      "pas_avec": [
       50
@@ -913,8 +913,11 @@
       "Voyageur",
       "Forgeron"
      ],
-     "info": "C'est un souvenir de l'ancienne religion des Soninkés.",
-     "source": "https://www.sorosoro.org/le-soninke/",
+     "info": "Dans ce cas, le mot ne désigne pas le peuple soninké.",
+     "source": [
+      "https://www.sorosoro.org/le-soninke/",
+      "https://africanstudies.northwestern.edu/docs/publications-research/working-papers/PAS-ISITA_WP-2_2017-Skinner.pdf"
+     ],
      "pas_avec": []
     },
     {
@@ -1771,8 +1774,11 @@
       "La route du fleuve",
       "Les amis du soir"
      ],
-     "info": "Il l'a formé à Dakar, en 1985.",
-     "source": "https://au-senegal.com/baaba-maal-blues-sur-le-fleuve,3627.html",
+     "info": "Il l'a formé dans les années 1980.",
+     "source": [
+      "https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/baaba-maal",
+      "https://au-senegal.com/baaba-maal-blues-sur-le-fleuve,3627.html"
+     ],
      "pas_avec": [
       25
      ]
@@ -1841,7 +1847,8 @@
      ],
      "info": "On l'écrit de droite à gauche, comme l'arabe.",
      "source": "https://news.microsoft.com/stories/people/adlam.html",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 47,
@@ -2014,6 +2021,27 @@
      "info": "Cette cérémonie fait partie du mariage.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/fulani",
      "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Rare",
+     "q": "Dans quelle ville du Sénégal est né le chanteur Baaba Maal ?",
+     "bonne": "Podor",
+     "fausses": [
+      "Ziguinchor",
+      "Kaolack",
+      "Thiès"
+     ],
+     "info": "Podor est au bord du fleuve Sénégal.",
+     "source": [
+      "https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/baaba-maal",
+      "https://new.blackpast.org/global-african-history/maal-baaba-1953"
+     ],
+     "pas_avec": [
+      25,
+      31,
+      42
+     ]
     }
    ]
   },
@@ -5503,15 +5531,18 @@
     {
      "n": 22,
      "niveau": "Rare",
-     "q": "Combien de touffes de cheveux gardait Kocc Barma ?",
+     "q": "Dans l'histoire de Kocc Barma, combien de touffes de cheveux cachent chacune une vérité ?",
      "bonne": "Quatre",
      "fausses": [
       "Une",
       "Deux",
       "Sept"
      ],
-     "info": "Il disait que chacune cachait une vérité.",
-     "source": "https://au-senegal.com/kocc-barma-fall-disait,6832.html",
+     "info": "Selon les versions, elles sont sur sa tête ou sur celle de son enfant.",
+     "source": [
+      "https://core.ac.uk/download/14511454.pdf",
+      "https://au-senegal.com/kocc-barma-fall-disait,6832.html"
+     ],
      "pas_avec": [
       21,
       55
@@ -5788,8 +5819,11 @@
       "Un bonnet de laine",
       "Un bateau de pêche"
      ],
-     "info": "Son corps est une calebasse couverte de peau.",
-     "source": "https://au-senegal.com/instruments-de-musique-et-danses-traditionnels,3634.html",
+     "info": "Son corps, creusé dans le bois, est couvert de peau.",
+     "source": [
+      "https://www.metmuseum.org/art/collection/search/501093",
+      "https://au-senegal.com/instruments-de-musique-et-danses-traditionnels,3634.html"
+     ],
      "pas_avec": []
     },
     {
@@ -6057,7 +6091,7 @@
     {
      "n": 55,
      "niveau": "Rare",
-     "q": "Que symbolisaient les touffes de cheveux de Kocc Barma ?",
+     "q": "Dans l'histoire de Kocc Barma, que symbolisent les touffes de cheveux ?",
      "bonne": "Des vérités morales",
      "fausses": [
       "Ses quatre maisons",
@@ -6065,7 +6099,10 @@
       "Les quatre saisons"
      ],
      "info": "Seule sa femme connaissait son secret.",
-     "source": "https://au-senegal.com/kocc-barma-fall-disait,6832.html",
+     "source": [
+      "https://core.ac.uk/download/14511454.pdf",
+      "https://au-senegal.com/kocc-barma-fall-disait,6832.html"
+     ],
      "pas_avec": [
       21,
       22
@@ -8556,7 +8593,8 @@
       33,
       35,
       43
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 52,
@@ -8669,7 +8707,8 @@
      ],
      "info": "Son toit est refait régulièrement depuis des siècles.",
      "source": "https://ich.unesco.org/fr/RL/la-refection-septennale-du-toit-du-kamablon-case-sacree-de-kangaba-00190",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 59,
@@ -8701,6 +8740,42 @@
      "info": "Les griots la transmettent de mémoire depuis des siècles.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malinke",
      "pas_avec": []
+    },
+    {
+     "n": 61,
+     "niveau": "Facile",
+     "q": "Quel chanteur malien surnomme-t-on « la voix d'or de l'Afrique » ?",
+     "bonne": "Salif Keïta",
+     "fausses": [
+      "Mory Kanté",
+      "Alpha Blondy",
+      "Youssou N'Dour"
+     ],
+     "info": "Il est né en 1949 à Djoliba, au Mali.",
+     "source": [
+      "https://www.musicinafrica.net/node/6707",
+      "https://lematin.ma/culture/salif-keita-rejoint-les-tetes-daffiche-du-festival-mawazine/271755"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 62,
+     "niveau": "Rare",
+     "q": "Quel écrivain malinké est l'auteur de « L'Enfant noir » ?",
+     "bonne": "Camara Laye",
+     "fausses": [
+      "Ahmadou Kourouma",
+      "Amadou Hampâté Bâ",
+      "Léopold Sédar Senghor"
+     ],
+     "info": "Il y raconte son enfance en Guinée.",
+     "source": [
+      "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/camara-laye",
+      "https://www.universalis.fr/encyclopedie/camara-laye/"
+     ],
+     "pas_avec": [
+      17
+     ]
     }
    ]
   },
@@ -10602,7 +10677,8 @@
      ],
      "info": "Cette maladie vient d'un manque de vitamine C.",
      "source": "https://www.bbc.com/afrique/region-53557346",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 43,
@@ -10946,6 +11022,23 @@
      ],
      "info": "Il parle de l'entraide entre les gens.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jola",
+     "pas_avec": []
+    },
+    {
+     "n": 63,
+     "niveau": "Rare",
+     "q": "Quel cinéaste a réalisé « Emitaï », un film sur la résistance des Diolas ?",
+     "bonne": "Ousmane Sembène",
+     "fausses": [
+      "Djibril Diop Mambéty",
+      "Souleymane Cissé",
+      "Idrissa Ouédraogo"
+     ],
+     "info": "Dans ce film de 1971, l'armée coloniale veut prendre leur riz.",
+     "source": [
+      "https://bampfa.org/node/241498",
+      "https://quinzaine-cineastes.fr/en/film/emitai"
+     ],
      "pas_avec": []
     }
    ]
@@ -12785,7 +12878,8 @@
      ],
      "info": "C'était un produit de commerce très recherché.",
      "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/amina-c-1533-c-1598",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 39,
@@ -12982,6 +13076,23 @@
      "source": [
       "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
       "https://www.academia.edu/75159129/The_Use_of_Spousal_Address_Terms_in_Hausa_Films"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 51,
+     "niveau": "Rare",
+     "q": "Comment surnomme-t-on le cinéma en langue haoussa, né à Kano ?",
+     "bonne": "Kannywood",
+     "fausses": [
+      "Nollywood",
+      "Bollywood",
+      "Hollywood"
+     ],
+     "info": "Le mot est né en 1999, dans un magazine en haoussa.",
+     "source": [
+      "https://www.africanews.com/2026/01/06/kannywood-northern-nigerias-film-industry-chasing-global-fame//",
+      "https://www.trtafrika.com/article/12647401"
      ],
      "pas_avec": []
     }
@@ -13496,8 +13607,11 @@
       "Songhaï",
       "Zimbabwe"
      ],
-     "info": "Il était au sommet à la fin du XVIIe siècle.",
-     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/yoruba",
+     "info": "Il était au sommet au XVIIe siècle.",
+     "source": [
+      "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/yoruba",
+      "https://www.worldhistory.org/Oyo_Empire/"
+     ],
      "pas_avec": []
     },
     {
@@ -13885,6 +13999,24 @@
      ],
      "info": "Il a lieu sur une place, avec chanteurs et tambours.",
      "source": "https://ich.unesco.org/fr/RL/le-patrimoine-oral-gelede-00002",
+     "pas_avec": [],
+     "retiree": true
+    },
+    {
+     "n": 51,
+     "niveau": "Rare",
+     "q": "Quel musicien du pays yoruba a créé l'afrobeat ?",
+     "bonne": "Fela Kuti",
+     "fausses": [
+      "Manu Dibango",
+      "Ali Farka Touré",
+      "Franco"
+     ],
+     "info": "Il chantait en yoruba et en pidgin, un anglais simplifié.",
+     "source": [
+      "https://encyclopedia.com/education/dictionaries-thesauruses-pictures-and-press-releases/anikapulapo-kuti-fela",
+      "https://www.biography.com/musicians/fela-kuti"
+     ],
      "pas_avec": []
     }
    ]
@@ -14240,7 +14372,8 @@
      "source": "https://ich.unesco.org/fr/RL/la-mascarade-ijele-00194",
      "pas_avec": [
       19
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 21,
@@ -14504,7 +14637,8 @@
      "source": "https://ich.unesco.org/fr/RL/la-mascarade-ijele-00194",
      "pas_avec": [
       19
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 36,
@@ -14764,6 +14898,42 @@
      "pas_avec": [
       25
      ]
+    },
+    {
+     "n": 51,
+     "niveau": "Moyen",
+     "q": "Quel chef igbo a proclamé l'indépendance du Biafra en 1967 ?",
+     "bonne": "Odumegwu Ojukwu",
+     "fausses": [
+      "Nnamdi Azikiwe",
+      "Chinua Achebe",
+      "Yakubu Gowon"
+     ],
+     "info": "Il est né à Nnewi, dans une famille de riches commerçants.",
+     "source": [
+      "https://www.universalis.fr/encyclopedie/ojukwu-o/",
+      "https://new.blackpast.org/gah/republic-biafra-1967-1970"
+     ],
+     "pas_avec": [
+      30
+     ]
+    },
+    {
+     "n": 52,
+     "niveau": "Rare",
+     "q": "Chez les Igbos, que reçoit un apprenti commerçant à la fin de son apprentissage ?",
+     "bonne": "De l'aide pour ouvrir son commerce",
+     "fausses": [
+      "Un diplôme de l'État",
+      "Une couronne",
+      "Un masque sacré"
+     ],
+     "info": "Ce système s'appelle « igba boi ».",
+     "source": [
+      "https://ojs.tchpc.tcd.ie/index.php/ire/article/download/3387/896/9429",
+      "https://abmagazine.accaglobal.com/content/abmagazine/global/articles/2021/apr/comment/apprenticeships-with-a-twist.html"
+     ],
+     "pas_avec": []
     }
    ]
   },
@@ -14897,7 +15067,7 @@
       "La valse",
       "Le flamenco"
      ],
-     "info": "« Nkumba » veut dire « taille » en kikongo.",
+     "info": "La rumba congolaise est au patrimoine de l'UNESCO depuis 2021.",
      "source": "https://ich.unesco.org/fr/RL/la-rumba-congolaise-01711",
      "pas_avec": [
       3
