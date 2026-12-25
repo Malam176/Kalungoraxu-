@@ -12924,13 +12924,13 @@
      "n": 12,
      "niveau": "Facile",
      "q": "Comment était organisée la société igbo dans la plupart des régions ?",
-     "bonne": "En villages, sans roi",
+     "bonne": "En villages, sans grand royaume",
      "fausses": [
       "En un seul grand empire",
       "En castes de guerriers",
       "En cités sous un pharaon"
      ],
-     "info": "Les décisions se prenaient lors d'assemblées.",
+     "info": "Le groupe de villages était la principale autorité.",
      "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/igbo-religion",
      "pas_avec": []
     },
