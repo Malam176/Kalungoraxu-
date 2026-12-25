@@ -6981,17 +6981,18 @@
     {
      "n": 84,
      "niveau": "Rare",
-     "q": "À quel siècle le Kaabu a-t-il connu son apogée ?",
-     "bonne": "Au XVIIe siècle",
+     "q": "À quel siècle l'empire du Kaabu a-t-il pris fin ?",
+     "bonne": "Au XIXe siècle",
      "fausses": [
       "Au VIIIe siècle",
       "Au XIe siècle",
-      "Au XXe siècle"
+      "Au XIVe siècle"
      ],
-     "info": "Sa culture brillait alors autant que son armée.",
-     "source": "https://accessgambia.com/information/mandinka-history-origin.html",
+     "info": "Sa capitale est tombée vers 1867.",
+     "source": "https://archives.au.int/bitstream/handle/123456789/6326/Kaabu%20oral%20history%20project%20proposal_E.pdf",
      "pas_avec": [
-      29
+      29,
+      78
      ]
     },
     {

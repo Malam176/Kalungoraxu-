@@ -4841,14 +4841,14 @@
 "n": 83
 },
 {
-"q": "In which century was Kaabu at its height?",
-"bonne": "The 17th century",
+"q": "In which century did the Kaabu empire end?",
+"bonne": "The 19th century",
 "fausses": [
 "The 8th century",
 "The 11th century",
-"The 20th century"
+"The 14th century"
 ],
-"info": "Its culture then shone as brightly as its army.",
+"info": "Its capital fell around 1867.",
 "n": 84
 },
 {
