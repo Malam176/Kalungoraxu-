@@ -65,7 +65,7 @@
         .peuple { flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 10px; text-align: left; position: relative; min-height: 0; padding: 15px 8px 12px; box-shadow: 0 4px 0 0 var(--noir); }
         .peuple .nom { font-family: Fraunces, Georgia, serif; font-weight: 900; font-size: clamp(13.5px, 3.9vw, 22px); line-height: 1.1; }
         .peuple .bas { font-size: 12px; line-height: 1.35; font-weight: 700; color: var(--brun); width: 100%; }
-        .peuple .drapeaux { font-size: 14px; line-height: 1; letter-spacing: 1px; display: block; white-space: nowrap; }
+        .peuple .drapeaux { font-size: 14px; line-height: 1.25; letter-spacing: 1px; display: block; white-space: pre; }
         #peuples .ligne { grid-column: 1 / -1; display: flex; gap: inherit; }
         #peuples .ligne .peuple { flex: 1 0 auto; width: auto; }
         #peuples .ligne .drapeaux { font-size: clamp(11px, 3.3vw, 14px); letter-spacing: 0; }
@@ -319,7 +319,7 @@
         } catch (e) { /* le compteur ne doit jamais gêner le jeu */ }
     }
     const NB = 10, DOSAGE = { Facile: 2, Moyen: 4, Rare: 4 };
-    const DRAPEAUX = { ML: "🇲🇱", SN: "🇸🇳", MR: "🇲🇷", GM: "🇬🇲", GN: "🇬🇳", NG: "🇳🇬", CI: "🇨🇮", BF: "🇧🇫", BJ: "🇧🇯", TG: "🇹🇬", GW: "🇬🇼", NE: "🇳🇪", CM: "🇨🇲", CG: "🇨🇬", CD: "🇨🇩", AO: "🇦🇴", ET: "🇪🇹", TZ: "🇹🇿", KE: "🇰🇪", UG: "🇺🇬", SO: "🇸🇴", DJ: "🇩🇯" };
+    const DRAPEAUX = { ML: "🇲🇱", SN: "🇸🇳", MR: "🇲🇷", GM: "🇬🇲", GN: "🇬🇳", NG: "🇳🇬", CI: "🇨🇮", BF: "🇧🇫", BJ: "🇧🇯", TG: "🇹🇬", GW: "🇬🇼", NE: "🇳🇪", CM: "🇨🇲", CG: "🇨🇬", CD: "🇨🇩", AO: "🇦🇴", ET: "🇪🇹", TZ: "🇹🇿", KE: "🇰🇪", UG: "🇺🇬", SO: "🇸🇴", DJ: "🇩🇯", TD: "🇹🇩" };
     const $ = (id) => document.getElementById(id);
     const VUES = ["vue-choix", "vue-mode", "vue-salon", "vue-defi", "vue-jeu", "vue-fin"];
     let base = [], peuples = [], langue = "fr", voulue = "fr", partie = null, defi = null, choisi = null, aSignaler = null;
@@ -571,7 +571,7 @@
             const b = document.createElement("button"); b.type = "button"; b.className = "peuple";
             const nom = document.createElement("span"); nom.className = "nom"; nom.textContent = p.nom;
             const bas = document.createElement("span"); bas.className = "bas";
-            const d = document.createElement("span"); d.className = "drapeaux"; d.setAttribute("aria-hidden", "true"); d.textContent = p.drapeaux.map(c => DRAPEAUX[c] || "").join("");
+            const d = document.createElement("span"); d.className = "drapeaux"; d.setAttribute("aria-hidden", "true"); const moitie = p.drapeaux.length > 7 ? Math.ceil(p.drapeaux.length / 2) : 0; d.textContent = p.drapeaux.map((c, k) => (moitie && k === moitie ? "\n" : "") + (DRAPEAUX[c] || "")).join("");
             const r = memoire.record[p.id];
             bas.append(d); if (r !== undefined) { const s = document.createElement("span"); s.className = "record"; s.textContent = T("Ton record : {0}/10", r); b.append(s); }
             b.append(nom, bas); b.addEventListener("click", () => vueMode(p));

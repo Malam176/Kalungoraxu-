@@ -389,7 +389,7 @@
                             ✨ LE MOT QUI NOUS RASSEMBLE
                         </span>
                         <span id="word-eth-pill" class="inline-flex items-center flex-wrap gap-1.5 text-xs font-extrabold text-ebony bg-ivory-card px-3 py-1 rounded-full border border-ebony">
-                            Exemple • Soninké 🇲🇱 🇸🇳 🇲🇷 🇬🇲
+                            Exemple • Soninké 🇲🇱 🇸🇳 🇲🇷 🇬🇲 🇬🇳
                         </span>
                     </div>
 
@@ -1102,6 +1102,8 @@
 
         function renderFlags(codes, serre) {
             if (!Array.isArray(codes)) return "";
+            // Plus de 7 drapeaux (Peul) : deux lignes égales, pour ne pas élargir la carte
+            if (codes.length > 7) { const m = Math.ceil(codes.length / 2); return `<span class="inline-flex flex-col items-start gap-1">${renderFlags(codes.slice(0, m), serre)}${renderFlags(codes.slice(m), serre)}</span>`; }
             return `<span class="inline-flex items-center flex-wrap ${serre ? "gap-0.5 text-xs" : "gap-1 text-sm"} sm:gap-1 sm:text-base leading-none">${codes.map(c => `<span>${FLAG_EMOJIS[c] || c}</span>`).join("")}</span>`;
         }
 
@@ -1109,8 +1111,8 @@
         // 4. LISTE COMPLÈTE DES 37 ETHNIES (INCLUANT COMORIEN & MALGACHE)
         // =========================================================================
         const ETHNICITIES = [
-            { id: "soninke", name: "Soninké", flags: ["ML", "SN", "MR", "GM"], word: "« An moho ! / Jam naani ! »", phonetic: "[An mo-ho / Djam na-ni]", meaning: "« Bonne arrivée ! / La paix est là ! »", context: "Le salut emblématique qui unit immédiatement deux Soninkés, de Kayes à Bakel en passant par Sélibaby.", dish: "le lakh au lait caillé" },
-            { id: "peul", name: "Peul", flags: ["SN", "GN", "ML", "NG", "CM", "MR", "BF"], word: "« A jaaraama ! / Jam tan ! »", phonetic: "[A dja-ra-ma / Djam tane]", meaning: "« Bienvenue ! / Rien que la paix ! »", context: "La salutation universelle du Pulaar/Fulfulde à travers tout le Sahel.", dish: "le kosam (lait caillé)" },
+            { id: "soninke", name: "Soninké", flags: ["ML", "SN", "MR", "GM", "GN"], word: "« An moho ! / Jam naani ! »", phonetic: "[An mo-ho / Djam na-ni]", meaning: "« Bonne arrivée ! / La paix est là ! »", context: "Le salut emblématique qui unit immédiatement deux Soninkés, de Kayes à Bakel en passant par Sélibaby.", dish: "le lakh au lait caillé" },
+            { id: "peul", name: "Peul", flags: ["SN", "MR", "GM", "GN", "GW", "ML", "BF", "NE", "NG", "BJ", "CM", "TD"], word: "« A jaaraama ! / Jam tan ! »", phonetic: "[A dja-ra-ma / Djam tane]", meaning: "« Bienvenue ! / Rien que la paix ! »", context: "La salutation universelle du Pulaar/Fulfulde à travers tout le Sahel.", dish: "le kosam (lait caillé)" },
             { id: "wolof", name: "Wolof", flags: ["SN", "GM", "MR"], word: "« Nanga def ! / Mangi fi rekk ! »", phonetic: "[Nan-ga déf / Man-gui fi rèk]", meaning: "« Comment vas-tu ! / Je suis là, en paix ! »", context: "La salutation pleine de teranga qui lance aussitôt la conversation au Sénégal et en Gambie.", dish: "le ceebu jën (thiéboudiène)" },
             { id: "bambara", name: "Bambara", flags: ["ML", "CI", "BF"], word: "« I ni ce ! / An ka taa ! »", phonetic: "[I ni tché / An ka ta]", meaning: "« Bravo ! / Allons-y ensemble ! »", context: "L'expression chaleureuse du Bamanankan qui célèbre l'amitié et l'élan collectif.", dish: "le tigadèguèna" },
             { id: "mandinka", name: "Mandinka", flags: ["GM", "SN", "ML", "GW"], word: "« I ni ce ! / Heremakono ! »", phonetic: "[I ni tché / Héré-ma-ko-no]", meaning: "« Bonjour ! / La paix est là ! »", context: "Le salut noble de l'empire du Mali, de la Gambie à la Guinée-Bissau, terre des griots et de la kora.", dish: "le domoda à la pâte d'arachide" },

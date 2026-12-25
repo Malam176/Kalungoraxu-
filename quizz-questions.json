@@ -8,7 +8,8 @@
     "ML",
     "SN",
     "MR",
-    "GM"
+    "GM",
+    "GN"
    ],
    "video": "gTMJwwPNS9k",
    "questions": [
@@ -947,7 +948,7 @@
   {
    "id": "peuls",
    "nom": "Peuls",
-   "drapeaux": ["SN", "GN", "ML", "NG", "CM", "MR", "BF"],
+   "drapeaux": ["SN", "MR", "GM", "GN", "GW", "ML", "BF", "NE", "NG", "BJ", "CM", "TD"],
    "video": "W708bvulkrE",
    "questions": [
     {
