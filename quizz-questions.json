@@ -195,7 +195,7 @@
      "bonne": "Tunka",
      "fausses": [
       "Damel",
-      "Almami",
+      "Almamy",
       "Fama"
      ],
      "info": "Le Galam se trouvait autour de Bakel, au Sénégal.",
@@ -541,14 +541,14 @@
     {
      "n": 33,
      "niveau": "Facile",
-     "q": "Dans quels pays le soninké a-t-il le statut de langue nationale ?",
+     "q": "Dans lequel de ces groupes de pays le soninké est-il langue nationale ?",
      "bonne": "Mali, Sénégal et Mauritanie",
      "fausses": [
       "Ghana, Togo et Bénin",
       "Maroc, Algérie et Tunisie",
       "Niger, Tchad et Nigeria"
      ],
-     "info": "Il est aussi beaucoup parlé dans l'est de la Gambie : il y est reconnu comme langue nationale au sens culturel et communautaire, mais sans statut officiel.",
+     "info": "On le parle aussi dans l'est de la Gambie.",
      "source": "https://www.sorosoro.org/le-soninke/",
      "pas_avec": [
       34
@@ -1178,7 +1178,7 @@
      "q": "Qui a fondé l'empire peul du Macina en 1818 ?",
      "bonne": "Sékou Amadou",
      "fausses": [
-      "Usman dan Fodio",
+      "Ousmane dan Fodio",
       "Koli Tenguella",
       "Samory Touré"
      ],
@@ -1225,7 +1225,7 @@
      "n": 18,
      "niveau": "Moyen",
      "q": "Quel Peul a fondé l'empire de Sokoto ?",
-     "bonne": "Usman dan Fodio",
+     "bonne": "Ousmane dan Fodio",
      "fausses": [
       "Sékou Amadou",
       "Souleymane Baal",
@@ -1549,7 +1549,7 @@
     {
      "n": 38,
      "niveau": "Moyen",
-     "q": "Qui était Nana Asma'u, fille d'Usman dan Fodio ?",
+     "q": "Qui était Nana Asma'u, fille d'Ousmane dan Fodio ?",
      "bonne": "Une poétesse et enseignante",
      "fausses": [
       "Une reine guerrière",
@@ -1600,7 +1600,7 @@
      "bonne": "Le Fouladou",
      "fausses": [
       "Le Boundou",
-      "Le Walo",
+      "Le Waalo",
       "Le Cayor"
      ],
      "info": "La ville de Kolda est au cœur de ce pays.",
@@ -2637,7 +2637,7 @@
      "bonne": "Monzon et Da Monzon",
      "fausses": [
       "Soundiata et Mansa Moussa",
-      "Guézo et Glélé",
+      "Ghézo et Glèlè",
       "Tiéba et Babemba"
      ],
      "info": "Ce sont le fils et le petit-fils de Ngolo Diarra.",
@@ -4481,7 +4481,7 @@
      "bonne": "Agadja",
      "fausses": [
       "Béhanzin",
-      "Glélé",
+      "Glèlè",
       "Ghézo"
      ],
      "info": "Le royaume a ainsi obtenu un accès à la mer.",
@@ -4854,7 +4854,7 @@
     {
      "n": 10,
      "niveau": "Rare",
-     "q": "Quand on mange le ceebu jën au bol, de quelle main le tient-on ?",
+     "q": "Quand on mange le ceebu jën, de quelle main tient-on le bol ?",
      "bonne": "La main gauche",
      "fausses": [
       "La main droite",
@@ -5133,7 +5133,7 @@
      "bonne": "Brak",
      "fausses": [
       "Tunka",
-      "Almami",
+      "Almamy",
       "Fama"
      ],
      "info": "Chaque royaume avait son propre titre.",
@@ -6186,7 +6186,7 @@
      "bonne": "Tiramakhan Traoré",
      "fausses": [
       "Samory Touré",
-      "El Hadj Omar Tall",
+      "El Hadj Oumar Tall",
       "Lat Dior Diop"
      ],
      "info": "Une tradition fait de lui le fondateur du Kaabu.",
@@ -6738,7 +6738,7 @@
      "fausses": [
       "Au Fouta-Toro",
       "Dans le Ferlo",
-      "Au Walo"
+      "Au Waalo"
      ],
      "info": "Elle touche la Gambie et la Guinée-Bissau.",
      "source": "https://au-senegal.com/patrimoine-et-produits-culturels-de-kolda-au-peigne-fin,6760.html",
@@ -7334,7 +7334,7 @@
      "q": "Quel chef mandingue a fondé l'empire du Wassoulou et résisté aux Français ?",
      "bonne": "Samory Touré",
      "fausses": [
-      "El Hadj Omar Tall",
+      "El Hadj Oumar Tall",
       "Lat Dior Diop",
       "Béhanzin"
      ],
@@ -11467,7 +11467,7 @@
      "bonne": "Amina de Zazzau",
      "fausses": [
       "Pokou des Baoulés",
-      "Ndaté Yalla du Walo",
+      "Ndaté Yalla du Waalo",
       "Makeda de Saba"
      ],
      "info": "Les historiens la situent au XVe ou au XVIe siècle : son histoire vient surtout de la tradition.",
@@ -14115,7 +14115,7 @@
     {
      "n": 37,
      "niveau": "Rare",
-     "q": "Quel fils du roi Afonso Ier est devenu évêque en 1518 ?",
+     "q": "Quel fils du roi Afonso Ier a été nommé évêque en 1518 ?",
      "bonne": "Henrique",
      "fausses": [
       "Pedro",
@@ -14540,7 +14540,7 @@
      "bonne": "Les langues sémitiques",
      "fausses": [
       "Les langues bantoues",
-      "Les langues mandées",
+      "Les langues mandé",
       "Les langues latines"
      ],
      "info": "Elle est parente de l'arabe et de l'hébreu.",
@@ -15361,7 +15361,7 @@
      "fausses": [
       "Les langues sémitiques",
       "Les langues latines",
-      "Les langues mandées"
+      "Les langues mandé"
      ],
      "info": "Elle a pourtant pris beaucoup de mots à l'arabe.",
      "source": "https://www.universalis.fr/encyclopedie/swahili/",
@@ -16168,7 +16168,7 @@
      "bonne": "Les langues couchitiques",
      "fausses": [
       "Les langues bantoues",
-      "Les langues mandées",
+      "Les langues mandé",
       "Les langues latines"
      ],
      "info": "L'oromo et l'afar en font aussi partie.",
