@@ -4292,7 +4292,7 @@
 },
 {
 "q": "What were the strings of old koras made of?",
-"bonne": "Thin strips of hide",
+"bonne": "Thin strips of antelope hide",
 "fausses": [
 "Gold thread",
 "Braided hair",
@@ -4402,13 +4402,13 @@
 },
 {
 "q": "Who was the last emperor of Kaabu?",
-"bonne": "Janke Waali Sane",
+"bonne": "Janke Waali",
 "fausses": [
 "Sundiata Keita",
 "Alfa Molo Balde",
 "Fode Kaba Dumbuya"
 ],
-"info": "He died at the Battle of Kansala.",
+"info": "He died at the Battle of Kansala. His name is also spelled Dianke Wali.",
 "n": 44
 },
 {
