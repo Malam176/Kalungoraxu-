@@ -118,7 +118,7 @@
 "bonne": "Tunka",
 "fausses": [
 "Damel",
-"Almami",
+"Almamy",
 "Fama"
 ],
 "info": "Galam lay around Bakel, in Senegal.",
@@ -356,14 +356,14 @@
 "n": 32
 },
 {
-"q": "In which countries does Soninke have national language status?",
+"q": "In which of these groups of countries is Soninke a national language?",
 "bonne": "Mali, Senegal and Mauritania",
 "fausses": [
 "Ghana, Togo and Benin",
 "Morocco, Algeria and Tunisia",
 "Niger, Chad and Nigeria"
 ],
-"info": "It is also widely spoken in eastern Gambia, where it is recognised as a national language in a cultural and community sense, but has no official status.",
+"info": "It is also spoken in eastern Gambia.",
 "n": 33
 },
 {
@@ -3564,7 +3564,7 @@
 "bonne": "Brak",
 "fausses": [
 "Tunka",
-"Almami",
+"Almamy",
 "Fama"
 ],
 "info": "Each kingdom had its own title.",
@@ -4670,7 +4670,7 @@
 "fausses": [
 "Futa Toro",
 "The Ferlo",
-"Walo"
+"Waalo"
 ],
 "info": "It borders The Gambia and Guinea-Bissau.",
 "n": 68
@@ -9831,7 +9831,7 @@
 "n": 36
 },
 {
-"q": "Which son of King Afonso I became a bishop in 1518?",
+"q": "Which son of King Afonso I was appointed bishop in 1518?",
 "bonne": "Henrique",
 "fausses": [
 "Pedro",
