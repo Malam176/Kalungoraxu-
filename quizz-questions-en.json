@@ -5841,14 +5841,14 @@
 "n": 19
 },
 {
-"q": "How long, at the very least, passes between two bukut in a village?",
-"bonne": "About twenty years",
+"q": "How long generally passes between two bukut in a village?",
+"bonne": "About twenty years, or more",
 "fausses": [
 "Just one year",
 "About five years",
 "More than a century"
 ],
-"info": "Some villages have waited more than 40 years.",
+"info": "In Baila, the wait lasted 36 years.",
 "n": 20
 },
 {
@@ -5903,7 +5903,7 @@
 "Being sold in Dakar",
 "Feeding his horses"
 ],
-"info": "This harvest is not for sale.",
+"info": "The villagers are the ones who farm these rice fields.",
 "n": 25
 },
 {
@@ -5914,7 +5914,7 @@
 "Glass towers",
 "Underground huts"
 ],
-"info": "They are rare in West Africa.",
+"info": "They are listed as part of Senegal's historic heritage.",
 "n": 26
 },
 {
@@ -5936,18 +5936,18 @@
 "It has no villages",
 "It has no festivals"
 ],
-"info": "Big decisions are made with the council of elders.",
+"info": "Everyone is considered equal, but the young respect their elders.",
 "n": 28
 },
 {
 "q": "In Jola religion, what are the “ukine”?",
-"bonne": "Protective spirits",
+"bonne": "Spirits",
 "fausses": [
 "Fishing nets",
 "Grains of rice",
 "War chiefs"
 ],
-"info": "They protect families, villages and rice fields.",
+"info": "People turn to them for rain, harvests or family matters.",
 "n": 29
 },
 {
@@ -5974,7 +5974,7 @@
 },
 {
 "q": "What is forbidden in traditional Jola wrestling?",
-"bonne": "Punching",
+"bonne": "Hitting the opponent",
 "fausses": [
 "Wearing bracelets",
 "Wrestling between villages",
@@ -6134,7 +6134,7 @@
 "Gelede and Zangbeto",
 "Simb and Sabar"
 ],
-"info": "Samay invites the villagers to come.",
+"info": "They act as the Kumpo's escort.",
 "n": 46
 },
 {
