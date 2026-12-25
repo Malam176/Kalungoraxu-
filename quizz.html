@@ -308,7 +308,9 @@
     // ---- Compteur anonyme du quizz : ouvertures, parties commencées et terminées,
     // thème joué (jamais l'origine du joueur), score et mode (seul ou en direct). Aucun pseudo, aucune adresse IP,
     // aucun identifiant n'est envoyé. Si l'envoi échoue, le jeu continue sans rien dire.
+    const ROBOT = navigator.webdriver === true || (/headless|bot\b|crawler|spider|lighthouse/i.test(navigator.userAgent) && !/cubot/i.test(navigator.userAgent));
     function compterQuizz(evenement, champs) {
+        if (ROBOT) return; // aperçus de Vercel et moteurs de recherche : pas de vrais joueurs
         try {
             fetch(SUPABASE_URL + "/rest/v1/quiz_events", {
                 method: "POST",
