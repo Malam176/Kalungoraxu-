@@ -361,6 +361,7 @@
         "Toi": "You",
         "Signaler une information fausse": "Report wrong information",
         "Voir la source": "See the source",
+        "Voir les {0} sources": "See the {0} sources",
         "Wikipédia": "Wikipedia",
         "Qu'est-ce qui est faux ?": "What is wrong?",
         "Exemple : chez nous, ce mot veut dire autre chose…": "Example: where I come from, this word means something else…",
@@ -404,6 +405,7 @@
         "Rejouer avec d'autres questions": "Play again with other questions",
         "Voir une vidéo sur les {0}": "Watch a video about the {0} (in French)",
         "Source : ": "Source: ",
+        "Sources : ": "Sources: ",
         "Voir nos vidéos sur YouTube": "Watch our videos on YouTube (in French)",
         "Trouvée": "Found",
         "Ratée": "Missed",
@@ -542,7 +544,7 @@
         "worldliteraturetoday.org": "World Literature Today", "muse.jhu.edu": "Project MUSE", "thecollector.com": "TheCollector", "deezer.com": "Deezer", "fr.vikidia.org": "Vikidia", "bu.edu": "Université de Boston", "lexilogos.com": "Lexilogos",
         "persee.fr": "Persée, revues d'histoire", "encyclopedia.com": "Encyclopedia.com", "britishmuseum.org": "British Museum", "festival.si.edu": "Smithsonian (Washington)", "africasacountry.com": "Africa Is a Country", "publicacions.antropologia.cat": "Quaderns, revue d'anthropologie catalane", "leral.net": "Leral (presse, Sénégal)", "jeuneafrique.com": "Jeune Afrique", "litcharts.com": "LitCharts (guide de lecture)", "journals.ub.uni-frankfurt.de": "Paideuma, revue d'ethnologie", "kassataya.com": "Kassataya (article de BBC Afrique)", "courses.lumenlearning.com": "Lumen Learning (cours d'histoire)", "languagesandnumbers.com": "Languages and Numbers",
         "link.springer.com": "Springer, revue d'archéologie", "fr.apanews.net": "Agence de presse africaine (APA)", "axl.cefan.ulaval.ca": "Université Laval (Québec)", "britannica.com": "Encyclopædia Britannica",
-        "news.microsoft.com": "Microsoft", "africageographic.com": "Africa Geographic", "bbc.com": "BBC", "webpulaaku.site": "D. Robinson, livre d'histoire (webPulaaku)", "ascleiden.nl": "Université de Leyde, études africaines",
+        "news.microsoft.com": "Microsoft", "africageographic.com": "Africa Geographic", "bbc.com": "BBC", "webfuuta.site": "J. Harris, thèse d'histoire (webFuuta)", "webpulaaku.site": "D. Robinson, livre d'histoire (webPulaaku)", "ascleiden.nl": "Université de Leyde, études africaines",
         "pipeandtaborcompendium.co.uk": "The Taborers Society", "sk.sagepub.com": "Encyclopedia of African Religion (SAGE)", "gouv.bj": "Gouvernement du Bénin", "fondation-zinsou.org": "Fondation Zinsou", "quaibranly.fr": "Musée du quai Branly", "getty.edu": "Getty Conservation Institute", "nbcnews.com": "NBC News", "archives.au.int": "Archives de l'Union africaine", "doi.org": "Revue d'études africaines (Cambridge)", "edutheque.philharmoniedeparis.fr": "Philharmonie de Paris", "chidjembe.com": "Site de Famoudou Konaté", "lequotidien.sn": "Le Quotidien, journal sénégalais", "afriquexxi.info": "Afrique XXI", "repositorio.iscte-iul.pt": "Université ISCTE de Lisbonne", "medias.unifrance.org": "Unifrance, cinéma", "es.geneanet.org": "Geneanet, noms de famille", "africacheck.org": "Africa Check", "imagesfrancophones.org": "Images francophones", "quest-journal.net": "Livre de l'anthropologue W. van Binsbergen", "raco.cat": "Revue d'anthropologie catalane",
         "pmc.ncbi.nlm.nih.gov": "PubMed Central, recherche scientifique", "ebsco.com": "EBSCO, encyclopédie", "resources.saylor.org": "Saylor Academy (cours d'histoire)", "africamuseum.be": "AfricaMuseum (Belgique)", "sahistory.org.za": "South African History Online", "blackpast.org": "BlackPast, histoire africaine",
         "georgiaencyclopedia.org": "New Georgia Encyclopedia", "njas.fi": "Nordic Journal of African Studies", "nobelprize.org": "Prix Nobel (site officiel)", "artic.edu": "Art Institute of Chicago", "culturalatlas.sbs.com.au": "Cultural Atlas (SBS, Australie)",
@@ -554,9 +556,17 @@
         let page = u.pathname.replace("/wiki/", ""); try { page = decodeURIComponent(page); } catch (e) {}
         return T("Wikipédia") + (site.startsWith("en.") && langue !== "en" ? " (en anglais)" : site.startsWith("fr.") && langue === "en" ? " (in French)" : "") + (langue === "en" ? ", “{0}”" : ", « {0} »").replace("{0}", () => page.replace(/_/g, " "));
     }
+    // « source » : une adresse, ou une liste de deux adresses quand la question est délicate.
+    const sources = (q) => [].concat(q.source);
+    const motSource = (q) => sources(q).length > 1 ? T("Voir les {0} sources", sources(q).length) : T("Voir la source");
     function ecrireSource(p, q) {
-        const a = document.createElement("a"); a.target = "_blank"; a.rel = "noopener"; a.href = q.source; a.textContent = fr(nomSource(q.source)) + " ↗";
-        p.textContent = ""; p.append(fr(T("Source : ")), a);
+        const l = sources(q);
+        p.textContent = ""; p.append(fr(T(l.length > 1 ? "Sources : " : "Source : ")));
+        l.forEach(u => {
+            const a = document.createElement("a"); a.target = "_blank"; a.rel = "noopener"; a.href = u; a.textContent = fr(nomSource(u)) + " ↗";
+            if (l.length > 1) a.style.display = "block";
+            p.append(a);
+        });
     }
 
     // ---- 1. Choix
@@ -633,7 +643,7 @@
         $("pastilles").children[partie.i].className = juste ? "oui" : "non";
         $("verdict").textContent = fr(T(juste ? "Bravo !" : bouton ? "Raté !" : "Temps écoulé !"));
         $("info").textContent = fr(q.info);
-        ecrireSource($("source-nom"), q); $("source-nom").hidden = true; $("voir-source").setAttribute("aria-expanded", "false");
+        ecrireSource($("source-nom"), q); $("voir-source").textContent = motSource(q); $("source-nom").hidden = true; $("voir-source").setAttribute("aria-expanded", "false");
         $("suite").textContent = T(partie.i + 1 < NB ? "Question suivante" : "Voir mon score");
         $("reponse").hidden = false;
         const vues = memoire.vues[partie.p.id] = (memoire.vues[partie.p.id] || []).filter(n => n !== q.n);
@@ -695,7 +705,7 @@
             const f = document.createElement("p"); f.textContent = fr(q.info);
             const o = document.createElement("div"); o.className = "outils";
             const g = document.createElement("button"); g.type = "button"; g.className = "lien"; g.textContent = T("Signaler une information fausse");
-            const a = document.createElement("button"); a.type = "button"; a.className = "lien"; a.textContent = T("Voir la source"); a.setAttribute("aria-expanded", "false");
+            const a = document.createElement("button"); a.type = "button"; a.className = "lien"; a.textContent = motSource(q); a.setAttribute("aria-expanded", "false");
             const src = document.createElement("p"); src.className = "source"; src.hidden = true; ecrireSource(src, q);
             a.addEventListener("click", () => { src.hidden = !src.hidden; a.setAttribute("aria-expanded", String(!src.hidden)); });
             g.addEventListener("click", () => {
