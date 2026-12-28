@@ -11749,6 +11749,417 @@
 "n": 51
 }
 ]
+},
+"bagas": {
+"nom": "Baga",
+"questions": [
+{
+"q": "In which country do most Baga live?",
+"bonne": "Guinea",
+"fausses": [
+"Ghana",
+"Niger",
+"Chad"
+],
+"info": "They live on the Atlantic coast.",
+"n": 1
+},
+{
+"q": "Among the Baga, which animal represents the most powerful spirit?",
+"bonne": "A snake",
+"fausses": [
+"An elephant",
+"A lion",
+"A hippopotamus"
+],
+"info": "It is called a-Mantsho-ña-Tshol, the “master of medicine”.",
+"n": 2
+},
+{
+"q": "In the sky, what form does the spirit a-Mantsho-ña-Tshol take?",
+"bonne": "A rainbow",
+"fausses": [
+"A shooting star",
+"A black cloud",
+"A full moon"
+],
+"info": "For the Baga, the rainbow is the source of rivers and the end of the rains.",
+"n": 3
+},
+{
+"q": "What do the Baga call the mask known as Nimba?",
+"bonne": "D'mba",
+"fausses": [
+"Kanaga",
+"Gla",
+"Tyiwara"
+],
+"info": "You can see it in major museums, such as in New York.",
+"n": 4
+},
+{
+"q": "What does the great Baga mask known as Nimba represent?",
+"bonne": "A mother",
+"fausses": [
+"A hunter",
+"A king",
+"A blacksmith"
+],
+"info": "She has raised her children to adulthood.",
+"n": 5
+},
+{
+"q": "Who carries the great Nimba mask to dance?",
+"bonne": "A very strong young man",
+"fausses": [
+"An old woman",
+"Two children",
+"Four elders"
+],
+"info": "His costume is made of cloth and raffia.",
+"n": 6
+},
+{
+"q": "The hairstyle of the Nimba mask recalls that of another people. Which one?",
+"bonne": "The Fulani",
+"fausses": [
+"The Zulu",
+"The Tuareg",
+"The Yoruba"
+],
+"info": "It reminds the Baga of their origins.",
+"n": 7
+},
+{
+"q": "According to their stories, which mountains do the Baga come from?",
+"bonne": "The Fouta Djallon",
+"fausses": [
+"Kilimanjaro",
+"The Atlas",
+"Mount Cameroon"
+],
+"info": "They lie to the north-east of the coast where the Baga live.",
+"n": 8
+},
+{
+"q": "The Baga “banda” mask has the jaw of which animal?",
+"bonne": "The crocodile",
+"fausses": [
+"The monkey",
+"The buffalo",
+"The goat"
+],
+"info": "Its face, however, is human.",
+"n": 9
+},
+{
+"q": "The “banda” mask bears the horns of which animal?",
+"bonne": "The antelope",
+"fausses": [
+"The ram",
+"The cow",
+"The rhinoceros"
+],
+"info": "This mask brings together a human being and several animals.",
+"n": 10
+},
+{
+"q": "And the tail of the “banda” mask is that of which animal?",
+"bonne": "The chameleon",
+"fausses": [
+"The lion",
+"The horse",
+"The fish"
+],
+"info": "It is more than one metre long.",
+"n": 11
+},
+{
+"q": "Which instruments accompany the dance of the “banda” mask?",
+"bonne": "Large wooden slit drums",
+"fausses": [
+"Golden flutes",
+"Violins",
+"Brass trumpets"
+],
+"info": "The dancer imitates animals and twirls the mask in the air.",
+"n": 12
+}
+]
+},
+"soussous": {
+"nom": "Susu",
+"questions": [
+{
+"q": "In which country do most Susu live?",
+"bonne": "Guinea",
+"fausses": [
+"Benin",
+"Togo",
+"Cameroon"
+],
+"info": "They live mainly on the coast.",
+"n": 1
+},
+{
+"q": "In which other country are there also Susu people?",
+"bonne": "Sierra Leone",
+"fausses": [
+"Nigeria",
+"Gabon",
+"Chad"
+],
+"info": "They live in its north-west.",
+"n": 2
+},
+{
+"q": "Which large group of peoples do the Susu belong to?",
+"bonne": "The Mande",
+"fausses": [
+"The Bantu",
+"The Berbers",
+"The Nilotic peoples"
+],
+"info": "The Malinke and the Soninke are part of it too.",
+"n": 3
+},
+{
+"q": "Which coastal people have the Susu often mixed with?",
+"bonne": "The Baga",
+"fausses": [
+"The Maasai",
+"The Zulu",
+"The Berbers"
+],
+"info": "The two peoples are neighbours.",
+"n": 4
+},
+{
+"q": "In which mountains did the Susu live before the coast?",
+"bonne": "The Fouta Djallon",
+"fausses": [
+"The Atlas",
+"The Drakensberg",
+"The Tibesti"
+],
+"info": "They later moved down towards the ocean.",
+"n": 5
+},
+{
+"q": "In the 13th century, in which region did the Susu live?",
+"bonne": "The upper Senegal",
+"fausses": [
+"The Nile delta",
+"Lake Victoria",
+"The Kalahari"
+],
+"info": "Their journey to the coast took centuries.",
+"n": 6
+},
+{
+"q": "What are the two traditional activities of the Susu?",
+"bonne": "Farming and trade",
+"fausses": [
+"Mining and silk",
+"Camels and salt",
+"Whales and tuna"
+],
+"info": "Their merchants travel from Senegal to Liberia.",
+"n": 7
+},
+{
+"q": "In which capital is Susu a common language between peoples?",
+"bonne": "Conakry",
+"fausses": [
+"Dakar",
+"Bamako",
+"Abidjan"
+],
+"info": "Residents from all peoples speak it.",
+"n": 8
+},
+{
+"q": "Which famous king ruled the Sosso kingdom in the 13th century?",
+"bonne": "Soumaoro Kanté",
+"fausses": [
+"Shaka Zulu",
+"Osei Tutu",
+"Behanzin"
+],
+"info": "He was defeated by Sundiata Keita at the battle of Kirina in 1235.",
+"n": 9
+},
+{
+"q": "What is the Sosso-Bala?",
+"bonne": "A sacred balafon",
+"fausses": [
+"A horse",
+"A sword",
+"A palace"
+],
+"info": "UNESCO recognises it as heritage of humanity.",
+"n": 10
+},
+{
+"q": "In which village is the Sosso-Bala kept?",
+"bonne": "Nyagassola",
+"fausses": [
+"Boffa",
+"Dalaba",
+"Kindia"
+],
+"info": "A family of Kouyaté griots watches over it.",
+"n": 11
+},
+{
+"q": "From what age does the guardian of the Sosso-Bala teach children his instrument?",
+"bonne": "7",
+"fausses": [
+"3",
+"15",
+"20"
+],
+"info": "This guardian is called the Balatigui.",
+"n": 12
+}
+]
+},
+"dogons": {
+"nom": "Dogon",
+"questions": [
+{
+"q": "In which country is the “Dogon Country”?",
+"bonne": "Mali",
+"fausses": [
+"Senegal",
+"Kenya",
+"Benin"
+],
+"info": "UNESCO has listed it as World Heritage.",
+"n": 1
+},
+{
+"q": "What is the great cliff of the Dogon Country called?",
+"bonne": "Bandiagara",
+"fausses": [
+"Timbuktu",
+"Hombori",
+"Sikasso"
+],
+"info": "Villages cling to it.",
+"n": 2
+},
+{
+"q": "How often do the Dogon celebrate the Sigui?",
+"bonne": "Every 60 years",
+"fausses": [
+"Every 5 years",
+"Every 20 years",
+"Every 100 years"
+],
+"info": "The festival moves from village to village over several years.",
+"n": 3
+},
+{
+"q": "In which year did the last great Sigui festivals begin?",
+"bonne": "1967",
+"fausses": [
+"1945",
+"1989",
+"2001"
+],
+"info": "They lasted until 1973.",
+"n": 4
+},
+{
+"q": "Which film-maker filmed the Sigui festivals?",
+"bonne": "Jean Rouch",
+"fausses": [
+"Ousmane Sembène",
+"Djibril Diop Mambéty",
+"Idrissa Ouédraogo"
+],
+"info": "He worked with the ethnologist Germaine Dieterlen.",
+"n": 5
+},
+{
+"q": "What is the toguna used for, at the centre of a Dogon village?",
+"bonne": "Talking and resting",
+"fausses": [
+"Keeping goats",
+"Forging iron",
+"Storing millet"
+],
+"info": "It is one of the first structures built in a village.",
+"n": 6
+},
+{
+"q": "Which plant is used for the thick roof of a toguna?",
+"bonne": "Millet",
+"fausses": [
+"Banana",
+"Cocoa",
+"Vine"
+],
+"info": "Its stalks are piled up.",
+"n": 7
+},
+{
+"q": "Why can't you stand up under a toguna?",
+"bonne": "The roof is too low",
+"fausses": [
+"The floor is slippery",
+"The pillars move",
+"It is too dark"
+],
+"info": "So people sit down to talk.",
+"n": 8
+},
+{
+"q": "What is the priest who lives apart called among the Dogon?",
+"bonne": "The Hogon",
+"fausses": [
+"The Mansa",
+"The Damel",
+"The Oba"
+],
+"info": "He is linked to the worship of Lebe.",
+"n": 9
+},
+{
+"q": "Among the Dogon, which animal is Lebe linked to?",
+"bonne": "The snake",
+"fausses": [
+"The eagle",
+"The lion",
+"The elephant"
+],
+"info": "Lebe is a mythical ancestor of the Dogon.",
+"n": 10
+},
+{
+"q": "What is the “ginna” among the Dogon?",
+"bonne": "The great family house",
+"fausses": [
+"A dance mask",
+"A millet dish",
+"A drum"
+],
+"info": "Its façade is decorated with niches.",
+"n": 11
+},
+{
+"q": "How many villages are in the Dogon site listed by UNESCO?",
+"bonne": "289",
+"fausses": [
+"12",
+"45",
+"1,000"
+],
+"info": "They are on the plateau, in the cliff and on the plain.",
+"n": 12
+}
+]
 }
 }
 }
