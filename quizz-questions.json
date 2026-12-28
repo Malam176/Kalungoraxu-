@@ -18418,6 +18418,565 @@
      "pas_avec": []
     }
    ]
+  },
+  {
+   "id": "bagas",
+   "nom": "Bagas",
+   "drapeaux": [
+    "GN"
+   ],
+   "video": null,
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Dans quel pays vivent surtout les Bagas ?",
+     "bonne": "En Guinée",
+     "fausses": [
+      "Au Ghana",
+      "Au Niger",
+      "Au Tchad"
+     ],
+     "info": "Ils vivent sur la côte de l'océan Atlantique.",
+     "source": "https://www.metmuseum.org/art/collection/search/312189",
+     "pas_avec": []
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Chez les Bagas, quel animal représente le plus puissant des esprits ?",
+     "bonne": "Un serpent",
+     "fausses": [
+      "Un éléphant",
+      "Un lion",
+      "Un hippopotame"
+     ],
+     "info": "Il s'appelle a-Mantsho-ña-Tshol, le « maître de la médecine ».",
+     "source": [
+      "https://www.metmuseum.org/art/collection/search/310781",
+      "https://www.metmuseum.org/art/collection/search/312304"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 3,
+     "niveau": "Rare",
+     "q": "Dans le ciel, sous quelle forme apparaît l'esprit a-Mantsho-ña-Tshol ?",
+     "bonne": "Un arc-en-ciel",
+     "fausses": [
+      "Une étoile filante",
+      "Un nuage noir",
+      "Une pleine lune"
+     ],
+     "info": "Pour les Bagas, l'arc-en-ciel est à la source des rivières et à la fin des pluies.",
+     "source": "https://www.metmuseum.org/art/collection/search/310781",
+     "pas_avec": []
+    },
+    {
+     "n": 4,
+     "niveau": "Moyen",
+     "q": "Comment les Bagas appellent-ils le masque connu sous le nom de Nimba ?",
+     "bonne": "D'mba",
+     "fausses": [
+      "Kanaga",
+      "Gla",
+      "Tyiwara"
+     ],
+     "info": "On en voit dans de grands musées, comme à New York.",
+     "source": [
+      "https://www.metmuseum.org/art/collection/search/312189",
+      "https://lib.ecu.edu/artworks/work/view/130"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 5,
+     "niveau": "Facile",
+     "q": "Que représente le grand masque baga appelé Nimba ?",
+     "bonne": "Une mère",
+     "fausses": [
+      "Un chasseur",
+      "Un roi",
+      "Un forgeron"
+     ],
+     "info": "Elle a élevé ses enfants jusqu'à l'âge adulte.",
+     "source": [
+      "https://mavcor.yale.edu/conversations/object-narratives/mask-superstructure-representing-beautiful-mother-dmba",
+      "https://www.metmuseum.org/art/collection/search/312189"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 6,
+     "niveau": "Moyen",
+     "q": "Qui porte le grand masque Nimba pour danser ?",
+     "bonne": "Un jeune homme très fort",
+     "fausses": [
+      "Une femme âgée",
+      "Deux enfants",
+      "Quatre anciens"
+     ],
+     "info": "Son costume est fait de tissu et de raphia.",
+     "source": "https://mavcor.yale.edu/conversations/object-narratives/mask-superstructure-representing-beautiful-mother-dmba",
+     "pas_avec": []
+    },
+    {
+     "n": 7,
+     "niveau": "Moyen",
+     "q": "La coiffure du masque Nimba rappelle celle d'un autre peuple. Lequel ?",
+     "bonne": "Les Peuls",
+     "fausses": [
+      "Les Zoulous",
+      "Les Touaregs",
+      "Les Yorubas"
+     ],
+     "info": "Elle rappelle aux Bagas leurs origines.",
+     "source": "https://www.metmuseum.org/art/collection/search/312189",
+     "pas_avec": []
+    },
+    {
+     "n": 8,
+     "niveau": "Moyen",
+     "q": "D'après leurs récits, de quelles montagnes viennent les Bagas ?",
+     "bonne": "Du Fouta-Djalon",
+     "fausses": [
+      "Du Kilimandjaro",
+      "De l'Atlas",
+      "Du mont Cameroun"
+     ],
+     "info": "Elles se trouvent au nord-est de la côte où ils vivent.",
+     "source": [
+      "https://mavcor.yale.edu/conversations/object-narratives/mask-superstructure-representing-beautiful-mother-dmba",
+      "https://www.metmuseum.org/art/collection/search/312189"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 9,
+     "niveau": "Facile",
+     "q": "Le masque baga « banda » a la mâchoire de quel animal ?",
+     "bonne": "Le crocodile",
+     "fausses": [
+      "Le singe",
+      "Le buffle",
+      "La chèvre"
+     ],
+     "info": "Son visage, lui, est humain.",
+     "source": "https://www.metmuseum.org/art/collection/search/310750",
+     "pas_avec": []
+    },
+    {
+     "n": 10,
+     "niveau": "Rare",
+     "q": "Le masque « banda » porte les cornes de quel animal ?",
+     "bonne": "L'antilope",
+     "fausses": [
+      "Le bélier",
+      "La vache",
+      "Le rhinocéros"
+     ],
+     "info": "Ce masque réunit l'être humain et plusieurs animaux.",
+     "source": "https://www.metmuseum.org/art/collection/search/310750",
+     "pas_avec": []
+    },
+    {
+     "n": 11,
+     "niveau": "Rare",
+     "q": "Et la queue du masque « banda », c'est celle de quel animal ?",
+     "bonne": "Le caméléon",
+     "fausses": [
+      "Le lion",
+      "Le cheval",
+      "Le poisson"
+     ],
+     "info": "Il mesure plus d'un mètre de long.",
+     "source": "https://www.metmuseum.org/art/collection/search/310750",
+     "pas_avec": []
+    },
+    {
+     "n": 12,
+     "niveau": "Rare",
+     "q": "Quels instruments accompagnent la danse du masque « banda » ?",
+     "bonne": "De grands tambours de bois à fente",
+     "fausses": [
+      "Des flûtes en or",
+      "Des violons",
+      "Des trompettes en cuivre"
+     ],
+     "info": "Le danseur imite des animaux et fait tourner le masque en l'air.",
+     "source": "https://www.metmuseum.org/art/collection/search/310750",
+     "pas_avec": []
+    }
+   ]
+  },
+  {
+   "id": "soussous",
+   "nom": "Soussous",
+   "drapeaux": [
+    "GN",
+    "SL"
+   ],
+   "video": null,
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Dans quel pays vivent la plupart des Soussous ?",
+     "bonne": "En Guinée",
+     "fausses": [
+      "Au Bénin",
+      "Au Togo",
+      "Au Cameroun"
+     ],
+     "info": "Ils vivent surtout sur la côte.",
+     "source": "https://www.universalis.fr/encyclopedie/soussou-susu/",
+     "pas_avec": []
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Dans quel autre pays trouve-t-on aussi des Soussous ?",
+     "bonne": "En Sierra Leone",
+     "fausses": [
+      "Au Nigeria",
+      "Au Gabon",
+      "Au Tchad"
+     ],
+     "info": "Ils y vivent dans le nord-ouest.",
+     "source": "https://www.universalis.fr/encyclopedie/soussou-susu/",
+     "pas_avec": []
+    },
+    {
+     "n": 3,
+     "niveau": "Moyen",
+     "q": "À quel grand ensemble de peuples appartiennent les Soussous ?",
+     "bonne": "Les Mandés",
+     "fausses": [
+      "Les Bantous",
+      "Les Berbères",
+      "Les Nilotiques"
+     ],
+     "info": "Les Malinkés et les Soninkés en font aussi partie.",
+     "source": "https://www.universalis.fr/encyclopedie/soussou-susu/",
+     "pas_avec": []
+    },
+    {
+     "n": 4,
+     "niveau": "Facile",
+     "q": "Avec quel peuple de la côte les Soussous se sont-ils souvent mêlés ?",
+     "bonne": "Les Bagas",
+     "fausses": [
+      "Les Massaïs",
+      "Les Zoulous",
+      "Les Berbères"
+     ],
+     "info": "Les deux peuples sont voisins.",
+     "source": "https://www.universalis.fr/encyclopedie/soussou-susu/",
+     "pas_avec": []
+    },
+    {
+     "n": 5,
+     "niveau": "Moyen",
+     "q": "Dans quelles montagnes les Soussous ont-ils vécu avant la côte ?",
+     "bonne": "Le Fouta-Djalon",
+     "fausses": [
+      "L'Atlas",
+      "Le Drakensberg",
+      "Le Tibesti"
+     ],
+     "info": "Ils sont ensuite descendus vers l'océan.",
+     "source": [
+      "https://www.universalis.fr/encyclopedie/soussou-susu/",
+      "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/susu"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 6,
+     "niveau": "Rare",
+     "q": "Au XIIIe siècle, dans quelle région vivaient les Soussous ?",
+     "bonne": "Le haut Sénégal",
+     "fausses": [
+      "Le delta du Nil",
+      "Le lac Victoria",
+      "Le Kalahari"
+     ],
+     "info": "Leur route vers la côte a duré des siècles.",
+     "source": "https://www.universalis.fr/encyclopedie/soussou-susu/",
+     "pas_avec": []
+    },
+    {
+     "n": 7,
+     "niveau": "Moyen",
+     "q": "Quelles sont les deux activités traditionnelles des Soussous ?",
+     "bonne": "L'agriculture et le commerce",
+     "fausses": [
+      "La mine et la soie",
+      "Les chameaux et le sel",
+      "La baleine et le thon"
+     ],
+     "info": "Leurs marchands voyagent du Sénégal au Liberia.",
+     "source": "https://www.universalis.fr/encyclopedie/soussou-susu/",
+     "pas_avec": []
+    },
+    {
+     "n": 8,
+     "niveau": "Moyen",
+     "q": "Dans quelle capitale le soussou sert-il de langue commune entre les peuples ?",
+     "bonne": "Conakry",
+     "fausses": [
+      "Dakar",
+      "Bamako",
+      "Abidjan"
+     ],
+     "info": "Des habitants de tous les peuples le parlent.",
+     "source": "https://www.shs-conferences.org/articles/shsconf/pdf/2026/06/shsconf_cmlf2026_02002.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 9,
+     "niveau": "Rare",
+     "q": "Quel roi célèbre dirigeait le royaume du Sosso, au XIIIe siècle ?",
+     "bonne": "Soumaoro Kanté",
+     "fausses": [
+      "Chaka Zoulou",
+      "Osei Tutu",
+      "Béhanzin"
+     ],
+     "info": "Il a été battu par Soundiata Keïta à la bataille de Kirina, en 1235.",
+     "source": [
+      "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/susu",
+      "https://ich.unesco.org/fr/RL/00009"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 10,
+     "niveau": "Facile",
+     "q": "Le Sosso-Bala, c'est quoi ?",
+     "bonne": "Un balafon sacré",
+     "fausses": [
+      "Un cheval",
+      "Une épée",
+      "Un palais"
+     ],
+     "info": "L'UNESCO le reconnaît comme patrimoine de l'humanité.",
+     "source": "https://ich.unesco.org/fr/RL/00009",
+     "pas_avec": []
+    },
+    {
+     "n": 11,
+     "niveau": "Rare",
+     "q": "Dans quel village est gardé le Sosso-Bala ?",
+     "bonne": "Nyagassola",
+     "fausses": [
+      "Boffa",
+      "Dalaba",
+      "Kindia"
+     ],
+     "info": "Une famille de griots Kouyaté veille sur lui.",
+     "source": "https://ich.unesco.org/fr/RL/00009",
+     "pas_avec": []
+    },
+    {
+     "n": 12,
+     "niveau": "Rare",
+     "q": "Dès quel âge le gardien du Sosso-Bala enseigne-t-il son instrument aux enfants ?",
+     "bonne": "7 ans",
+     "fausses": [
+      "3 ans",
+      "15 ans",
+      "20 ans"
+     ],
+     "info": "Ce gardien s'appelle le Balatigui.",
+     "source": "https://ich.unesco.org/fr/RL/00009",
+     "pas_avec": []
+    }
+   ]
+  },
+  {
+   "id": "dogons",
+   "nom": "Dogons",
+   "drapeaux": [
+    "ML"
+   ],
+   "video": null,
+   "questions": [
+    {
+     "n": 1,
+     "niveau": "Facile",
+     "q": "Dans quel pays se trouve le « pays dogon » ?",
+     "bonne": "Au Mali",
+     "fausses": [
+      "Au Sénégal",
+      "Au Kenya",
+      "Au Bénin"
+     ],
+     "info": "L'UNESCO l'a classé au patrimoine mondial.",
+     "source": "https://whc.unesco.org/fr/list/516/",
+     "pas_avec": []
+    },
+    {
+     "n": 2,
+     "niveau": "Facile",
+     "q": "Comment s'appelle la grande falaise du pays dogon ?",
+     "bonne": "Bandiagara",
+     "fausses": [
+      "Tombouctou",
+      "Hombori",
+      "Sikasso"
+     ],
+     "info": "Des villages s'y accrochent.",
+     "source": "https://whc.unesco.org/fr/list/516/",
+     "pas_avec": []
+    },
+    {
+     "n": 3,
+     "niveau": "Moyen",
+     "q": "Tous les combien d'années les Dogons fêtent-ils le Sigui ?",
+     "bonne": "60 ans",
+     "fausses": [
+      "5 ans",
+      "20 ans",
+      "100 ans"
+     ],
+     "info": "La fête passe de village en village, pendant plusieurs années.",
+     "source": [
+      "https://rosa.uniroma1.it/rosa03/uomo/article/download/16028/15426/31075",
+      "https://images.cnrs.fr/en/video/525"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 4,
+     "niveau": "Rare",
+     "q": "En quelle année ont commencé les dernières grandes fêtes du Sigui ?",
+     "bonne": "1967",
+     "fausses": [
+      "1945",
+      "1989",
+      "2001"
+     ],
+     "info": "Elles ont duré jusqu'en 1973.",
+     "source": "https://rosa.uniroma1.it/rosa03/uomo/article/download/16028/15426/31075",
+     "pas_avec": []
+    },
+    {
+     "n": 5,
+     "niveau": "Rare",
+     "q": "Quel cinéaste a filmé les fêtes du Sigui ?",
+     "bonne": "Jean Rouch",
+     "fausses": [
+      "Ousmane Sembène",
+      "Djibril Diop Mambéty",
+      "Idrissa Ouédraogo"
+     ],
+     "info": "Il travaillait avec l'ethnologue Germaine Dieterlen.",
+     "source": "https://images.cnrs.fr/en/archives/jean-rouch-anthropologist-filmmaker",
+     "pas_avec": []
+    },
+    {
+     "n": 6,
+     "niveau": "Moyen",
+     "q": "À quoi sert la toguna, au centre d'un village dogon ?",
+     "bonne": "À discuter et se reposer",
+     "fausses": [
+      "À garder les chèvres",
+      "À forger le fer",
+      "À ranger le mil"
+     ],
+     "info": "C'est l'un des premiers bâtiments construits dans un village.",
+     "source": "https://www.metmuseum.org/art/collection/search/310779",
+     "pas_avec": []
+    },
+    {
+     "n": 7,
+     "niveau": "Facile",
+     "q": "Avec quelle plante fait-on le toit épais d'une toguna ?",
+     "bonne": "Le mil",
+     "fausses": [
+      "Le bananier",
+      "Le cacaoyer",
+      "La vigne"
+     ],
+     "info": "On empile ses tiges.",
+     "source": "https://www.metmuseum.org/art/collection/search/310779",
+     "pas_avec": []
+    },
+    {
+     "n": 8,
+     "niveau": "Facile",
+     "q": "Pourquoi ne peut-on pas se lever sous une toguna ?",
+     "bonne": "Le toit est trop bas",
+     "fausses": [
+      "Le sol est glissant",
+      "Les piliers bougent",
+      "Il y fait trop noir"
+     ],
+     "info": "On y reste donc assis pour discuter.",
+     "source": "https://www.metmuseum.org/art/collection/search/310779",
+     "pas_avec": []
+    },
+    {
+     "n": 9,
+     "niveau": "Moyen",
+     "q": "Comment s'appelle le prêtre qui vit à l'écart, chez les Dogons ?",
+     "bonne": "Le Hogon",
+     "fausses": [
+      "Le Mansa",
+      "Le Damel",
+      "L'Oba"
+     ],
+     "info": "Il est lié au culte du Lébé.",
+     "source": "https://whc.unesco.org/fr/list/516/",
+     "pas_avec": []
+    },
+    {
+     "n": 10,
+     "niveau": "Rare",
+     "q": "Chez les Dogons, à quel animal est lié le Lébé ?",
+     "bonne": "Le serpent",
+     "fausses": [
+      "L'aigle",
+      "Le lion",
+      "L'éléphant"
+     ],
+     "info": "Le Lébé est un ancêtre mythique des Dogons.",
+     "source": [
+      "https://whc.unesco.org/fr/list/516/",
+      "https://www.clio.fr/BIBLIOTHEQUE/pdf/pdf_les_dogons_culte_des_ancetres_et_danses_des_masques.pdf"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 11,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que la « ginna », chez les Dogons ?",
+     "bonne": "La grande maison de la famille",
+     "fausses": [
+      "Un masque de danse",
+      "Un plat de mil",
+      "Un tambour"
+     ],
+     "info": "Sa façade est décorée de niches.",
+     "source": "https://whc.unesco.org/fr/list/516/",
+     "pas_avec": []
+    },
+    {
+     "n": 12,
+     "niveau": "Moyen",
+     "q": "Combien de villages compte le site dogon classé par l'UNESCO ?",
+     "bonne": "289",
+     "fausses": [
+      "12",
+      "45",
+      "1 000"
+     ],
+     "info": "Ils sont sur le plateau, dans la falaise et dans la plaine.",
+     "source": "https://whc.unesco.org/fr/list/516/",
+     "pas_avec": []
+    }
+   ]
   }
  ]
 }
