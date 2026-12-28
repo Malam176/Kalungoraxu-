@@ -18425,7 +18425,7 @@
    "drapeaux": [
     "GN"
    ],
-   "video": null,
+   "video": "2vS7Ja8-Hnk",
    "questions": [
     {
      "n": 1,
@@ -18606,6 +18606,269 @@
      "info": "Le danseur imite des animaux et fait tourner le masque en l'air.",
      "source": "https://www.metmuseum.org/art/collection/search/310750",
      "pas_avec": []
+    },
+    {
+     "n": 13,
+     "niveau": "Facile",
+     "q": "Quelle céréale les Bagas cultivent-ils depuis des siècles ?",
+     "bonne": "Le riz",
+     "fausses": [
+      "Le blé",
+      "L'orge",
+      "Le seigle"
+     ],
+     "info": "Ils le font pousser sur les terres humides de la côte.",
+     "source": [
+      "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/baga",
+      "https://www.cambridge.org/core/journals/history-in-africa/article/who-and-where-were-the-baga-european-perceptions-from-1793-to-18211/EC5871A6E43E9E8A73BAD914FC6A9E06"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 14,
+     "niveau": "Moyen",
+     "q": "D'où vient le nom « Baga », selon des historiens ?",
+     "bonne": "De mots qui désignent les gens du bord de mer",
+     "fausses": [
+      "Du nom d'un roi",
+      "Du nom d'un oiseau",
+      "D'un mot portugais"
+     ],
+     "info": "On écrit aussi « bae raka ».",
+     "source": "https://www.cambridge.org/core/journals/history-in-africa/article/who-and-where-were-the-baga-european-perceptions-from-1793-to-18211/EC5871A6E43E9E8A73BAD914FC6A9E06",
+     "pas_avec": []
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "Quels arbres poussent dans l'eau, sur les îles où vivaient les Bagas ?",
+     "bonne": "Les palétuviers",
+     "fausses": [
+      "Les sapins",
+      "Les oliviers",
+      "Les baobabs"
+     ],
+     "info": "Cette forêt au bord de la mer s'appelle la mangrove.",
+     "source": "https://www.cambridge.org/core/journals/history-in-africa/article/who-and-where-were-the-baga-european-perceptions-from-1793-to-18211/EC5871A6E43E9E8A73BAD914FC6A9E06",
+     "pas_avec": []
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Avec le riz et le bétail, que produisaient les Bagas pour le commerce ?",
+     "bonne": "Du sel",
+     "fausses": [
+      "Du verre",
+      "De la soie",
+      "Du papier"
+     ],
+     "info": "La mer et ses marais leur en donnaient.",
+     "source": "https://www.cambridge.org/core/journals/history-in-africa/article/who-and-where-were-the-baga-european-perceptions-from-1793-to-18211/EC5871A6E43E9E8A73BAD914FC6A9E06",
+     "pas_avec": []
+    },
+    {
+     "n": 17,
+     "niveau": "Rare",
+     "q": "Quelle noix les Bagas récoltaient-ils pour le commerce ?",
+     "bonne": "La noix de cola",
+     "fausses": [
+      "La noix de pécan",
+      "La noisette",
+      "La pistache"
+     ],
+     "info": "Elle voyageait de la côte vers l'intérieur du pays.",
+     "source": "https://www.cambridge.org/core/journals/history-in-africa/article/who-and-where-were-the-baga-european-perceptions-from-1793-to-18211/EC5871A6E43E9E8A73BAD914FC6A9E06",
+     "pas_avec": []
+    },
+    {
+     "n": 18,
+     "niveau": "Rare",
+     "q": "Chez les Bagas, qu'était le Simo ?",
+     "bonne": "Une société secrète",
+     "fausses": [
+      "Un plat de riz",
+      "Une pirogue",
+      "Un collier"
+     ],
+     "info": "Elle s'animait au moment des récoltes de riz.",
+     "source": "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/baga",
+     "pas_avec": []
+    },
+    {
+     "n": 19,
+     "niveau": "Rare",
+     "q": "À quoi sert l'« elek », une sculpture des Bagas ?",
+     "bonne": "À protéger la famille",
+     "fausses": [
+      "À piler le riz",
+      "À pêcher",
+      "À compter les jours"
+     ],
+     "info": "Il représente aussi la lignée, c'est-à-dire tous ses ancêtres.",
+     "source": "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/baga",
+     "pas_avec": []
+    },
+    {
+     "n": 20,
+     "niveau": "Facile",
+     "q": "En quelle matière est sculpté le grand masque Nimba ?",
+     "bonne": "En bois",
+     "fausses": [
+      "En or",
+      "En verre",
+      "En marbre"
+     ],
+     "info": "Il mesure plus d'un mètre de haut.",
+     "source": "https://www.metmuseum.org/art/collection/search/312189",
+     "pas_avec": []
+    },
+    {
+     "n": 21,
+     "niveau": "Moyen",
+     "q": "Avec le tissu, quelle fibre habille le danseur de Nimba ?",
+     "bonne": "Le raphia",
+     "fausses": [
+      "La laine",
+      "Le nylon",
+      "Le lin"
+     ],
+     "info": "Elle vient d'un palmier.",
+     "source": [
+      "https://mavcor.yale.edu/conversations/object-narratives/mask-superstructure-representing-beautiful-mother-dmba",
+      "https://www.metmuseum.org/art/collection/search/312189"
+     ],
+     "pas_avec": [
+      6
+     ]
+    },
+    {
+     "n": 22,
+     "niveau": "Rare",
+     "q": "De quelle couleur est le plus souvent le châle du masque Nimba ?",
+     "bonne": "Bleu très foncé ou noir",
+     "fausses": [
+      "Jaune",
+      "Rose",
+      "Blanc"
+     ],
+     "info": "Le coton venait d'Europe.",
+     "source": "https://www.metmuseum.org/art/collection/search/312189",
+     "pas_avec": []
+    },
+    {
+     "n": 23,
+     "niveau": "Rare",
+     "q": "Autrefois, avant quelle saison dansait-on Nimba ?",
+     "bonne": "La saison des pluies",
+     "fausses": [
+      "La saison des neiges",
+      "La saison des cyclones",
+      "La saison des moissons de blé"
+     ],
+     "info": "On le dansait au moins deux fois par an.",
+     "source": "https://www.metmuseum.org/art/collection/search/312189",
+     "pas_avec": []
+    },
+    {
+     "n": 24,
+     "niveau": "Facile",
+     "q": "Nimba dansait pour les récoltes, les funérailles et quelle autre fête ?",
+     "bonne": "Les mariages",
+     "fausses": [
+      "Les élections",
+      "Les matchs",
+      "Les examens"
+     ],
+     "info": "Il honorait aussi des invités importants.",
+     "source": [
+      "https://mavcor.yale.edu/conversations/object-narratives/mask-superstructure-representing-beautiful-mother-dmba",
+      "https://www.metmuseum.org/art/collection/search/312189"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 25,
+     "niveau": "Rare",
+     "q": "Quel motif décore la sculpture de l'esprit a-Mantsho-ña-Tshol ?",
+     "bonne": "Des losanges",
+     "fausses": [
+      "Des étoiles",
+      "Des fleurs",
+      "Des carreaux"
+     ],
+     "info": "On y voit du rouge et du blanc.",
+     "source": "https://www.metmuseum.org/art/collection/search/310781",
+     "pas_avec": []
+    },
+    {
+     "n": 26,
+     "niveau": "Rare",
+     "q": "Qui dansait avec la sculpture de l'esprit a-Mantsho-ña-Tshol ?",
+     "bonne": "De jeunes hommes forts, à tour de rôle",
+     "fausses": [
+      "Des enfants, en ronde",
+      "Des chefs, assis",
+      "Des femmes âgées, en duo"
+     ],
+     "info": "Des plumes et des rubans volaient au sommet.",
+     "source": "https://www.metmuseum.org/art/collection/search/310781",
+     "pas_avec": []
+    },
+    {
+     "n": 27,
+     "niveau": "Moyen",
+     "q": "À quoi sert aujourd'hui la danse du masque « banda » ?",
+     "bonne": "À se divertir",
+     "fausses": [
+      "À juger les voleurs",
+      "À élire le chef",
+      "À ouvrir la pêche"
+     ],
+     "info": "Autrefois, seuls des anciens pouvaient le voir.",
+     "source": "https://www.metmuseum.org/art/collection/search/310750",
+     "pas_avec": []
+    },
+    {
+     "n": 28,
+     "niveau": "Rare",
+     "q": "Depuis quel siècle les Européens connaissent-ils les Bagas ?",
+     "bonne": "Le XVe siècle",
+     "fausses": [
+      "Le XVIIIe siècle",
+      "Le XIXe siècle",
+      "Le XXe siècle"
+     ],
+     "info": "Leurs marais les ont longtemps protégés des visiteurs.",
+     "source": "https://www.metmuseum.org/art/collection/search/310750",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Rare",
+     "q": "À partir de quelle période les arts bagas ont-ils connu un grand retour ?",
+     "bonne": "Les années 1990",
+     "fausses": [
+      "Les années 1920",
+      "Les années 1940",
+      "Les années 1960"
+     ],
+     "info": "Beaucoup de masques avaient cessé de danser après 1958.",
+     "source": "https://www.metmuseum.org/art/collection/search/310781",
+     "pas_avec": []
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "Quelle langue de leurs voisins beaucoup de jeunes Bagas parlent-ils ?",
+     "bonne": "Le soussou",
+     "fausses": [
+      "Le zoulou",
+      "Le swahili",
+      "L'amharique"
+     ],
+     "info": "Les deux peuples vivent côte à côte.",
+     "source": "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/baga",
+     "pas_avec": []
     }
    ]
   },
@@ -18616,7 +18879,7 @@
     "GN",
     "SL"
    ],
-   "video": null,
+   "video": "2vS7Ja8-Hnk",
    "questions": [
     {
      "n": 1,
@@ -18791,6 +19054,270 @@
      "info": "Ce gardien s'appelle le Balatigui.",
      "source": "https://ich.unesco.org/fr/RL/00009",
      "pas_avec": []
+    },
+    {
+     "n": 13,
+     "niveau": "Moyen",
+     "q": "En soussou, à quel moment dit-on « I kena » ?",
+     "bonne": "Le matin",
+     "fausses": [
+      "À midi",
+      "Le soir",
+      "À minuit"
+     ],
+     "info": "Quand on salue plusieurs personnes, on dit « Wö kena ».",
+     "source": "https://wisc.pb.unizin.org/lctlresources/?p=3869",
+     "pas_avec": []
+    },
+    {
+     "n": 14,
+     "niveau": "Rare",
+     "q": "En soussou, à quel moment dit-on « I nou maré » ?",
+     "bonne": "Le soir",
+     "fausses": [
+      "Le matin",
+      "À midi",
+      "À l'aube"
+     ],
+     "info": "Chaque moment de la journée a sa salutation.",
+     "source": "https://wisc.pb.unizin.org/lctlresources/?p=3869",
+     "pas_avec": []
+    },
+    {
+     "n": 15,
+     "niveau": "Facile",
+     "q": "Chez les Soussous, qu'est-ce que le Yankadi ?",
+     "bonne": "Une danse",
+     "fausses": [
+      "Un poisson",
+      "Un tissu",
+      "Un bateau"
+     ],
+     "info": "Les jeunes de villages voisins s'y retrouvaient.",
+     "source": [
+      "https://leicestershiremusichub.org/makru",
+      "https://guineenews.org/f33l"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 16,
+     "niveau": "Moyen",
+     "q": "Après le Yankadi, qui est lent, quel rythme rapide vient ensuite ?",
+     "bonne": "Le Makru",
+     "fausses": [
+      "Le tango",
+      "Le mbalax",
+      "La rumba"
+     ],
+     "info": "Un sifflet annonce le changement.",
+     "source": "https://leicestershiremusichub.org/makru",
+     "pas_avec": []
+    },
+    {
+     "n": 17,
+     "niveau": "Rare",
+     "q": "Pendant la fête du Yankadi, que pose un garçon sur une fille pour montrer son amour ?",
+     "bonne": "Un foulard",
+     "fausses": [
+      "Une couronne",
+      "Un collier d'or",
+      "Un panier"
+     ],
+     "info": "Les couples dansent ensuite plus vite.",
+     "source": "https://leicestershiremusichub.org/makru",
+     "pas_avec": []
+    },
+    {
+     "n": 18,
+     "niveau": "Facile",
+     "q": "Quelle est la religion de la plupart des Soussous ?",
+     "bonne": "L'islam",
+     "fausses": [
+      "Le bouddhisme",
+      "L'hindouisme",
+      "Le judaïsme"
+     ],
+     "info": "Ils y sont venus peu à peu, au fil des siècles.",
+     "source": "https://www.universalis.fr/encyclopedie/soussou-susu/",
+     "pas_avec": []
+    },
+    {
+     "n": 19,
+     "niveau": "Moyen",
+     "q": "Sur la côte, de quoi vivent beaucoup de Soussous ?",
+     "bonne": "De la pêche et du sel",
+     "fausses": [
+      "De la neige et du ski",
+      "De la soie et du thé",
+      "Du blé et du vin"
+     ],
+     "info": "La mer est au cœur de leur vie.",
+     "source": "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/susu",
+     "pas_avec": []
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "Comment les Soussous appellent-ils leur propre langue ?",
+     "bonne": "Le sosoxui",
+     "fausses": [
+      "Le pulaar",
+      "Le kiswahili",
+      "Le bamanankan"
+     ],
+     "info": "En français, on dit « le soussou ».",
+     "source": "https://www.omniglot.com/writing/susu.htm",
+     "pas_avec": []
+    },
+    {
+     "n": 21,
+     "niveau": "Rare",
+     "q": "La langue de quel peuple est très proche du soussou ?",
+     "bonne": "Les Dialonkés",
+     "fausses": [
+      "Les Wolofs",
+      "Les Zoulous",
+      "Les Peuls"
+     ],
+     "info": "Les deux langues sont de la famille mandé.",
+     "source": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers18-07/11895.pdf",
+     "pas_avec": [
+      3
+     ]
+    },
+    {
+     "n": 22,
+     "niveau": "Rare",
+     "q": "« Kounké faré », enregistrée en 1931, est la danse de qui, chez les Soussous ?",
+     "bonne": "Les piroguiers",
+     "fausses": [
+      "Les bergers",
+      "Les tisserands",
+      "Les cavaliers"
+     ],
+     "info": "L'enregistrement est gardé dans les archives du CNRS.",
+     "source": "https://archives.crem-cnrs.fr/archives/items/CNRSMH_I_1932_001_014_01/",
+     "pas_avec": []
+    },
+    {
+     "n": 23,
+     "niveau": "Rare",
+     "q": "Combien de lames compte le Sosso-Bala ?",
+     "bonne": "20",
+     "fausses": [
+      "8",
+      "12",
+      "50"
+     ],
+     "info": "Il mesure environ un mètre et demi.",
+     "source": "https://ich.unesco.org/en/RL/cultural-space-of-the-sosso-bala-00009",
+     "pas_avec": []
+    },
+    {
+     "n": 24,
+     "niveau": "Moyen",
+     "q": "Sous les lames du Sosso-Bala, qu'est-ce qui fait résonner le son ?",
+     "bonne": "Des calebasses",
+     "fausses": [
+      "Des cloches",
+      "Des bouteilles",
+      "Des coquillages"
+     ],
+     "info": "Elles sont fixées sous chaque lame.",
+     "source": "https://ich.unesco.org/en/RL/cultural-space-of-the-sosso-bala-00009",
+     "pas_avec": []
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "Quelle grande épopée raconte-t-on avec le Sosso-Bala ?",
+     "bonne": "Celle de Soundiata",
+     "fausses": [
+      "Celle d'Ulysse",
+      "Celle de Chaka",
+      "Celle de Gilgamesh"
+     ],
+     "info": "Elle parle de la naissance de l'empire du Mali.",
+     "source": "https://ich.unesco.org/en/RL/cultural-space-of-the-sosso-bala-00009",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 26,
+     "niveau": "Rare",
+     "q": "Selon certains récits, qui a donné le Sosso-Bala au roi ?",
+     "bonne": "Un génie",
+     "fausses": [
+      "Un marin",
+      "Un marchand",
+      "Un lion"
+     ],
+     "info": "D'autres récits disent que le roi l'a fabriqué.",
+     "source": "https://ich.unesco.org/en/RL/cultural-space-of-the-sosso-bala-00009",
+     "pas_avec": []
+    },
+    {
+     "n": 27,
+     "niveau": "Facile",
+     "q": "Avec quel alphabet écrit-on le plus souvent le soussou aujourd'hui ?",
+     "bonne": "L'alphabet latin",
+     "fausses": [
+      "L'alphabet grec",
+      "L'alphabet russe",
+      "L'alphabet chinois"
+     ],
+     "info": "On peut aussi l'écrire en lettres arabes.",
+     "source": "https://www.omniglot.com/writing/susu.htm",
+     "pas_avec": []
+    },
+    {
+     "n": 28,
+     "niveau": "Moyen",
+     "q": "Traditionnellement, qui a surtout l'autorité chez les Soussous ?",
+     "bonne": "Les chefs des grandes familles",
+     "fausses": [
+      "Les marchands",
+      "Les soldats",
+      "Les juges de la ville"
+     ],
+     "info": "La chefferie, elle, compte moins.",
+     "source": "https://www.universalis.fr/encyclopedie/soussou-susu/",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Facile",
+     "q": "Quel océan borde la région des Soussous ?",
+     "bonne": "L'océan Atlantique",
+     "fausses": [
+      "L'océan Indien",
+      "L'océan Pacifique",
+      "L'océan Arctique"
+     ],
+     "info": "Leur région s'appelle la Guinée maritime.",
+     "source": [
+      "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/susu",
+      "https://snl.no/susu"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 30,
+     "niveau": "Rare",
+     "q": "Qui est le Balatigui, le gardien du Sosso-Bala ?",
+     "bonne": "Le patriarche de la famille",
+     "fausses": [
+      "Le plus jeune fils",
+      "Le maire du village",
+      "Un musicien étranger"
+     ],
+     "info": "Lui seul en joue lors des grandes occasions.",
+     "source": "https://ich.unesco.org/en/RL/cultural-space-of-the-sosso-bala-00009",
+     "pas_avec": [
+      12
+     ]
     }
    ]
   },
@@ -18974,6 +19501,276 @@
      ],
      "info": "Ils sont sur le plateau, dans la falaise et dans la plaine.",
      "source": "https://whc.unesco.org/fr/list/516/",
+     "pas_avec": []
+    },
+    {
+     "n": 13,
+     "niveau": "Facile",
+     "q": "Quelle est la principale céréale cultivée par les Dogons ?",
+     "bonne": "Le mil",
+     "fausses": [
+      "Le blé",
+      "L'avoine",
+      "Le seigle"
+     ],
+     "info": "On le sème au début de la saison des pluies.",
+     "source": [
+      "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/dogon",
+      "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon"
+     ],
+     "pas_avec": [
+      7
+     ]
+    },
+    {
+     "n": 14,
+     "niveau": "Facile",
+     "q": "Quel légume les villages dogons cultivent-ils et vendent-ils beaucoup ?",
+     "bonne": "L'oignon",
+     "fausses": [
+      "Le chou-fleur",
+      "L'asperge",
+      "La betterave"
+     ],
+     "info": "Il rapporte l'argent pour acheter le mil.",
+     "source": [
+      "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/dogon",
+      "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 15,
+     "niveau": "Moyen",
+     "q": "Comment s'appelle le dieu créateur, chez les Dogons ?",
+     "bonne": "Amma",
+     "fausses": [
+      "Zeus",
+      "Chango",
+      "Nyame"
+     ],
+     "info": "D'autres êtres, comme le Nommo, viennent après lui.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 16,
+     "niveau": "Rare",
+     "q": "Comment s'appelle la société des masques, chez les Dogons ?",
+     "bonne": "L'awa",
+     "fausses": [
+      "Le poro",
+      "Le bwiti",
+      "Le gelede"
+     ],
+     "info": "Ses membres dansent lors des grandes cérémonies.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 17,
+     "niveau": "Moyen",
+     "q": "À quoi sert la cérémonie du « dama » ?",
+     "bonne": "À accompagner l'âme d'un mort",
+     "fausses": [
+      "À fêter une naissance",
+      "À choisir un chef",
+      "À appeler la pluie"
+     ],
+     "info": "L'âme du défunt rejoint alors les ancêtres.",
+     "source": "https://www.metmuseum.org/art/collection/search/312381",
+     "pas_avec": []
+    },
+    {
+     "n": 18,
+     "niveau": "Rare",
+     "q": "Le visage du grand masque dogon « sim » représente quel animal ?",
+     "bonne": "L'antilope",
+     "fausses": [
+      "Le crocodile",
+      "L'éléphant",
+      "Le coq"
+     ],
+     "info": "Au-dessus se dresse un esprit grand et mince.",
+     "source": "https://www.metmuseum.org/art/collection/search/312381",
+     "pas_avec": []
+    },
+    {
+     "n": 19,
+     "niveau": "Rare",
+     "q": "Pour un ancien important, combien de jours peut durer un « dama » ?",
+     "bonne": "6 jours",
+     "fausses": [
+      "1 jour",
+      "15 jours",
+      "30 jours"
+     ],
+     "info": "Des centaines de danseurs masqués peuvent y participer.",
+     "source": "https://www.metmuseum.org/art/collection/search/312381",
+     "pas_avec": []
+    },
+    {
+     "n": 20,
+     "niveau": "Moyen",
+     "q": "De quelle région viennent les ancêtres des Dogons ?",
+     "bonne": "Du Mandé",
+     "fausses": [
+      "Du Kalahari",
+      "Du Nil",
+      "Du Darfour"
+     ],
+     "info": "Ils sont partis après la fin de l'empire du Mali.",
+     "source": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 21,
+     "niveau": "Rare",
+     "q": "Vers quelle époque les Dogons sont-ils arrivés près de la falaise ?",
+     "bonne": "Au XVe ou au XVIe siècle",
+     "fausses": [
+      "Au Ve siècle",
+      "Au XIXe siècle",
+      "Au XXe siècle"
+     ],
+     "info": "Ils y ont trouvé un refuge.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 22,
+     "niveau": "Rare",
+     "q": "Tous les combien de jours a lieu le marché, en pays dogon ?",
+     "bonne": "Tous les 4 ou 5 jours",
+     "fausses": [
+      "Tous les jours",
+      "Tous les 10 jours",
+      "Tous les 30 jours"
+     ],
+     "info": "Les villages y vendent leurs récoltes.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 23,
+     "niveau": "Moyen",
+     "q": "Quel peuple voisin des Dogons vit surtout de la pêche ?",
+     "bonne": "Les Bozos",
+     "fausses": [
+      "Les Massaïs",
+      "Les Touaregs",
+      "Les Himbas"
+     ],
+     "info": "Ils vivent près du fleuve Niger.",
+     "source": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 24,
+     "niveau": "Facile",
+     "q": "Dans quel pays voisin du Mali vivent aussi des Dogons ?",
+     "bonne": "Au Burkina Faso",
+     "fausses": [
+      "En Égypte",
+      "Au Gabon",
+      "Au Kenya"
+     ],
+     "info": "Ils y étaient plus de 100 000 en 1995.",
+     "source": "https://ehrafworldcultures.yale.edu/cultures/fa16/summary",
+     "pas_avec": [
+      1
+     ]
+    },
+    {
+     "n": 25,
+     "niveau": "Moyen",
+     "q": "Quelle forme a le toit de paille des greniers dogons ?",
+     "bonne": "Pointu",
+     "fausses": [
+      "Plat",
+      "Rond comme une boule",
+      "En escalier"
+     ],
+     "info": "La plupart de ces greniers sont carrés.",
+     "source": "https://whc.unesco.org/fr/list/516/",
+     "pas_avec": []
+    },
+    {
+     "n": 26,
+     "niveau": "Moyen",
+     "q": "Quel peuple ancien a laissé des traces dans les grottes de la falaise ?",
+     "bonne": "Les Tellem",
+     "fausses": [
+      "Les Vikings",
+      "Les Aztèques",
+      "Les Romains"
+     ],
+     "info": "Ils y ont vécu avant les Dogons.",
+     "source": [
+      "https://whc.unesco.org/fr/list/516/",
+      "https://www.newworldencyclopedia.org/entry/Bandiagara_Escarpment"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 27,
+     "niveau": "Rare",
+     "q": "Que fait le danseur du masque « sim » avec le haut de son masque ?",
+     "bonne": "Il frappe le sol",
+     "fausses": [
+      "Il y met le feu",
+      "Il le lance à la foule",
+      "Il le trempe dans l'eau"
+     ],
+     "info": "C'est l'une des danses les plus fatigantes.",
+     "source": "https://www.metmuseum.org/art/collection/search/312381",
+     "pas_avec": []
+    },
+    {
+     "n": 28,
+     "niveau": "Rare",
+     "q": "Combien de dialectes compte-t-on au moins chez les Dogons ?",
+     "bonne": "32",
+     "fausses": [
+      "2",
+      "5",
+      "10"
+     ],
+     "info": "Dans la falaise, les villages étaient isolés les uns des autres.",
+     "source": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 29,
+     "niveau": "Facile",
+     "q": "Que font les Dogons avec leurs masques, lors des cérémonies ?",
+     "bonne": "Ils dansent",
+     "fausses": [
+      "Ils nagent",
+      "Ils dorment",
+      "Ils font la course"
+     ],
+     "info": "Certains masques sont aussi hauts qu'un homme.",
+     "source": [
+      "https://www.metmuseum.org/art/collection/search/312381",
+      "https://whc.unesco.org/fr/list/516/"
+     ],
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 30,
+     "niveau": "Moyen",
+     "q": "Traditionnellement, qui fait la poterie chez les Dogons ?",
+     "bonne": "Les femmes",
+     "fausses": [
+      "Les enfants",
+      "Les chasseurs",
+      "Les chefs"
+     ],
+     "info": "Elles filent aussi le coton.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
      "pas_avec": []
     }
    ]

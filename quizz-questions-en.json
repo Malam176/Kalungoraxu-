@@ -11884,6 +11884,204 @@
 ],
 "info": "The dancer imitates animals and twirls the mask in the air.",
 "n": 12
+},
+{
+"q": "Which cereal have the Baga grown for centuries?",
+"bonne": "Rice",
+"fausses": [
+"Wheat",
+"Barley",
+"Rye"
+],
+"info": "They grow it on the wet lands of the coast.",
+"n": 13
+},
+{
+"q": "According to historians, where does the name “Baga” come from?",
+"bonne": "From words meaning people of the seaside",
+"fausses": [
+"From a king's name",
+"From a bird's name",
+"From a Portuguese word"
+],
+"info": "It is also written “bae raka”.",
+"n": 14
+},
+{
+"q": "Which trees grow in the water on the islands where the Baga lived?",
+"bonne": "Mangroves",
+"fausses": [
+"Fir trees",
+"Olive trees",
+"Baobabs"
+],
+"info": "They form a forest at the edge of the sea.",
+"n": 15
+},
+{
+"q": "Along with rice and livestock, what did the Baga produce for trade?",
+"bonne": "Salt",
+"fausses": [
+"Glass",
+"Silk",
+"Paper"
+],
+"info": "The sea and its marshes provided it.",
+"n": 16
+},
+{
+"q": "Which nut did the Baga gather for trade?",
+"bonne": "The kola nut",
+"fausses": [
+"The pecan",
+"The hazelnut",
+"The pistachio"
+],
+"info": "It travelled from the coast to the interior.",
+"n": 17
+},
+{
+"q": "Among the Baga, what was the Simo?",
+"bonne": "A secret society",
+"fausses": [
+"A rice dish",
+"A canoe",
+"A necklace"
+],
+"info": "It came alive at rice harvest time.",
+"n": 18
+},
+{
+"q": "What is the “elek”, a Baga carving, used for?",
+"bonne": "Protecting the family",
+"fausses": [
+"Pounding rice",
+"Fishing",
+"Counting days"
+],
+"info": "It also represents the lineage, that is all its ancestors.",
+"n": 19
+},
+{
+"q": "What is the great Nimba mask carved from?",
+"bonne": "Wood",
+"fausses": [
+"Gold",
+"Glass",
+"Marble"
+],
+"info": "It is more than one metre tall.",
+"n": 20
+},
+{
+"q": "Along with cloth, which fibre dresses the Nimba dancer?",
+"bonne": "Raffia",
+"fausses": [
+"Wool",
+"Nylon",
+"Linen"
+],
+"info": "It comes from a palm tree.",
+"n": 21
+},
+{
+"q": "What colour is the shawl of the Nimba mask most often?",
+"bonne": "Very dark blue or black",
+"fausses": [
+"Yellow",
+"Pink",
+"White"
+],
+"info": "The cotton came from Europe.",
+"n": 22
+},
+{
+"q": "In the past, before which season was Nimba danced?",
+"bonne": "The rainy season",
+"fausses": [
+"The snowy season",
+"The cyclone season",
+"The wheat harvest season"
+],
+"info": "It was danced at least twice a year.",
+"n": 23
+},
+{
+"q": "Nimba danced for harvests, funerals and which other celebration?",
+"bonne": "Weddings",
+"fausses": [
+"Elections",
+"Matches",
+"Exams"
+],
+"info": "It also honoured important guests.",
+"n": 24
+},
+{
+"q": "Which pattern decorates the carving of the spirit a-Mantsho-ña-Tshol?",
+"bonne": "Diamonds",
+"fausses": [
+"Stars",
+"Flowers",
+"Checks"
+],
+"info": "Red and white can be seen on it.",
+"n": 25
+},
+{
+"q": "Who danced with the carving of the spirit a-Mantsho-ña-Tshol?",
+"bonne": "Strong young men, taking turns",
+"fausses": [
+"Children, in a circle",
+"Chiefs, sitting down",
+"Old women, in pairs"
+],
+"info": "Feathers and ribbons flew from the top.",
+"n": 26
+},
+{
+"q": "What is the dance of the “banda” mask for today?",
+"bonne": "Entertainment",
+"fausses": [
+"Judging thieves",
+"Electing the chief",
+"Opening the fishing season"
+],
+"info": "In the past, only elders could see it.",
+"n": 27
+},
+{
+"q": "Since which century have Europeans known of the Baga?",
+"bonne": "The 15th century",
+"fausses": [
+"The 18th century",
+"The 19th century",
+"The 20th century"
+],
+"info": "Their marshes long protected them from visitors.",
+"n": 28
+},
+{
+"q": "From which period did Baga arts enjoy a great revival?",
+"bonne": "The 1990s",
+"fausses": [
+"The 1920s",
+"The 1940s",
+"The 1960s"
+],
+"info": "Many masks had stopped dancing after 1958.",
+"n": 29
+},
+{
+"q": "Which neighbouring language do many young Baga speak?",
+"bonne": "Susu",
+"fausses": [
+"Zulu",
+"Swahili",
+"Amharic"
+],
+"info": "The two peoples live side by side.",
+"n": 30
 }
 ]
 },
@@ -12021,6 +12219,204 @@
 ],
 "info": "This guardian is called the Balatigui.",
 "n": 12
+},
+{
+"q": "In Susu, when do you say “I kena”?",
+"bonne": "In the morning",
+"fausses": [
+"At noon",
+"In the evening",
+"At midnight"
+],
+"info": "To greet several people, you say “Wö kena”.",
+"n": 13
+},
+{
+"q": "In Susu, when do you say “I nou maré”?",
+"bonne": "In the evening",
+"fausses": [
+"In the morning",
+"At noon",
+"At dawn"
+],
+"info": "Each time of day has its own greeting.",
+"n": 14
+},
+{
+"q": "Among the Susu, what is the Yankadi?",
+"bonne": "A dance",
+"fausses": [
+"A fish",
+"A fabric",
+"A boat"
+],
+"info": "Young people from neighbouring villages met there.",
+"n": 15
+},
+{
+"q": "After the slow Yankadi, which fast rhythm comes next?",
+"bonne": "The Makru",
+"fausses": [
+"The tango",
+"Mbalax",
+"Rumba"
+],
+"info": "A whistle signals the change.",
+"n": 16
+},
+{
+"q": "During the Yankadi celebration, what does a boy place on a girl to show his love?",
+"bonne": "A scarf",
+"fausses": [
+"A crown",
+"A gold necklace",
+"A basket"
+],
+"info": "The couples then dance faster.",
+"n": 17
+},
+{
+"q": "What is the religion of most Susu?",
+"bonne": "Islam",
+"fausses": [
+"Buddhism",
+"Hinduism",
+"Judaism"
+],
+"info": "They came to it gradually over the centuries.",
+"n": 18
+},
+{
+"q": "On the coast, what do many Susu live from?",
+"bonne": "Fishing and salt",
+"fausses": [
+"Snow and skiing",
+"Silk and tea",
+"Wheat and wine"
+],
+"info": "The sea is at the heart of their lives.",
+"n": 19
+},
+{
+"q": "What do the Susu call their own language?",
+"bonne": "Sosoxui",
+"fausses": [
+"Pulaar",
+"Kiswahili",
+"Bamanankan"
+],
+"info": "In English, it is called “Susu”.",
+"n": 20
+},
+{
+"q": "Which people's language is very close to Susu?",
+"bonne": "The Yalunka",
+"fausses": [
+"The Wolof",
+"The Zulu",
+"The Fulani"
+],
+"info": "Both languages belong to the Mande family.",
+"n": 21
+},
+{
+"q": "“Kounké faré”, recorded in 1931, is the dance of which Susu people?",
+"bonne": "Canoe paddlers",
+"fausses": [
+"Shepherds",
+"Weavers",
+"Horsemen"
+],
+"info": "The recording is kept in the CNRS archives.",
+"n": 22
+},
+{
+"q": "How many wooden bars does the Sosso-Bala have?",
+"bonne": "20",
+"fausses": [
+"8",
+"12",
+"50"
+],
+"info": "It is about one and a half metres long.",
+"n": 23
+},
+{
+"q": "Under the bars of the Sosso-Bala, what makes the sound resonate?",
+"bonne": "Gourds",
+"fausses": [
+"Bells",
+"Bottles",
+"Seashells"
+],
+"info": "They are fixed under each bar.",
+"n": 24
+},
+{
+"q": "Which great epic is told with the Sosso-Bala?",
+"bonne": "The epic of Sundiata",
+"fausses": [
+"The epic of Ulysses",
+"The epic of Shaka",
+"The epic of Gilgamesh"
+],
+"info": "It tells of the birth of the Mali Empire.",
+"n": 25
+},
+{
+"q": "According to some stories, who gave the Sosso-Bala to the king?",
+"bonne": "A genie",
+"fausses": [
+"A sailor",
+"A merchant",
+"A lion"
+],
+"info": "Other stories say the king made it himself.",
+"n": 26
+},
+{
+"q": "Which alphabet is most often used to write Susu today?",
+"bonne": "The Latin alphabet",
+"fausses": [
+"The Greek alphabet",
+"The Russian alphabet",
+"The Chinese script"
+],
+"info": "It can also be written in Arabic letters.",
+"n": 27
+},
+{
+"q": "Traditionally, who mainly holds authority among the Susu?",
+"bonne": "The heads of the great families",
+"fausses": [
+"The merchants",
+"The soldiers",
+"The town judges"
+],
+"info": "Chieftaincy matters less.",
+"n": 28
+},
+{
+"q": "Which ocean borders the Susu region?",
+"bonne": "The Atlantic Ocean",
+"fausses": [
+"The Indian Ocean",
+"The Pacific Ocean",
+"The Arctic Ocean"
+],
+"info": "Their region is called Maritime Guinea.",
+"n": 29
+},
+{
+"q": "Who is the Balatigui, guardian of the Sosso-Bala?",
+"bonne": "The patriarch of the family",
+"fausses": [
+"The youngest son",
+"The village mayor",
+"A foreign musician"
+],
+"info": "He alone plays it on great occasions.",
+"n": 30
 }
 ]
 },
@@ -12158,6 +12554,204 @@
 ],
 "info": "They are on the plateau, in the cliff and on the plain.",
 "n": 12
+},
+{
+"q": "What is the main cereal grown by the Dogon?",
+"bonne": "Millet",
+"fausses": [
+"Wheat",
+"Oats",
+"Rye"
+],
+"info": "It is sown at the start of the rainy season.",
+"n": 13
+},
+{
+"q": "Which vegetable do Dogon villages grow and sell a lot?",
+"bonne": "The onion",
+"fausses": [
+"Cauliflower",
+"Asparagus",
+"Beetroot"
+],
+"info": "It brings in money to buy millet.",
+"n": 14
+},
+{
+"q": "What is the creator god called among the Dogon?",
+"bonne": "Amma",
+"fausses": [
+"Zeus",
+"Shango",
+"Nyame"
+],
+"info": "Other beings, such as Nommo, come after him.",
+"n": 15
+},
+{
+"q": "What is the mask society called among the Dogon?",
+"bonne": "The awa",
+"fausses": [
+"The poro",
+"The bwiti",
+"The gelede"
+],
+"info": "Its members dance at major ceremonies.",
+"n": 16
+},
+{
+"q": "What is the “dama” ceremony for?",
+"bonne": "Accompanying the soul of the dead",
+"fausses": [
+"Celebrating a birth",
+"Choosing a chief",
+"Calling the rain"
+],
+"info": "The soul of the dead then joins the ancestors.",
+"n": 17
+},
+{
+"q": "The face of the tall Dogon “sim” mask represents which animal?",
+"bonne": "The antelope",
+"fausses": [
+"The crocodile",
+"The elephant",
+"The rooster"
+],
+"info": "Above it stands a tall, thin spirit.",
+"n": 18
+},
+{
+"q": "For an important elder, how many days can a “dama” last?",
+"bonne": "6 days",
+"fausses": [
+"1 day",
+"15 days",
+"30 days"
+],
+"info": "Hundreds of masked dancers may take part.",
+"n": 19
+},
+{
+"q": "Which region do the ancestors of the Dogon come from?",
+"bonne": "The Mande",
+"fausses": [
+"The Kalahari",
+"The Nile",
+"Darfur"
+],
+"info": "They left after the end of the Mali Empire.",
+"n": 20
+},
+{
+"q": "Around when did the Dogon arrive near the cliff?",
+"bonne": "In the 15th or 16th century",
+"fausses": [
+"In the 5th century",
+"In the 19th century",
+"In the 20th century"
+],
+"info": "They found refuge there.",
+"n": 21
+},
+{
+"q": "How often is the market held in the Dogon Country?",
+"bonne": "Every 4 or 5 days",
+"fausses": [
+"Every day",
+"Every 10 days",
+"Every 30 days"
+],
+"info": "Villages sell their harvests there.",
+"n": 22
+},
+{
+"q": "Which neighbours of the Dogon live mainly from fishing?",
+"bonne": "The Bozo",
+"fausses": [
+"The Maasai",
+"The Tuareg",
+"The Himba"
+],
+"info": "They live near the Niger River.",
+"n": 23
+},
+{
+"q": "In which country neighbouring Mali do Dogon also live?",
+"bonne": "Burkina Faso",
+"fausses": [
+"Egypt",
+"Gabon",
+"Kenya"
+],
+"info": "There were more than 100,000 of them in 1995.",
+"n": 24
+},
+{
+"q": "What shape is the thatched roof of Dogon granaries?",
+"bonne": "Pointed",
+"fausses": [
+"Flat",
+"Round like a ball",
+"Stepped"
+],
+"info": "Most of these granaries are square.",
+"n": 25
+},
+{
+"q": "Which ancient people left traces in the caves of the cliff?",
+"bonne": "The Tellem",
+"fausses": [
+"The Vikings",
+"The Aztecs",
+"The Romans"
+],
+"info": "They lived there before the Dogon.",
+"n": 26
+},
+{
+"q": "What does the dancer of the “sim” mask do with the top of his mask?",
+"bonne": "He beats the ground",
+"fausses": [
+"He sets it on fire",
+"He throws it to the crowd",
+"He dips it in water"
+],
+"info": "It is one of the most tiring dances.",
+"n": 27
+},
+{
+"q": "At least how many dialects are there among the Dogon?",
+"bonne": "32",
+"fausses": [
+"2",
+"5",
+"10"
+],
+"info": "In the cliff, villages were isolated from one another.",
+"n": 28
+},
+{
+"q": "What do the Dogon do with their masks during ceremonies?",
+"bonne": "They dance",
+"fausses": [
+"They swim",
+"They sleep",
+"They race"
+],
+"info": "Some masks are as tall as a man.",
+"n": 29
+},
+{
+"q": "Traditionally, who makes pottery among the Dogon?",
+"bonne": "Women",
+"fausses": [
+"Children",
+"Hunters",
+"Chiefs"
+],
+"info": "They also spin cotton.",
+"n": 30
 }
 ]
 }
