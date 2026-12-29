@@ -86,6 +86,13 @@
         #rencontres i { font-style: normal; color: var(--rouge); }
         #rencontres i.oui { color: var(--foret); }
         #revue .peuple-revue { display: block; font-size: 13px; font-weight: 700; color: var(--terre-fonce); }
+        /* Effacer les records : discret, en bas de la liste */
+        #effacer-zone { margin-top: 20px; }
+        #effacer-sur { padding: 16px; border: 2px solid var(--noir); border-radius: 14px; background: var(--peche); }
+        #effacer-question { outline: none; } #effacer-question b { display: block; font-weight: 800; }
+        #effacer-sur .rang button { flex: 1; }
+        #effacer-oui { background: var(--rouge); color: #fff; }
+        #effacer-fait { margin-top: 16px; text-align: center; } #effacer-fait:empty { display: none; }
         .regles { margin: 24px 0 0; padding: 16px 0 0; border-top: 2px solid var(--bord); display: grid; gap: 10px; }
         .regles b { font-weight: 800; }
 
@@ -215,6 +222,14 @@
             <button type="button" class="plein" id="decouverte"><b>🌍 Découverte de l'Afrique</b><span>À chaque question, un peuple différent. Tu en connais combien ?</span><em class="record" id="decouverte-record" style="font-style:normal" hidden></em></button>
             <h2 class="ou">Ou choisis un peuple</h2>
             <div id="peuples"></div>
+            <div id="effacer-zone" hidden>
+                <button type="button" class="lien large" id="effacer">Effacer mes records</button>
+                <div id="effacer-sur" hidden>
+                    <p id="effacer-question" tabindex="-1"><b>Effacer tous tes records ?</b> <span>Tu ne pourras pas les retrouver.</span></p>
+                    <div class="rang"><button type="button" id="effacer-non">Non, garder</button><button type="button" id="effacer-oui">Oui, effacer</button></div>
+                </div>
+            </div>
+            <p id="effacer-fait" class="petit" role="status"></p>
             <div class="regles petit doux">
                 <p>Tu peux jouer seul, ou en direct contre quelqu'un. Les questions changent à chaque partie.</p>
                 <p id="aide" hidden><b>Tu parles soninké, wolof, pulaar ou bambara ?</b> <span>Aide-nous à traduire le quizz :</span> <a href="mailto:kalungoraxu@gmail.com?subject=Traduire%20le%20quizz">kalungoraxu@gmail.com</a></p>
@@ -395,6 +410,8 @@
         "Teste tes connaissances pour mieux connaître l'Afrique": "Test your knowledge and get to know Africa better",
         "🌍 Découverte de l'Afrique": "🌍 Discover Africa", "Découverte de l'Afrique": "Discover Africa",
         "À chaque question, un peuple différent. Tu en connais combien ?": "A different people for every question. How many do you know?",
+        "Effacer mes records": "Clear my best scores", "Effacer tous tes records ?": "Clear all your best scores?", "Tu ne pourras pas les retrouver.": "You will not be able to get them back.",
+        "Oui, effacer": "Yes, clear", "Non, garder": "No, keep them", "Tes records sont effacés.": "Your best scores have been cleared.",
         "Ou choisis un peuple": "Or choose a people",
         "Chaque question porte sur un peuple différent. Les peuples changent à chaque partie.": "Each question is about a different people. The peoples change every game.",
         "Les peuples que tu as rencontrés": "The peoples you met", "Mieux connaître les {0}": "Get to know the {0} better",
@@ -746,10 +763,17 @@
             b.append(nom, bas); b.addEventListener("click", () => vueMode(p));
             if (ligne && i >= debut && i < debut + n) { if (i === debut) zone.append(ligne); ligne.append(b); } else zone.append(b);
         });
+        demanderEffacer(false); $("effacer-zone").hidden = !Object.keys(memoire.record).length; $("effacer-fait").textContent = "";
         montrer("vue-choix");
     }
     function vueMode(p) {
         choisi = p; $("mode-titre").textContent = TP(p, "Les {0}", p.nom); $("mode-texte").hidden = !p.mixte; choixLongueur(); montrer("vue-mode");
+    }
+    // Efface seulement les records : les questions déjà vues restent retenues, pour ne pas retomber sur les mêmes.
+    function demanderEffacer(oui) { $("effacer").hidden = oui; $("effacer-sur").hidden = !oui; }
+    function effacerRecords() {
+        memoire.record = {}; retenir(); const y = window.scrollY; vueChoix(); window.scrollTo(0, y);
+        $("effacer-fait").textContent = T("Tes records sont effacés.");
     }
     function choixLongueur() {
         $("longueurs").replaceChildren(...LONGUEURS.map(nb => {
@@ -1264,6 +1288,9 @@
         history.replaceState(null, "", location.pathname); choisi = p; lancer(p, tirer(p));
     };
     $("decouverte").addEventListener("click", () => vueMode(decouverte));
+    $("effacer").addEventListener("click", () => { demanderEffacer(true); $("effacer-question").focus({ preventScroll: true }); $("effacer-sur").scrollIntoView({ block: "nearest" }); });
+    $("effacer-non").addEventListener("click", () => { demanderEffacer(false); $("effacer").focus({ preventScroll: true }); });
+    $("effacer-oui").addEventListener("click", effacerRecords);
     $("mode-seul").addEventListener("click", () => lancer(choisi, tirer(choisi)));
     $("mode-ami").addEventListener("click", () => vueHote());
     $("mode-hasard").addEventListener("click", () => chercher());
