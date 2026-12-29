@@ -197,7 +197,10 @@
       "Le savon"
      ],
      "info": "On l'entend du Mali au nord de la Côte d'Ivoire. On dit aussi « gala ».",
-     "source": "https://humanitiesacrossborders.org/node/339",
+     "source": [
+      "https://humanitiesacrossborders.org/node/339",
+      "https://mospace.umsystem.edu/items/e0af1f97-1ab7-4f31-8e57-f4573fc5f052"
+     ],
      "pas_avec": [
       9,
       20
@@ -214,7 +217,7 @@
       "Fama"
      ],
      "info": "Le Galam se trouvait autour de Bakel, au Sénégal.",
-     "source": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers21-01/010080881.pdf",
+     "source": "https://assets.cambridge.org/97810092/82338/frontmatter/9781009282338_frontmatter.pdf",
      "pas_avec": [
       39
      ]
@@ -282,7 +285,7 @@
      "info": "« Hooro » est le pluriel de « hoore ». Les artisans et les griots formaient un autre groupe.",
      "source": [
       "https://journals.openedition.org/mandenkan/316",
-      "https://shs.hal.science/halshs-02264645v1"
+      "https://shs.hal.science/halshs-02264645v1/file/art.%20cahiers%20CRA%201987.pdf"
      ],
      "pas_avec": []
     },
@@ -473,7 +476,10 @@
       "La danse des oncles du marié"
      ],
      "info": "Il met fin aux fiançailles. Avant lui, le mariage n'est pas encore légitime.",
-     "source": "https://lesoleil.sn/actualites/societe-fait-divers/mariage-en-pays-soninke-une-alliance-matrimoniale-menacee-par-la-modernite-et-les-prejuges/",
+     "source": [
+      "https://lesoleil.sn/actualites/societe-fait-divers/mariage-en-pays-soninke-une-alliance-matrimoniale-menacee-par-la-modernite-et-les-prejuges/",
+      "https://www.seneplus.com/node/10461"
+     ],
      "pas_avec": []
     },
     {
@@ -665,10 +671,11 @@
       "Dogon",
       "Songhaï"
      ],
-     "info": "On dit aussi Marka. Au Burkina Faso, les Marka, ou Dafing, parlent leur propre langue.",
+     "info": "On dit aussi Marka. Au Burkina Faso, les Marka, ou Dafing, sont parfois vus comme des descendants des Soninkés, mais ils ont leur propre langue.",
      "source": [
       "https://www.universalis.fr/encyclopedie/soninke-sarakhole/",
-      "https://www.mali-pense.net/bm/lexicon/m.htm"
+      "https://www.mali-pense.net/bm/lexicon/m.htm",
+      "https://media.corban.edu/hydra/media/files/2019/09/10/marka-dafin-silesr2002_021-1.pdf"
      ],
      "pas_avec": []
     },
