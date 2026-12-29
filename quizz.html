@@ -5,11 +5,11 @@
     <meta name="color-scheme" content="only light">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quizz sur les peuples d'Afrique : Soninkés, Peuls, Wolofs…</title>
-    <meta name="description" content="Teste tes connaissances sur 21 peuples d'Afrique : Soninkés, Peuls, Bambaras, Wolofs, Yorubas, Kongos… 10 questions, seul ou en direct contre quelqu'un.">
+    <meta name="description" content="Teste tes connaissances sur 21 peuples d'Afrique : Soninkés, Peuls, Bambaras, Wolofs, Yorubas, Kongos… 5, 10 ou 15 questions, seul ou en direct contre quelqu'un.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Kalungoraxu">
     <meta property="og:title" content="Teste tes connaissances pour mieux connaître l'Afrique : le quizz Kalungoraxu">
-    <meta property="og:description" content="10 questions, seul ou en direct contre quelqu'un. Tu vas apprendre des choses que peu de gens savent.">
+    <meta property="og:description" content="5, 10 ou 15 questions, seul ou en direct contre quelqu'un. Tu vas apprendre des choses que peu de gens savent.">
     <meta property="og:url" content="https://kalungoraxu.vercel.app/quizz.html">
     <meta property="og:image" content="https://kalungoraxu.vercel.app/partage-quizz.jpg">
     <meta property="og:image:width" content="1200">
@@ -122,6 +122,15 @@
         .outils { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; margin-top: 8px; }
 
         /* En direct */
+        /* Longueur de la partie */
+        #longueur { margin-top: 20px; }
+        #longueur p { font-weight: 800; margin-bottom: 8px; }
+        #longueurs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; align-items: start; }
+        #longueurs button { flex-direction: column; gap: 0; padding: 8px 4px; min-height: 58px; box-shadow: none; border-color: var(--bord); }
+        #longueurs button:active { transform: none; }
+        #longueurs b { font-family: Fraunces, Georgia, serif; font-weight: 900; font-size: 24px; line-height: 1.15; font-variant-numeric: lining-nums; }
+        #longueurs span { font-size: 13px; font-weight: 700; }
+        #longueurs button[aria-pressed="true"] { background: var(--noir); border-color: var(--noir); color: #fffdf8; }
         .modes { display: grid; gap: 14px; margin-top: 20px; }
         .modes button { flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; padding: 15px 18px; box-shadow: 0 4px 0 0 var(--noir); }
         .modes b { font-size: 18px; font-weight: 800; }
@@ -203,9 +212,9 @@
         <!-- 1. Choisir un peuple -->
         <section id="vue-choix" hidden>
             <h1>Teste tes connaissances pour mieux connaître l'Afrique</h1>
-            <button type="button" class="plein" id="decouverte"><b>🌍 Découverte de l'Afrique</b><span>10 questions, 10 peuples différents. Tu en connais combien ?</span><em class="record" id="decouverte-record" style="font-style:normal" hidden></em></button>
+            <button type="button" class="plein" id="decouverte"><b>🌍 Découverte de l'Afrique</b><span>À chaque question, un peuple différent. Tu en connais combien ?</span><em class="record" id="decouverte-record" style="font-style:normal" hidden></em></button>
             <h2 class="ou">Ou choisis un peuple</h2>
-            <p class="doux" style="margin-top:4px">Et réponds à 10 questions sur lui.</p>
+            <p class="doux" style="margin-top:4px">Une partie, c'est 5, 10 ou 15 questions sur lui.</p>
             <div id="peuples"></div>
             <div class="regles petit doux">
                 <p>Tu peux jouer seul, ou en direct contre quelqu'un. Les questions changent à chaque partie.</p>
@@ -216,11 +225,12 @@
         <!-- 1 bis. Choisir comment jouer -->
         <section id="vue-mode" hidden>
             <h1 id="mode-titre"></h1>
-            <p class="doux" id="mode-texte" style="margin-top:10px" hidden>10 questions, chacune sur un peuple différent. Les peuples changent à chaque partie.</p>
+            <p class="doux" id="mode-texte" style="margin-top:10px" hidden>Chaque question porte sur un peuple différent. Les peuples changent à chaque partie.</p>
+            <div id="longueur"><p id="longueur-titre">Combien de questions ?</p><div id="longueurs" role="group" aria-labelledby="longueur-titre"></div></div>
             <div class="modes">
                 <button type="button" class="plein" id="mode-seul"><b>Jouer seul</b><span>À ton rythme. À la fin, tu peux défier un ami.</span></button>
                 <button type="button" id="mode-ami"><b>En direct avec un ami</b><span>Envoie-lui un lien, vous jouez en même temps.</span></button>
-                <button type="button" id="mode-hasard"><b>En direct contre quelqu'un</b><span>Une personne au hasard, qui attend aussi.</span></button>
+                <button type="button" id="mode-hasard"><b>En direct contre quelqu'un</b><span>Une personne au hasard, qui attend aussi. Toujours 10 questions.</span></button>
             </div>
             <button type="button" class="lien large" id="mode-retour" style="margin-top:14px">Choisir un autre peuple</button>
         </section>
@@ -347,7 +357,7 @@
     const SUPABASE_ANON_KEY = "sb_publishable_Co-l7VGy7VJnTNp74TZWxA_LPrFuYyC"; // clé publique, comme sur l'accueil
 
     // ---- Compteur anonyme du quizz : ouvertures, parties commencées et terminées,
-    // thème joué (jamais l'origine du joueur), score et mode (seul ou en direct). Aucun pseudo, aucune adresse IP,
+    // thème joué (jamais l'origine du joueur), score ramené sur 10 et mode (seul ou en direct). Aucun pseudo, aucune adresse IP,
     // aucun identifiant n'est envoyé. Si l'envoi échoue, le jeu continue sans rien dire.
     const ROBOT = navigator.webdriver === true || (/headless|bot\b|crawler|spider|lighthouse/i.test(navigator.userAgent) && !/cubot/i.test(navigator.userAgent));
     function compterQuizz(evenement, champs) {
@@ -361,7 +371,12 @@
             }).catch(() => {});
         } catch (e) { /* le compteur ne doit jamais gêner le jeu */ }
     }
-    const NB = 10, DOSAGE = { Facile: 2, Moyen: 4, Rare: 4 };
+    // Longueur d'une partie : 10 par défaut, 5 ou 15 au choix. Au hasard, toujours 10 : les deux joueurs n'ont pas à se mettre d'accord.
+    const NB = 10, DOSAGES = { 5: { Facile: 1, Moyen: 2, Rare: 2 }, 10: { Facile: 2, Moyen: 4, Rare: 4 }, 15: { Facile: 3, Moyen: 6, Rare: 6 } };
+    const LONGUEURS = [5, 10, 15];
+    let longueur = NB;
+    // Un record par longueur. Celui de 10 garde son ancien nom, pour ne pas perdre les records déjà faits.
+    const cleRecord = (id, nb) => nb === NB ? id : id + "-" + nb;
     const DRAPEAUX = { ML: "🇲🇱", SN: "🇸🇳", MR: "🇲🇷", GM: "🇬🇲", GN: "🇬🇳", NG: "🇳🇬", CI: "🇨🇮", BF: "🇧🇫", BJ: "🇧🇯", TG: "🇹🇬", GW: "🇬🇼", NE: "🇳🇪", CM: "🇨🇲", CG: "🇨🇬", CD: "🇨🇩", AO: "🇦🇴", ET: "🇪🇹", TZ: "🇹🇿", KE: "🇰🇪", UG: "🇺🇬", SO: "🇸🇴", DJ: "🇩🇯", TD: "🇹🇩", SL: "🇸🇱" };
     const $ = (id) => document.getElementById(id);
     const VUES = ["vue-choix", "vue-mode", "vue-salon", "vue-defi", "vue-jeu", "vue-fin"];
@@ -380,15 +395,15 @@
         "Chargement des questions…": "Loading the questions…",
         "Teste tes connaissances pour mieux connaître l'Afrique": "Test your knowledge and get to know Africa better",
         "🌍 Découverte de l'Afrique": "🌍 Discover Africa", "Découverte de l'Afrique": "Discover Africa",
-        "10 questions, 10 peuples différents. Tu en connais combien ?": "10 questions, 10 different peoples. How many do you know?",
-        "Ou choisis un peuple": "Or choose a people", "Et réponds à 10 questions sur lui.": "And answer 10 questions about them.",
-        "10 questions, chacune sur un peuple différent. Les peuples changent à chaque partie.": "10 questions, each about a different people. The peoples change every game.",
+        "À chaque question, un peuple différent. Tu en connais combien ?": "A different people for every question. How many do you know?",
+        "Ou choisis un peuple": "Or choose a people", "Une partie, c'est 5, 10 ou 15 questions sur lui.": "A game is 5, 10 or 15 questions about them.",
+        "Chaque question porte sur un peuple différent. Les peuples changent à chaque partie.": "Each question is about a different people. The peoples change every game.",
         "Les peuples que tu as rencontrés": "The peoples you met", "Mieux connaître les {0}": "Get to know the {0} better",
-        "Le quizz : {0}. Son score : {1}/10. Tu vas avoir les mêmes 10 questions. Tu fais mieux ?": "The quiz: {0}. Their score: {1}/10. You will get the same 10 questions. Can you do better?",
+        "Le quizz : {0}. Son score : {1}/{2}. Tu vas avoir les mêmes {2} questions. Tu fais mieux ?": "The quiz: {0}. Their score: {1}/{2}. You will get the same {2} questions. Can you do better?",
         "Très fort. Tu connais bien les peuples d'Afrique.": "Impressive. You know the peoples of Africa well.",
         "Tu viens d'apprendre plein de choses sur les peuples d'Afrique. Retente ta chance !": "You have just learned a lot about the peoples of Africa. Try again!",
         "{0} : ton score": "{0}: your score",
-        "J'ai fait {0}/10 au quizz « {1} ». Tu fais mieux ?": "I scored {0}/10 on the “{1}” quiz. Can you do better?",
+        "J'ai fait {0}/{2} au quizz « {1} ». Tu fais mieux ?": "I scored {0}/{2} on the “{1}” quiz. Can you do better?",
         "Viens jouer contre moi, en direct, au quizz « {0} ». Je t'attends :": "Come and play live against me, the “{0}” quiz. I'm waiting for you:",
         "Le quizz : {0}. Envoie le lien, puis reviens sur cette page : la partie commence dès que vous êtes là tous les deux.": "The quiz: {0}. Send the link, then come back to this page: the game starts as soon as you are both here.",
         "Vous allez jouer en direct au quizz « {0} ». Mêmes questions, en même temps, 20 secondes pour répondre.": "You are going to play live, the “{0}” quiz. Same questions, at the same time, 20 seconds to answer.",
@@ -400,7 +415,8 @@
         "En direct avec un ami": "Live with a friend",
         "Envoie-lui un lien, vous jouez en même temps.": "Send them a link and play at the same time.",
         "En direct contre quelqu'un": "Live against someone",
-        "Une personne au hasard, qui attend aussi.": "A random person who is waiting too.",
+        "Une personne au hasard, qui attend aussi. Toujours 10 questions.": "A random person who is waiting too. Always 10 questions.",
+        "Combien de questions ?": "How many questions?", "Record : {0}": "Best: {0}", "Partie de {0} questions.": "A game of {0} questions.",
         "Choisir un autre peuple": "Choose another people",
         "Ton prénom ou ton pseudo": "Your first name or nickname",
         "Facultatif": "Optional",
@@ -430,11 +446,11 @@
         "Touche une question pour lire l'explication, voir la source ou signaler une information fausse.": "Tap a question to read the explanation, see the source or report wrong information.",
         "Et maintenant ?": "What now?",
         "Discuter avec d'autres peuples d'Afrique": "Chat with other peoples of Africa",
-        "Ton record : {0}/10": "Your best: {0}/10",
+        "Ton record : {0}/{1}": "Your best: {0}/{1}",
         "Les {0}": "The {0}",
         "{0} te défie !": "{0} challenges you!",
         "Un ami": "A friend",
-        "Le quizz : les {0}. Son score : {1}/10. Tu vas avoir les mêmes 10 questions. Tu fais mieux ?": "The quiz: the {0}. Their score: {1}/10. You will get the same 10 questions. Can you do better?",
+        "Le quizz : les {0}. Son score : {1}/{2}. Tu vas avoir les mêmes {2} questions. Tu fais mieux ?": "The quiz: the {0}. Their score: {1}/{2}. You will get the same {2} questions. Can you do better?",
         "✓ Bonne réponse": "✓ Right answer",
         "✗ Ta réponse": "✗ Your answer",
         "Bravo !": "Well done!",
@@ -457,7 +473,7 @@
         "Envoie-lui ton score": "Send them your score",
         "Tu peux aussi défier quelqu'un d'autre avec les mêmes questions.": "You can also challenge someone else with the same questions.",
         "Défie un ami": "Challenge a friend",
-        "Il aura les mêmes 10 questions que toi. Le meilleur gagne.": "They will get the same 10 questions as you. The best one wins.",
+        "Il aura les mêmes {0} questions que toi. Le meilleur gagne.": "They will get the same {0} questions as you. The best one wins.",
         "Rejouer avec d'autres questions": "Play again with other questions",
         "Voir une vidéo sur les {0}": "Watch a video about the {0} (in French)",
         "Source : ": "Source: ",
@@ -465,7 +481,7 @@
         "Voir nos vidéos sur YouTube": "Watch our videos on YouTube (in French)",
         "Trouvée": "Found",
         "Ratée": "Missed",
-        "J'ai fait {0}/10 au quizz sur les {1}. Tu fais mieux ?": "I scored {0}/10 on the quiz about the {1}. Can you do better?",
+        "J'ai fait {0}/{2} au quizz sur les {1}. Tu fais mieux ?": "I scored {0}/{2} on the quiz about the {1}. Can you do better?",
         "Envoi…": "Sending…",
         "Merci ! On vérifie, puis on corrige si besoin.": "Thank you! We will check, then correct it if needed.",
         "L'envoi n'a pas marché. Ton message est toujours là : réessaie, ou ": "Sending failed. Your message is still here: try again, or ",
@@ -508,10 +524,10 @@
     // « Découverte de l'Afrique » n'est pas un peuple : ces phrases remplacent celles qui disent « les … ».
     const MIXTE = {
         "Les {0}": "{0}", "Les {0} : ton score": "{0} : ton score",
-        "Le quizz : les {0}. Son score : {1}/10. Tu vas avoir les mêmes 10 questions. Tu fais mieux ?": "Le quizz : {0}. Son score : {1}/10. Tu vas avoir les mêmes 10 questions. Tu fais mieux ?",
+        "Le quizz : les {0}. Son score : {1}/{2}. Tu vas avoir les mêmes {2} questions. Tu fais mieux ?": "Le quizz : {0}. Son score : {1}/{2}. Tu vas avoir les mêmes {2} questions. Tu fais mieux ?",
         "Très fort. Tu connais bien les {0}.": "Très fort. Tu connais bien les peuples d'Afrique.",
         "Tu viens d'apprendre plein de choses sur les {0}. Retente ta chance !": "Tu viens d'apprendre plein de choses sur les peuples d'Afrique. Retente ta chance !",
-        "J'ai fait {0}/10 au quizz sur les {1}. Tu fais mieux ?": "J'ai fait {0}/10 au quizz « {1} ». Tu fais mieux ?",
+        "J'ai fait {0}/{2} au quizz sur les {1}. Tu fais mieux ?": "J'ai fait {0}/{2} au quizz « {1} ». Tu fais mieux ?",
         "Viens jouer contre moi, en direct, au quizz sur les {0}. Je t'attends :": "Viens jouer contre moi, en direct, au quizz « {0} ». Je t'attends :",
         "Le quizz : les {0}. Envoie le lien, puis reviens sur cette page : la partie commence dès que vous êtes là tous les deux.": "Le quizz : {0}. Envoie le lien, puis reviens sur cette page : la partie commence dès que vous êtes là tous les deux.",
         "Vous allez jouer en direct au quizz sur les {0}. Mêmes questions, en même temps, 20 secondes pour répondre.": "Vous allez jouer en direct au quizz « {0} ». Mêmes questions, en même temps, 20 secondes pour répondre."
@@ -549,10 +565,11 @@
     const fr = (t) => String(t).replace(/ ([:;?!»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
     const nomPropre = (s) => String(s || "").replace(/[\u0000-\u001f\u007f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 20);
 
-    // ---- Tirage : 10 questions, du plus facile au moins connu, jamais deux qui se donnent la réponse,
+    // ---- Tirage : du plus facile au moins connu, jamais deux qui se donnent la réponse,
     //      en gardant de préférence celles qu'on n'a pas encore vues.
-    function tirer(p) {
-        if (p.mixte) return tirerMixte(p);
+    function tirer(p, nb = longueur) {
+        if (p.mixte) return tirerMixte(p, nb);
+        const DOSAGE = DOSAGES[nb];
         const dispo = p.questions.filter(q => !q.retiree);
         let vues = new Set(memoire.vues[p.id] || []), mieux = null;
         // À chaque partie, une question dont la réponse est dans un Short, tant qu'il en reste une pas encore vue.
@@ -569,7 +586,7 @@
                     pris.push(q); reste--;
                 }
             }
-            if (pris.length < NB) continue;
+            if (pris.length < nb) continue;
             const deja = pris.filter(q => vues.has(q.n)).length;
             if (!mieux || deja < mieux.deja) mieux = { pris, deja };
             if (!deja) break;
@@ -578,7 +595,7 @@
         return short ? mieux.pris.sort((a, b) => rang.indexOf(a.niveau) - rang.indexOf(b.niveau)) : mieux.pris;
     }
 
-    // ---- Découverte de l'Afrique : 10 questions sur 10 peuples différents.
+    // ---- Découverte de l'Afrique : chaque question porte sur un peuple différent.
     // Une question y porte le nom de son peuple devant son numéro (« yorubas27 ») : les liens de défi restent uniques.
     const EST_CENTRE = ["kongos", "amharas", "swahilis", "somalis"], GOLFE = ["fons", "yorubas", "igbos", "haoussas"];
     const trouver = (id) => id === "decouverte" ? decouverte : peuples.find(x => x.id === id);
@@ -592,8 +609,8 @@
         });
         return { id: "decouverte", nom: T("Découverte de l'Afrique"), mixte: true, drapeaux: [], questions };
     }
-    function tirerMixte(d) {
-        const ordre = ["Facile", "Facile", "Facile", "Moyen", "Moyen", "Moyen", "Moyen", "Rare", "Rare", "Rare"];
+    function tirerMixte(d, nb) {
+        const dose = { 5: [2, 2, 1], 10: [3, 4, 3], 15: [5, 6, 4] }[nb], ordre = ["Facile", "Moyen", "Rare"].flatMap((n, k) => Array(dose[k]).fill(n)), coin = nb < NB ? 1 : 2;
         const vue = (q) => (memoire.vues[q.peuple.id] || []).includes(q.num);
         const parPeuple = {}; d.questions.forEach(q => { if (!q.retiree && !q.soufflee) (parPeuple[q.peuple.id] = parPeuple[q.peuple.id] || []).push(q); });
         const ids = Object.keys(parPeuple), parmi = (l, n) => melanger(ids.filter(x => l.includes(x))).slice(0, n);
@@ -601,15 +618,15 @@
         const net = (t) => t.toLowerCase().replace(/^(l'|le |la |les |un |une |des |du |de |d')/, "").trim();
         const souffle = (a, b) => { const x = net(a.fr.bonne), y = net(b.fr.bonne); return x === y || (x.length > 3 && b.fr.q.toLowerCase().includes(x)) || (y.length > 3 && a.fr.q.toLowerCase().includes(y)); };
         for (let essai = 0; ; essai++) {
-            // Toujours au moins deux peuples du centre ou de l'est, et deux du Bénin ou du Nigeria : sinon tout viendrait de l'ouest.
-            const choisis = [...parmi(EST_CENTRE, 2), ...parmi(GOLFE, 2)];
-            choisis.push(...melanger(ids.filter(x => !choisis.includes(x))).slice(0, NB - choisis.length));
+            // Toujours au moins deux peuples du centre ou de l'est, et deux du Bénin ou du Nigeria (un de chaque pour 5 questions) : sinon tout viendrait de l'ouest.
+            const choisis = [...parmi(EST_CENTRE, coin), ...parmi(GOLFE, coin)];
+            choisis.push(...melanger(ids.filter(x => !choisis.includes(x))).slice(0, nb - choisis.length));
             const pris = [];
             melanger(choisis).forEach((id, k) => {
                 const lot = melanger(parPeuple[id]).sort((a, b) => (b.niveau === ordre[k]) - (a.niveau === ordre[k]) || vue(a) - vue(b));
                 const q = lot.find(q => !pris.some(x => souffle(x, q))) || (essai > 50 && lot[0]); if (q) pris.push(q);
             });
-            if (pris.length === NB) return pris;
+            if (pris.length === nb) return pris;
         }
     }
 
@@ -620,10 +637,10 @@
         const p = trouver(id);
         if (!p || !nums) return null;
         const n = nums.split("-").map(x => p.mixte ? x : Number(x));
-        if (n.length !== NB || new Set(n).size !== NB) return null;
+        if (!LONGUEURS.includes(n.length) || new Set(n).size !== n.length) return null;
         const questions = n.map(k => p.questions.find(q => q.n === k));
         const score = Number(m.get("score"));
-        if (questions.some(q => !q) || !Number.isInteger(score) || score < 0 || score > NB) return null;
+        if (questions.some(q => !q) || !Number.isInteger(score) || score < 0 || score > n.length) return null;
         return { p, questions, score, de: nomPropre(m.get("de")) };
     }
     function lienDefi() {
@@ -714,7 +731,9 @@
         defi = null; partie = null; quitterDirect();
         if (location.hash) history.replaceState(null, "", location.pathname);
         const zone = $("peuples"); zone.textContent = "";
-        const rd = memoire.record.decouverte; $("decouverte-record").hidden = rd === undefined; $("decouverte-record").textContent = T("Ton record : {0}/10", rd);
+        // Sur la carte : le record en 10 questions, sinon celui d'une autre longueur.
+        const record = (id) => { const nb = [10, 15, 5].find(n => memoire.record[cleRecord(id, n)] !== undefined); return nb && T("Ton record : {0}/{1}", memoire.record[cleRecord(id, nb)], nb); };
+        const rd = record("decouverte"); $("decouverte-record").hidden = !rd; $("decouverte-record").textContent = rd || "";
         // La ligne d'un peuple qui a plus de 4 drapeaux (Peuls) : chaque carte prend la place de ses drapeaux
         const large = peuples.findIndex(p => p.drapeaux.length > 4), n = window.matchMedia("(max-width: 349px)").matches ? 2 : 3, debut = large - large % n; let ligne = null;
         if (large >= 0) { ligne = document.createElement("div"); ligne.className = "ligne"; }
@@ -723,19 +742,28 @@
             const nom = document.createElement("span"); nom.className = "nom"; nom.textContent = p.nom;
             const bas = document.createElement("span"); bas.className = "bas";
             const d = document.createElement("span"); d.className = "drapeaux"; d.setAttribute("aria-hidden", "true"); const moitie = p.drapeaux.length > 7 ? Math.ceil(p.drapeaux.length / 2) : 0; d.textContent = p.drapeaux.map((c, k) => (moitie && k === moitie ? "\n" : "") + (DRAPEAUX[c] || "")).join("");
-            const r = memoire.record[p.id];
-            bas.append(d); if (r !== undefined) { const s = document.createElement("span"); s.className = "record"; s.textContent = T("Ton record : {0}/10", r); b.append(s); }
+            const r = record(p.id);
+            bas.append(d); if (r) { const s = document.createElement("span"); s.className = "record"; s.textContent = r; b.append(s); }
             b.append(nom, bas); b.addEventListener("click", () => vueMode(p));
             if (ligne && i >= debut && i < debut + n) { if (i === debut) zone.append(ligne); ligne.append(b); } else zone.append(b);
         });
         montrer("vue-choix");
     }
     function vueMode(p) {
-        choisi = p; $("mode-titre").textContent = TP(p, "Les {0}", p.nom); $("mode-texte").hidden = !p.mixte; montrer("vue-mode");
+        choisi = p; $("mode-titre").textContent = TP(p, "Les {0}", p.nom); $("mode-texte").hidden = !p.mixte; choixLongueur(); montrer("vue-mode");
+    }
+    function choixLongueur() {
+        $("longueurs").replaceChildren(...LONGUEURS.map(nb => {
+            const b = document.createElement("button"), n = document.createElement("b"), r = memoire.record[cleRecord(choisi.id, nb)];
+            b.type = "button"; b.dataset.nb = nb; b.setAttribute("aria-pressed", String(nb === longueur)); n.textContent = nb; b.append(n);
+            if (r !== undefined) { const s = document.createElement("span"); s.textContent = fr(T("Record : {0}", r)); b.append(s); }
+            b.addEventListener("click", () => { longueur = nb; [...$("longueurs").children].forEach(x => x.setAttribute("aria-pressed", String(x === b))); });
+            return b;
+        }));
     }
     function vueDefi() {
         $("defi-titre").textContent = fr(T("{0} te défie !", defi.de || T("Un ami")));
-        $("defi-texte").textContent = fr(TP(defi.p, "Le quizz : les {0}. Son score : {1}/10. Tu vas avoir les mêmes 10 questions. Tu fais mieux ?", defi.p.nom, defi.score));
+        $("defi-texte").textContent = fr(TP(defi.p, "Le quizz : les {0}. Son score : {1}/{2}. Tu vas avoir les mêmes {2} questions. Tu fais mieux ?", defi.p.nom, defi.score, defi.questions.length));
         montrer("vue-defi");
     }
 
@@ -750,7 +778,7 @@
         const q = partie.questions[partie.i];
         const pa = $("pastilles"); pa.textContent = "";
         partie.questions.forEach((_, k) => { const i = document.createElement("i"); i.className = k < partie.i ? (partie.suivi[k] ? "oui" : "non") : k === partie.i ? "ici" : ""; pa.append(i); });
-        $("compte").textContent = (partie.i + 1) + "/10";
+        $("compte").textContent = (partie.i + 1) + "/" + partie.questions.length;
         const peuple = origine(q), nv = $("niveau"); nv.textContent = T("Les {0}", peuple.nom); nv.classList.toggle("qui", !!q.peuple);
         if (q.peuple) { const d = document.createElement("i"); d.setAttribute("aria-hidden", "true"); d.textContent = peuple.drapeaux.map(c => DRAPEAUX[c] || "").join(""); nv.append(d); }
         $("question").textContent = fr(q.q);
@@ -787,12 +815,12 @@
         $("verdict").textContent = fr(T(juste ? "Bravo !" : bouton ? "Raté !" : "Temps écoulé !"));
         $("info").textContent = fr(q.info);
         ecrireSource($("source-nom"), q); $("voir-source").textContent = motSource(q); $("source-nom").hidden = true; $("voir-source").setAttribute("aria-expanded", "false");
-        $("suite").textContent = T(partie.i + 1 < NB ? "Question suivante" : "Voir mon score");
+        $("suite").textContent = T(partie.i + 1 < partie.questions.length ? "Question suivante" : "Voir mon score");
         $("reponse").hidden = false;
         const po = origine(q), no = numero(q), vues = memoire.vues[po.id] = (memoire.vues[po.id] || []).filter(n => n !== no);
         vues.push(no);
         // Presque tout a été vu : on oublie les plus anciennes pour qu'elles puissent revenir.
-        const max = po.questions.filter(x => !x.retiree).length - NB;
+        const max = po.questions.filter(x => !x.retiree).length - partie.questions.length;
         if (vues.length > max) vues.splice(0, vues.length - max);
         retenir();
         const bas = $("suite").getBoundingClientRect().bottom - window.innerHeight + 24;
@@ -800,17 +828,17 @@
     }
 
     // ---- 3. Résultat
-    function mot(s, p) {
-        if (s === 10) return T("Sans faute ! Même les anciens seraient fiers.");
-        if (s >= 8) return TP(p, "Très fort. Tu connais bien les {0}.", p.nom);
-        if (s >= 5) return T("Bien joué. Rejoue : il te reste des choses à découvrir.");
+    function mot(s, p, total) {
+        if (s === total) return T("Sans faute ! Même les anciens seraient fiers.");
+        if (s >= total * .8) return TP(p, "Très fort. Tu connais bien les {0}.", p.nom);
+        if (s >= total / 2) return T("Bien joué. Rejoue : il te reste des choses à découvrir.");
         return TP(p, "Tu viens d'apprendre plein de choses sur les {0}. Retente ta chance !", p.nom);
     }
     function finir() {
-        const { p, score } = partie;
-        if (!partie.comptee) { partie.comptee = true; compterQuizz("terminee", { ethnie: p.id, score: score, mode: partie.mode || "seul" }); }
-        memoire.record[p.id] = Math.max(score, memoire.record[p.id] ?? 0); retenir();
-        const n = $("fin-note"); n.textContent = score; const s = document.createElement("small"); s.textContent = "/10"; n.append(s);
+        const { p, score } = partie, total = partie.questions.length, cle = cleRecord(p.id, total);
+        if (!partie.comptee) { partie.comptee = true; compterQuizz("terminee", { ethnie: p.id, score: Math.round(score / total * 10), mode: partie.mode || "seul" }); }
+        memoire.record[cle] = Math.max(score, memoire.record[cle] ?? 0); retenir();
+        const n = $("fin-note"); n.textContent = score; const s = document.createElement("small"); s.textContent = "/" + total; n.append(s);
         const d = $("fin-duel"); d.textContent = "";
         n.hidden = !!defi; d.hidden = !defi;
         if (defi) {
@@ -818,16 +846,16 @@
             $("fin-titre").textContent = fr(score > defi.score ? T("Tu as gagné !") : score < defi.score ? T("{0} a gagné !", autre) : T("Égalité !"));
             [[T("Toi"), score, defi.score], [autre, defi.score, score]].forEach(([qui, a, b]) => {
                 const c = document.createElement("div"); if (a > b) c.className = "gagne";
-                const x = document.createElement("span"); x.textContent = qui; const y = document.createElement("b"); y.textContent = a + "/10"; c.append(x, y); d.append(c);
+                const x = document.createElement("span"); x.textContent = qui; const y = document.createElement("b"); y.textContent = a + "/" + total; c.append(x, y); d.append(c);
             });
             $("partage-titre").textContent = T("Envoie-lui ton score");
             $("partage-texte").textContent = T("Tu peux aussi défier quelqu'un d'autre avec les mêmes questions.");
         } else {
             $("fin-titre").textContent = fr(TP(p, "Les {0} : ton score", p.nom));
             $("partage-titre").textContent = T("Défie un ami");
-            $("partage-texte").textContent = T("Il aura les mêmes 10 questions que toi. Le meilleur gagne.");
+            $("partage-texte").textContent = T("Il aura les mêmes {0} questions que toi. Le meilleur gagne.", total);
         }
-        $("fin-mot").textContent = fr(mot(score, p));
+        $("fin-mot").textContent = fr(mot(score, p, total));
         $("rejouer").textContent = T("Rejouer avec d'autres questions");
         $("bloc-revanche").hidden = true; $("bloc-partage").hidden = false; $("rejouer").className = "plein";
         remplirRevue();
@@ -838,13 +866,13 @@
         majPartage(); montrer("vue-fin"); $("fin-titre").focus({ preventScroll: true });
         feter(partie);
     }
-    // La note monte jusqu'au score, puis des confettis à partir de 8/10. Une seule fois par partie, et rien si le téléphone demande moins d'animations.
+    // La note monte jusqu'au score, puis des confettis à partir de 8 sur 10. Une seule fois par partie, et rien si le téléphone demande moins d'animations.
     function feter(jeu) {
         if (jeu.fetee) return;
         jeu.fetee = true;
         if (matchMedia("(prefers-reduced-motion: reduce)").matches || !document.body.animate) return;
         const n = $("fin-note"), chiffre = n.firstChild, score = jeu.score, seul = !n.hidden;
-        const fini = () => { if (score >= 8 && partie === jeu && !$("vue-fin").hidden) confettis(); };
+        const fini = () => { if (score >= jeu.questions.length * .8 && partie === jeu && !$("vue-fin").hidden) confettis(); };
         if (!seul || !score) return fini();
         const t0 = performance.now(), duree = Math.min(900, 250 + score * 65);
         n.classList.remove("arrive"); chiffre.data = "0";
@@ -888,7 +916,7 @@
         // Pas deux boutons vers la même vidéo sur l'écran de fin.
         if (vus.has(partie.p.video)) { $("video").href = "https://www.youtube.com/@Kalungoraxu"; $("video").textContent = T("Voir nos vidéos sur YouTube"); }
     }
-    // Les 10 peuples de la partie, et un bouton vers l'un de ceux qu'on a ratés.
+    // Les peuples de la partie, et un bouton vers l'un de ceux qu'on a ratés.
     function remplirRencontres() {
         $("bloc-rencontres").hidden = !partie.p.mixte; if (!partie.p.mixte) return;
         const z = $("rencontres"); z.textContent = "";
@@ -927,7 +955,7 @@
     }
     function majPartage() {
         if (!partie) return;
-        const t = TP(partie.p, "J'ai fait {0}/10 au quizz sur les {1}. Tu fais mieux ?", partie.score, partie.p.nom) + " " + lienDefi();
+        const t = TP(partie.p, "J'ai fait {0}/{2} au quizz sur les {1}. Tu fais mieux ?", partie.score, partie.p.nom, partie.questions.length) + " " + lienDefi();
         $("whatsapp").href = "https://wa.me/?text=" + encodeURIComponent(t);
     }
 
@@ -1005,7 +1033,7 @@
         $("salon-secours").hidden = true; $("salon-etat").hidden = true; montrer("vue-salon");
     }
     function lienSalon() {
-        const m = new URLSearchParams({ salon: D.salon, p: choisi.id }), de = nomPropre($("nom-direct").value);
+        const m = new URLSearchParams({ salon: D.salon, p: choisi.id, nb: longueur }), de = nomPropre($("nom-direct").value);
         if (de) m.set("de", de);
         return location.origin + location.pathname + "#" + m.toString();
     }
@@ -1017,16 +1045,16 @@
     }
     function vueHote() {
         quitterDirect(); D.hote = true; D.salon = code(12);
-        preparerSalon(T("Invite ton ami"), TP(choisi, "Le quizz : les {0}. Envoie le lien, puis reviens sur cette page : la partie commence dès que vous êtes là tous les deux.", choisi.nom), { nom: true, inviter: true });
+        preparerSalon(T("Invite ton ami"), TP(choisi, "Le quizz : les {0}. Envoie le lien, puis reviens sur cette page : la partie commence dès que vous êtes là tous les deux.", choisi.nom) + " " + T("Partie de {0} questions.", longueur), { nom: true, inviter: true });
         majInvitation(); entrer(T("En attente de ton ami…"));
     }
     function lireInvitation() {
         const m = new URLSearchParams(location.hash.slice(1)), s = m.get("salon"), p = trouver(m.get("p"));
-        return s && /^[a-z0-9]{12}$/.test(s) && p ? { salon: s, p, de: nomPropre(m.get("de")) } : null;
+        return s && /^[a-z0-9]{12}$/.test(s) && p ? { salon: s, p, de: nomPropre(m.get("de")), nb: LONGUEURS.find(n => n === Number(m.get("nb"))) || NB } : null;
     }
     function vueInvite(inv) {
         quitterDirect(); choisi = inv.p; D.salon = inv.salon; D.invite = inv;
-        preparerSalon(T("{0} t'attend !", inv.de || T("Un ami")), TP(inv.p, "Vous allez jouer en direct au quizz sur les {0}. Mêmes questions, en même temps, 20 secondes pour répondre.", inv.p.nom), { nom: true, rejoindre: true });
+        preparerSalon(T("{0} t'attend !", inv.de || T("Un ami")), TP(inv.p, "Vous allez jouer en direct au quizz sur les {0}. Mêmes questions, en même temps, 20 secondes pour répondre.", inv.p.nom) + " " + T("Partie de {0} questions.", inv.nb), { nom: true, rejoindre: true });
     }
     function rejoindre() {
         $("langues").hidden = true;
@@ -1074,12 +1102,12 @@
         if (m.t === "nom") { D.autre.nom = nomPropre(m.nom); $("nom-autre").textContent = nomAutre(); }
         else if (m.t === "partir") { stop("parti"); D.la = false; autreParti(true); }
         else if (m.t === "debut" && !D.hote) {
-            const p = trouver(m.p), q = p && Array.isArray(m.n) && m.n.length === NB && new Set(m.n).size === NB ? m.n.map(k => p.questions.find(x => x.n === k)) : [];
-            if (q.length === NB && q.every(Boolean)) commencer(p, q);
+            const p = trouver(m.p), q = p && Array.isArray(m.n) && LONGUEURS.includes(m.n.length) && new Set(m.n).size === m.n.length ? m.n.map(k => p.questions.find(x => x.n === k)) : [];
+            if (q.length && q.every(Boolean)) commencer(p, q);
         }
-        else if (m.t === "question" && !D.hote && D.enJeu && Number.isInteger(m.i) && m.i > partie.i && m.i < NB) avancer(m.i);
+        else if (m.t === "question" && !D.hote && D.enJeu && Number.isInteger(m.i) && m.i > partie.i && m.i < partie.questions.length) avancer(m.i);
         else if (m.t === "ou" && D.hote && D.enJeu) dire({ t: "question", i: partie.i });
-        else if (m.t === "rep" && D.enJeu && Number.isInteger(m.i) && m.score >= 0 && m.score <= NB && m.ms >= 0) {
+        else if (m.t === "rep" && D.enJeu && Number.isInteger(m.i) && m.score >= 0 && m.score <= partie.questions.length && m.ms >= 0) {
             D.pts = m.score; D.ms = m.ms; D.rep[m.i] = true; verifier();
         }
         else if (m.t === "pret" && D.enJeu && m.i === partie.i) { D.pretAutre = true; if (D.hote && D.pretMoi) suivante(); }
@@ -1116,7 +1144,7 @@
     // ---- La partie en direct
     function demarrer() {
         if (!D.autre) return;
-        const q = tirer(choisi); dire({ t: "debut", p: choisi.id, n: q.map(x => x.n) }); commencer(choisi, q);
+        const q = tirer(choisi, D.hasard ? NB : longueur); dire({ t: "debut", p: choisi.id, n: q.map(x => x.n) }); commencer(choisi, q);
     }
     function commencer(p, questions) {
         choisi = p; defi = null; partie = { p, questions, i: 0, score: 0, suivi: [], ms: 0, mode: "direct" };
@@ -1150,7 +1178,7 @@
         if (D.revele || !D.rep[partie.i] || partie.suivi.length <= partie.i) return;
         D.revele = true; stop("secours"); $("attend-autre").hidden = true; $("temps").firstElementChild.style.transform = "scaleX(0)";
         corriger(D.choix, partie.questions[partie.i], partie.suivi[partie.i]); majPoints();
-        const der = partie.i + 1 >= NB; let s = LECTURE / 1000;
+        const der = partie.i + 1 >= partie.questions.length; let s = LECTURE / 1000;
         const mot = () => { if (!D.pretMoi) $("suite").textContent = T(der ? "Voir le résultat" : "Question suivante") + " (" + s + ")"; };
         mot(); D.t.suite = setInterval(() => { s--; mot(); if (s <= 0) { stop("suite"); der ? finirDirect() : D.hote ? suivante() : attendreHote(); } }, 1000);
     }
@@ -1160,7 +1188,7 @@
     }
     function pretDirect() {
         if (!D.revele || D.pretMoi) return;
-        if (partie.i + 1 >= NB) return finirDirect();
+        if (partie.i + 1 >= partie.questions.length) return finirDirect();
         D.pretMoi = true; $("suite").disabled = true; $("suite").textContent = T("On attend {0}…", toiAutre());
         dire({ t: "pret", i: partie.i }); if (D.hote && D.pretAutre) suivante();
     }
@@ -1172,7 +1200,7 @@
     function finirSeul() {
         const p = partie; quitterDirect(); partie = p;
         if (partie.suivi.length > partie.i) partie.i++;
-        partie.i < NB ? poser() : finir();
+        partie.i < partie.questions.length ? poser() : finir();
     }
     function finirDirect() {
         ["temps", "secours", "suite", "attend", "parti"].forEach(stop); D.enJeu = false; D.fini = true;
@@ -1206,11 +1234,11 @@
     window.addEventListener("pagehide", (e) => { if (!e.persisted) dire({ t: "partir" }); });
 
     // ---- Boutons
-    $("suite").addEventListener("click", () => { if (D.enJeu) return pretDirect(); partie.i++; partie.i < NB ? poser() : finir(); });
+    $("suite").addEventListener("click", () => { if (D.enJeu) return pretDirect(); partie.i++; partie.i < partie.questions.length ? poser() : finir(); });
     $("defi-jouer").addEventListener("click", () => lancer(defi.p, defi.questions));
     $("defi-non").addEventListener("click", vueChoix);
     $("autre").addEventListener("click", vueChoix);
-    $("rejouer").addEventListener("click", () => { const p = partie.p; defi = null; quitterDirect(); if (location.hash) history.replaceState(null, "", location.pathname); lancer(p, tirer(p)); });
+    $("rejouer").addEventListener("click", () => { const p = partie.p; longueur = partie.questions.length; defi = null; quitterDirect(); if (location.hash) history.replaceState(null, "", location.pathname); lancer(p, tirer(p)); });
     $("pseudo").addEventListener("input", majPartage);
     $("copier").addEventListener("click", async () => {
         const l = lienDefi();
