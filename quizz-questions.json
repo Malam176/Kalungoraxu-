@@ -1118,7 +1118,9 @@
      ],
      "info": "Et deux dinars quand le sel ressortait du pays, selon al-Bakri.",
      "source": "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_ghana",
-     "pas_avec": []
+     "pas_avec": [
+      35
+     ]
     },
     {
      "n": 66,
@@ -2334,7 +2336,7 @@
       "Un forgeron",
       "Un étranger"
      ],
-     "info": "C'est un mot de respect pour un homme d'âge mûr.",
+     "info": "Les beaux jeunes hommes, eux, sont appelés « sukaa'be ».",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/fulani-0",
      "pas_avec": []
     }
@@ -3144,7 +3146,7 @@
     },
     {
      "n": 47,
-     "niveau": "Moyen",
+     "niveau": "Rare",
      "q": "Selon la tradition, qui a suivi Biton quand il a quitté son village ?",
      "bonne": "Les jeunes de son âge",
      "fausses": [
@@ -3410,6 +3412,150 @@
      "pas_avec": [
       44
      ]
+    },
+    {
+     "n": 63,
+     "niveau": "Facile",
+     "q": "Quel instrument accompagne surtout les rites bambaras ?",
+     "bonne": "Le tambour",
+     "fausses": [
+      "Le piano",
+      "Le violon",
+      "La trompette"
+     ],
+     "info": "Les percussions sont au cœur des cérémonies.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bamana",
+     "pas_avec": []
+    },
+    {
+     "n": 64,
+     "niveau": "Facile",
+     "q": "Combien de jours après la naissance un bébé bambara reçoit-il son nom ?",
+     "bonne": "Sept",
+     "fausses": [
+      "Un",
+      "Trente",
+      "Cent"
+     ],
+     "info": "Pendant ces jours, la mère se repose à la maison avec lui.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bamana",
+     "pas_avec": []
+    },
+    {
+     "n": 65,
+     "niveau": "Rare",
+     "q": "Dans la fabrication du bogolan, qu'est-ce que le « finimugu » ?",
+     "bonne": "De longues bandes de tissu",
+     "fausses": [
+      "Une boue très noire",
+      "Un pinceau en bois",
+      "Un savon végétal"
+     ],
+     "info": "On les coud ensemble avant de peindre.",
+     "source": "https://folklife.si.edu/malian-bogolan/making-bogolan/smithsonian",
+     "pas_avec": []
+    },
+    {
+     "n": 66,
+     "niveau": "Rare",
+     "q": "Combien de temps laisse-t-on fermenter la boue du bogolan, dans la méthode traditionnelle ?",
+     "bonne": "Un an",
+     "fausses": [
+      "Une nuit",
+      "Trois jours",
+      "Une semaine"
+     ],
+     "info": "On la récolte en avril et on la garde dans un pot en terre.",
+     "source": "https://folklife.si.edu/malian-bogolan/making-bogolan/smithsonian",
+     "pas_avec": []
+    },
+    {
+     "n": 67,
+     "niveau": "Rare",
+     "q": "Avant la boue, on trempe le bogolan dans un bain de feuilles. Quelle couleur prend-il au soleil ?",
+     "bonne": "Jaune",
+     "fausses": [
+      "Bleu",
+      "Vert",
+      "Violet"
+     ],
+     "info": "Ces feuilles viennent d'arbres comme le n'gallama.",
+     "source": "https://folklife.si.edu/malian-bogolan/making-bogolan/smithsonian",
+     "pas_avec": []
+    },
+    {
+     "n": 68,
+     "niveau": "Rare",
+     "q": "Dans la tradition bambara, qu'est-ce que le « nyama » ?",
+     "bonne": "La force de vie",
+     "fausses": [
+      "Un chant de mariage",
+      "Un jour de marché",
+      "Un plat de fête"
+     ],
+     "info": "On cherche à la maîtriser pour le bien de la communauté.",
+     "source": "https://www.metmuseum.org/art/collection/search/312389",
+     "pas_avec": [
+      69
+     ]
+    },
+    {
+     "n": 69,
+     "niveau": "Rare",
+     "q": "Dans la tradition bambara, qu'est-ce qu'un « boli » ?",
+     "bonne": "Un objet de pouvoir",
+     "fausses": [
+      "Un chant de guerre",
+      "Une petite pirogue",
+      "Un bijou de mariée"
+     ],
+     "info": "Son cœur de bois est entouré de tissu blanc, puis recouvert d'argile.",
+     "source": "https://www.metmuseum.org/art/collection/search/312389",
+     "pas_avec": [
+      68
+     ]
+    },
+    {
+     "n": 70,
+     "niveau": "Rare",
+     "q": "Quelle ville célèbre payait un tribut à Biton Coulibaly, roi de Ségou ?",
+     "bonne": "Tombouctou",
+     "fausses": [
+      "Dakar",
+      "Kano",
+      "Agadez"
+     ],
+     "info": "Ségou l'a ensuite conquise, vers 1800.",
+     "source": "https://www.metmuseum.org/essays/the-bamana-segou-state",
+     "pas_avec": []
+    },
+    {
+     "n": 71,
+     "niveau": "Rare",
+     "q": "Chez les Bambaras, à qui est lié le luth « donso ngoni » ?",
+     "bonne": "Aux chasseurs",
+     "fausses": [
+      "Aux pêcheurs",
+      "Aux tisserands",
+      "Aux bergers"
+     ],
+     "info": "Les griots des chasseurs en jouent.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bamana",
+     "pas_avec": []
+    },
+    {
+     "n": 72,
+     "niveau": "Rare",
+     "q": "En bambara, à qui dit-on « I ni dògò » ?",
+     "bonne": "À quelqu'un qui revient du marché",
+     "fausses": [
+      "À quelqu'un qui part dormir",
+      "À un nouveau marié",
+      "À un malade"
+     ],
+     "info": "Mot à mot, cela veut dire « toi et le marché ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bamana",
+     "pas_avec": []
     }
    ]
   },
@@ -6487,6 +6633,153 @@
      "pas_avec": [
       33
      ]
+    },
+    {
+     "n": 61,
+     "niveau": "Facile",
+     "q": "Comment dit-on « un » en wolof ?",
+     "bonne": "Benn",
+     "fausses": [
+      "Ñaar",
+      "Ñett",
+      "Fukk"
+     ],
+     "info": "« Ñaar » veut dire deux, « ñett » trois et « fukk » dix.",
+     "source": "https://www.bu.edu/200word/wolof/numbers",
+     "pas_avec": [
+      11
+     ]
+    },
+    {
+     "n": 62,
+     "niveau": "Moyen",
+     "q": "En wolof, qui est le « mbër » ?",
+     "bonne": "Le lutteur",
+     "fausses": [
+      "L'arbitre",
+      "Le tailleur",
+      "Le pêcheur"
+     ],
+     "info": "La lutte elle-même s'appelle « làmb ».",
+     "source": "https://core.ac.uk/download/213639038.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 63,
+     "niveau": "Rare",
+     "q": "Dans la lutte sénégalaise, qu'est-ce que le « tuus » ?",
+     "bonne": "La danse d'avant le combat",
+     "fausses": [
+      "Le prix du vainqueur",
+      "Le sable de l'arène",
+      "Le coup final"
+     ],
+     "info": "Elle se fait avec les coéquipiers.",
+     "source": "https://core.ac.uk/download/213639038.pdf",
+     "pas_avec": [
+      62
+     ]
+    },
+    {
+     "n": 64,
+     "niveau": "Rare",
+     "q": "Que veut dire « cosaan » en wolof ?",
+     "bonne": "La tradition",
+     "fausses": [
+      "La victoire",
+      "Le voyage",
+      "La jeunesse"
+     ],
+     "info": "La lutte et ses rites en font partie.",
+     "source": "https://core.ac.uk/download/213639038.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 65,
+     "niveau": "Rare",
+     "q": "Quel nombre dit-on « junni » en wolof ?",
+     "bonne": "Mille",
+     "fausses": [
+      "Dix",
+      "Vingt",
+      "Cent"
+     ],
+     "info": "Cent se dit « tééméér ».",
+     "source": "https://www.bu.edu/200word/wolof/numbers",
+     "pas_avec": []
+    },
+    {
+     "n": 66,
+     "niveau": "Rare",
+     "q": "En quelle année la lutte a-t-elle été déclarée premier sport national du Sénégal ?",
+     "bonne": "En 1959",
+     "fausses": [
+      "En 1910",
+      "En 1975",
+      "En 1994"
+     ],
+     "info": "C'était un an avant l'indépendance.",
+     "source": "https://core.ac.uk/download/213639038.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 67,
+     "niveau": "Rare",
+     "q": "Au Sénégal, qui appelle-t-on les « Baol-Baol » ?",
+     "bonne": "Des commerçants",
+     "fausses": [
+      "Des lutteurs",
+      "Des pêcheurs",
+      "Des bijoutiers"
+     ],
+     "info": "Leur nom vient de la région du Baol. Certains vendent jusqu'à New York.",
+     "source": "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1990_13.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 68,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que le « sotchi » des femmes wolofs ?",
+     "bonne": "Un bâtonnet pour les dents",
+     "fausses": [
+      "Un peigne pour les cheveux",
+      "Un pilon pour le mil",
+      "Un fuseau pour le coton"
+     ],
+     "info": "On le choisit sur des arbres parfumés.",
+     "source": "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1990_13.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 69,
+     "niveau": "Rare",
+     "q": "Dans le conte wolof des deux Coumba, qu'est-ce qui les distingue ?",
+     "bonne": "L'une a sa mère, l'autre non",
+     "fausses": [
+      "L'une est reine, l'autre bergère",
+      "L'une chante, l'autre danse",
+      "L'une est grande, l'autre petite"
+     ],
+     "info": "Leurs noms le disent : Coumba Am Ndey et Coumba Amoul Ndey.",
+     "source": [
+      "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1990_13.pdf",
+      "https://aflit.arts.uwa.edu.au/AMINAgueye14.html"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 70,
+     "niveau": "Rare",
+     "q": "Chez les Wolofs, montrer du doigt est impoli. Avec quoi certains montrent-ils quelque chose ?",
+     "bonne": "La langue",
+     "fausses": [
+      "Le coude",
+      "Le pied",
+      "Le genou"
+     ],
+     "info": "Pour donner un objet ou serrer la main, on utilise la main droite.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/wolof-0",
+     "pas_avec": []
     }
    ]
   },
@@ -12596,19 +12889,21 @@
      ],
      "info": "Elles les achètent peu à peu, et ils serviront aussi aux funérailles.",
      "source": "https://repositorio.unilab.edu.br/jspui/bitstream/123456789/717/1/2016_mono_tjalo.pdf",
-     "pas_avec": []
+     "pas_avec": [
+      74
+     ]
     },
     {
      "n": 76,
      "niveau": "Rare",
      "q": "En langue manjak, qu'est-ce que le « kanjand » ?",
-     "bonne": "Un pagne pour les funérailles",
+     "bonne": "Un pagne funéraire",
      "fausses": [
       "Un pagne de bébé",
       "Un pagne de danse",
       "Un pagne de pêcheur"
      ],
-     "info": "Le mot « bëlénj », lui, désigne le tissu en général.",
+     "info": "Il sert à envelopper le défunt.",
      "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
      "pas_avec": [
       77
@@ -12647,7 +12942,7 @@
     {
      "n": 79,
      "niveau": "Rare",
-     "q": "À quoi ressemble la navette du tisserand manjak ?",
+     "q": "Dans le tissage de Guinée-Bissau, à quoi ressemble la navette du métier ?",
      "bonne": "À une petite pirogue",
      "fausses": [
       "À une cuillère",
@@ -12670,7 +12965,8 @@
      ],
      "info": "Il peut avoir dix ou douze bandes, contre six d'habitude.",
      "source": "https://repositorio.unilab.edu.br/jspui/bitstream/123456789/717/1/2016_mono_tjalo.pdf",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 81,
@@ -12686,6 +12982,22 @@
      "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
      "pas_avec": [
       42
+     ]
+    },
+    {
+     "n": 82,
+     "niveau": "Rare",
+     "q": "Lors d'une demande en mariage manjak, quel petit objet de couture met-on dans la calebasse des cadeaux ?",
+     "bonne": "Une aiguille",
+     "fausses": [
+      "Un bouton",
+      "Des ciseaux",
+      "Un dé à coudre"
+     ],
+     "info": "On y met aussi des boissons, des bougies et des allumettes.",
+     "source": "https://repositorio.unilab.edu.br/jspui/bitstream/123456789/717/1/2016_mono_tjalo.pdf",
+     "pas_avec": [
+      74
      ]
     }
    ]
@@ -18033,6 +18345,152 @@
      "pas_avec": [
       18
      ]
+    },
+    {
+     "n": 51,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le « kikoi », porté par les hommes swahilis ?",
+     "bonne": "Un pagne rayé",
+     "fausses": [
+      "Un chapeau de paille",
+      "Une sandale en cuir",
+      "Un collier de perles"
+     ],
+     "info": "Il se noue autour de la taille.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 52,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que le « buibui » des femmes swahilies ?",
+     "bonne": "Un long manteau noir",
+     "fausses": [
+      "Un bracelet d'argent",
+      "Une coiffure tressée",
+      "Un panier de marché"
+     ],
+     "info": "Il descend jusqu'au sol et a un voile.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 53,
+     "niveau": "Rare",
+     "q": "D'après quel animal aurait-on nommé le tissu « kanga » ?",
+     "bonne": "La pintade",
+     "fausses": [
+      "Le léopard",
+      "La girafe",
+      "Le crocodile"
+     ],
+     "info": "Les premiers dessins avaient des points noirs et blancs, comme ses plumes.",
+     "source": "https://swahiliproverbs.afrst.illinois.edu/Kangas.htm",
+     "pas_avec": [
+      22
+     ]
+    },
+    {
+     "n": 54,
+     "niveau": "Rare",
+     "q": "Le kanga se vend sous forme de « doti ». Qu'est-ce que cela veut dire ?",
+     "bonne": "Par deux, en paire",
+     "fausses": [
+      "Au poids",
+      "Par rouleau de dix",
+      "Déjà cousu en robe"
+     ],
+     "info": "Les deux tissus sont assortis.",
+     "source": "https://swahiliproverbs.afrst.illinois.edu/Kangas.htm",
+     "pas_avec": [
+      22
+     ]
+    },
+    {
+     "n": 55,
+     "niveau": "Rare",
+     "q": "Sur un kanga, qu'est-ce que le « jina » ?",
+     "bonne": "La phrase écrite dessus",
+     "fausses": [
+      "La couleur du fond",
+      "Le nœud à la taille",
+      "Le prix"
+     ],
+     "info": "C'est souvent un proverbe. Il peut dire l'amour ou la reconnaissance.",
+     "source": "https://swahiliproverbs.afrst.illinois.edu/Kangas.htm",
+     "pas_avec": [
+      22
+     ]
+    },
+    {
+     "n": 56,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que la « siwa » des anciens chefs swahilis ?",
+     "bonne": "Une grande corne",
+     "fausses": [
+      "Une couronne d'or",
+      "Une barque royale",
+      "Une épée courbe"
+     ],
+     "info": "On en jouait lors des cérémonies. Celle de Pate mesure plus de deux mètres.",
+     "source": "https://artsandculture.google.com/story/VAXxT9gGdDdwKQ",
+     "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Rare",
+     "q": "Selon la légende, de quel lieu viennent les ancêtres des Swahilis ?",
+     "bonne": "Shungwaya",
+     "fausses": [
+      "Tombouctou",
+      "Axoum",
+      "Le Caire"
+     ],
+     "info": "Ce pays de légende serait au nord-est de l'Afrique.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 58,
+     "niveau": "Rare",
+     "q": "Que veut dire « ustaarabu », une valeur chère aux Swahilis ?",
+     "bonne": "La civilisation",
+     "fausses": [
+      "La richesse",
+      "La vitesse",
+      "Le silence"
+     ],
+     "info": "Cette idée est au centre de l'identité swahilie.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili",
+     "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Rare",
+     "q": "Où une jeune mère swahilie se repose-t-elle pendant 40 jours après la naissance ?",
+     "bonne": "Chez ses parents",
+     "fausses": [
+      "À la mosquée",
+      "Chez sa voisine",
+      "Dans un bateau"
+     ],
+     "info": "C'est un temps de repos traditionnel.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
+    },
+    {
+     "n": 60,
+     "niveau": "Rare",
+     "q": "Chez les Swahilis, quel geste est impoli pour appeler quelqu'un ?",
+     "bonne": "Faire signe avec l'index",
+     "fausses": [
+      "Lever la main droite",
+      "Sourire de loin",
+      "Dire son prénom"
+     ],
+     "info": "Pour saluer un aîné avec respect, on lui baise la main.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
+     "pas_avec": []
     }
    ]
   },

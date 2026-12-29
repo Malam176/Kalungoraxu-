@@ -1490,7 +1490,7 @@
 "A blacksmith",
 "A stranger"
 ],
-"info": "It is used for a man of mature age.",
+"info": "Handsome young men are called “sukaa'be”.",
 "n": 67
 }
 ]
@@ -2179,6 +2179,116 @@
 ],
 "info": "Each animal stands for a quality of society.",
 "n": 62
+},
+{
+"q": "Which instrument mainly accompanies Bambara rituals?",
+"bonne": "The drum",
+"fausses": [
+"The piano",
+"The violin",
+"The trumpet"
+],
+"info": "Percussion is at the heart of the ceremonies.",
+"n": 63
+},
+{
+"q": "How many days after birth does a Bambara baby receive a name?",
+"bonne": "Seven",
+"fausses": [
+"One",
+"Thirty",
+"A hundred"
+],
+"info": "During these days, the mother rests at home with the baby.",
+"n": 64
+},
+{
+"q": "In bogolan making, what is “finimugu”?",
+"bonne": "Long strips of cloth",
+"fausses": [
+"A very black mud",
+"A wooden brush",
+"A plant soap"
+],
+"info": "They are sewn together before painting.",
+"n": 65
+},
+{
+"q": "How long is bogolan mud left to ferment in the traditional method?",
+"bonne": "One year",
+"fausses": [
+"One night",
+"Three days",
+"One week"
+],
+"info": "It is collected in April and kept in an earthen pot.",
+"n": 66
+},
+{
+"q": "Before the mud, bogolan cloth is soaked in a leaf bath. What colour does it turn in the sun?",
+"bonne": "Yellow",
+"fausses": [
+"Blue",
+"Green",
+"Purple"
+],
+"info": "These leaves come from trees such as the n'gallama.",
+"n": 67
+},
+{
+"q": "In Bambara tradition, what is “nyama”?",
+"bonne": "The life force",
+"fausses": [
+"A wedding song",
+"A market day",
+"A festive dish"
+],
+"info": "People seek to control it for the good of the community.",
+"n": 68
+},
+{
+"q": "In Bambara tradition, what is a “boli”?",
+"bonne": "A power object",
+"fausses": [
+"A war song",
+"A small canoe",
+"A bride's jewel"
+],
+"info": "Its wooden core is wrapped in white cloth, then covered with clay.",
+"n": 69
+},
+{
+"q": "Which famous city paid tribute to Biton Coulibaly, king of Segou?",
+"bonne": "Timbuktu",
+"fausses": [
+"Dakar",
+"Kano",
+"Agadez"
+],
+"info": "Segou later conquered it, around 1800.",
+"n": 70
+},
+{
+"q": "Among the Bambara, who is the “donso ngoni” lute linked to?",
+"bonne": "Hunters",
+"fausses": [
+"Fishermen",
+"Weavers",
+"Herders"
+],
+"info": "Hunters' bards play it.",
+"n": 71
+},
+{
+"q": "In Bambara, who do you say “I ni dògò” to?",
+"bonne": "Someone coming back from the market",
+"fausses": [
+"Someone going to sleep",
+"A newlywed",
+"A sick person"
+],
+"info": "Word for word, it means “you and the market”.",
+"n": 72
 }
 ]
 },
@@ -4152,6 +4262,116 @@
 ],
 "info": "He also loses if both hands and both knees touch the ground.",
 "n": 60
+},
+{
+"q": "How do you say “one” in Wolof?",
+"bonne": "Benn",
+"fausses": [
+"Ñaar",
+"Ñett",
+"Fukk"
+],
+"info": "“Ñaar” means two, “ñett” three and “fukk” ten.",
+"n": 61
+},
+{
+"q": "In Wolof, who is the “mbër”?",
+"bonne": "The wrestler",
+"fausses": [
+"The referee",
+"The tailor",
+"The fisherman"
+],
+"info": "Wrestling itself is called “làmb”.",
+"n": 62
+},
+{
+"q": "In Senegalese wrestling, what is the “tuus”?",
+"bonne": "The dance before the fight",
+"fausses": [
+"The winner's prize",
+"The sand of the arena",
+"The final blow"
+],
+"info": "It is performed with teammates.",
+"n": 63
+},
+{
+"q": "What does “cosaan” mean in Wolof?",
+"bonne": "Tradition",
+"fausses": [
+"Victory",
+"Travel",
+"Youth"
+],
+"info": "Wrestling and its rituals are part of it.",
+"n": 64
+},
+{
+"q": "Which number is “junni” in Wolof?",
+"bonne": "A thousand",
+"fausses": [
+"Ten",
+"Twenty",
+"A hundred"
+],
+"info": "A hundred is “tééméér”.",
+"n": 65
+},
+{
+"q": "In what year was wrestling declared Senegal's first national sport?",
+"bonne": "In 1959",
+"fausses": [
+"In 1910",
+"In 1975",
+"In 1994"
+],
+"info": "It was one year before independence.",
+"n": 66
+},
+{
+"q": "In Senegal, who are the “Baol-Baol”?",
+"bonne": "Traders",
+"fausses": [
+"Wrestlers",
+"Fishermen",
+"Jewellers"
+],
+"info": "Their name comes from the Baol region. Some sell as far away as New York.",
+"n": 67
+},
+{
+"q": "What is the “sotchi” of Wolof women?",
+"bonne": "A toothstick",
+"fausses": [
+"A hair comb",
+"A millet pestle",
+"A cotton spindle"
+],
+"info": "It is taken from aromatic trees.",
+"n": 68
+},
+{
+"q": "In the Wolof tale of the two Coumbas, what sets them apart?",
+"bonne": "One has a mother, the other does not",
+"fausses": [
+"One is a queen, the other a shepherdess",
+"One sings, the other dances",
+"One is tall, the other short"
+],
+"info": "Their names say it: Coumba Am Ndey and Coumba Amoul Ndey.",
+"n": 69
+},
+{
+"q": "Among the Wolof, pointing a finger is rude. What do some people point with?",
+"bonne": "The tongue",
+"fausses": [
+"The elbow",
+"The foot",
+"The knee"
+],
+"info": "To hand over an object or shake hands, people use the right hand.",
+"n": 70
 }
 ]
 },
@@ -7387,13 +7607,13 @@
 },
 {
 "q": "In Manjak, what is the “kanjand”?",
-"bonne": "A cloth for funerals",
+"bonne": "A funeral cloth",
 "fausses": [
 "A baby cloth",
 "A dance cloth",
 "A fisherman's cloth"
 ],
-"info": "The word “bëlénj” means the cloth in general.",
+"info": "It is used to wrap the deceased.",
 "n": 76
 },
 {
@@ -7419,7 +7639,7 @@
 "n": 78
 },
 {
-"q": "What does the Manjak weaver's shuttle look like?",
+"q": "In Guinea-Bissau weaving, what does the loom's shuttle look like?",
 "bonne": "A small canoe",
 "fausses": [
 "A spoon",
@@ -7450,6 +7670,17 @@
 ],
 "info": "She widened the cloth strips from 15 to 60 centimetres.",
 "n": 81
+},
+{
+"q": "In a Manjak marriage proposal, which small sewing item is placed in the gift calabash?",
+"bonne": "A needle",
+"fausses": [
+"A button",
+"Scissors",
+"A thimble"
+],
+"info": "Drinks, candles and matches are placed in it too.",
+"n": 82
 }
 ]
 },
@@ -11511,6 +11742,116 @@
 ],
 "info": "Kenya's first president loved them.",
 "n": 50
+},
+{
+"q": "What is the “kikoi” worn by Swahili men?",
+"bonne": "A striped wrap",
+"fausses": [
+"A straw hat",
+"A leather sandal",
+"A bead necklace"
+],
+"info": "It is tied around the waist.",
+"n": 51
+},
+{
+"q": "What is the “buibui” of Swahili women?",
+"bonne": "A long black cloak",
+"fausses": [
+"A silver bracelet",
+"A braided hairstyle",
+"A market basket"
+],
+"info": "It reaches the floor and has a veil.",
+"n": 52
+},
+{
+"q": "Which animal is the “kanga” cloth said to be named after?",
+"bonne": "The guinea fowl",
+"fausses": [
+"The leopard",
+"The giraffe",
+"The crocodile"
+],
+"info": "The first designs had black and white spots, like its feathers.",
+"n": 53
+},
+{
+"q": "Kanga is sold as a “doti”. What does that mean?",
+"bonne": "As a matching pair",
+"fausses": [
+"By weight",
+"In rolls of ten",
+"Already sewn as a dress"
+],
+"info": "The two cloths match.",
+"n": 54
+},
+{
+"q": "On a kanga, what is the “jina”?",
+"bonne": "The phrase written on it",
+"fausses": [
+"The background colour",
+"The knot at the waist",
+"The price"
+],
+"info": "It is often a proverb. It can express love or thanks.",
+"n": 55
+},
+{
+"q": "What is the “siwa” of the old Swahili leaders?",
+"bonne": "A large horn",
+"fausses": [
+"A gold crown",
+"A royal boat",
+"A curved sword"
+],
+"info": "It was used at ceremonies. The one from Pate is over two metres long.",
+"n": 56
+},
+{
+"q": "According to legend, where did the Swahili's ancestors come from?",
+"bonne": "Shungwaya",
+"fausses": [
+"Timbuktu",
+"Axum",
+"Cairo"
+],
+"info": "This legendary land is said to be in northeast Africa.",
+"n": 57
+},
+{
+"q": "What does “ustaarabu”, a value dear to the Swahili, mean?",
+"bonne": "Civilisation",
+"fausses": [
+"Wealth",
+"Speed",
+"Silence"
+],
+"info": "This idea is central to Swahili identity.",
+"n": 58
+},
+{
+"q": "Where does a new Swahili mother rest for 40 days after giving birth?",
+"bonne": "At her parents' home",
+"fausses": [
+"At the mosque",
+"At her neighbour's",
+"On a boat"
+],
+"info": "It is a traditional time of rest.",
+"n": 59
+},
+{
+"q": "Among the Swahili, which gesture is rude when calling someone over?",
+"bonne": "Beckoning with the index finger",
+"fausses": [
+"Raising the right hand",
+"Smiling from afar",
+"Saying their first name"
+],
+"info": "To greet an elder with respect, people kiss his or her hand.",
+"n": 60
 }
 ]
 },
