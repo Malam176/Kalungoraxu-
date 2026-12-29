@@ -35,7 +35,7 @@
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
     <!-- Styles Tailwind compilés (styles.css, généré par tools/build-css.mjs).
          Les navigateurs anciens qui ne les gèrent pas chargent à la place l'ancien CDN Tailwind. -->
-    <link rel="stylesheet" href="/styles.css?v=1" id="tw-css">
+    <link rel="stylesheet" href="/styles.css?v=2" id="tw-css">
     <script>
         (function () {
             var ok = window.CSS && CSS.supports && CSS.supports("color", "color-mix(in srgb, red, blue)")
@@ -66,7 +66,7 @@
                         'ivory-card': '#FFFDF9',
                         'peach-light': '#FCEEE8',
                         ochre: '#D97724',
-                        terracotta: '#C85A32',
+                        terracotta: '#B34B26',
                         forest: '#1E7A4F',
                         'border-warm': '#DFD3C3'
                     },
@@ -80,6 +80,9 @@
     </script>
 
     <style>
+        .icone { display: inline-block; width: 1.25em; height: 1.25em; flex: none; vertical-align: -0.25em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+        button:focus-visible, a:focus-visible, summary:focus-visible, input[type=checkbox]:focus-visible { outline: 3px solid #D97724; outline-offset: 2px; }
+        @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }
         /* Suppression des marges externes : le cadre textile touche les bords de l'écran */
         html, body {
             margin: 0;
@@ -155,6 +158,24 @@
     </style>
 </head>
 <body class="antialiased selection:bg-ochre selection:text-white">
+
+    <!-- Icônes : Kubai Icons, série « line » (MIT, © 2026 Kubai087, https://github.com/kubai087/kubai-icons) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-users" viewBox="0 0 24 24"><path d="M14.25 7.25A3 3 0 1 1 20.25 7.25A3 3 0 1 1 14.25 7.25Z"/><path d="M15 18.5C15 16.567 16.567 15 18.5 15L18.5 15C20.433 15 22 16.567 22 18.5L22 18.684C22 18.684 22 19.268 21.634 19.634C21.268 20 20.684 20 20.684 20L16.316 20C16.316 20 15.732 20 15.366 19.634C15 19.268 15 18.684 15 18.684Z"/><path d="M4.9 7.75A3.5999999999999996 3.5999999999999996 0 1 1 12.1 7.75A3.5999999999999996 3.5999999999999996 0 1 1 4.9 7.75Z"/><path d="M2 18.913C2 16.752 3.752 15 5.913 15L11.087 15C13.248 15 15 16.752 15 18.913L15 18.913C15 19.513 14.513 20 13.913 20L3.087 20C2.487 20 2 19.513 2 18.913Z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><path d="M2 9.85C2 7.435 2 5.904 2.952 4.952C3.904 4 5.435 4 7.85 4L16.15 4C18.565 4 20.096 4 21.048 4.952C22 5.904 22 7.435 22 9.85L22 14.15C22 16.565 22 18.096 21.048 19.048C20.096 20 18.565 20 16.15 20L7.85 20C5.435 20 3.904 20 2.952 19.048C2 18.096 2 16.565 2 14.15Z"/><path d="M21.048 4.952A9.822 9.822 0 0 1 2.952 4.952"/></symbol>
+        <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4L12 21M8 21L16 21"/><path d="M5 4L19 4"/><path d="M2 13L5 4L8 13A3 3 0 0 1 2 13ZM2 13L8 13"/><path d="M16 13L19 4L22 13A3 3 0 0 1 16 13ZM16 13L22 13"/></symbol>
+        <symbol id="i-link" viewBox="0 0 24 24"><path d="M10.25 6H8A6 6 0 0 0 8 18H10.25"/><path d="M13.75 6H16A6 6 0 0 1 16 18H13.75"/><path d="M7.5 12L16.5 12"/></symbol>
+        <symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M2 12A10 10 0 1 1 12 22H2Z"/><path d="M5.54 12A1.46 1.46 0 1 1 8.46 12A1.46 1.46 0 1 1 5.54 12Z" fill="currentColor" stroke="none"/><path d="M10.54 12A1.46 1.46 0 1 1 13.46 12A1.46 1.46 0 1 1 10.54 12Z" fill="currentColor" stroke="none"/><path d="M15.54 12A1.46 1.46 0 1 1 18.46 12A1.46 1.46 0 1 1 15.54 12Z" fill="currentColor" stroke="none"/></symbol>
+        <symbol id="i-dice" viewBox="0 0 24 24"><path d="M3 10.2C3 7.228 3 5.343 4.172 4.172C5.343 3 7.228 3 10.2 3L13.8 3C16.772 3 18.657 3 19.828 4.172C21 5.343 21 7.228 21 10.2L21 13.8C21 16.772 21 18.657 19.828 19.828C18.657 21 16.772 21 13.8 21L10.2 21C7.228 21 5.343 21 4.172 19.828C3 18.657 3 16.772 3 13.8Z"/><path d="M6.24 8A1.76 1.76 0 1 1 9.76 8A1.76 1.76 0 1 1 6.24 8Z" fill="currentColor" stroke="none"/><path d="M14.24 8A1.76 1.76 0 1 1 17.76 8A1.76 1.76 0 1 1 14.24 8Z" fill="currentColor" stroke="none"/><path d="M10.24 12A1.76 1.76 0 1 1 13.76 12A1.76 1.76 0 1 1 10.24 12Z" fill="currentColor" stroke="none"/><path d="M6.24 16A1.76 1.76 0 1 1 9.76 16A1.76 1.76 0 1 1 6.24 16Z" fill="currentColor" stroke="none"/><path d="M14.24 16A1.76 1.76 0 1 1 17.76 16A1.76 1.76 0 1 1 14.24 16Z" fill="currentColor" stroke="none"/></symbol>
+        <symbol id="i-globe" viewBox="0 0 24 24"><path d="M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z"/><path d="M12 2A4.95 10 0 0 0 12 22"/><path d="M12 2A4.95 10 0 0 1 12 22"/><path d="M2.25 12L21.75 12"/><path d="M12 2A9.747 10 0 0 0 12 22"/></symbol>
+        <symbol id="i-rotate-cw" viewBox="0 0 24 24"><path d="M19.516 9.966A8.25 8.25 0 1 1 16.482 5.992"/><path d="M15.2 2.362L16.482 5.992L12.852 7.274"/></symbol>
+        <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 3L4 21"/><path d="M4 3H21A5.781 5.781 0 0 0 21 14H4Z"/></symbol>
+        <symbol id="i-send" viewBox="0 0 24 24"><path d="M5.553 12.234C3.096 11.502 2.089 11.202 2.051 10.349C2.012 9.497 2.988 9.108 5.369 8.157L18.131 3.064C20.058 2.294 20.94 1.942 21.499 2.501C22.058 3.06 21.707 3.942 20.938 5.87L15.849 18.635C14.9 21.015 14.511 21.989 13.659 21.952C12.807 21.914 12.506 20.908 11.773 18.453L10.479 14.126C10.422 13.934 10.381 13.798 10.292 13.708C10.202 13.619 10.066 13.578 9.874 13.521Z"/><path d="M10.34 13.66L17.193 6.807"/></symbol>
+        <symbol id="i-laugh" viewBox="0 0 24 24"><path d="M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z"/><path d="M6.74 8.75A1.76 1.76 0 1 1 10.26 8.75A1.76 1.76 0 1 1 6.74 8.75ZM13.74 8.75A1.76 1.76 0 1 1 17.26 8.75A1.76 1.76 0 1 1 13.74 8.75Z" fill="currentColor" stroke="none"/><path d="M7.5 13H16.5A4.5 4.5 0 0 1 7.5 13Z"/></symbol>
+        <symbol id="i-quote" viewBox="0 0 24 24"><path d="M2 14.5C2 9.7 4.4 6.4 8.3 5L9.3 6.9C7.8 7.7 6.85 8.9 6.6 10.55A4 4 0 1 1 2 14.5Z"/><path d="M14 14.5C14 9.7 16.4 6.4 20.3 5L21.3 6.9C19.8 7.7 18.85 8.9 18.6 10.55A4 4 0 1 1 14 14.5Z"/></symbol>
+        <symbol id="i-search" viewBox="0 0 24 24"><path d="M2.5 11A8.5 8.5 0 1 1 19.5 11A8.5 8.5 0 1 1 2.5 11Z"/><path d="M17.01 17.01L21 21"/></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="M2.991 11.784L9.316 18.11L20.991 5.29"/></symbol>
+    </svg>
 
     <!-- CADRE EXTÉRIEUR RECTANGULAIRE EN PATCHWORK TEXTILE AFRICAIN -->
     <div id="textile-frame">
@@ -277,16 +298,16 @@
                         </div>
 
                         <!-- Indicateur de presence reelle (Supabase Realtime Presence) -->
-                        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border-2 border-ebony shadow-ebony-sm self-start sm:self-center shrink-0">
-                            <span class="w-2.5 h-2.5 rounded-full bg-forest animate-pulse"></span>
-                            <span id="liveCount" class="text-xs sm:text-sm font-extrabold text-ebony">—</span>
+                        <div id="live-badge" hidden style="display:none" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border-2 border-ebony shadow-ebony-sm self-start sm:self-center shrink-0">
+                            <span class="w-2.5 h-2.5 rounded-full bg-forest"></span>
+                            <span id="liveCount" class="text-xs sm:text-sm font-extrabold text-ebony"></span>
                             <span id="ui-live-label" class="text-xs font-bold text-ebony-soft">en direct</span>
                         </div>
                     </div>
 
                     <!-- Barre de sélection des 6 langues -->
                     <div class="mt-4 pt-3 border-t border-border-warm flex flex-wrap items-center justify-center gap-1.5 sm:gap-2" role="group" aria-label="Choisir la langue">
-                        <span class="text-terracotta text-sm mr-0.5" aria-hidden="true">🌐</span>
+                        <span class="text-terracotta mr-0.5"><svg class="icone" aria-hidden="true"><use href="#i-globe"/></svg></span>
                         <button type="button" onclick="setLanguage('fr')" data-lang="fr" class="lang-btn px-3 py-1 rounded-full text-xs font-extrabold border-2 transition-all cursor-pointer">Français</button>
                         <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-3 py-1 rounded-full text-xs font-extrabold border-2 transition-all cursor-pointer">English</button>
                         <button type="button" onclick="setLanguage('wo')" data-lang="wo" class="lang-btn px-3 py-1 rounded-full text-xs font-extrabold border-2 transition-all cursor-pointer">Wolof</button>
@@ -304,7 +325,7 @@
                 <section class="bg-peach-light rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony space-y-3">
                     <h2 class="font-serif text-2xl sm:text-3xl font-black leading-tight" id="quizz-titre">Teste tes connaissances pour mieux connaître l'Afrique</h2>
                     <p id="quizz-texte" class="text-sm font-semibold text-ebony-soft leading-relaxed">10 questions sur l'ethnie de ton choix. Joue seul, ou en direct contre quelqu'un.</p>
-                    <a href="/quizz.html" id="lien-quizz" class="block w-full px-5 py-3.5 rounded-xl bg-terracotta hover:bg-[#b24b26] text-white text-center text-base font-black border-2 border-ebony shadow-ebony-sm transition-all cursor-pointer">Jouer au quizz</a>
+                    <a href="/quizz.html" id="lien-quizz" class="block w-full px-5 py-3.5 rounded-xl bg-terracotta hover:bg-[#983C1B] text-white text-center text-base font-black border-2 border-ebony shadow-ebony-sm transition-all cursor-pointer">Jouer au quizz</a>
                 </section>
 
                 <!-- 2. BANNIÈRE PRINCIPALE AVEC PHOTO PERSONNELLE INTACTE (SANS FILTRE) -->
@@ -369,6 +390,10 @@
                         </span>
                     </div>
 
+                    <div class="relative">
+                        <span class="absolute left-3 top-3 text-ebony-soft"><svg class="icone" aria-hidden="true"><use href="#i-search"/></svg></span>
+                        <input id="chercheOrigine" type="search" autocomplete="off" oninput="renderMyEthnicities()" style="font-size:16px" aria-label="Chercher une ethnie" placeholder="Chercher une ethnie" class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-cream border-2 border-border-warm focus:border-ebony focus:bg-white focus:outline-none font-bold text-ebony placeholder:text-ebony-soft">
+                    </div>
                     <div id="originGrid" style="grid-auto-flow:dense" class="grid grid-cols-2 min-[350px]:grid-cols-3 md:grid-cols-4 gap-1.5 sm:gap-2 max-h-[245px] sm:max-h-[285px] overflow-y-auto pr-1 custom-scroll"></div>
                 </section>
 
@@ -381,6 +406,10 @@
                         </h2>
                     </div>
 
+                    <div class="relative">
+                        <span class="absolute left-3 top-3 text-ebony-soft"><svg class="icone" aria-hidden="true"><use href="#i-search"/></svg></span>
+                        <input id="chercheCible" type="search" autocomplete="off" oninput="renderTargetEthnicities()" style="font-size:16px" aria-label="Chercher une ethnie" placeholder="Chercher une ethnie" class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-cream border-2 border-border-warm focus:border-ebony focus:bg-white focus:outline-none font-bold text-ebony placeholder:text-ebony-soft">
+                    </div>
                     <div id="targetGrid" style="grid-auto-flow:dense" class="grid grid-cols-2 min-[350px]:grid-cols-3 md:grid-cols-4 gap-1.5 sm:gap-2 max-h-[245px] sm:max-h-[285px] overflow-y-auto pr-1 custom-scroll"></div>
                 </section>
 
@@ -388,7 +417,7 @@
                 <section id="wordCard" class="rounded-2xl border-2 border-ebony bg-peach-light p-4 sm:p-5 shadow-ebony space-y-3 transition-all">
                     <div class="flex flex-wrap items-center justify-between gap-2">
                         <span id="ui-word-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ebony text-ochre text-[11px] font-black uppercase tracking-wider">
-                            ✨ LE MOT QUI NOUS RASSEMBLE
+                            LE MOT QUI NOUS RASSEMBLE
                         </span>
                         <span id="word-eth-pill" class="inline-flex items-center flex-wrap gap-1.5 text-xs font-extrabold text-ebony bg-ivory-card px-3 py-1 rounded-full border border-ebony">
                             Exemple • Soninké 🇲🇱 🇸🇳 🇲🇷 🇬🇲 🇬🇳
@@ -415,7 +444,7 @@
                             onclick="startChatWithGreeting()"
                             class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-forest hover:bg-emerald-800 text-white text-xs sm:text-sm font-black border-2 border-ebony shadow-ebony-sm active:translate-y-0.5 transition-all shrink-0 cursor-pointer"
                         >
-                            <span aria-hidden="true">💬</span>
+                            <svg class="icone" aria-hidden="true"><use href="#i-message-circle"/></svg>
                             <span id="ui-greet-btn">Saluer !</span>
                         </button>
                     </div>
@@ -429,17 +458,17 @@
                 <label class="flex items-start gap-3 bg-ivory-card border-2 border-ebony rounded-2xl p-4 shadow-ebony-sm cursor-pointer">
                     <input type="checkbox" id="charterCheck" class="mt-1 w-5 h-5 shrink-0 accent-[#1E7A4F] cursor-pointer">
                     <span data-bloc="charte" class="text-xs sm:text-sm font-semibold text-ebony leading-relaxed">
-                        🤝 <strong>Charte de la fraternité :</strong> j'ai <strong>18 ans ou plus</strong>, j'accepte les conditions d'utilisation et j'accepte que l'ethnie que je choisis soit utilisée uniquement pour me mettre en relation. Je m'engage à respecter mon interlocuteur : harcèlement, propos haineux, racistes ou discriminatoires, insultes et contenus choquants sont <strong>strictement interdits</strong>. Tout mauvais comportement peut être signalé et entraîner un blocage.</span></label>
+                        <strong>Charte de la fraternité :</strong> j'ai <strong>18 ans ou plus</strong>, j'accepte les conditions d'utilisation et j'accepte que l'ethnie que je choisis soit utilisée uniquement pour me mettre en relation. Je m'engage à respecter mon interlocuteur : harcèlement, propos haineux, racistes ou discriminatoires, insultes et contenus choquants sont <strong>strictement interdits</strong>. Tout mauvais comportement peut être signalé et entraîner un blocage.</span></label>
 
                 <!-- 7. GRAND BOUTON D'ACTION TERRE CUITE : LANCER LA DISCUSSION -->
                 <div>
                     <button
                         type="button"
                         onclick="startChat(false)"
-                        class="w-full py-4 px-6 rounded-2xl bg-terracotta hover:bg-[#b24b26] text-white font-serif text-lg sm:text-xl font-black tracking-wide border-2 border-ebony shadow-ebony active:translate-y-0.5 transition-all flex items-center justify-center gap-3 cursor-pointer"
+                        class="w-full py-4 px-6 rounded-2xl bg-terracotta hover:bg-[#983C1B] text-white font-serif text-lg sm:text-xl font-black tracking-wide border-2 border-ebony shadow-ebony active:translate-y-0.5 transition-all flex items-center justify-center gap-3 cursor-pointer"
                     >
                         <span id="ui-launch-btn">LANCER LA DISCUSSION</span>
-                        <span aria-hidden="true">🎤</span>
+                        <svg class="icone" aria-hidden="true"><use href="#i-message-circle"/></svg>
                     </button>
                 </div>
 
@@ -456,25 +485,25 @@
 
                 <!-- Partage : faire venir les cousins -->
                 <section class="bg-ivory-card border-2 border-ebony rounded-2xl p-4 sm:p-5 shadow-ebony-sm text-center space-y-3">
-                    <h3 class="font-serif text-base sm:text-lg font-black" data-bloc="inviter">🤝 Invite tes frères et sœurs !</h3>
+                    <h3 class="font-serif text-base sm:text-lg font-black" ><svg class="icone" aria-hidden="true"><use href="#i-users"/></svg> <span data-bloc="inviter">Invite d'autres peuples d'Afrique !</span></h3>
                     <p class="text-xs sm:text-sm font-semibold text-ebony-soft" data-bloc="inviter2">Plus on est nombreux, plus la fraternité grandit. Partage Kalungoraxu autour de toi.</p>
                     <div class="flex flex-wrap justify-center gap-2">
-                        <a id="partage-wa" href="https://wa.me/?text=Viens%20discuter%20en%20direct%20avec%20un%20fr%C3%A8re%20ou%20une%20s%C5%93ur%20d%27une%20autre%20culture%20africaine%20sur%20Kalungoraxu%20%F0%9F%8C%8D%20https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#25D366] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">💬 WhatsApp</a>
-                        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#1877F2] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">📘 Facebook</a>
-                        <a id="partage-x" href="https://twitter.com/intent/tweet?text=Viens%20discuter%20en%20direct%20avec%20un%20fr%C3%A8re%20ou%20une%20s%C5%93ur%20d%27une%20autre%20culture%20africaine%20sur%20Kalungoraxu%20%F0%9F%8C%8D&url=https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-black text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">𝕏</a>
-                        <a href="https://www.youtube.com/@Kalungoraxu" target="_blank" rel="noopener" aria-label="Notre chaîne YouTube" class="px-4 py-2 rounded-xl bg-red-700 text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">▶️ YouTube</a>
-                        <button type="button" onclick="navigator.clipboard.writeText('https://kalungoraxu.vercel.app');this.textContent=currentLang==='en'?'✅ Link copied!':'✅ Lien copié !'" class="px-4 py-2 rounded-xl bg-ochre text-ebony text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer" data-bloc="copier">🔗 Copier le lien</button>
+                        <a id="partage-wa" href="https://wa.me/?text=Viens%20discuter%20en%20direct%20avec%20d%27autres%20peuples%20d%27Afrique%20sur%20Kalungoraxu%20%F0%9F%8C%8D%20https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#25D366] text-ebony text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">WhatsApp</a>
+                        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#1467D6] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">Facebook</a>
+                        <a id="partage-x" href="https://twitter.com/intent/tweet?text=Viens%20discuter%20en%20direct%20avec%20d%27autres%20peuples%20d%27Afrique%20sur%20Kalungoraxu%20%F0%9F%8C%8D&url=https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-black text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer" aria-label="Partager sur X">X</a>
+                        <a href="https://www.youtube.com/@Kalungoraxu" target="_blank" rel="noopener" aria-label="Notre chaîne YouTube" class="px-4 py-2 rounded-xl bg-red-700 text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">YouTube</a>
+                        <button type="button" onclick="navigator.clipboard.writeText('https://kalungoraxu.vercel.app');this.lastElementChild.textContent=currentLang==='en'?'Link copied!':'Lien copié !'" class="px-4 py-2 rounded-xl bg-ochre text-ebony text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer"><svg class="icone" aria-hidden="true"><use href="#i-link"/></svg> <span data-bloc="copier">Copier le lien</span></button>
                     </div>
                 </section>
                 <!-- Contact -->
                 <section class="bg-ivory-card border-2 border-ebony rounded-2xl p-4 sm:p-5 shadow-ebony-sm text-center space-y-3">
-                    <h3 class="font-serif text-base sm:text-lg font-black">📩 Contact</h3>
+                    <h3 class="font-serif text-base sm:text-lg font-black"><svg class="icone" aria-hidden="true"><use href="#i-mail"/></svg> Contact</h3>
                     <p class="text-xs sm:text-sm font-semibold text-ebony-soft" data-bloc="contact">Une question, une idée, un partenariat, un signalement ? Écris-nous, on te répond avec plaisir.</p>
-                    <a href="mailto:kalungoraxu@gmail.com?subject=Contact%20Kalungoraxu" class="inline-block px-4 py-2 rounded-xl bg-ebony text-ivory-card text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">✉️ kalungoraxu@gmail.com</a>
+                    <a href="mailto:kalungoraxu@gmail.com?subject=Contact%20Kalungoraxu" class="inline-block px-4 py-2 rounded-xl bg-ebony text-ivory-card text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">kalungoraxu@gmail.com</a>
                 </section>
                 <!-- Mentions légales et conditions -->
                 <section class="bg-ivory-card border-2 border-ebony rounded-2xl p-4 sm:p-5 shadow-ebony-sm space-y-3">
-                    <h3 class="font-serif text-base sm:text-lg font-black text-center" data-bloc="legal1">⚖️ Mentions légales &amp; conditions d'utilisation</h3>
+                    <h3 class="font-serif text-base sm:text-lg font-black text-center"><svg class="icone" aria-hidden="true"><use href="#i-scale"/></svg> <span data-bloc="legal1">Mentions légales &amp; conditions d'utilisation</span></h3>
                     <details class="text-xs sm:text-sm font-semibold text-ebony-soft space-y-2">
                         <summary class="cursor-pointer font-black text-ebony" data-bloc="legal2">Lire les conditions d'utilisation et la politique de confidentialité</summary>
                         <div data-bloc="legal3" class="space-y-2 pt-2 text-left leading-relaxed">
@@ -530,7 +559,7 @@
                         onclick="startChat(false)"
                         class="ml-auto px-3 py-1.5 rounded-xl bg-ochre text-ebony text-xs font-black border border-white/30 hover:brightness-110 transition-all shrink-0 cursor-pointer"
                     >
-                        🔄 <span id="ui-next-cousin">Changer</span>
+                        <svg class="icone" aria-hidden="true"><use href="#i-rotate-cw"/></svg> <span id="ui-next-cousin">Changer</span>
                     </button>
                 </div>
 
@@ -539,7 +568,7 @@
 
                 <!-- Barre signalement -->
                 <div class="px-4 py-1.5 flex items-center justify-end bg-cream">
-                    <button type="button" onclick="reportPartner()" class="px-3 py-1 rounded-lg bg-red-700 text-white text-xs font-black border border-ebony hover:brightness-110 transition-all cursor-pointer" data-bloc="signaler">🚨 Signaler</button>
+                    <button type="button" onclick="reportPartner()" class="px-3 py-1 rounded-lg bg-red-700 text-white text-xs font-black border border-ebony hover:brightness-110 transition-all cursor-pointer"><svg class="icone" aria-hidden="true"><use href="#i-flag"/></svg> <span data-bloc="signaler">Signaler</span></button>
                 </div>
                 <!-- Motif du signalement : s'ouvre avec « Signaler », rien n'est envoyé avant le choix -->
                 <div id="motif-box" class="hidden px-4 pb-3 space-y-3 bg-cream">
@@ -559,7 +588,7 @@
                 <!-- Quizz proposé pendant l'attente : dans un cadre, car quitter la page ferait perdre sa place dans la file -->
                 <div id="attente" class="hidden px-4 pb-3 space-y-3 bg-cream">
                     <p id="attente-texte" class="text-sm font-bold text-ebony leading-relaxed">Personne pour l'instant ? Joue au quizz en attendant. Tu gardes ta place et on t'affiche la discussion dès que quelqu'un arrive.</p>
-                    <button type="button" id="attente-bouton" onclick="basculerQuizzAttente()" class="block w-full px-5 py-3.5 rounded-xl bg-terracotta hover:bg-[#b24b26] text-white text-center text-base font-black border-2 border-ebony shadow-ebony-sm transition-all cursor-pointer">Jouer au quizz en attendant</button>
+                    <button type="button" id="attente-bouton" onclick="basculerQuizzAttente()" class="block w-full px-5 py-3.5 rounded-xl bg-terracotta hover:bg-[#983C1B] text-white text-center text-base font-black border-2 border-ebony shadow-ebony-sm transition-all cursor-pointer">Jouer au quizz en attendant</button>
                     <p class="rendez-vous text-xs font-bold text-ebony-soft leading-relaxed"></p>
                 </div>
                 <div id="attente-cadre" class="hidden flex-1"></div>
@@ -576,21 +605,21 @@
                             onclick="sendQuickGreeting()"
                             class="px-3 py-1 rounded-full bg-emerald-50 hover:bg-emerald-100 text-forest border border-ebony text-xs font-extrabold transition-colors cursor-pointer"
                         >
-                            ✨ Saluer dans sa langue
+                            <svg class="icone" aria-hidden="true"><use href="#i-message-circle"/></svg> Saluer dans sa langue
                         </button>
                         <button
                             type="button"
                             onclick="sendTeaseMessage()"
                             class="px-3 py-1 rounded-full bg-peach-light hover:bg-orange-100 text-terracotta border border-ebony text-xs font-extrabold transition-colors cursor-pointer"
                         >
-                            😄 Taquiner gentiment
+                            <svg class="icone" aria-hidden="true"><use href="#i-laugh"/></svg> Taquiner gentiment
                         </button>
                         <button
                             type="button"
                             onclick="sendProverbMessage()"
                             class="px-3 py-1 rounded-full bg-amber-50 hover:bg-amber-100 text-ebony border border-ebony text-xs font-extrabold transition-colors cursor-pointer"
                         >
-                            🥁 Proverbe d'alliance
+                            <svg class="icone" aria-hidden="true"><use href="#i-quote"/></svg> Proverbe d'alliance
                         </button>
                     </div>
 
@@ -604,9 +633,9 @@
                         />
                         <button
                             type="submit"
-                            class="px-5 py-2.5 rounded-xl bg-terracotta hover:bg-[#b24b26] text-white text-sm font-black border-2 border-ebony shadow-ebony-sm active:translate-y-0.5 transition-all shrink-0 cursor-pointer"
+                            class="px-5 py-2.5 rounded-xl bg-terracotta hover:bg-[#983C1B] text-white text-sm font-black border-2 border-ebony shadow-ebony-sm active:translate-y-0.5 transition-all shrink-0 cursor-pointer"
                         >
-                            <span id="ui-send-btn">Envoyer</span> ➤
+                            <span id="ui-send-btn">Envoyer</span> <svg class="icone" aria-hidden="true"><use href="#i-send"/></svg>
                         </button>
                     </form>
                 </div>
@@ -954,9 +983,9 @@
                 step2Title: "TON ETHNIE D'ORIGINE",
                 ethCount: "54 ethnies",
                 step3Title: "AVEC QUI VEUX-TU DISCUTER ?",
-                surpriseTitle: "Surprise 🎲",
+                surpriseTitle: "Surprise",
                 surpriseSub: "(Toutes les ethnies)",
-                wordBadge: "✨ LE MOT QUI NOUS RASSEMBLE",
+                wordBadge: "LE MOT QUI NOUS RASSEMBLE",
                 greetBtn: "Saluer !",
                 launchBtn: "LANCER LA DISCUSSION",
                 traditionTitle: "TRADITION VIVANTE — Qu'est-ce que le Kalungoraxu ?",
@@ -978,9 +1007,9 @@
                 step2Title: "YOUR HOME ETHNICITY",
                 ethCount: "54 ethnic groups",
                 step3Title: "WHO DO YOU WANT TO CHAT WITH?",
-                surpriseTitle: "Surprise 🎲",
+                surpriseTitle: "Surprise",
                 surpriseSub: "(All ethnic groups)",
-                wordBadge: "✨ THE WORD THAT UNITES US",
+                wordBadge: "THE WORD THAT UNITES US",
                 greetBtn: "Greet!",
                 launchBtn: "START THE CHAT",
                 traditionTitle: "LIVING TRADITION — What is Kalungoraxu?",
@@ -1002,9 +1031,9 @@
                 step2Title: "SA XEETU COSAAN",
                 ethCount: "54 xeet",
                 step3Title: "KAN NGA BËGGA WAXTAANAL ?",
-                surpriseTitle: "Surprise 🎲",
+                surpriseTitle: "Surprise",
                 surpriseSub: "(Xeet yépp)",
-                wordBadge: "✨ BAAT BI NU BOOLOO",
+                wordBadge: "BAAT BI NU BOOLOO",
                 greetBtn: "Nuyu !",
                 launchBtn: "TÀMBALI WAXTAAN WI",
                 traditionTitle: "COSAAN BU DUND — Lan mooy Kalungoraxu ?",
@@ -1026,9 +1055,9 @@
                 step2Title: "LENYOL MAA",
                 ethCount: "54 leƴƴi",
                 step3Title: "E MOYI NGIƊ-ƊAA YEEWTIDDE ?",
-                surpriseTitle: "Surprise 🎲",
+                surpriseTitle: "Surprise",
                 surpriseSub: "(Leƴƴi fof)",
-                wordBadge: "✨ KONNGOL HAWRUNGOL EN",
+                wordBadge: "KONNGOL HAWRUNGOL EN",
                 greetBtn: "Salmin !",
                 launchBtn: "FUƊƊO YEEWTERE NDE",
                 traditionTitle: "FINAA-TAWAA — Hol ko woni Kalungoraxu ?",
@@ -1050,9 +1079,9 @@
                 step2Title: "I KA SI",
                 ethCount: "Si 37",
                 step3Title: "I B'A FƐ KA BARO KƐ NI JƆN YE ?",
-                surpriseTitle: "Surprise 🎲",
+                surpriseTitle: "Surprise",
                 surpriseSub: "(Si bɛɛ)",
-                wordBadge: "✨ KUMA MIN B'AN FARA ƝƆGƆN KAN",
+                wordBadge: "KUMA MIN B'AN FARA ƝƆGƆN KAN",
                 greetBtn: "Fo !",
                 launchBtn: "BARO DAMINƐ",
                 traditionTitle: "LAADA — Kalungoraxu ye mun ye ?",
@@ -1074,9 +1103,9 @@
                 step2Title: "AN XABILAN",
                 ethCount: "Xabilanu 37",
                 step3Title: "AN MULLA KA XIBAARE DO KƆ ?",
-                surpriseTitle: "Surprise 🎲",
+                surpriseTitle: "Surprise",
                 surpriseSub: "(Xabilanu su)",
-                wordBadge: "✨ XANNE NAXAN N'O KAFU",
+                wordBadge: "XANNE NAXAN N'O KAFU",
                 greetBtn: "Sellu !",
                 launchBtn: "XIBAARE DAAMA",
                 traditionTitle: "LAADA — Kalungoraxu ti manni ?",
@@ -1175,13 +1204,13 @@
         let currentLang = "fr";
         // Textes hors UI_STRINGS : traduits en anglais seulement. Les autres langues attendent des relecteurs.
         const EN_BLOCS = {
-            "inviter": "🤝 Invite your brothers and sisters!",
+            "inviter": "Invite other peoples of Africa!",
             "inviter2": "The more we are, the stronger the bond grows. Share Kalungoraxu around you.",
-            "copier": "🔗 Copy the link",
+            "copier": "Copy the link",
             "contact": "A question, an idea, a partnership, a report? Write to us, we will be happy to reply.",
-            "legal1": "⚖️ Legal notice &amp; terms of use",
+            "legal1": "Legal notice &amp; terms of use",
             "legal2": "Read the terms of use and the privacy policy",
-            "signaler": "🚨 Report",
+            "signaler": "Report",
             "motif-titre": "Why are you reporting this person? Your choice sends the report, with the last 20 messages of the chat, and ends the chat.",
             "motif-insultes": "Insults",
             "motif-haine": "Hate or racism",
@@ -1191,18 +1220,18 @@
             "motif-mineur": "Under 18",
             "motif-autre": "Other reason",
             "motif-annuler": "Cancel",
-            "charte": "🤝 <strong>Charter of fellowship:<\/strong> I am <strong>18 or older<\/strong>, I accept the terms of use and I agree that the ethnic group I choose is used only to connect me with someone. I commit to respecting the person I talk to: harassment, hateful, racist or discriminatory remarks, insults and shocking content are <strong>strictly forbidden<\/strong>. Any misconduct can be reported and lead to a block.",
+            "charte": "<strong>Charter of fellowship:<\/strong> I am <strong>18 or older<\/strong>, I accept the terms of use and I agree that the ethnic group I choose is used only to connect me with someone. I commit to respecting the person I talk to: harassment, hateful, racist or discriminatory remarks, insults and shocking content are <strong>strictly forbidden<\/strong>. Any misconduct can be reported and lead to a block.",
             "legal3": "<p><strong>Terms of use — updated on 24 December 2026.<\/strong> Kalungoraxu is a free live chat service that connects two people from different African cultural backgrounds, in the spirit of joking kinship and fellowship. By using the site, you accept these terms. This is a translation: if there is any difference, the French version applies.<\/p><p><strong>Minimum age:<\/strong> this service is for people aged 18 and over. By ticking the Charter of fellowship and starting the chat, you confirm that you are 18 or older.<\/p><p><strong>Charter of fellowship:<\/strong> the following are strictly forbidden: harassment, threats, hateful, racist, discriminatory or xenophobic remarks (including against an ethnic group, a religion or a country), genuine insults — the kindly teasing of joking kinship remains welcome but stops as soon as the other person says stop —, sexual, violent or shocking content, requests for money, scams, advertising, sharing other people's personal data without their agreement, any illegal activity and any attempt to disrupt the service.<\/p><p><strong>Nickname and anonymity:<\/strong> you can use the service without giving your name. Never share sensitive information (address, phone number, bank details, passwords) with someone you met on the site. We do not verify users' identities.<\/p><p><strong>Reporting and moderation:<\/strong> the “Report” button alerts the team and prevents you from being connected with that person again (the block is linked to the anonymous identifier of their browser). After a report, we may examine the available information and decide on a warning or a temporary or permanent block. To contest a block: kalungoraxu@gmail.com.<\/p><p><strong>Liability:<\/strong> the authors of messages are solely responsible for what they write. Kalungoraxu connects people, does not monitor conversations in real time and guarantees neither the continuous availability of the service nor the behaviour of users. In case of immediate danger, contact the emergency services in your country.<\/p><p><strong>Intellectual property:<\/strong> the name, logo, texts and design of the site belong to the publisher of Kalungoraxu. Traditional proverbs and greetings belong to the shared heritage of the peoples concerned.<\/p><p><strong>Changes and applicable law:<\/strong> these terms may change; the date of the last update appears above, and continuing to use the site means you accept them. They are governed by French law.<\/p><p><strong>Privacy policy — in full transparency.<\/strong> Kalungoraxu asks for no account, name, e-mail or phone number, and sells no data. To connect you, the site only uses what you choose to give: a nickname (optional), the ethnic group you select, your messages during the chat and an anonymous session identifier generated automatically. Minimal technical data (such as the IP address) is processed by our hosting providers and by the anti-robot check for security. Anonymous statistics count the number of visits and chat attempts, without identifying anyone. Data controller: the publisher of Kalungoraxu, kalungoraxu@gmail.com.<\/p><p><strong>Ethnic origin, sensitive data:<\/strong> ethnic origin is a special category of data under the GDPR. It is processed only with your explicit consent (box to tick before the chat), and only to run the matching and the suitable greetings and proverbs. You can withdraw your consent at any time by leaving the site or writing to kalungoraxu@gmail.com.<\/p><p><strong>Retention:<\/strong> messages pass through our technical provider (Supabase) for live display, are not used for any other purpose and are deleted automatically after 7 days; only the two people concerned can access them, except if there is a report. Matching data (nickname, chosen ethnic group) is deleted within 24 hours. The anonymous session identifier is deleted after 30 days of inactivity. If there is a report, the anonymous identifier, nickname and ethnic group of both people, the reason chosen and the last 20 messages of the reported chat, are kept for up to 6 months; only the publisher of the site can read them, to examine the report and prevent them from being connected again. If a person is excluded from the chat, their anonymous identifier is kept for up to 6 months to apply this exclusion. Technical data is kept by our hosting providers for security and to prevent abuse.<\/p><p><strong>Recipients and transfers:<\/strong> we sell no data. It is processed by our technical providers: Vercel Inc. (site hosting, United States), Supabase (live chat) and Cloudflare (Turnstile anti-robot check, with no advertising or tracking cookie). Make (Celonis, European Union) sends the publisher report alerts, with their date only. Zapier Inc. (United States) sends a daily summary made only of totals. No information about any person is passed on to them. It may be passed on to the authorities if the law requires it.<\/p><p><strong>Your rights:<\/strong> access, rectification, erasure, restriction, objection and withdrawal of consent, by writing to kalungoraxu@gmail.com. You can also contact the data protection authority in your country (in France, the CNIL).<\/p><p><strong>Cookies:<\/strong> Kalungoraxu uses no advertising or tracking cookies. Only technical local storage is kept on your device: an anonymous session identifier, needed for the chat to work, and, if you play the quiz, the questions you have already seen, your best score and the chosen language.<\/p><p><strong>Visit statistics:<\/strong> to know how many people come, Vercel counts page views anonymously and without cookies: page visited, referring site, approximate location, device type and browser. Your nickname, your ethnic group and your messages are never included. The technical code that avoids counting the same visit twice is deleted after 24 hours.<\/p><p><strong>Quiz:<\/strong> your answers are not sent to the site. An anonymous counter only records that the quiz was opened, that a game started or finished, the topic played (the ethnic group the questions are about, never yours), the score out of 10 and the mode (alone or live). It records no nickname, IP address or identifier: nothing shows who played. These figures are deleted after 12 months and are only used to work out totals. If you report wrong information, your message is anonymous and deleted automatically after 6 months. If you challenge a friend, the link contains your score and the nickname you choose to put in it. In live play, your score and nickname (optional, never shared in random games) pass through Supabase to the other player and are not stored.<\/p><p><strong>Security:<\/strong> HTTPS connection and limited access to data. As no system is infallible, never share sensitive information in the chat.<\/p><p><strong>Legal notice:<\/strong> publisher: Kalungoraxu (personal project), contact kalungoraxu@gmail.com. Host: Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, United States (privacy@vercel.com). Live chat: Supabase.<\/p>"
         };
         const EN_DIVERS = {
-            "🌍 Choisis d'abord ton ethnie d'origine (étape 2).": "🌍 First choose your home ethnicity (step 2).",
-            "🤝 Coche d'abord la Charte de la fraternité pour lancer la discussion.": "🤝 First tick the Charter of fellowship to start the chat.",
+            "Choisis d'abord ton ethnie d'origine (étape 2).": "First choose your home ethnicity (step 2).",
+            "Coche d'abord la Charte de la fraternité pour lancer la discussion.": "First tick the Charter of fellowship to start the chat.",
             "Recherche en cours…": "Searching…",
             "En attente…": "Waiting…",
             "Kalungoraxu : on te met en relation avec un frère ou une sœur d'une autre culture.": "Kalungoraxu: we are connecting you with a brother or sister from another culture.",
             "On cherche un frère ou une sœur connecté en ce moment… Garde cette page ouverte à l'écran.": "Looking for a brother or sister online right now… Keep this page open on your screen.",
             "Connexion sécurisée impossible pour le moment. Vérifie ta connexion puis réessaie.": "Secure connection not possible for now. Check your connection, then try again.",
-            "Oups, la recherche a échoué. Réessaie dans un instant.": "Oops, the search failed. Try again in a moment.",
+            "La recherche n'a pas abouti. Vérifie ta connexion internet, puis touche « Changer » pour réessayer.": "The search did not go through. Check your internet connection, then tap “Switch partner” to try again.",
             "Quelqu'un est arrivé : on a fermé le quizz pour vous laisser discuter.": "Someone has arrived: we closed the quiz so you can chat.",
             "Connecté en direct": "Connected live",
             "En train d'écrire…": "Typing…",
@@ -1224,7 +1253,7 @@
         const TL = (t) => currentLang === "en" && EN_DIVERS[t] || t;
         const FR_BLOCS = {};
         document.querySelectorAll("[data-bloc]").forEach(b => { FR_BLOCS[b.dataset.bloc] = b.innerHTML; });
-        const PARTAGE = { fr: "Viens discuter en direct avec un frère ou une sœur d'une autre culture africaine sur Kalungoraxu 🌍", en: "Come and chat live with a brother or sister from another African culture on Kalungoraxu 🌍" };
+        const PARTAGE = { fr: "Viens discuter en direct avec d'autres peuples d'Afrique sur Kalungoraxu 🌍", en: "Come and chat live with other peoples of Africa on Kalungoraxu 🌍" };
         let myEthnicityId = null; // rien de coché d'avance : chacun choisit son ethnie
         let targetEthnicityId = "surprise";
         let currentPartner = null;
@@ -1285,6 +1314,12 @@
                 }`;
             });
 
+            ["chercheOrigine", "chercheCible"].forEach(id => {
+                const c = document.getElementById(id);
+                c.placeholder = en ? "Search for an ethnic group" : "Chercher une ethnie";
+                c.setAttribute("aria-label", c.placeholder);
+            });
+            renderMyEthnicities();
             renderTargetEthnicities();
             updateTargetWordCard();
         }
@@ -1303,16 +1338,27 @@
         }
         const styleLigne = i => { const [a, b] = ligneEthnies(); return i >= a && i < b ? ' style="width:auto"' : ""; };
 
+        // Recherche d'une ethnie : sans tenir compte des accents ni des majuscules, avec quelques autres noms courants.
+        const AUTRES_NOMS = { soninke: "sarakole maraka", peul: "fulani fula foulani fulbe pulaar", haoussa: "hausa", touareg: "tuareg", diola: "jola", dioula: "dyula jula", serere: "serer", songhai: "songhay", djerma: "zarma", guerze: "kpelle", zoulou: "zulu", soussou: "susu", manjak: "mandjak", gourmantche: "gourma" };
+        const sansAccent = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+        function chercherEthnies(idChamp) {
+            const q = sansAccent(document.getElementById(idChamp).value);
+            const liste = ETHNICITIES.map((eth, i) => ({ eth, i }));
+            return { filtre: !!q, liste: q ? liste.filter(({ eth }) => sansAccent(eth.name + " " + (AUTRES_NOMS[sansAccent(eth.name)] || "")).split(" ").some(m => m.startsWith(q)) || sansAccent(eth.name).includes(q)) : liste };
+        }
+        const aucuneEthnie = () => `<p role="status" class="col-span-full py-3 text-sm font-semibold text-ebony-soft">${currentLang === "en" ? "No ethnic group found with this name." : "Aucune ethnie trouvée avec ce nom."}</p>`;
+
         function renderMyEthnicities() {
             const container = document.getElementById("originGrid");
             if (!container) return;
 
-            container.innerHTML = poserEthnies(ETHNICITIES.map((eth, i) => {
+            const { filtre, liste } = chercherEthnies("chercheOrigine");
+            const cartes = liste.map(({ eth, i }) => {
                 const isSelected = eth.id === myEthnicityId;
                 return `
                     <button
                         type="button"
-                        onclick="selectMyEthnicity('${eth.id}')"${styleLigne(i)}
+                        onclick="selectMyEthnicity('${eth.id}')"${filtre ? "" : styleLigne(i)}
                         class="w-full min-w-0 px-1.5 sm:px-2.5 py-2 rounded-xl border-2 text-left flex flex-col items-start justify-between gap-1.5 transition-all cursor-pointer ${
                             isSelected
                                 ? "bg-ebony text-ivory-card border-ebony shadow-ebony-sm"
@@ -1323,7 +1369,8 @@
                         ${renderFlags(eth.flags, true)}
                     </button>
                 `;
-            }));
+            });
+            container.innerHTML = !cartes.length ? aucuneEthnie() : filtre ? cartes.join("") : poserEthnies(cartes);
         }
 
         function renderTargetEthnicities() {
@@ -1342,7 +1389,7 @@
                             : "bg-emerald-50/80 text-ebony border-border-warm hover:border-ebony"
                     }"
                 >
-                    <span class="text-xl shrink-0">🎲</span>
+                    <span class="text-xl shrink-0 text-forest"><svg class="icone" aria-hidden="true"><use href="#i-dice"/></svg></span>
                     <div class="min-w-0 flex-1">
                         <span class="font-extrabold text-xs sm:text-[13px] block text-ebony leading-tight">${t.surpriseTitle}</span>
                         <span class="text-[11px] text-ebony-soft font-semibold block">${t.surpriseSub}</span>
@@ -1350,12 +1397,13 @@
                 </button>
             `;
 
-            const ethButtons = poserEthnies(ETHNICITIES.map((eth, i) => {
+            const { filtre, liste } = chercherEthnies("chercheCible");
+            const cartes = liste.map(({ eth, i }) => {
                 const isSelected = eth.id === targetEthnicityId;
                 return `
                     <button
                         type="button"
-                        onclick="selectTargetEthnicity('${eth.id}')"${styleLigne(i)}
+                        onclick="selectTargetEthnicity('${eth.id}')"${filtre ? "" : styleLigne(i)}
                         class="w-full min-w-0 px-1.5 sm:px-2.5 py-2 rounded-xl border-2 text-left flex flex-col items-start justify-between gap-1.5 transition-all cursor-pointer ${
                             isSelected
                                 ? "bg-forest text-white border-ebony shadow-ebony-sm"
@@ -1366,9 +1414,9 @@
                         ${renderFlags(eth.flags, true)}
                     </button>
                 `;
-            }));
+            });
 
-            container.innerHTML = surpriseCard + ethButtons;
+            container.innerHTML = !cartes.length ? aucuneEthnie() : filtre ? cartes.join("") : surpriseCard + poserEthnies(cartes);
         }
 
         function selectMyEthnicity(id) {
@@ -1404,7 +1452,7 @@
                 : (ETHNICITIES.find(e => e.id === targetEthnicityId) || ETHNICITIES[0]);
 
             pill.innerHTML = (targetEthnicityId === "surprise")
-                ? `<span>${myEthnicityId ? "🎲 Surprise • " : "Exemple • "}${activeEth.name}</span> ${renderFlags(activeEth.flags)}`
+                ? `<span>${myEthnicityId ? "Surprise • " : "Exemple • "}${activeEth.name}</span> ${renderFlags(activeEth.flags)}`
                 : `<span>${activeEth.name}</span> ${renderFlags(activeEth.flags)}`;
 
             document.getElementById("word-expression").textContent = activeEth.word;
@@ -1473,15 +1521,20 @@
             const hint = document.createElement("p");
             hint.style.cssText = "font-size:13px;margin:0 0 14px;opacity:.75";
             hint.textContent = currentLang === "en" ? "Tick the box to join the chat." : "Coche la case pour rejoindre le chat.";
+            const annuler = document.createElement("button");
+            annuler.type = "button";
+            annuler.textContent = currentLang === "en" ? "Cancel" : "Annuler";
+            annuler.style.cssText = "margin-top:12px;min-height:44px;padding:8px 18px;border:2px solid #1D1611;border-radius:12px;background:#FFFDF9;color:#1D1611;font-weight:800;font-size:14px;cursor:pointer;display:none";
             const box = document.createElement("div");
             box.id = "captcha-box";
             box.style.cssText = "display:flex;justify-content:center;min-height:0";
-            card.appendChild(title); card.appendChild(hint); card.appendChild(box);
+            card.appendChild(title); card.appendChild(hint); card.appendChild(box); card.appendChild(annuler);
             overlay.appendChild(card);
             document.body.appendChild(overlay);
             return {
-                overlay, box,
+                overlay, box, annuler,
                 show() {
+                    annuler.style.display = "";
                     overlay.style.background = "rgba(0,0,0,.55)";
                     overlay.style.pointerEvents = "auto";
                     card.style.opacity = "1"; card.style.transform = "none";
@@ -1502,6 +1555,7 @@
                     setTimeout(() => { try { if (widgetId !== null) ts.remove(widgetId); } catch (e) {} ui.remove(); }, 0);
                     resolve(token || null);
                 };
+                ui.annuler.onclick = () => done(null);
                 widgetId = ts.render(ui.box, {
                     sitekey: TURNSTILE_SITE_KEY,
                     appearance: "interaction-only",
@@ -1542,21 +1596,30 @@
 
         function setLiveCount(n) {
             const el = document.getElementById("liveCount");
-            if (el) el.textContent = (n === null || n === undefined) ? "—" : String(n);
+            const badge = document.getElementById("live-badge"), connu = Number(n) > 0;
+            if (el) el.textContent = connu ? String(n) : "";
+            if (badge) { badge.hidden = !connu; badge.style.display = connu ? "" : "none"; } // caché tant qu'il n'y a pas de vrai chiffre
         }
 
         let presenceChannel = null;
         async function initPresence() {
             if (!sb || ROBOT) { setLiveCount(null); return; }
-            if (!(await ensureAnonymousAuth())) { setLiveCount(null); return; }
+            // À l'arrivée, on ne crée PAS de session : c'est ce qui affichait l'anti-robots par-dessus tout le site.
+            // La session (et la vérification) attend « Lancer la discussion ». Ici, un simple numéro au hasard suffit pour compter.
+            let cle = "visiteur-" + Math.random().toString(36).slice(2) + Date.now().toString(36);
+            try {
+                const { data } = await sb.auth.getSession();
+                if (data && data.session) { myId = data.session.user.id; cle = myId; }
+            } catch (e) {}
             // Page rechargée : effacer une ancienne place restée dans la file.
-            if (!searching) sb.from("queue").delete().eq("id", myId).is("room_id", null).then(() => {}, () => {});
-            presenceChannel = sb.channel("kalungoraxu-presence", { config: { presence: { key: myId } } });
+            if (myId && !searching) sb.from("queue").delete().eq("id", myId).is("room_id", null).then(() => {}, () => {});
+            presenceChannel = sb.channel("kalungoraxu-presence", { config: { presence: { key: cle } } });
             presenceChannel.on("presence", { event: "sync" }, () => {
                 const state = presenceChannel.presenceState();
                 setLiveCount(Object.keys(state).length);
             }).subscribe(async (status) => {
                 if (status === "SUBSCRIBED") await presenceChannel.track({ online_at: new Date().toISOString() });
+                else setLiveCount(null); // connexion perdue : pas de chiffre périmé
             });
         }
 
@@ -1621,17 +1684,17 @@
             if (!myEthnicityId) {
                 const origin = document.getElementById("origin-section");
                 origin.scrollIntoView({ behavior: "smooth", block: "center" });
-                origin.style.outline = "3px solid #C85A32";
+                origin.style.outline = "3px solid #B34B26";
                 setTimeout(() => origin.style.outline = "", 2000);
-                alert(TL("🌍 Choisis d'abord ton ethnie d'origine (étape 2)."));
+                alert(TL("Choisis d'abord ton ethnie d'origine (étape 2)."));
                 return;
             }
             const charter = document.getElementById("charterCheck");
             if (charter && !charter.checked && document.getElementById("view-home") && !document.getElementById("view-home").classList.contains("hidden")) {
                 charter.scrollIntoView({ behavior: "smooth", block: "center" });
-                charter.parentElement.style.outline = "3px solid #C85A32";
+                charter.parentElement.style.outline = "3px solid #B34B26";
                 setTimeout(() => charter.parentElement.style.outline = "", 2000);
-                alert(TL("🤝 Coche d'abord la Charte de la fraternité pour lancer la discussion."));
+                alert(TL("Coche d'abord la Charte de la fraternité pour lancer la discussion."));
                 return;
             }
             const t = UI_STRINGS[currentLang];
@@ -1671,7 +1734,7 @@
             searching = { seq, myPseudo, ethId: myEth.id, target: targetEthnicityId, sendInitialGreeting };
             const first = await askForPartner(searching);
             if (seq !== searchSeq) return;
-            if (first === "error") { searching = null; appendSystem("Oups, la recherche a échoué. Réessaie dans un instant."); return; }
+            if (first === "error") { searching = null; appendSystem("La recherche n'a pas abouti. Vérifie ta connexion internet, puis touche « Changer » pour réessayer."); return; }
             if (first === "joined") return;
             // En file d'attente : on surveille l'arrivée d'un partenaire
             queuePoll = setInterval(pollQueue, 2000);
@@ -1751,7 +1814,7 @@
             document.getElementById("partner-city").textContent = TL("Connecté en direct");
             (document.getElementById("alliance-text")||{}).innerHTML = `<strong>Kalungoraxu : ${myEth.name}</strong> ${renderFlags(myEth.flags)} <span>↔</span> <strong>${partnerEth.name}</strong> ${renderFlags(partnerEth.flags)} <span>— Cousins d'alliance : taquinez-vous dans la joie et le respect !</span>`;
             const cleanWord = partnerEth.word.replace(/[«»]/g, "").trim();
-            document.getElementById("quick-word-btn").textContent = `✨ Dire ${cleanWord}`;
+            document.getElementById("quick-word-btn").textContent = `Dire ${cleanWord}`;
             appendSystem(currentLang === "en" ? `You are connected with ${currentPartner.name}, ${partnerEth.name} cousin. Enjoy the chat! 🌍` : `Tu es en relation avec ${currentPartner.name}, cousin ${partnerEth.name}. Belle discussion ! 🌍`);
             if (navigator.vibrate) navigator.vibrate([120, 60, 120]);
 
