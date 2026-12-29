@@ -12659,6 +12659,226 @@
 ],
 "info": "He alone plays it on great occasions.",
 "n": 30
+},
+{
+"q": "To make their salt, what do the Susu traditionally mix with sea water?",
+"bonne": "Salty earth",
+"fausses": [
+"White sand",
+"Ash",
+"Rice flour"
+],
+"info": "Without this earth, it was not real salt to them.",
+"n": 31
+},
+{
+"q": "For the Susu, what was “male salt”?",
+"bonne": "A medicine",
+"fausses": [
+"A currency",
+"A dye",
+"A fertiliser"
+],
+"info": "Healers bought it at the markets.",
+"n": 32
+},
+{
+"q": "What do some Susu women do with fish before selling it?",
+"bonne": "They smoke it",
+"fausses": [
+"They paint it",
+"They sweeten it",
+"They bury it"
+],
+"info": "Smoke helps the fish keep.",
+"n": 33
+},
+{
+"q": "Along with millet, which cereal do many Susu farmers grow?",
+"bonne": "Rice",
+"fausses": [
+"Wheat",
+"Barley",
+"Oats"
+],
+"info": "It is also one of Guinea's main crops.",
+"n": 34
+},
+{
+"q": "Which fruit do the Susu grow, along with mangoes and coconuts?",
+"bonne": "Pineapple",
+"fausses": [
+"Apple",
+"Grape",
+"Cherry"
+],
+"info": "It grows well in this hot, humid region.",
+"n": 35
+},
+{
+"q": "By numbers, what place do the Susu hold among the peoples of Guinea?",
+"bonne": "3rd",
+"fausses": [
+"1st",
+"10th",
+"20th"
+],
+"info": "They are one of the country's three largest peoples.",
+"n": 36
+},
+{
+"q": "In which of these regions of Guinea is Susu mainly spoken?",
+"bonne": "Kindia",
+"fausses": [
+"Kankan",
+"Labé",
+"Nzérékoré"
+],
+"info": "It is also spoken in Boffa, Coyah, Dubréka and Forécariah.",
+"n": 37
+},
+{
+"q": "What does “keren” mean in Susu?",
+"bonne": "One",
+"fausses": [
+"Ten",
+"A hundred",
+"Zero"
+],
+"info": "Next come “firin” and “saxan”.",
+"n": 38
+},
+{
+"q": "What does “solomanaani” mean in Susu?",
+"bonne": "Nine",
+"fausses": [
+"Four",
+"Six",
+"A hundred"
+],
+"info": "You can recognise “naani” in it, which means four.",
+"n": 39
+},
+{
+"q": "What does “mixi” mean in Susu?",
+"bonne": "A person",
+"fausses": [
+"A cat",
+"A house",
+"A tree"
+],
+"info": "In the plural, an “e” is added: “mixie”.",
+"n": 40
+},
+{
+"q": "How many tones, that is pitches of the voice, does the Susu language have?",
+"bonne": "Two",
+"fausses": [
+"None",
+"Six",
+"Nine"
+],
+"info": "There is a high tone and a low tone.",
+"n": 41
+},
+{
+"q": "What record does the Susu grammar book printed in 1802 hold?",
+"bonne": "It is the first grammar of a West African language",
+"fausses": [
+"It is the heaviest book in the world",
+"It is the first book written in Guinea",
+"It is Africa's best-selling book"
+],
+"info": "Its author, the Scotsman Henry Brunton, had learned Susu on the spot.",
+"n": 42
+},
+{
+"q": "In what year was the first Susu grammar book printed?",
+"bonne": "1802",
+"fausses": [
+"1502",
+"1902",
+"1958"
+],
+"info": "It was published in Edinburgh, Scotland.",
+"n": 43
+},
+{
+"q": "What does “bankhi” mean, a Susu word already written in a book from 1802?",
+"bonne": "House",
+"fausses": [
+"River",
+"Canoe",
+"Lion"
+],
+"info": "This book gave the grammar and vocabulary of Susu.",
+"n": 44
+},
+{
+"q": "“Korouba Faré”, recorded in 1931, is which dance among the Susu?",
+"bonne": "The sabre dance",
+"fausses": [
+"The rain dance",
+"The mask dance",
+"The harvest dance"
+],
+"info": "The recording is kept at the National Library of France.",
+"n": 45
+},
+{
+"q": "When was the sabre dance “Korouba Faré” danced?",
+"bonne": "When leaving for battle",
+"fausses": [
+"At the birth of a child",
+"At the end of Ramadan",
+"On returning from fishing"
+],
+"info": "A man sings, with a balafon and a djembe.",
+"n": 46
+},
+{
+"q": "Which instruments accompany the Susu canoeists' dance recorded in 1931?",
+"bonne": "The balafon and the djembe",
+"fausses": [
+"The piano and the violin",
+"The flute and the harp",
+"The accordion and the guitar"
+],
+"info": "The dance is called “Kounké Faré”.",
+"n": 47
+},
+{
+"q": "“Di maiyrin sigui”, recorded in Susu in 1931, is what kind of song?",
+"bonne": "A lullaby",
+"fausses": [
+"A war song",
+"A national anthem",
+"A fishing song"
+],
+"info": "It is accompanied by hand clapping.",
+"n": 48
+},
+{
+"q": "In a Susu dance to put a baby to sleep, how is the rhythm marked?",
+"bonne": "By snapping fingers",
+"fausses": [
+"With a big drum",
+"With a bell",
+"With a whistle"
+],
+"info": "It was recorded in 1931.",
+"n": 49
+},
+{
+"q": "In Susu tradition, from which side of the family does a child's lineage come?",
+"bonne": "The father's side",
+"fausses": [
+"The mother's side",
+"The village's side",
+"The godfather's side"
+],
+"info": "Kinship on the mother's side is also known.",
+"n": 50
 }
 ]
 },
