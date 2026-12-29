@@ -640,6 +640,116 @@
 ],
 "info": "King Bassi was succeeded in this way by his nephew, in the middle of the century.",
 "n": 58
+},
+{
+"q": "How do you say “thank you” in Soninke?",
+"bonne": "Nawaari",
+"fausses": [
+"Lella",
+"Sunka",
+"Bisimilla"
+],
+"info": "“Bisimilla” means welcome, and “sunka” good evening.",
+"n": 59
+},
+{
+"q": "How do you say “water” in Soninke?",
+"bonne": "Ji",
+"fausses": [
+"Maaro",
+"Tiye",
+"Xatti"
+],
+"info": "“Maaro” is rice, “tiye” is meat and “xatti” is milk.",
+"n": 60
+},
+{
+"q": "In the 11th century, who were the gold nuggets of the Ghana Empire reserved for?",
+"bonne": "The king",
+"fausses": [
+"The miners",
+"The merchants",
+"The soldiers"
+],
+"info": "The scholar al-Bakri says the people could keep the gold dust.",
+"n": 61
+},
+{
+"q": "In the 11th century, which instrument announced the king of Ghana's audience?",
+"bonne": "A drum",
+"fausses": [
+"A flute",
+"A bell",
+"A harp"
+],
+"info": "It was called “duba” and was made from a long hollow log, according to al-Bakri.",
+"n": 62
+},
+{
+"q": "According to al-Bakri, how many mosques were in the Muslim merchants' town of Ghana's capital?",
+"bonne": "Twelve",
+"fausses": [
+"One",
+"Three",
+"Fifty"
+],
+"info": "The king lived in another town, six miles away.",
+"n": 63
+},
+{
+"q": "In the west of Soninke country, “his donkey” is “a fare”. And in the east?",
+"bonne": "A hare",
+"fausses": [
+"A gare",
+"A mare",
+"A tare"
+],
+"info": "The western “f” sound becomes “h” in the east.",
+"n": 64
+},
+{
+"q": "In the 11th century, what did the king of Ghana take on each donkey-load of salt entering the country?",
+"bonne": "One gold dinar",
+"fausses": [
+"A sack of millet",
+"A sheep",
+"Ten necklaces"
+],
+"info": "And two dinars when the salt left the country, according to al-Bakri.",
+"n": 65
+},
+{
+"q": "According to al-Bakri, how did non-Muslim subjects greet the king of Ghana?",
+"bonne": "On their knees, dust on their heads",
+"fausses": [
+"Standing, a spear in hand",
+"Sitting, with eyes closed",
+"By running around him"
+],
+"info": "Muslims greeted him by clapping their hands.",
+"n": 66
+},
+{
+"q": "In the 11th century, what was the religion of most of the king of Ghana's ministers?",
+"bonne": "Islam",
+"fausses": [
+"Christianity",
+"Judaism",
+"Buddhism"
+],
+"info": "His interpreters and his treasurer were Muslims too, al-Bakri writes.",
+"n": 67
+},
+{
+"q": "Which Berber town of the Sahara did the Ghana Empire control around 1050?",
+"bonne": "Audaghost",
+"fausses": [
+"Marrakesh",
+"Agadez",
+"Ghadames"
+],
+"info": "It was an important stop for the caravans.",
+"n": 68
 }
 ]
 },
@@ -1272,6 +1382,116 @@
 ],
 "info": "Podor lies on the Senegal River.",
 "n": 57
+},
+{
+"q": "What is the religion of most Fulani?",
+"bonne": "Islam",
+"fausses": [
+"Christianity",
+"Hinduism",
+"Buddhism"
+],
+"info": "In the 18th and 19th centuries, Fulani scholars founded several Muslim states.",
+"n": 58
+},
+{
+"q": "In the Fulani code of conduct, what does “semteende” mean?",
+"bonne": "Modesty and reserve",
+"fausses": [
+"Strength in battle",
+"Wealth",
+"Speed"
+],
+"info": "In public, people avoid showing what they feel.",
+"n": 59
+},
+{
+"q": "Among the Fulani, what is “nyiiri”?",
+"bonne": "A thick cereal porridge",
+"fausses": [
+"A dried fish",
+"A honey cake",
+"A herbal tea"
+],
+"info": "It is made with millet, sorghum or corn flour.",
+"n": 60
+},
+{
+"q": "Among nomadic Fulani, who builds the family tent?",
+"bonne": "The women",
+"fausses": [
+"The blacksmiths",
+"The elders",
+"The young boys"
+],
+"info": "They also weave the mats for the walls and floor.",
+"n": 61
+},
+{
+"q": "What is a “la'al kosam”?",
+"bonne": "A wooden milk bowl",
+"fausses": [
+"A gold necklace",
+"A herder's staff",
+"A horse saddle"
+],
+"info": "Decorated by women, it is a symbol of Fulani identity.",
+"n": 62
+},
+{
+"q": "Among the Fulani, what is the “khasa”?",
+"bonne": "A wool blanket",
+"fausses": [
+"A short sword",
+"An earring",
+"A cooking pot"
+],
+"info": "It is made of woven strips sewn together.",
+"n": 63
+},
+{
+"q": "What is the button that decorates some Fulani herders' hats called?",
+"bonne": "The Mount of the World",
+"fausses": [
+"The Lion's Eye",
+"The Gate of Heaven",
+"The Evening Star"
+],
+"info": "These conical hats are made of woven raffia and leather.",
+"n": 64
+},
+{
+"q": "In the past, heavy anklets gave Wodaabe women a much-admired walk. Which animal did it recall?",
+"bonne": "The cow",
+"fausses": [
+"The lion",
+"The ostrich",
+"The camel"
+],
+"info": "Among a herding people, that is a compliment.",
+"n": 65
+},
+{
+"q": "What are the “dibi” worn by some Fulani women?",
+"bonne": "Gold earrings",
+"fausses": [
+"Leather sandals",
+"Bead belts",
+"Cotton veils"
+],
+"info": "They are heavy and twisted.",
+"n": 66
+},
+{
+"q": "In the Fulani language, who is called “ndottijo”?",
+"bonne": "An elder",
+"fausses": [
+"A newborn",
+"A blacksmith",
+"A stranger"
+],
+"info": "It is used for a man of mature age.",
+"n": 67
 }
 ]
 },
@@ -7120,6 +7340,116 @@
 ],
 "info": "Women play a major part in it.",
 "n": 71
+},
+{
+"q": "What colours is Manjak cloth often?",
+"bonne": "Black and white",
+"fausses": [
+"Pink and green",
+"Yellow and purple",
+"Orange and blue"
+],
+"info": "Its patterns are mostly geometric.",
+"n": 72
+},
+{
+"q": "What tool do Manjak weavers traditionally work on?",
+"bonne": "A pedal loom",
+"fausses": [
+"A steam machine",
+"A simple hook",
+"A potter's wheel"
+],
+"info": "The loom is horizontal.",
+"n": 73
+},
+{
+"q": "In a Manjak marriage proposal, what are the gifts placed in?",
+"bonne": "A calabash",
+"fausses": [
+"A canoe",
+"A drum",
+"A fishing net"
+],
+"info": "Woven cloths are among the gifts.",
+"n": 74
+},
+{
+"q": "Traditionally, what do Manjak women keep in their trunk?",
+"bonne": "Woven cloths",
+"fausses": [
+"Rice seeds",
+"Masks",
+"Fishing tools"
+],
+"info": "They buy them little by little, and they are also used at funerals.",
+"n": 75
+},
+{
+"q": "In Manjak, what is the “kanjand”?",
+"bonne": "A cloth for funerals",
+"fausses": [
+"A baby cloth",
+"A dance cloth",
+"A fisherman's cloth"
+],
+"info": "The word “bëlénj” means the cloth in general.",
+"n": 76
+},
+{
+"q": "In Manjak, who wears the cloth called “ufassal”?",
+"bonne": "Married women",
+"fausses": [
+"Young initiates",
+"Weavers",
+"Village chiefs"
+],
+"info": "Among the Manjak, several cloths have their own name.",
+"n": 77
+},
+{
+"q": "Among the Manjak, what is the “bambaram”, given after the first child is born?",
+"bonne": "A cloth to carry the baby",
+"fausses": [
+"A silver bracelet",
+"A wooden cradle",
+"A small drum"
+],
+"info": "It is made of four woven strips.",
+"n": 78
+},
+{
+"q": "What does the Manjak weaver's shuttle look like?",
+"bonne": "A small canoe",
+"fausses": [
+"A spoon",
+"A crescent moon",
+"A key"
+],
+"info": "It is the piece that carries the thread through the loom.",
+"n": 79
+},
+{
+"q": "Among Guinea-Bissau's woven cloths, what is the “lankom”?",
+"bonne": "The largest of all",
+"fausses": [
+"The oldest",
+"The lightest",
+"The cheapest"
+],
+"info": "It can have ten or twelve strips, instead of the usual six.",
+"n": 80
+},
+{
+"q": "Which Dakar designer learned weaving from a Manjak craftsman in 1985?",
+"bonne": "Aïssa Dione",
+"fausses": [
+"Adama Paris",
+"Oumou Sy",
+"Collé Ardo Sow"
+],
+"info": "She widened the cloth strips from 15 to 60 centimetres.",
+"n": 81
 }
 ]
 },

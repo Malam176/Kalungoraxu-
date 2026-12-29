@@ -1019,6 +1019,148 @@
      "pas_avec": [
       1
      ]
+    },
+    {
+     "n": 59,
+     "niveau": "Moyen",
+     "q": "Comment dit-on « merci » en soninké ?",
+     "bonne": "Nawaari",
+     "fausses": [
+      "Lella",
+      "Sunka",
+      "Bisimilla"
+     ],
+     "info": "« Bisimilla » veut dire bienvenue, et « sunka » bonsoir.",
+     "source": "https://files.peacecorps.gov/multimedia/audio/languagelessons/mauritania/MR_Soninke_Language_Lessons.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 60,
+     "niveau": "Moyen",
+     "q": "Comment dit-on « eau » en soninké ?",
+     "bonne": "Ji",
+     "fausses": [
+      "Maaro",
+      "Tiye",
+      "Xatti"
+     ],
+     "info": "« Maaro », c'est le riz, « tiye » la viande et « xatti » le lait.",
+     "source": "https://files.peacecorps.gov/multimedia/audio/languagelessons/mauritania/MR_Soninke_Language_Lessons.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 61,
+     "niveau": "Moyen",
+     "q": "Au XIe siècle, à qui étaient réservées les pépites d'or de l'empire du Ghana ?",
+     "bonne": "Au roi",
+     "fausses": [
+      "Aux mineurs",
+      "Aux marchands",
+      "Aux soldats"
+     ],
+     "info": "Le savant al-Bakri raconte que le peuple, lui, gardait la poudre d'or.",
+     "source": "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_ghana",
+     "pas_avec": []
+    },
+    {
+     "n": 62,
+     "niveau": "Moyen",
+     "q": "Au XIe siècle, quel instrument annonçait l'audience du roi du Ghana ?",
+     "bonne": "Un tambour",
+     "fausses": [
+      "Une flûte",
+      "Une cloche",
+      "Une harpe"
+     ],
+     "info": "Il s'appelait « duba » et était creusé dans un long tronc, selon al-Bakri.",
+     "source": "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_ghana",
+     "pas_avec": []
+    },
+    {
+     "n": 63,
+     "niveau": "Rare",
+     "q": "Selon al-Bakri, combien de mosquées comptait la ville des marchands musulmans, dans la capitale du Ghana ?",
+     "bonne": "Douze",
+     "fausses": [
+      "Une",
+      "Trois",
+      "Cinquante"
+     ],
+     "info": "Le roi, lui, habitait une autre ville, à six milles de là.",
+     "source": "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_ghana",
+     "pas_avec": [
+      40
+     ]
+    },
+    {
+     "n": 64,
+     "niveau": "Rare",
+     "q": "À l'ouest du pays soninké, « son âne » se dit « a fare ». Et à l'est ?",
+     "bonne": "A hare",
+     "fausses": [
+      "A gare",
+      "A mare",
+      "A tare"
+     ],
+     "info": "Le son « f » de l'ouest devient « h » à l'est.",
+     "source": "https://www.sorosoro.org/le-soninke/",
+     "pas_avec": []
+    },
+    {
+     "n": 65,
+     "niveau": "Rare",
+     "q": "Au XIe siècle, que prenait le roi du Ghana sur chaque âne chargé de sel qui entrait dans le pays ?",
+     "bonne": "Un dinar d'or",
+     "fausses": [
+      "Un sac de mil",
+      "Un mouton",
+      "Dix colliers"
+     ],
+     "info": "Et deux dinars quand le sel ressortait du pays, selon al-Bakri.",
+     "source": "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_ghana",
+     "pas_avec": []
+    },
+    {
+     "n": 66,
+     "niveau": "Rare",
+     "q": "Selon al-Bakri, comment les sujets non musulmans saluaient-ils le roi du Ghana ?",
+     "bonne": "À genoux, de la poussière sur la tête",
+     "fausses": [
+      "Debout, une lance à la main",
+      "Assis, les yeux fermés",
+      "En courant autour de lui"
+     ],
+     "info": "Les musulmans, eux, le saluaient en tapant des mains.",
+     "source": "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_ghana",
+     "pas_avec": []
+    },
+    {
+     "n": 67,
+     "niveau": "Moyen",
+     "q": "Au XIe siècle, de quelle religion étaient la plupart des ministres du roi du Ghana ?",
+     "bonne": "L'islam",
+     "fausses": [
+      "Le christianisme",
+      "Le judaïsme",
+      "Le bouddhisme"
+     ],
+     "info": "Ses interprètes et son trésorier aussi étaient musulmans, écrit al-Bakri.",
+     "source": "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_ghana",
+     "pas_avec": []
+    },
+    {
+     "n": 68,
+     "niveau": "Rare",
+     "q": "Quelle ville berbère du Sahara l'empire du Ghana contrôlait-il vers 1050 ?",
+     "bonne": "Aoudaghost",
+     "fausses": [
+      "Marrakech",
+      "Agadez",
+      "Ghadamès"
+     ],
+     "info": "C'était une étape importante des caravanes.",
+     "source": "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century",
+     "pas_avec": []
     }
    ]
   },
@@ -2053,6 +2195,148 @@
       31,
       42
      ]
+    },
+    {
+     "n": 58,
+     "niveau": "Facile",
+     "q": "Quelle est la religion de la plupart des Peuls ?",
+     "bonne": "L'islam",
+     "fausses": [
+      "Le christianisme",
+      "L'hindouisme",
+      "Le bouddhisme"
+     ],
+     "info": "Aux XVIIIe et XIXe siècles, des savants peuls ont fondé plusieurs États musulmans.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/fulani-0",
+     "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Rare",
+     "q": "Dans le code de conduite peul, que veut dire « semteende » ?",
+     "bonne": "La pudeur et la retenue",
+     "fausses": [
+      "La force au combat",
+      "La richesse",
+      "La vitesse"
+     ],
+     "info": "En public, on évite de montrer ce qu'on ressent.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/fulani-0",
+     "pas_avec": []
+    },
+    {
+     "n": 60,
+     "niveau": "Rare",
+     "q": "Chez les Peuls, qu'est-ce que le « nyiiri » ?",
+     "bonne": "Une pâte épaisse de céréales",
+     "fausses": [
+      "Un poisson séché",
+      "Un gâteau au miel",
+      "Un thé aux herbes"
+     ],
+     "info": "On la fait avec de la farine de mil, de sorgho ou de maïs.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/fulani-0",
+     "pas_avec": []
+    },
+    {
+     "n": 61,
+     "niveau": "Facile",
+     "q": "Chez les Peuls nomades, qui construit la tente de la famille ?",
+     "bonne": "Les femmes",
+     "fausses": [
+      "Les forgerons",
+      "Les anciens",
+      "Les jeunes garçons"
+     ],
+     "info": "Elles tissent aussi les nattes pour les murs et le sol.",
+     "source": "https://www.metmuseum.org/toah/hd/fula/hd_fula.htm",
+     "pas_avec": []
+    },
+    {
+     "n": 62,
+     "niveau": "Rare",
+     "q": "Qu'est-ce qu'un « la'al kosam » ?",
+     "bonne": "Un bol à lait en bois",
+     "fausses": [
+      "Un collier d'or",
+      "Un bâton de berger",
+      "Une selle de cheval"
+     ],
+     "info": "Décoré par les femmes, il est un symbole de l'identité peule.",
+     "source": "https://www.metmuseum.org/toah/hd/fula/hd_fula.htm",
+     "pas_avec": [
+      21
+     ]
+    },
+    {
+     "n": 63,
+     "niveau": "Rare",
+     "q": "Chez les Peuls, qu'est-ce que la « khasa » ?",
+     "bonne": "Une couverture de laine",
+     "fausses": [
+      "Une épée courte",
+      "Une boucle d'oreille",
+      "Une marmite"
+     ],
+     "info": "Elle est faite de bandes tissées, cousues ensemble.",
+     "source": "https://www.metmuseum.org/toah/hd/fula/hd_fula.htm",
+     "pas_avec": []
+    },
+    {
+     "n": 64,
+     "niveau": "Rare",
+     "q": "Comment appelle-t-on le bouton qui décore certains chapeaux de bergers peuls ?",
+     "bonne": "Le mont du monde",
+     "fausses": [
+      "L'œil du lion",
+      "La porte du ciel",
+      "L'étoile du soir"
+     ],
+     "info": "Ces chapeaux coniques sont en raphia tressé et en cuir.",
+     "source": "https://www.metmuseum.org/toah/hd/fula/hd_fula.htm",
+     "pas_avec": []
+    },
+    {
+     "n": 65,
+     "niveau": "Rare",
+     "q": "Autrefois, de lourds anneaux de cheville donnaient aux femmes wodaabe une démarche très appréciée. Quel animal rappelait-elle ?",
+     "bonne": "La vache",
+     "fausses": [
+      "Le lion",
+      "L'autruche",
+      "Le chameau"
+     ],
+     "info": "Chez un peuple d'éleveurs, c'est un compliment.",
+     "source": "https://www.metmuseum.org/toah/hd/fula/hd_fula.htm",
+     "pas_avec": []
+    },
+    {
+     "n": 66,
+     "niveau": "Rare",
+     "q": "Que sont les « dibi » portées par des femmes peules ?",
+     "bonne": "Des boucles d'oreilles en or",
+     "fausses": [
+      "Des sandales de cuir",
+      "Des ceintures de perles",
+      "Des voiles de coton"
+     ],
+     "info": "Elles sont lourdes et torsadées.",
+     "source": "https://www.metmuseum.org/toah/hd/fula/hd_fula.htm",
+     "pas_avec": []
+    },
+    {
+     "n": 67,
+     "niveau": "Rare",
+     "q": "En langue peule, qui appelle-t-on « ndottijo » ?",
+     "bonne": "Un ancien",
+     "fausses": [
+      "Un nouveau-né",
+      "Un forgeron",
+      "Un étranger"
+     ],
+     "info": "C'est un mot de respect pour un homme d'âge mûr.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/fulani-0",
+     "pas_avec": []
     }
    ]
   },
@@ -12209,7 +12493,7 @@
     },
     {
      "n": 69,
-     "niveau": "Facile",
+     "niveau": "Moyen",
      "q": "En plus du Sénégal, dans quel petit pays voisin beaucoup de Manjaks ont-ils émigré ?",
      "bonne": "La Gambie",
      "fausses": [
@@ -12257,6 +12541,152 @@
       "https://www.quest-journal.net/shikanda/topicalities/rel%20bk%20for%20web/e.pdf"
      ],
      "pas_avec": []
+    },
+    {
+     "n": 72,
+     "niveau": "Moyen",
+     "q": "De quelles couleurs est souvent le pagne manjak ?",
+     "bonne": "Noir et blanc",
+     "fausses": [
+      "Rose et vert",
+      "Jaune et violet",
+      "Orange et bleu"
+     ],
+     "info": "Ses dessins sont le plus souvent géométriques.",
+     "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
+     "pas_avec": []
+    },
+    {
+     "n": 73,
+     "niveau": "Moyen",
+     "q": "Sur quel outil les tisserands manjaks travaillent-ils traditionnellement ?",
+     "bonne": "Un métier à pédales",
+     "fausses": [
+      "Une machine à vapeur",
+      "Un simple crochet",
+      "Une roue de potier"
+     ],
+     "info": "Ce métier à tisser est posé à l'horizontale.",
+     "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
+     "pas_avec": []
+    },
+    {
+     "n": 74,
+     "niveau": "Moyen",
+     "q": "Lors d'une demande en mariage manjak, dans quoi place-t-on les cadeaux ?",
+     "bonne": "Une calebasse",
+     "fausses": [
+      "Une pirogue",
+      "Un tambour",
+      "Un filet de pêche"
+     ],
+     "info": "On y met aussi des pagnes tissés.",
+     "source": "https://repositorio.unilab.edu.br/jspui/bitstream/123456789/717/1/2016_mono_tjalo.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 75,
+     "niveau": "Rare",
+     "q": "Traditionnellement, que gardent les femmes manjaks dans leur malle ?",
+     "bonne": "Des pagnes tissés",
+     "fausses": [
+      "Des graines de riz",
+      "Des masques",
+      "Des outils de pêche"
+     ],
+     "info": "Elles les achètent peu à peu, et ils serviront aussi aux funérailles.",
+     "source": "https://repositorio.unilab.edu.br/jspui/bitstream/123456789/717/1/2016_mono_tjalo.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 76,
+     "niveau": "Rare",
+     "q": "En langue manjak, qu'est-ce que le « kanjand » ?",
+     "bonne": "Un pagne pour les funérailles",
+     "fausses": [
+      "Un pagne de bébé",
+      "Un pagne de danse",
+      "Un pagne de pêcheur"
+     ],
+     "info": "Le mot « bëlénj », lui, désigne le tissu en général.",
+     "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
+     "pas_avec": [
+      77
+     ]
+    },
+    {
+     "n": 77,
+     "niveau": "Rare",
+     "q": "En langue manjak, qui porte le pagne appelé « ufassal » ?",
+     "bonne": "Les femmes mariées",
+     "fausses": [
+      "Les jeunes initiés",
+      "Les tisserands",
+      "Les chefs de village"
+     ],
+     "info": "Chez les Manjaks, plusieurs pagnes ont leur propre nom.",
+     "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
+     "pas_avec": [
+      76
+     ]
+    },
+    {
+     "n": 78,
+     "niveau": "Rare",
+     "q": "Chez les Manjaks, qu'est-ce que le « bambaram », offert après la naissance du premier enfant ?",
+     "bonne": "Un pagne pour porter le bébé",
+     "fausses": [
+      "Un bracelet d'argent",
+      "Un berceau en bois",
+      "Un petit tambour"
+     ],
+     "info": "Il est fait de quatre bandes tissées.",
+     "source": "https://repositorio.unilab.edu.br/jspui/bitstream/123456789/717/1/2016_mono_tjalo.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 79,
+     "niveau": "Rare",
+     "q": "À quoi ressemble la navette du tisserand manjak ?",
+     "bonne": "À une petite pirogue",
+     "fausses": [
+      "À une cuillère",
+      "À un croissant de lune",
+      "À une clé"
+     ],
+     "info": "C'est la pièce qui fait passer le fil dans le métier à tisser.",
+     "source": "https://repositorio.unilab.edu.br/jspui/bitstream/123456789/717/1/2016_mono_tjalo.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 80,
+     "niveau": "Rare",
+     "q": "Parmi les pagnes tissés de Guinée-Bissau, qu'est-ce que le « lankom » ?",
+     "bonne": "Le plus grand de tous",
+     "fausses": [
+      "Le plus ancien",
+      "Le plus léger",
+      "Le moins cher"
+     ],
+     "info": "Il peut avoir dix ou douze bandes, contre six d'habitude.",
+     "source": "https://repositorio.unilab.edu.br/jspui/bitstream/123456789/717/1/2016_mono_tjalo.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 81,
+     "niveau": "Rare",
+     "q": "Quelle créatrice de Dakar a appris le tissage avec un artisan manjak, en 1985 ?",
+     "bonne": "Aïssa Dione",
+     "fausses": [
+      "Adama Paris",
+      "Oumou Sy",
+      "Collé Ardo Sow"
+     ],
+     "info": "Elle a élargi les bandes de tissu, de 15 à 60 centimètres.",
+     "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
+     "pas_avec": [
+      42
+     ]
     }
    ]
   },

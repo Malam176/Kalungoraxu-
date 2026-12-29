@@ -3,7 +3,7 @@
 Site statique (`index.html`) hébergé sur Vercel, chat en direct via Supabase.
 Quizz : `quizz.html` (styles dans la page, n'utilise pas `styles.css`) et `quizz-questions.json`.
 Anglais : `quizz-questions-en.json`, mêmes numéros `n`. Toute question modifiée ou ajoutée en français doit l'être aussi en anglais. Ne pas publier de traduction wolof, pulaar, bambara ou soninké sans relecteur.
-Objectif : 50 questions par peuple. Une question sur laquelle il reste un doute est retirée, pas gardée « au conditionnel ». Le niveau (`niveau`) sert au tirage, il n'est pas affiché.
+Objectif : 60 questions par peuple (12 Facile, 24 Moyen, 24 Rare : 4 parties de 15 sans répétition). Lot par lot ; minimum 50. Une question sur laquelle il reste un doute est retirée, pas gardée « au conditionnel ». Le niveau (`niveau`) sert au tirage, il n'est pas affiché.
 Sources : Wikipédia peut servir à trouver une information, mais la source affichée est toujours la source d'origine, jamais Wikipédia ni ses copies (Wikiwand, Vikidia). Encyclopédies, musées, UNESCO, revues d'histoire, universités, presse reconnue. Sans source fiable qui contient la réponse, la question est retirée.
 Deux sources possibles pour une question délicate : `source` devient une liste de deux adresses. Elles doivent être indépendantes (pas l'une qui recopie l'autre) et contenir chacune la réponse. Une 2e source ne sauve pas une question douteuse.
 Chaque nouveau site cité comme source doit avoir son nom lisible dans `SITES` (`quizz.html`).
