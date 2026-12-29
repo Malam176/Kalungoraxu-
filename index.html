@@ -1313,7 +1313,7 @@
             });
             const lien = $("lien-quizz"); lien.classList.toggle("second", fini);
             if (!fini) return;
-            lien.textContent = en ? "Choose another people" : "Choisir un autre peuple";
+            lien.textContent = en ? "Play the quiz on another people" : "Jouer au quizz sur un autre peuple";
             suite.append(el("p", qjReponse === 0 ? (en ? "Well done!" : "Bien joué !") : (en ? "Missed!" : "Raté !"), "font-serif verdict"));
             suite.append(el("p", (qjReponse === 0 ? "" : (en ? "Answer: " : "Réponse : ") + t.choix[0] + ". ") + t.info));
             const go = el("a", (en ? "Continue: 10 questions on the " : "Continuer : 10 questions sur les ") + t.nom, "plein");
