@@ -271,14 +271,17 @@
      "n": 15,
      "niveau": "Rare",
      "q": "Dans l'ancienne société soninkée, qui étaient les « hooro » ?",
-     "bonne": "Les hommes libres",
+     "bonne": "Les nobles, ou hommes libres",
      "fausses": [
       "Les griots",
       "Les forgerons",
       "Les cordonniers"
      ],
-     "info": "Les artisans et les griots formaient un autre groupe.",
-     "source": "https://shs.hal.science/halshs-02264645v1",
+     "info": "« Hooro » est le pluriel de « hoore ». Les artisans et les griots formaient un autre groupe.",
+     "source": [
+      "https://journals.openedition.org/mandenkan/316",
+      "https://shs.hal.science/halshs-02264645v1"
+     ],
      "pas_avec": []
     },
     {
