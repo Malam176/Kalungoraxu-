@@ -3707,6 +3707,116 @@
 ],
 "info": "He never saw his kingdom again.",
 "n": 53
+},
+{
+"q": "What is the emblem of King Agaja, the first king of Abomey to meet Europeans?",
+"bonne": "A ship",
+"fausses": [
+"An elephant",
+"A star",
+"A mask"
+],
+"info": "It is a caravel, the Europeans' sailing ship.",
+"n": 54
+},
+{
+"q": "Which object do Fon artists decorate by engraving or carving it?",
+"bonne": "The calabash",
+"fausses": [
+"The hen's egg",
+"The kola nut",
+"The fish bone"
+],
+"info": "They are also known for their hangings and brass objects.",
+"n": 55
+},
+{
+"q": "Among the Fon, what is the “dokpwe”?",
+"bonne": "A mutual-aid group",
+"fausses": [
+"A yam dish",
+"A royal jewel",
+"A mourning song"
+],
+"info": "It is a cooperative: people join together to work.",
+"n": 56
+},
+{
+"q": "What is the emblem of King Adandozan?",
+"bonne": "A large parasol",
+"fausses": [
+"A shark",
+"A drum",
+"A bow"
+],
+"info": "His motto: the king overshadows his enemies.",
+"n": 57
+},
+{
+"q": "What does King Behanzin do with his palaces rather than let the French army take them?",
+"bonne": "He sets them on fire",
+"fausses": [
+"He sells them",
+"He floods them",
+"He gives them to a neighbour"
+],
+"info": "Only the palaces of Guezo and Glele have been maintained. They house a museum.",
+"n": 58
+},
+{
+"q": "In the kingdom of Abomey, who was allowed to build a house with an upper floor?",
+"bonne": "The royal family",
+"fausses": [
+"Merchants",
+"Priests",
+"Foreigners"
+],
+"info": "The earliest palaces could be ten metres tall.",
+"n": 59
+},
+{
+"q": "In Fon tradition, how long after an adult's death do the funeral rites end?",
+"bonne": "Three years",
+"fausses": [
+"Three days",
+"One month",
+"Twenty years"
+],
+"info": "This way, the soul is not lost to the clan.",
+"n": 60
+},
+{
+"q": "In Fon religion, what are the “tovodu”?",
+"bonne": "The family gods",
+"fausses": [
+"The sea gods",
+"The sacred drums",
+"The king's priests"
+],
+"info": "They are mostly ancestors, honoured each year with dances and songs.",
+"n": 61
+},
+{
+"q": "What is the emblem of King Agoli-Agbo?",
+"bonne": "A foot tripping over a rock",
+"fausses": [
+"A hand holding an egg",
+"A wide-open eye",
+"A fist raised to the sky"
+],
+"info": "The idea: the dynasty has stumbled but has not fallen.",
+"n": 62
+},
+{
+"q": "Which bird is the emblem of King Kpengla?",
+"bonne": "The akpan",
+"fausses": [
+"The pelican",
+"The guinea fowl",
+"The rooster"
+],
+"info": "A gun is also one of his emblems.",
+"n": 63
 }
 ]
 },
@@ -6296,6 +6406,116 @@
 ],
 "info": "This is what tradition says. “Halpulaar” means a speaker of Pulaar, the Fulani language.",
 "n": 67
+},
+{
+"q": "Which day of the week is a sacred day of rest in Serer tradition?",
+"bonne": "Monday",
+"fausses": [
+"Tuesday",
+"Saturday",
+"Sunday"
+],
+"info": "Thursday is also a quiet day: ceremonies are forbidden.",
+"n": 68
+},
+{
+"q": "Among the Serer, when is the “Sandang” danced?",
+"bonne": "At the end of initiation",
+"fausses": [
+"On sowing day",
+"At a child's birth",
+"On returning from fishing"
+],
+"info": "This is how initiates thank their parents and their master.",
+"n": 69
+},
+{
+"q": "During Serer initiation, who is the “Kumax”?",
+"bonne": "The person in charge of the initiates",
+"fausses": [
+"The youngest initiate",
+"The king's father",
+"The cloth merchant"
+],
+"info": "He teaches them the customs. He is also called “chief of the wood”.",
+"n": 70
+},
+{
+"q": "During Serer initiation, the “Kalma” is nicknamed “the initiates' mother”. What does he check?",
+"bonne": "The food",
+"fausses": [
+"The drums",
+"The costumes",
+"The visits"
+],
+"info": "He is a man, and he tastes the meals.",
+"n": 71
+},
+{
+"q": "What does woven cloth symbolise among the Serer?",
+"bonne": "Life",
+"fausses": [
+"War",
+"Wealth",
+"Rain"
+],
+"info": "It is a reference in dance costumes.",
+"n": 72
+},
+{
+"q": "What colour is the cloth covering the “Tulub”, the sacred drum of the Serer village of Sakhor?",
+"bonne": "White",
+"fausses": [
+"Red",
+"Black",
+"Green"
+],
+"info": "It is placed in the middle of the event, but nobody plays it.",
+"n": 73
+},
+{
+"q": "What is sewn on the back of the tunic in the Serer Sandang dance?",
+"bonne": "Mirrors",
+"fausses": [
+"Small bells",
+"Feathers",
+"Shells"
+],
+"info": "Dancers also cross talismans around their waist.",
+"n": 74
+},
+{
+"q": "Among the Serer of Fatick, what is the “Missjobaay”?",
+"bonne": "A hunting rite",
+"fausses": [
+"A wedding meal",
+"A children's game",
+"A night market"
+],
+"info": "It takes place before the rainy season and is linked to the Xooy.",
+"n": 75
+},
+{
+"q": "Among the Serer Noon, what is the “mbilim”?",
+"bonne": "A dance of joy",
+"fausses": [
+"A fish dish",
+"A mourning cloth",
+"A millet field"
+],
+"info": "It is danced at major ceremonies.",
+"n": 76
+},
+{
+"q": "In the Serer Mboy rite, who is the “paar”, who announces the death?",
+"bonne": "The drum major",
+"fausses": [
+"The eldest son",
+"The head fisherman",
+"The oldest neighbour"
+],
+"info": "This rite honours people who died at a great age.",
+"n": 77
 }
 ]
 },
@@ -6994,6 +7214,116 @@
 ],
 "info": "In this 1971 film, the colonial army wants to take their rice.",
 "n": 63
+},
+{
+"q": "What does “kasumay” mean in Jola?",
+"bonne": "Peace",
+"fausses": [
+"Rice",
+"Forest",
+"Courage"
+],
+"info": "“Gumboru” means bread.",
+"n": 64
+},
+{
+"q": "In Jola, what is “kawa”?",
+"bonne": "Palm sap",
+"fausses": [
+"Morning coffee",
+"Rice-field mud",
+"Hearth smoke"
+],
+"info": "When it ferments in the sun, it becomes palm wine.",
+"n": 65
+},
+{
+"q": "Among the Jola, what is the “ekonkon”?",
+"bonne": "Wrestling and its dance",
+"fausses": [
+"Marriage and its meal",
+"Fishing and its nets",
+"Pottery and its kilns"
+],
+"info": "It shares its root with “ekonting”, the instrument: “kon”, to strike.",
+"n": 66
+},
+{
+"q": "In Jola, “emit” means “sky”. What else does it mean?",
+"bonne": "Year",
+"fausses": [
+"Fire",
+"Village",
+"Sleep"
+],
+"info": "God's name, Emitai, comes from this word.",
+"n": 67
+},
+{
+"q": "What is the Jola “kajando”?",
+"bonne": "A tool for the soil",
+"fausses": [
+"A war drum",
+"A straw hat",
+"A light canoe"
+],
+"info": "It is a kind of long-handled shovel, used to turn over grass and dig.",
+"n": 68
+},
+{
+"q": "When do the Jola perform the rite called “Nyakul Emit”?",
+"bonne": "During a drought",
+"fausses": [
+"After a birth",
+"Before a wedding",
+"At the new moon"
+],
+"info": "The prayers go to Emitai, the creator god.",
+"n": 69
+},
+{
+"q": "In Jola music, what are “uleau”?",
+"bonne": "Palm-stem clappers",
+"fausses": [
+"Bone flutes",
+"Iron bells",
+"Ox horns"
+],
+"info": "They are played mostly by women.",
+"n": 70
+},
+{
+"q": "In the past, what were the ekonting's strings made of?",
+"bonne": "Palm roots",
+"fausses": [
+"Horsehair",
+"Copper wire",
+"Braided hair"
+],
+"info": "Today, nylon fishing line is used.",
+"n": 71
+},
+{
+"q": "According to a Jola proverb, however long a stick stays in the river, what can it never become?",
+"bonne": "A crocodile",
+"fausses": [
+"A fish",
+"A canoe",
+"A tree"
+],
+"info": "Another proverb says: if the dog is not at home, he does not bark.",
+"n": 72
+},
+{
+"q": "In Jola dances described in the 1960s, what does a girl throw at the feet of the boy she likes?",
+"bonne": "Her kerchief",
+"fausses": [
+"Her sandal",
+"A flower",
+"A grain of rice"
+],
+"info": "If he wants to see her again, he keeps it.",
+"n": 73
 }
 ]
 },
