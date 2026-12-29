@@ -18587,7 +18587,7 @@
     {
      "n": 9,
      "niveau": "Facile",
-     "q": "Le masque baga « banda » a la mâchoire de quel animal ?",
+     "q": "Le masque « banda », connu des Bagas et de leurs voisins nalous, a la mâchoire de quel animal ?",
      "bonne": "Le crocodile",
      "fausses": [
       "Le singe",
@@ -18725,12 +18725,13 @@
      ],
      "info": "Elle s'animait au moment des récoltes de riz.",
      "source": "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/baga",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 19,
      "niveau": "Rare",
-     "q": "À quoi sert l'« elek », une sculpture des Bagas ?",
+     "q": "À quoi sert l'« elek », un objet sacré des Bagas ?",
      "bonne": "À protéger la famille",
      "fausses": [
       "À piler le riz",
@@ -18873,7 +18874,8 @@
      ],
      "info": "Leurs marais les ont longtemps protégés des visiteurs.",
      "source": "https://www.metmuseum.org/art/collection/search/310750",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 29,
@@ -18902,6 +18904,364 @@
      "info": "Les deux peuples vivent côte à côte.",
      "source": "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/baga",
      "pas_avec": []
+    },
+    {
+     "n": 31,
+     "niveau": "Moyen",
+     "q": "Chez les Bagas, qui joue du grand tambour appelé « timba » ?",
+     "bonne": "Les hommes seulement",
+     "fausses": [
+      "Les femmes seulement",
+      "Les enfants",
+      "Les invités"
+     ],
+     "info": "Les femmes ont leur propre tambour, plus petit.",
+     "source": [
+      "https://www.metmuseum.org/art/collection/search/503620",
+      "https://www.metmuseum.org/art/collection/search/506808"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 32,
+     "niveau": "Rare",
+     "q": "Quelle peau est tendue sur le tambour « timba » ?",
+     "bonne": "La peau de vache",
+     "fausses": [
+      "La peau de serpent",
+      "La peau de crocodile",
+      "La peau d'antilope"
+     ],
+     "info": "Une corde et des chevilles de bois la tiennent bien tendue.",
+     "source": "https://www.metmuseum.org/art/collection/search/503620",
+     "pas_avec": []
+    },
+    {
+     "n": 33,
+     "niveau": "Facile",
+     "q": "Sur les tambours sculptés des Bagas, qui porte souvent le tambour sur sa tête ?",
+     "bonne": "Une femme",
+     "fausses": [
+      "Un lion",
+      "Un soldat",
+      "Un roi"
+     ],
+     "info": "Elle rappelle le rôle essentiel des femmes dans la société baga.",
+     "source": [
+      "https://www.metmuseum.org/art/collection/search/503620",
+      "https://www.metmuseum.org/art/collection/search/506808"
+     ],
+     "pas_avec": [
+      31
+     ]
+    },
+    {
+     "n": 34,
+     "niveau": "Rare",
+     "q": "Combien de tambours « timba » le grand spécialiste Frederick Lamp connaissait-il dans le monde ?",
+     "bonne": "13",
+     "fausses": [
+      "130",
+      "1 300",
+      "2"
+     ],
+     "info": "C'est l'une des commandes les plus importantes pour un sculpteur baga.",
+     "source": "https://www.metmuseum.org/art/collection/search/503620",
+     "pas_avec": []
+    },
+    {
+     "n": 35,
+     "niveau": "Moyen",
+     "q": "Comment s'appelle le tambour des femmes, chez les Bagas ?",
+     "bonne": "L'a-ndëf",
+     "fausses": [
+      "Le banda",
+      "Le sabar",
+      "La kora"
+     ],
+     "info": "Il est plus petit que le timba, le tambour des hommes.",
+     "source": [
+      "https://www.metmuseum.org/art/collection/search/506808",
+      "https://dia.org/collection/ceremonial-drum/110203"
+     ],
+     "pas_avec": [
+      31
+     ]
+    },
+    {
+     "n": 36,
+     "niveau": "Rare",
+     "q": "Chez les Bagas, qu'est-ce que l'« A-tekan » ?",
+     "bonne": "Une association de femmes",
+     "fausses": [
+      "Un plat de riz",
+      "Une pirogue de guerre",
+      "Un marché de nuit"
+     ],
+     "info": "Elle réunit surtout des mères.",
+     "source": [
+      "https://dia.org/collection/ceremonial-drum/110203",
+      "https://www.metmuseum.org/art/collection/search/506808"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 37,
+     "niveau": "Rare",
+     "q": "Qui décide du dessin des tambours des femmes bagas ?",
+     "bonne": "Les femmes",
+     "fausses": [
+      "Les sculpteurs",
+      "Les marchands",
+      "Les chasseurs"
+     ],
+     "info": "Des hommes les sculptent, mais ce sont elles qui commandent.",
+     "source": "https://dia.org/collection/ceremonial-drum/110203",
+     "pas_avec": []
+    },
+    {
+     "n": 38,
+     "niveau": "Rare",
+     "q": "Un tambour de femmes baga est gardé au musée de Detroit. Quelles cornes y voit-on ?",
+     "bonne": "Des cornes de taureau",
+     "fausses": [
+      "Des cornes de bélier",
+      "Des cornes de girafe",
+      "Des cornes de gazelle"
+     ],
+     "info": "Le décor de ce tambour rend hommage aux femmes.",
+     "source": "https://dia.org/collection/ceremonial-drum/110203",
+     "pas_avec": []
+    },
+    {
+     "n": 39,
+     "niveau": "Moyen",
+     "q": "À quelle fête de leurs filles les femmes de l'A-tekan jouent-elles du tambour ?",
+     "bonne": "Leur mariage",
+     "fausses": [
+      "Leur baptême",
+      "Leur premier marché",
+      "Leur anniversaire"
+     ],
+     "info": "Elles jouent aussi aux funérailles des membres du groupe.",
+     "source": "https://dia.org/collection/ceremonial-drum/110203",
+     "pas_avec": [
+      36
+     ]
+    },
+    {
+     "n": 40,
+     "niveau": "Rare",
+     "q": "Combien de temps durent les cérémonies d'initiation où jouent les femmes de l'A-tekan ?",
+     "bonne": "Une semaine",
+     "fausses": [
+      "Une heure",
+      "Un an",
+      "Trois mois"
+     ],
+     "info": "Elles ont lieu chaque année.",
+     "source": "https://dia.org/collection/ceremonial-drum/110203",
+     "pas_avec": [
+      36
+     ]
+    },
+    {
+     "n": 41,
+     "niveau": "Facile",
+     "q": "À quoi ressemble la coiffe de danse baga « a-Bil-ña-Tshol » ?",
+     "bonne": "À une pirogue",
+     "fausses": [
+      "À une maison",
+      "À une étoile",
+      "À un poisson"
+     ],
+     "info": "Les Bagas vivent entre la mer et les rivières.",
+     "source": "https://www.metmuseum.org/art/collection/search/312270",
+     "pas_avec": []
+    },
+    {
+     "n": 42,
+     "niveau": "Rare",
+     "q": "Quelle est la longueur de la coiffe-pirogue des Bagas gardée à New York ?",
+     "bonne": "Plus de 2 mètres",
+     "fausses": [
+      "20 centimètres",
+      "50 centimètres",
+      "Plus de 10 mètres"
+     ],
+     "info": "Le danseur la portait à plat sur sa tête.",
+     "source": "https://www.metmuseum.org/art/collection/search/312270",
+     "pas_avec": [
+      41
+     ]
+    },
+    {
+     "n": 43,
+     "niveau": "Rare",
+     "q": "Que semble faire le danseur qui porte la coiffe en forme de pirogue ?",
+     "bonne": "Flotter sur l'eau",
+     "fausses": [
+      "Voler dans le ciel",
+      "Labourer un champ",
+      "Grimper à un arbre"
+     ],
+     "info": "Ses gestes imitent un bateau qui avance.",
+     "source": "https://www.metmuseum.org/art/collection/search/312270",
+     "pas_avec": [
+      41,
+      42
+     ]
+    },
+    {
+     "n": 44,
+     "niveau": "Moyen",
+     "q": "La sculpture baga « a-Tshol » mélange l'être humain et quel animal ?",
+     "bonne": "L'oiseau",
+     "fausses": [
+      "Le lion",
+      "L'éléphant",
+      "Le singe"
+     ],
+     "info": "Elle a un visage humain et un long bec.",
+     "source": [
+      "https://www.metmuseum.org/art/collection/search/310744",
+      "https://artgallery.yale.edu/collections/objects/142742"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 45,
+     "niveau": "Moyen",
+     "q": "Que veut dire « a-Tshol » en langue baga ?",
+     "bonne": "Médecine",
+     "fausses": [
+      "Guerre",
+      "Océan",
+      "Mariage"
+     ],
+     "info": "Ce mot désigne tout ce qui peut guérir ou protéger.",
+     "source": [
+      "https://artgallery.yale.edu/collections/objects/142742",
+      "https://vmfa.museum/wp-subsite/?p=374395"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 46,
+     "niveau": "Facile",
+     "q": "Chez les Bagas, qui gardait la sculpture sacrée « a-Tshol » ?",
+     "bonne": "Un ancien de la famille",
+     "fausses": [
+      "Le plus jeune enfant",
+      "Un marchand de passage",
+      "Un soldat"
+     ],
+     "info": "Elle représentait les ancêtres de la famille.",
+     "source": [
+      "https://artgallery.yale.edu/collections/objects/142742",
+      "https://www.metmuseum.org/art/collection/search/310744"
+     ],
+     "pas_avec": [
+      19
+     ]
+    },
+    {
+     "n": 47,
+     "niveau": "Moyen",
+     "q": "Dans l'histoire des Bagas, quel roi régnait sur tout le peuple ?",
+     "bonne": "Aucun, ils n'avaient pas de royaume",
+     "fausses": [
+      "Soumaoro Kanté",
+      "Un roi nommé Nimba",
+      "Soundiata Keïta"
+     ],
+     "info": "Aucun pouvoir central ne réunissait tous les Bagas.",
+     "source": "https://www.metmuseum.org/art/collection/search/503620",
+     "pas_avec": []
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "Chez les Bagas, quel animal de mer représente parfois un esprit féminin ?",
+     "bonne": "La tortue",
+     "fausses": [
+      "La baleine",
+      "Le requin",
+      "Le crabe"
+     ],
+     "info": "Les esprits masculins, eux, sont souvent des serpents ou des oiseaux.",
+     "source": "https://www.metmuseum.org/art/collection/search/503620",
+     "pas_avec": [
+      2
+     ]
+    },
+    {
+     "n": 49,
+     "niveau": "Moyen",
+     "q": "À quel moment de l'année le timba résonnait-il surtout pour les ancêtres ?",
+     "bonne": "Après les récoltes",
+     "fausses": [
+      "Avant les semailles",
+      "Pendant la sécheresse",
+      "Au nouvel an"
+     ],
+     "info": "On en jouait aussi aux mariages et aux funérailles des anciens.",
+     "source": "https://www.metmuseum.org/art/collection/search/503620",
+     "pas_avec": [
+      31,
+      39
+     ]
+    },
+    {
+     "n": 50,
+     "niveau": "Facile",
+     "q": "Que transportent traditionnellement les femmes bagas sur leur tête ?",
+     "bonne": "De l'eau et du riz",
+     "fausses": [
+      "Des troncs d'arbres",
+      "Des filets de pêche",
+      "Des tambours"
+     ],
+     "info": "L'eau va dans de grands pots en terre, le riz dans des paniers.",
+     "source": [
+      "https://www.metmuseum.org/art/collection/search/503620",
+      "https://music.si.edu/node/1402"
+     ],
+     "pas_avec": [
+      13
+     ]
+    },
+    {
+     "n": 51,
+     "niveau": "Rare",
+     "q": "Selon les Bagas, où pouvait voyager l'être représenté par la sculpture « a-Tshol » ?",
+     "bonne": "Dans l'eau, dans l'air et sur terre",
+     "fausses": [
+      "Seulement sous la terre",
+      "Seulement la nuit",
+      "Seulement sur la lune"
+     ],
+     "info": "Il est à la fois humain et oiseau.",
+     "source": "https://artgallery.yale.edu/collections/objects/142742",
+     "pas_avec": [
+      44
+     ]
+    },
+    {
+     "n": 52,
+     "niveau": "Moyen",
+     "q": "Comment se placent les danseuses de l'A-tekan, l'association des femmes bagas ?",
+     "bonne": "En cercle",
+     "fausses": [
+      "En ligne droite",
+      "En triangle",
+      "Dos au village"
+     ],
+     "info": "Un groupe de tambours les accompagne, et souvent des chants.",
+     "source": "https://www.metmuseum.org/art/collection/search/506808",
+     "pas_avec": [
+      36
+     ]
     }
    ]
   },
