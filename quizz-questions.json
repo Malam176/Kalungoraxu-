@@ -15939,11 +15939,11 @@
      "q": "Sur quel métier à tisser les femmes yorubas travaillent-elles par tradition ?",
      "bonne": "Un métier vertical",
      "fausses": [
+      "Un métier horizontal",
       "Un métier rond",
-      "Un métier flottant",
-      "Un métier de pierre"
+      "Un métier à pédales"
      ],
-     "info": "Les hommes utilisent un métier étroit, avec des pédales.",
+     "info": "Les hommes, eux, utilisent un métier horizontal et étroit, avec des pédales.",
      "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
      "pas_avec": []
     },
@@ -16906,7 +16906,7 @@
       "Des plats d'igname",
       "Des chants de berger"
      ],
-     "info": "Autrefois, ils pouvaient aussi régler des disputes.",
+     "info": "Ils peuvent aussi régler des disputes.",
      "source": "https://www.prm.ox.ac.uk/node/3928016",
      "pas_avec": []
     },

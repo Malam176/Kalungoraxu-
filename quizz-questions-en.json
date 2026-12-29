@@ -10352,11 +10352,11 @@
 "q": "Which loom do Yoruba women traditionally use?",
 "bonne": "A vertical loom",
 "fausses": [
+"A horizontal loom",
 "A round loom",
-"A floating loom",
-"A stone loom"
+"A treadle loom"
 ],
-"info": "Men use a narrow treadle loom.",
+"info": "Men use a narrow, horizontal treadle loom.",
 "n": 59
 },
 {
@@ -10966,7 +10966,7 @@
 "Yam dishes",
 "Herders' songs"
 ],
-"info": "They could also settle disputes.",
+"info": "They can also settle disputes.",
 "n": 53
 },
 {
