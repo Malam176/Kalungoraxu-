@@ -1490,7 +1490,7 @@
 "A blacksmith",
 "A stranger"
 ],
-"info": "It is used for a man of mature age.",
+"info": "Handsome young men are called “sukaa'be”.",
 "n": 67
 }
 ]
@@ -4293,7 +4293,7 @@
 "The sand of the arena",
 "The final blow"
 ],
-"info": "The wrestler performs it before the match.",
+"info": "It is performed with teammates.",
 "n": 63
 },
 {
@@ -4341,14 +4341,14 @@
 "n": 67
 },
 {
-"q": "What is the “sotchi” used for among the Wolof?",
-"bonne": "Cleaning teeth",
+"q": "What is the “sotchi” of Wolof women?",
+"bonne": "A toothstick",
 "fausses": [
-"Styling hair",
-"Pounding millet",
-"Spinning cotton"
+"A hair comb",
+"A millet pestle",
+"A cotton spindle"
 ],
-"info": "It is a small wooden stick.",
+"info": "It is taken from aromatic trees.",
 "n": 68
 },
 {
@@ -7607,13 +7607,13 @@
 },
 {
 "q": "In Manjak, what is the “kanjand”?",
-"bonne": "A cloth for funerals",
+"bonne": "A funeral cloth",
 "fausses": [
 "A baby cloth",
 "A dance cloth",
 "A fisherman's cloth"
 ],
-"info": "The word “bëlénj” means the cloth in general.",
+"info": "It is used to wrap the deceased.",
 "n": 76
 },
 {
@@ -7639,7 +7639,7 @@
 "n": 78
 },
 {
-"q": "What does the Manjak weaver's shuttle look like?",
+"q": "In Guinea-Bissau weaving, what does the loom's shuttle look like?",
 "bonne": "A small canoe",
 "fausses": [
 "A spoon",
@@ -7670,6 +7670,17 @@
 ],
 "info": "She widened the cloth strips from 15 to 60 centimetres.",
 "n": 81
+},
+{
+"q": "In a Manjak marriage proposal, which small sewing item is placed in the gift calabash?",
+"bonne": "A needle",
+"fausses": [
+"A button",
+"Scissors",
+"A thimble"
+],
+"info": "Drinks, candles and matches are placed in it too.",
+"n": 82
 }
 ]
 },
@@ -11745,13 +11756,13 @@
 },
 {
 "q": "What is the “buibui” of Swahili women?",
-"bonne": "A long black cloak with a veil",
+"bonne": "A long black cloak",
 "fausses": [
 "A silver bracelet",
 "A braided hairstyle",
 "A market basket"
 ],
-"info": "It reaches down to the floor.",
+"info": "It reaches the floor and has a veil.",
 "n": 52
 },
 {
@@ -11789,13 +11800,13 @@
 },
 {
 "q": "What is the “siwa” of the old Swahili leaders?",
-"bonne": "A large ceremonial horn",
+"bonne": "A large horn",
 "fausses": [
 "A gold crown",
 "A royal boat",
 "A curved sword"
 ],
-"info": "The one from Pate is over two metres long and includes two elephant tusks.",
+"info": "It was used at ceremonies. The one from Pate is over two metres long.",
 "n": 56
 },
 {

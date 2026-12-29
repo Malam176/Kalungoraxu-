@@ -1118,7 +1118,9 @@
      ],
      "info": "Et deux dinars quand le sel ressortait du pays, selon al-Bakri.",
      "source": "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_ghana",
-     "pas_avec": []
+     "pas_avec": [
+      35
+     ]
     },
     {
      "n": 66,
@@ -2334,7 +2336,7 @@
       "Un forgeron",
       "Un étranger"
      ],
-     "info": "C'est un mot de respect pour un homme d'âge mûr.",
+     "info": "Les beaux jeunes hommes, eux, sont appelés « sukaa'be ».",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/fulani-0",
      "pas_avec": []
     }
@@ -6672,9 +6674,11 @@
       "Le sable de l'arène",
       "Le coup final"
      ],
-     "info": "Le lutteur la fait avant de se battre.",
+     "info": "Elle se fait avec les coéquipiers.",
      "source": "https://core.ac.uk/download/213639038.pdf",
-     "pas_avec": []
+     "pas_avec": [
+      62
+     ]
     },
     {
      "n": 64,
@@ -6735,14 +6739,14 @@
     {
      "n": 68,
      "niveau": "Rare",
-     "q": "À quoi sert le « sotchi » chez les Wolofs ?",
-     "bonne": "À se nettoyer les dents",
+     "q": "Qu'est-ce que le « sotchi » des femmes wolofs ?",
+     "bonne": "Un bâtonnet pour les dents",
      "fausses": [
-      "À coiffer les cheveux",
-      "À piler le mil",
-      "À filer le coton"
+      "Un peigne pour les cheveux",
+      "Un pilon pour le mil",
+      "Un fuseau pour le coton"
      ],
-     "info": "C'est un petit bâton de bois.",
+     "info": "On le choisit sur des arbres parfumés.",
      "source": "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1990_13.pdf",
      "pas_avec": []
     },
@@ -6757,7 +6761,10 @@
       "L'une est grande, l'autre petite"
      ],
      "info": "Leurs noms le disent : Coumba Am Ndey et Coumba Amoul Ndey.",
-     "source": "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1990_13.pdf",
+     "source": [
+      "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1990_13.pdf",
+      "https://aflit.arts.uwa.edu.au/AMINAgueye14.html"
+     ],
      "pas_avec": []
     },
     {
@@ -12882,19 +12889,21 @@
      ],
      "info": "Elles les achètent peu à peu, et ils serviront aussi aux funérailles.",
      "source": "https://repositorio.unilab.edu.br/jspui/bitstream/123456789/717/1/2016_mono_tjalo.pdf",
-     "pas_avec": []
+     "pas_avec": [
+      74
+     ]
     },
     {
      "n": 76,
      "niveau": "Rare",
      "q": "En langue manjak, qu'est-ce que le « kanjand » ?",
-     "bonne": "Un pagne pour les funérailles",
+     "bonne": "Un pagne funéraire",
      "fausses": [
       "Un pagne de bébé",
       "Un pagne de danse",
       "Un pagne de pêcheur"
      ],
-     "info": "Le mot « bëlénj », lui, désigne le tissu en général.",
+     "info": "Il sert à envelopper le défunt.",
      "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
      "pas_avec": [
       77
@@ -12933,7 +12942,7 @@
     {
      "n": 79,
      "niveau": "Rare",
-     "q": "À quoi ressemble la navette du tisserand manjak ?",
+     "q": "Dans le tissage de Guinée-Bissau, à quoi ressemble la navette du métier ?",
      "bonne": "À une petite pirogue",
      "fausses": [
       "À une cuillère",
@@ -12956,7 +12965,8 @@
      ],
      "info": "Il peut avoir dix ou douze bandes, contre six d'habitude.",
      "source": "https://repositorio.unilab.edu.br/jspui/bitstream/123456789/717/1/2016_mono_tjalo.pdf",
-     "pas_avec": []
+     "pas_avec": [],
+     "retiree": true
     },
     {
      "n": 81,
@@ -12972,6 +12982,22 @@
      "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
      "pas_avec": [
       42
+     ]
+    },
+    {
+     "n": 82,
+     "niveau": "Rare",
+     "q": "Lors d'une demande en mariage manjak, quel petit objet de couture met-on dans la calebasse des cadeaux ?",
+     "bonne": "Une aiguille",
+     "fausses": [
+      "Un bouton",
+      "Des ciseaux",
+      "Un dé à coudre"
+     ],
+     "info": "On y met aussi des boissons, des bougies et des allumettes.",
+     "source": "https://repositorio.unilab.edu.br/jspui/bitstream/123456789/717/1/2016_mono_tjalo.pdf",
+     "pas_avec": [
+      74
      ]
     }
    ]
@@ -18338,13 +18364,13 @@
      "n": 52,
      "niveau": "Moyen",
      "q": "Qu'est-ce que le « buibui » des femmes swahilies ?",
-     "bonne": "Un long manteau noir avec un voile",
+     "bonne": "Un long manteau noir",
      "fausses": [
       "Un bracelet d'argent",
       "Une coiffure tressée",
       "Un panier de marché"
      ],
-     "info": "Il descend jusqu'au sol.",
+     "info": "Il descend jusqu'au sol et a un voile.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/swahili-0",
      "pas_avec": []
     },
@@ -18400,13 +18426,13 @@
      "n": 56,
      "niveau": "Rare",
      "q": "Qu'est-ce que la « siwa » des anciens chefs swahilis ?",
-     "bonne": "Une grande corne de cérémonie",
+     "bonne": "Une grande corne",
      "fausses": [
       "Une couronne d'or",
       "Une barque royale",
       "Une épée courbe"
      ],
-     "info": "Celle de Pate mesure plus de deux mètres et contient deux défenses d'éléphant.",
+     "info": "On en jouait lors des cérémonies. Celle de Pate mesure plus de deux mètres.",
      "source": "https://artsandculture.google.com/story/VAXxT9gGdDdwKQ",
      "pas_avec": []
     },
