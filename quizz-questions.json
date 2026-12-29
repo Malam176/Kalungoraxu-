@@ -21911,6 +21911,153 @@
      "pas_avec": [
       36
      ]
+    },
+    {
+     "n": 53,
+     "niveau": "Facile",
+     "q": "Où le danseur porte-t-il le grand masque « banda » des Bagas ?",
+     "bonne": "Sur la tête",
+     "fausses": [
+      "Sur le dos",
+      "Autour de la taille",
+      "Dans la main gauche"
+     ],
+     "info": "Le masque est posé à plat. Une jupe de fibres cache le corps du danseur.",
+     "source": "https://www.brooklynmuseum.org/objects/2984",
+     "pas_avec": []
+    },
+    {
+     "n": 54,
+     "niveau": "Moyen",
+     "q": "Chez les Bagas, que représente la coiffe de danse « zigiren-wöndë » ?",
+     "bonne": "Une jeune mariée",
+     "fausses": [
+      "Une vieille reine",
+      "Un guerrier",
+      "Un pêcheur"
+     ],
+     "info": "De jeunes hommes la faisaient danser.",
+     "source": "https://www.metmuseum.org/art/collection/search/312437",
+     "pas_avec": []
+    },
+    {
+     "n": 55,
+     "niveau": "Moyen",
+     "q": "En 1985, sur quel objet la Guinée a-t-elle mis l'image du masque « banda » ?",
+     "bonne": "Un billet de banque",
+     "fausses": [
+      "Un maillot de football",
+      "Un passeport",
+      "Une boîte d'allumettes"
+     ],
+     "info": "C'était le billet de 50 francs guinéens.",
+     "source": "https://www.brooklynmuseum.org/objects/2984",
+     "pas_avec": []
+    },
+    {
+     "n": 56,
+     "niveau": "Moyen",
+     "q": "Que montrent souvent les deux petits traits sculptés sous les joues du masque Nimba ?",
+     "bonne": "Qu'elle est baga",
+     "fausses": [
+      "Qu'elle est en deuil",
+      "Son âge",
+      "Le nom du sculpteur"
+     ],
+     "info": "C'est la marque de ce peuple.",
+     "source": "https://www.metmuseum.org/art/collection/search/312189",
+     "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Moyen",
+     "q": "Pour des anciens bagas, Nimba n'est pas un esprit. Qu'est-ce que c'est ?",
+     "bonne": "Une idée",
+     "fausses": [
+      "Un animal",
+      "Une étoile",
+      "Une reine"
+     ],
+     "info": "Ce sont les ancêtres qui l'ont créée. Elle montre la mère idéale.",
+     "source": [
+      "https://www.metmuseum.org/art/collection/search/312189",
+      "https://mavcor.yale.edu/sites/default/files/article_pdf/lamp_frederick_john_pdf.pdf"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 58,
+     "niveau": "Moyen",
+     "q": "Quel animal le danseur du masque « banda » imite-t-il en tapant du pied ?",
+     "bonne": "Le taureau",
+     "fausses": [
+      "Le singe",
+      "La tortue",
+      "Le crabe"
+     ],
+     "info": "Il imite aussi des oiseaux et des serpents.",
+     "source": "https://www.metmuseum.org/art/collection/search/310750",
+     "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Moyen",
+     "q": "De quel peuple voisin la langue des Bagas est-elle très proche ?",
+     "bonne": "Les Temnés",
+     "fausses": [
+      "Les Peuls",
+      "Les Malinkés",
+      "Les Wolofs"
+     ],
+     "info": "Les Temnés vivent surtout en Sierra Leone, le pays voisin.",
+     "source": "https://mavcor.yale.edu/sites/default/files/article_pdf/lamp_frederick_john_pdf.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 60,
+     "niveau": "Rare",
+     "q": "Une femme est sculptée sur un tambour baga du Smithsonian. De quoi sont faits les hochets de ses chevilles ?",
+     "bonne": "De graines",
+     "fausses": [
+      "De coquillages",
+      "D'os",
+      "De verre"
+     ],
+     "info": "Elle est habillée en mariée, avec des colliers et des clochettes.",
+     "source": "https://music.si.edu/node/1402",
+     "pas_avec": [
+      33
+     ]
+    },
+    {
+     "n": 61,
+     "niveau": "Rare",
+     "q": "Avec les tambours, quel instrument en fer accompagnait la danse « zigiren-wöndë » ?",
+     "bonne": "Le gong",
+     "fausses": [
+      "La trompette",
+      "La harpe",
+      "La flûte"
+     ],
+     "info": "Le danseur se balançait, puis courait en cercle.",
+     "source": "https://www.metmuseum.org/art/collection/search/312437",
+     "pas_avec": [
+      54
+     ]
+    },
+    {
+     "n": 62,
+     "niveau": "Rare",
+     "q": "Selon la plupart des anciens bagas, où leur peuple a-t-il créé le masque Nimba ?",
+     "bonne": "Sur la côte",
+     "fausses": [
+      "Dans les montagnes",
+      "Dans le désert",
+      "Sur un grand fleuve"
+     ],
+     "info": "Ils l'auraient créé une fois installés près de la mer.",
+     "source": "https://www.metmuseum.org/art/collection/search/312189",
+     "pas_avec": []
     }
    ]
   },
@@ -22694,6 +22841,152 @@
       "https://d-nb.info/1249927846/34"
      ],
      "pas_avec": []
+    },
+    {
+     "n": 51,
+     "niveau": "Facile",
+     "q": "Que veut dire « inuwali » en soussou ?",
+     "bonne": "Merci",
+     "fausses": [
+      "Bonne nuit",
+      "Pardon",
+      "Au secours"
+     ],
+     "info": "« Awayire », lui, veut dire « d'accord ».",
+     "source": "https://www.ethnorema.it/wp-content/uploads/3-03-Willits.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 52,
+     "niveau": "Moyen",
+     "q": "Vers 1725, quel peuple a chassé les Soussous du Fouta-Djalon ?",
+     "bonne": "Les Peuls",
+     "fausses": [
+      "Les Bagas",
+      "Les Wolofs",
+      "Les Haoussas"
+     ],
+     "info": "Les Soussous sont alors partis vers la côte.",
+     "source": "https://www.universalis.fr/encyclopedie/soussou-susu/",
+     "pas_avec": [
+      5
+     ]
+    },
+    {
+     "n": 53,
+     "niveau": "Moyen",
+     "q": "Avec quelles feuilles fait-on la sauce soussoue « yoka burexe » ?",
+     "bonne": "Des feuilles de manioc",
+     "fausses": [
+      "Des feuilles de bananier",
+      "Des feuilles de menthe",
+      "Des feuilles de tabac"
+     ],
+     "info": "« Kansi borè », c'est la sauce d'arachide.",
+     "source": "https://www.yojik.eu/languages/PeaceCorps/Susu/susu-language-course.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 54,
+     "niveau": "Moyen",
+     "q": "Quelle fête les Soussous appellent-ils « Donkin Sali » ?",
+     "bonne": "La Tabaski",
+     "fausses": [
+      "Le Nouvel An",
+      "La fête des récoltes",
+      "La fête du Travail"
+     ],
+     "info": "C'est la fête musulmane du sacrifice.",
+     "source": "https://www.ethnorema.it/wp-content/uploads/3-03-Willits.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 55,
+     "niveau": "Moyen",
+     "q": "Chez les Soussous, qu'est-ce que le « sangbai » ?",
+     "bonne": "Un tambour",
+     "fausses": [
+      "Une flûte",
+      "Une harpe",
+      "Une trompette"
+     ],
+     "info": "On en joue avec les mains, sans baguettes.",
+     "source": "https://sierraleoneheritage.org/id/634",
+     "pas_avec": []
+    },
+    {
+     "n": 56,
+     "niveau": "Rare",
+     "q": "En soussou, quel vêtement appelle-t-on « guba » ?",
+     "bonne": "Un grand boubou",
+     "fausses": [
+      "Un petit bonnet",
+      "Une ceinture",
+      "Un pantalon court"
+     ],
+     "info": "Un pantalon se dit « wantanyi ».",
+     "source": "https://www.yojik.eu/languages/PeaceCorps/Susu/susu-language-course.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Rare",
+     "q": "Que veut dire « bandé » en soussou ?",
+     "bonne": "Du riz cuit",
+     "fausses": [
+      "Du lait frais",
+      "De l'eau salée",
+      "Du pain chaud"
+     ],
+     "info": "« Malé » veut dire riz.",
+     "source": "https://www.yojik.eu/languages/PeaceCorps/Susu/susu-language-course.pdf",
+     "pas_avec": [
+      34
+     ]
+    },
+    {
+     "n": 58,
+     "niveau": "Rare",
+     "q": "Que veut dire « tanun » en soussou ?",
+     "bonne": "Grand-père",
+     "fausses": [
+      "Petit frère",
+      "Voisin",
+      "Chef"
+     ],
+     "info": "La grand-mère, c'est « mama ».",
+     "source": "https://www.yojik.eu/languages/PeaceCorps/Susu/susu-language-course.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Rare",
+     "q": "En soussou, qu'est-ce que le « kofi kuye », un outil des champs de riz ?",
+     "bonne": "Une longue pelle",
+     "fausses": [
+      "Un petit couteau",
+      "Un panier rond",
+      "Une corde épaisse"
+     ],
+     "info": "Des jeunes hommes s'en servaient pour montrer leur force. Elle pouvait mesurer 2 mètres.",
+     "source": "https://www.cambridge.org/core/journals/journal-of-african-history/article/untangling-the-many-roots-of-west-african-mangrove-rice-farming-rice-technology-in-the-rio-nunez-region-earliest-times-to-c-18001/BB1FFCB82BAABCCFC6CA12E457D2BF41",
+     "pas_avec": [
+      34
+     ]
+    },
+    {
+     "n": 60,
+     "niveau": "Rare",
+     "q": "En soussou, qui appelle-t-on « tara » dans la famille ?",
+     "bonne": "Un frère ou une sœur plus âgé",
+     "fausses": [
+      "Un cousin éloigné",
+      "Un bébé qui vient de naître",
+      "Un oncle maternel"
+     ],
+     "info": "Le petit frère ou la petite sœur s'appelle « xunya ».",
+     "source": "https://www.yojik.eu/languages/PeaceCorps/Susu/susu-language-course.pdf",
+     "pas_avec": []
     }
    ]
   },
@@ -23455,7 +23748,7 @@
     },
     {
      "n": 50,
-     "niveau": "Facile",
+     "niveau": "Moyen",
      "q": "Traditionnellement, dans quoi les paysans dogons apportent-ils l'eau à leurs champs ?",
      "bonne": "Dans des pots en terre",
      "fausses": [
@@ -23466,6 +23759,150 @@
      "info": "On les appelle des canaris.",
      "source": "https://www.clio.fr/BIBLIOTHEQUE/pdf/pdf_les_dogons_culte_des_ancetres_et_danses_des_masques.pdf",
      "pas_avec": []
+    },
+    {
+     "n": 51,
+     "niveau": "Moyen",
+     "q": "Selon une explication, que représente la barre du haut du masque dogon « kanaga » ?",
+     "bonne": "Le ciel",
+     "fausses": [
+      "Le fleuve",
+      "La nuit",
+      "Le village"
+     ],
+     "info": "La barre du bas représente la terre.",
+     "source": "https://www.metmuseum.org/art/collection/search/315061",
+     "pas_avec": []
+    },
+    {
+     "n": 52,
+     "niveau": "Moyen",
+     "q": "Chez les Dogons, qui sculpte les masques en bois ?",
+     "bonne": "Les forgerons",
+     "fausses": [
+      "Les tisserands",
+      "Les potières",
+      "Les bergers"
+     ],
+     "info": "Ils travaillent le métal et le bois.",
+     "source": "https://emuseum.cornell.edu/objects/10106/kanaga-mask",
+     "pas_avec": [
+      37
+     ]
+    },
+    {
+     "n": 53,
+     "niveau": "Moyen",
+     "q": "Que veut dire « imina » en dogon ?",
+     "bonne": "Masque",
+     "fausses": [
+      "Grenier",
+      "Falaise",
+      "Tambour"
+     ],
+     "info": "Le mot désigne aussi le costume et la danse.",
+     "source": "https://www.metmuseum.org/art/collection/search/315060",
+     "pas_avec": []
+    },
+    {
+     "n": 54,
+     "niveau": "Moyen",
+     "q": "Selon la règle dogon, que ne peut-on jamais vendre ?",
+     "bonne": "Une maison",
+     "fausses": [
+      "Un mouton",
+      "Un panier",
+      "Un sac d'oignons"
+     ],
+     "info": "Les biens d'un homme vont en général à son fils aîné.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 55,
+     "niveau": "Rare",
+     "q": "Chez les Dogons, que désigne « ta i », une partie de la serrure en bois ?",
+     "bonne": "La clé",
+     "fausses": [
+      "La poignée",
+      "Le toit",
+      "Le clou"
+     ],
+     "info": "Ses pointes de métal soulèvent celles de la serrure.",
+     "source": "https://emuseum.cornell.edu/objects/17237/lock-and-latch",
+     "pas_avec": []
+    },
+    {
+     "n": 56,
+     "niveau": "Rare",
+     "q": "Dans un mythe dogon, en quel animal Nommo s'est-il changé pour amener les ancêtres sur terre ?",
+     "bonne": "En cheval",
+     "fausses": [
+      "En lion",
+      "En tortue",
+      "En aigle"
+     ],
+     "info": "Il portait une arche avec les huit premiers ancêtres.",
+     "source": "https://www.metmuseum.org/art/collection/search/312171",
+     "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Rare",
+     "q": "Chez les Dogons, qui sont les « kumogu » ?",
+     "bonne": "Des voyants",
+     "fausses": [
+      "Des tisserands",
+      "Des bergers",
+      "Des marchands"
+     ],
+     "info": "Les guérisseurs s'appellent « dyodyonune ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 58,
+     "niveau": "Rare",
+     "q": "Pendant le Sigui, à quoi sert le « dolaba », le bâton des Dogons ?",
+     "bonne": "À s'asseoir",
+     "fausses": [
+      "À creuser un puits",
+      "À allumer le feu",
+      "À appeler la pluie"
+     ],
+     "info": "En forme de T, c'est à la fois une canne et un tabouret.",
+     "source": "https://www.metmuseum.org/art/collection/search/310053",
+     "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Rare",
+     "q": "Dans la tradition dogon, jusqu'à quel moment la jeune mariée vit-elle chez ses parents ?",
+     "bonne": "La naissance du premier enfant",
+     "fausses": [
+      "La fin de la première récolte",
+      "Le prochain Sigui",
+      "La construction d'un nouveau grenier"
+     ],
+     "info": "Ensuite, le couple vit dans le village du mari.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 60,
+     "niveau": "Rare",
+     "q": "Quelle huile les Dogons mettent-ils sur le bois d'un masque pour qu'il ne sèche pas ?",
+     "bonne": "L'huile de sésame",
+     "fausses": [
+      "L'huile de palme",
+      "L'huile d'olive",
+      "L'huile de poisson"
+     ],
+     "info": "Le masque est taillé dans un seul morceau de bois.",
+     "source": "https://emuseum.cornell.edu/objects/10106/kanaga-mask",
+     "pas_avec": [
+      37
+     ]
     }
    ]
   }
