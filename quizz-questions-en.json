@@ -12219,7 +12219,7 @@
 "Judges",
 "Poets"
 ],
-"info": "Their gaze is feared.",
+"info": "This is a belief. It has mostly targeted craftspeople, such as blacksmiths and potters.",
 "n": 44
 },
 {
@@ -12293,8 +12293,8 @@
 "bonne": "Barley",
 "fausses": [
 "Rice",
-"Maize",
-"Wheat"
+"Oats",
+"Rye"
 ],
 "info": "It is a mild beer. Tej is made with honey.",
 "n": 51

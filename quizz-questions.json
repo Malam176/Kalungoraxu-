@@ -18851,10 +18851,11 @@
       "Des juges",
       "Des poètes"
      ],
-     "info": "On craint leur regard.",
+     "info": "C'est une croyance. Elle a surtout visé des artisans, comme les forgerons et les potiers.",
      "source": [
       "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara-0",
-      "https://ehrafworldcultures.yale.edu/cultures/mp05/documents/021"
+      "https://ehrafworldcultures.yale.edu/cultures/mp05/documents/021",
+      "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara"
      ],
      "pas_avec": []
     },
@@ -18963,8 +18964,8 @@
      "bonne": "L'orge",
      "fausses": [
       "Le riz",
-      "Le maïs",
-      "Le blé"
+      "L'avoine",
+      "Le seigle"
      ],
      "info": "C'est une bière légère. Le tej, lui, est fait avec du miel.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
@@ -19052,7 +19053,7 @@
       "L'éléphant",
       "Le serpent"
      ],
-     "info": "Il rôde la nuit.",
+     "info": "Elle rôde la nuit.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
      "pas_avec": []
     },
