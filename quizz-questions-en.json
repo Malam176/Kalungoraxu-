@@ -13146,7 +13146,7 @@
 "Gabon",
 "Kenya"
 ],
-"info": "There were more than 100,000 of them in 1995.",
+"info": "Most Dogon live in Mali.",
 "n": 24
 },
 {
@@ -13214,6 +13214,226 @@
 ],
 "info": "They also spin cotton.",
 "n": 30
+},
+{
+"q": "When is the next Sigui, the great Dogon festival, due to begin?",
+"bonne": "Around 2027 or 2028",
+"fausses": [
+"Around 2035",
+"Around 2050",
+"Around 2100"
+],
+"info": "It returns every 60 years. Depending on the source, you read 2027 or 2028.",
+"n": 31
+},
+{
+"q": "What does the Sigui festival commemorate among the Dogon?",
+"bonne": "The arrival of death among humans",
+"fausses": [
+"A victory in war",
+"The first rain",
+"The independence of Mali"
+],
+"info": "It also recalls the moment when humans received speech.",
+"n": 32
+},
+{
+"q": "What does “satimbe”, the name of a Dogon mask, mean?",
+"bonne": "Sister on the head",
+"fausses": [
+"King of the rain",
+"Great snake",
+"House of the elders"
+],
+"info": "A carved figure stands on top.",
+"n": 33
+},
+{
+"q": "What can be seen on top of the Dogon “satimbe” mask?",
+"bonne": "A woman",
+"fausses": [
+"A crocodile",
+"A sun",
+"A drum"
+],
+"info": "She recalls the role of women in the history of masks.",
+"n": 34
+},
+{
+"q": "Among the Dogon, who is the “Yasigine”?",
+"bonne": "The woman admitted to the mask society",
+"fausses": [
+"The keeper of the market",
+"The mother of the Hogon",
+"The goddess of the onion"
+],
+"info": "By tradition, other women do not go near the masks.",
+"n": 35
+},
+{
+"q": "According to a Dogon myth, who found and wore the first mask?",
+"bonne": "A woman",
+"fausses": [
+"A blacksmith",
+"A hunter",
+"A child"
+],
+"info": "In the same story, her husband stole it from her.",
+"n": 36
+},
+{
+"q": "What is the main material of the Dogon “satimbe” mask?",
+"bonne": "Wood",
+"fausses": [
+"Straw",
+"Clay",
+"Iron"
+],
+"info": "Leather or fibres are sometimes added.",
+"n": 37
+},
+{
+"q": "Among the Dogon, what is “sigi so”?",
+"bonne": "A secret language",
+"fausses": [
+"A millet dish",
+"A garment",
+"A canoe"
+],
+"info": "The men of the mask society use it.",
+"n": 38
+},
+{
+"q": "In Dogon beliefs, which element is the spirit Nommo linked to?",
+"bonne": "Water",
+"fausses": [
+"Fire",
+"Snow",
+"Wind"
+],
+"info": "He is the child of Amma, the creator god.",
+"n": 39
+},
+{
+"q": "Traditionally, who does the weaving among the Dogon?",
+"bonne": "Men",
+"fausses": [
+"Women",
+"Children",
+"The Bozo"
+],
+"info": "Women, for their part, spin the cotton.",
+"n": 40
+},
+{
+"q": "For the Dogon, what does owning livestock mainly show?",
+"bonne": "Wealth",
+"fausses": [
+"Sadness",
+"Age",
+"The number of children"
+],
+"info": "It is also a sign of prestige.",
+"n": 41
+},
+{
+"q": "What do Dogon villages gather around to form a “canton”?",
+"bonne": "A water point",
+"fausses": [
+"An airport",
+"A gold mine",
+"A harbour"
+],
+"info": "On average, a village has about 160 inhabitants.",
+"n": 42
+},
+{
+"q": "Just before what does the sowing festival begin among the Dogon?",
+"bonne": "The rainy season",
+"fausses": [
+"The onion harvest",
+"The new year",
+"The market"
+],
+"info": "It begins in April or May.",
+"n": 43
+},
+{
+"q": "How many days does the traditional Dogon week have?",
+"bonne": "5 days",
+"fausses": [
+"7 days",
+"10 days",
+"12 days"
+],
+"info": "The market is held in each village in turn.",
+"n": 44
+},
+{
+"q": "What colour is the skirt of the masked dancers described among the Dogon?",
+"bonne": "Red",
+"fausses": [
+"Pink",
+"Purple",
+"Sky blue"
+],
+"info": "It is seen when mourning ends.",
+"n": 45
+},
+{
+"q": "What does the skirt of the masked Dogon dancers represent?",
+"bonne": "The sun",
+"fausses": [
+"The sea",
+"The moon",
+"The forest"
+],
+"info": "The dancers are dressed in red and black.",
+"n": 46
+},
+{
+"q": "Along with drums, which iron instrument accompanies Dogon dances?",
+"bonne": "The bell",
+"fausses": [
+"The trumpet",
+"The guitar",
+"The triangle"
+],
+"info": "The dancers wear masks and colourful skirts.",
+"n": 47
+},
+{
+"q": "How do you get into a Dogon granary?",
+"bonne": "With a ladder",
+"fausses": [
+"Through a tunnel",
+"On a donkey",
+"With a rope"
+],
+"info": "In Dogon, it is called “bilu”.",
+"n": 48
+},
+{
+"q": "In the Dogon creation story, how many children did the first couple have?",
+"bonne": "8",
+"fausses": [
+"2",
+"3",
+"100"
+],
+"info": "It was Amma, the creator god, who made this couple.",
+"n": 49
+},
+{
+"q": "Traditionally, in what do Dogon farmers carry water to their fields?",
+"bonne": "In clay pots",
+"fausses": [
+"In glass bottles",
+"In barrels",
+"In shells"
+],
+"info": "In French they are called “canaris”.",
+"n": 50
 }
 ]
 }

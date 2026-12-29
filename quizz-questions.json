@@ -20402,8 +20402,8 @@
       "Au Gabon",
       "Au Kenya"
      ],
-     "info": "Ils y étaient plus de 100 000 en 1995.",
-     "source": "https://ehrafworldcultures.yale.edu/cultures/fa16/summary",
+     "info": "La plupart des Dogons vivent au Mali.",
+     "source": "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/dogon",
      "pas_avec": [
       1
      ]
@@ -20498,6 +20498,324 @@
      ],
      "info": "Elles filent aussi le coton.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 31,
+     "niveau": "Facile",
+     "q": "Quand doit commencer le prochain Sigui, la grande fête des Dogons ?",
+     "bonne": "Vers 2027 ou 2028",
+     "fausses": [
+      "Vers 2035",
+      "Vers 2050",
+      "Vers 2100"
+     ],
+     "info": "Elle revient tous les 60 ans. Selon les sources, on lit 2027 ou 2028.",
+     "source": [
+      "https://www.clio.fr/BIBLIOTHEQUE/pdf/pdf_les_dogons_culte_des_ancetres_et_danses_des_masques.pdf",
+      "https://prosopo.ephe.psl.eu/node/196"
+     ],
+     "pas_avec": [
+      3,
+      4
+     ]
+    },
+    {
+     "n": 32,
+     "niveau": "Moyen",
+     "q": "Que rappelle la fête du Sigui, chez les Dogons ?",
+     "bonne": "L'arrivée de la mort chez les humains",
+     "fausses": [
+      "Une victoire à la guerre",
+      "La première pluie",
+      "L'indépendance du Mali"
+     ],
+     "info": "Elle rappelle aussi le moment où les humains ont reçu la parole.",
+     "source": [
+      "https://www.clevelandart.org/art/1960.169",
+      "https://prosopo.ephe.psl.eu/node/196"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 33,
+     "niveau": "Rare",
+     "q": "Que veut dire « satimbe », le nom d'un masque dogon ?",
+     "bonne": "Sœur sur la tête",
+     "fausses": [
+      "Roi de la pluie",
+      "Grand serpent",
+      "Maison des anciens"
+     ],
+     "info": "Une silhouette sculptée se dresse au sommet.",
+     "source": [
+      "https://islandora.lib.uiowa.edu/islandora/object/ui:stanley_X1986.521",
+      "https://amum.omeka.net/exhibits/show/energies-of-the-universe--dogo/satimbe"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 34,
+     "niveau": "Moyen",
+     "q": "Que voit-on au sommet du masque dogon « satimbe » ?",
+     "bonne": "Une femme",
+     "fausses": [
+      "Un crocodile",
+      "Un soleil",
+      "Un tambour"
+     ],
+     "info": "Elle rappelle le rôle des femmes dans l'histoire des masques.",
+     "source": [
+      "https://www.clevelandart.org/art/1960.169",
+      "https://noma.org/collection/face-mask-with-articulated-female-figure-satimba/"
+     ],
+     "pas_avec": [
+      33
+     ]
+    },
+    {
+     "n": 35,
+     "niveau": "Rare",
+     "q": "Chez les Dogons, qui est la « Yasigine » ?",
+     "bonne": "La femme admise dans la société des masques",
+     "fausses": [
+      "La gardienne du marché",
+      "La mère du Hogon",
+      "La déesse de l'oignon"
+     ],
+     "info": "Selon la tradition, les autres femmes ne s'approchent pas des masques.",
+     "source": [
+      "https://islandora.lib.uiowa.edu/islandora/object/ui:stanley_X1986.521",
+      "https://noma.org/collection/face-mask-with-articulated-female-figure-satimba/"
+     ],
+     "pas_avec": [
+      34
+     ]
+    },
+    {
+     "n": 36,
+     "niveau": "Moyen",
+     "q": "Selon un mythe dogon, qui a trouvé et porté le premier masque ?",
+     "bonne": "Une femme",
+     "fausses": [
+      "Un forgeron",
+      "Un chasseur",
+      "Un enfant"
+     ],
+     "info": "Toujours selon ce récit, son mari le lui a volé.",
+     "source": "https://noma.org/collection/face-mask-with-articulated-female-figure-satimba/",
+     "pas_avec": [
+      34
+     ]
+    },
+    {
+     "n": 37,
+     "niveau": "Rare",
+     "q": "Quelle est la matière principale du masque dogon « satimbe » ?",
+     "bonne": "Le bois",
+     "fausses": [
+      "La paille",
+      "L'argile",
+      "Le fer"
+     ],
+     "info": "On y ajoute parfois du cuir ou des fibres.",
+     "source": [
+      "https://noma.org/collection/face-mask-with-articulated-female-figure-satimba/",
+      "https://amum.omeka.net/exhibits/show/energies-of-the-universe--dogo/satimbe"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 38,
+     "niveau": "Moyen",
+     "q": "Chez les Dogons, qu'est-ce que le « sigi so » ?",
+     "bonne": "Une langue secrète",
+     "fausses": [
+      "Un plat de mil",
+      "Un vêtement",
+      "Une pirogue"
+     ],
+     "info": "Les hommes de la société des masques l'utilisent.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 39,
+     "niveau": "Facile",
+     "q": "Dans les croyances dogons, à quel élément est lié l'esprit Nommo ?",
+     "bonne": "À l'eau",
+     "fausses": [
+      "Au feu",
+      "À la neige",
+      "Au vent"
+     ],
+     "info": "Il est l'enfant d'Amma, le dieu créateur.",
+     "source": [
+      "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
+      "https://www.clio.fr/BIBLIOTHEQUE/pdf/pdf_les_dogons_culte_des_ancetres_et_danses_des_masques.pdf"
+     ],
+     "pas_avec": [
+      15
+     ]
+    },
+    {
+     "n": 40,
+     "niveau": "Facile",
+     "q": "Traditionnellement, qui tisse, chez les Dogons ?",
+     "bonne": "Les hommes",
+     "fausses": [
+      "Les femmes",
+      "Les enfants",
+      "Les Bozos"
+     ],
+     "info": "Les femmes, elles, filent le coton.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 41,
+     "niveau": "Moyen",
+     "q": "Pour les Dogons, que montre surtout le fait d'avoir du bétail ?",
+     "bonne": "La richesse",
+     "fausses": [
+      "La tristesse",
+      "L'âge",
+      "Le nombre d'enfants"
+     ],
+     "info": "C'est aussi un signe de prestige.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 42,
+     "niveau": "Rare",
+     "q": "Autour de quoi se regroupent des villages dogons pour former un « canton » ?",
+     "bonne": "D'un point d'eau",
+     "fausses": [
+      "D'un aéroport",
+      "D'une mine d'or",
+      "D'un port"
+     ],
+     "info": "En moyenne, un village compte environ 160 habitants.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 43,
+     "niveau": "Moyen",
+     "q": "Juste avant quoi commence la fête des semailles, chez les Dogons ?",
+     "bonne": "La saison des pluies",
+     "fausses": [
+      "La récolte des oignons",
+      "La nouvelle année",
+      "Le marché"
+     ],
+     "info": "Elle commence en avril ou en mai.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dogon",
+     "pas_avec": []
+    },
+    {
+     "n": 44,
+     "niveau": "Moyen",
+     "q": "Combien de jours compte la semaine traditionnelle des Dogons ?",
+     "bonne": "5 jours",
+     "fausses": [
+      "7 jours",
+      "10 jours",
+      "12 jours"
+     ],
+     "info": "Le marché se tient à tour de rôle dans les villages.",
+     "source": "https://www.clio.fr/BIBLIOTHEQUE/pdf/pdf_les_dogons_culte_des_ancetres_et_danses_des_masques.pdf",
+     "pas_avec": [
+      22
+     ]
+    },
+    {
+     "n": 45,
+     "niveau": "Facile",
+     "q": "De quelle couleur est la jupe des danseurs masqués décrite chez les Dogons ?",
+     "bonne": "Rouge",
+     "fausses": [
+      "Rose",
+      "Violette",
+      "Bleu ciel"
+     ],
+     "info": "On la voit lors de la levée du deuil.",
+     "source": "https://www.clio.fr/BIBLIOTHEQUE/pdf/pdf_les_dogons_culte_des_ancetres_et_danses_des_masques.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 46,
+     "niveau": "Rare",
+     "q": "Que représente la jupe des danseurs masqués dogons ?",
+     "bonne": "Le soleil",
+     "fausses": [
+      "La mer",
+      "La lune",
+      "La forêt"
+     ],
+     "info": "Les danseurs sont vêtus de rouge et de noir.",
+     "source": "https://www.clio.fr/BIBLIOTHEQUE/pdf/pdf_les_dogons_culte_des_ancetres_et_danses_des_masques.pdf",
+     "pas_avec": [
+      45
+     ]
+    },
+    {
+     "n": 47,
+     "niveau": "Rare",
+     "q": "Avec les tambours, quel instrument en fer accompagne les danses dogons ?",
+     "bonne": "La cloche",
+     "fausses": [
+      "La trompette",
+      "La guitare",
+      "Le triangle"
+     ],
+     "info": "Les danseurs portent des masques et des jupes colorées.",
+     "source": "https://www.clio.fr/BIBLIOTHEQUE/pdf/pdf_les_dogons_culte_des_ancetres_et_danses_des_masques.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 48,
+     "niveau": "Moyen",
+     "q": "Comment entre-t-on dans un grenier dogon ?",
+     "bonne": "Avec une échelle",
+     "fausses": [
+      "Par un tunnel",
+      "À dos d'âne",
+      "Avec une corde"
+     ],
+     "info": "En dogon, elle s'appelle « bilu ».",
+     "source": "https://www.clio.fr/BIBLIOTHEQUE/pdf/pdf_les_dogons_culte_des_ancetres_et_danses_des_masques.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "Dans le récit dogon de la création, combien d'enfants a eus le premier couple ?",
+     "bonne": "8",
+     "fausses": [
+      "2",
+      "3",
+      "100"
+     ],
+     "info": "C'est Amma, le dieu créateur, qui a façonné ce couple.",
+     "source": "https://www.clio.fr/BIBLIOTHEQUE/pdf/pdf_les_dogons_culte_des_ancetres_et_danses_des_masques.pdf",
+     "pas_avec": [
+      15
+     ]
+    },
+    {
+     "n": 50,
+     "niveau": "Facile",
+     "q": "Traditionnellement, dans quoi les paysans dogons apportent-ils l'eau à leurs champs ?",
+     "bonne": "Dans des pots en terre",
+     "fausses": [
+      "Dans des bouteilles en verre",
+      "Dans des tonneaux",
+      "Dans des coquillages"
+     ],
+     "info": "On les appelle des canaris.",
+     "source": "https://www.clio.fr/BIBLIOTHEQUE/pdf/pdf_les_dogons_culte_des_ancetres_et_danses_des_masques.pdf",
      "pas_avec": []
     }
    ]
