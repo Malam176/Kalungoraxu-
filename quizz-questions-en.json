@@ -5777,7 +5777,7 @@
 "The Fon",
 "The Tuareg"
 ],
-"info": "They also joke with the Tukulor.",
+"info": "They also joke with the Fulani.",
 "n": 10
 },
 {
@@ -5788,7 +5788,7 @@
 "A striped cloth",
 "A small drum"
 ],
-"info": "It is a dish the Serer love.",
+"info": "“Chere” is a Wolof word. In Serer, people say “saañ”.",
 "n": 11
 },
 {
@@ -6030,7 +6030,7 @@
 "Hausa",
 "Zulu"
 ],
-"info": "It has also shared a lot with Wolof.",
+"info": "It is also in close contact with Wolof.",
 "n": 33
 },
 {
@@ -6441,7 +6441,7 @@
 "n": 70
 },
 {
-"q": "During Serer initiation, the “Kalma” is nicknamed “the initiates' mother”. What does he check?",
+"q": "During initiation, in Serer villages such as Sakhor, the “Kalma” is nicknamed “the initiates' mother”. What does he check?",
 "bonne": "The food",
 "fausses": [
 "The drums",
