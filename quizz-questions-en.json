@@ -11842,7 +11842,7 @@
 "n": 8
 },
 {
-"q": "The Baga “banda” mask has the jaw of which animal?",
+"q": "The “banda” mask, known to the Baga and their Nalu neighbours, has the jaw of which animal?",
 "bonne": "The crocodile",
 "fausses": [
 "The monkey",
@@ -11952,7 +11952,7 @@
 "n": 18
 },
 {
-"q": "What is the “elek”, a Baga carving, used for?",
+"q": "What is the “elek”, a sacred object of the Baga, used for?",
 "bonne": "Protecting the family",
 "fausses": [
 "Pounding rice",
@@ -12082,6 +12082,248 @@
 ],
 "info": "The two peoples live side by side.",
 "n": 30
+},
+{
+"q": "Among the Baga, who plays the big drum called “timba”?",
+"bonne": "Only men",
+"fausses": [
+"Only women",
+"Children",
+"Guests"
+],
+"info": "Women have their own, smaller drum.",
+"n": 31
+},
+{
+"q": "What skin is stretched over the “timba” drum?",
+"bonne": "Cowhide",
+"fausses": [
+"Snakeskin",
+"Crocodile skin",
+"Antelope skin"
+],
+"info": "A rope and wooden pegs keep it tight.",
+"n": 32
+},
+{
+"q": "On carved Baga drums, who often carries the drum on their head?",
+"bonne": "A woman",
+"fausses": [
+"A lion",
+"A soldier",
+"A king"
+],
+"info": "She recalls the essential role of women in Baga society.",
+"n": 33
+},
+{
+"q": "How many “timba” drums did the great specialist Frederick Lamp know of in the world?",
+"bonne": "13",
+"fausses": [
+"130",
+"1,300",
+"2"
+],
+"info": "It is one of the most important commissions for a Baga sculptor.",
+"n": 34
+},
+{
+"q": "What is the women's drum called among the Baga?",
+"bonne": "The a-ndëf",
+"fausses": [
+"The banda",
+"The sabar",
+"The kora"
+],
+"info": "It is smaller than the timba, the men's drum.",
+"n": 35
+},
+{
+"q": "Among the Baga, what is the “A-tekan”?",
+"bonne": "A women's association",
+"fausses": [
+"A rice dish",
+"A war canoe",
+"A night market"
+],
+"info": "It mainly brings together mothers.",
+"n": 36
+},
+{
+"q": "Who decides the design of Baga women's drums?",
+"bonne": "The women",
+"fausses": [
+"The sculptors",
+"The merchants",
+"The hunters"
+],
+"info": "Men carve them, but the women give the orders.",
+"n": 37
+},
+{
+"q": "A Baga women's drum is kept at the museum in Detroit. What horns can be seen on it?",
+"bonne": "Bull's horns",
+"fausses": [
+"Ram's horns",
+"Giraffe's horns",
+"Gazelle's horns"
+],
+"info": "The decoration of this drum pays tribute to women.",
+"n": 38
+},
+{
+"q": "At which celebration for their daughters do the women of the A-tekan play the drum?",
+"bonne": "Their wedding",
+"fausses": [
+"Their baptism",
+"Their first market",
+"Their birthday"
+],
+"info": "They also play at the funerals of the group's members.",
+"n": 39
+},
+{
+"q": "How long do the initiation ceremonies at which the A-tekan women play last?",
+"bonne": "One week",
+"fausses": [
+"One hour",
+"One year",
+"Three months"
+],
+"info": "They take place every year.",
+"n": 40
+},
+{
+"q": "What does the Baga dance headdress “a-Bil-ña-Tshol” look like?",
+"bonne": "A canoe",
+"fausses": [
+"A house",
+"A star",
+"A fish"
+],
+"info": "The Baga live between the sea and the rivers.",
+"n": 41
+},
+{
+"q": "How long is the Baga canoe headdress kept in New York?",
+"bonne": "More than 2 metres",
+"fausses": [
+"20 centimetres",
+"50 centimetres",
+"More than 10 metres"
+],
+"info": "The dancer wore it flat on top of his head.",
+"n": 42
+},
+{
+"q": "What does the dancer wearing the canoe-shaped headdress seem to do?",
+"bonne": "Float on water",
+"fausses": [
+"Fly in the sky",
+"Plough a field",
+"Climb a tree"
+],
+"info": "His movements imitate a boat moving forward.",
+"n": 43
+},
+{
+"q": "The Baga sculpture “a-Tshol” combines a human being with which animal?",
+"bonne": "A bird",
+"fausses": [
+"A lion",
+"An elephant",
+"A monkey"
+],
+"info": "It has a human face and a long beak.",
+"n": 44
+},
+{
+"q": "What does “a-Tshol” mean in the Baga language?",
+"bonne": "Medicine",
+"fausses": [
+"War",
+"Ocean",
+"Marriage"
+],
+"info": "The word covers anything that can heal or protect.",
+"n": 45
+},
+{
+"q": "Among the Baga, who looked after the sacred “a-Tshol” sculpture?",
+"bonne": "An elder of the family",
+"fausses": [
+"The youngest child",
+"A passing merchant",
+"A soldier"
+],
+"info": "It represented the family's ancestors.",
+"n": 46
+},
+{
+"q": "In the history of the Baga, which king ruled over the whole people?",
+"bonne": "None, they had no kingdom",
+"fausses": [
+"Soumaoro Kanté",
+"A king called Nimba",
+"Sundiata Keita"
+],
+"info": "No central power brought all the Baga together.",
+"n": 47
+},
+{
+"q": "Among the Baga, which sea animal sometimes represents a female spirit?",
+"bonne": "The turtle",
+"fausses": [
+"The whale",
+"The shark",
+"The crab"
+],
+"info": "Male spirits, on the other hand, are often snakes or birds.",
+"n": 48
+},
+{
+"q": "At what time of year was the timba played above all for the ancestors?",
+"bonne": "After the harvest",
+"fausses": [
+"Before sowing",
+"During the drought",
+"At New Year"
+],
+"info": "It was also played at weddings and at the funerals of elders.",
+"n": 49
+},
+{
+"q": "What do Baga women traditionally carry on their heads?",
+"bonne": "Water and rice",
+"fausses": [
+"Tree trunks",
+"Fishing nets",
+"Drums"
+],
+"info": "Water goes in large clay pots, rice in baskets.",
+"n": 50
+},
+{
+"q": "According to the Baga, where could the being represented by the “a-Tshol” sculpture travel?",
+"bonne": "Through water, air and earth",
+"fausses": [
+"Only underground",
+"Only at night",
+"Only on the moon"
+],
+"info": "It is both human and bird.",
+"n": 51
+},
+{
+"q": "How do the dancers of the A-tekan, the Baga women's association, place themselves?",
+"bonne": "In a circle",
+"fausses": [
+"In a straight line",
+"In a triangle",
+"With their backs to the village"
+],
+"info": "A group of drums accompanies them, and often songs.",
+"n": 52
 }
 ]
 },
