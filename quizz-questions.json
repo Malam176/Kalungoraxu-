@@ -14767,6 +14767,148 @@
       "https://www.trtafrika.com/article/12647401"
      ],
      "pas_avec": []
+    },
+    {
+     "n": 52,
+     "niveau": "Moyen",
+     "q": "Dans un repas haoussa, qu'est-ce que la « miya » ?",
+     "bonne": "La sauce",
+     "fausses": [
+      "Le dessert",
+      "La boisson",
+      "Le plateau"
+     ],
+     "info": "On la prépare souvent avec des tomates, des oignons et des piments.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": [
+      28
+     ]
+    },
+    {
+     "n": 53,
+     "niveau": "Moyen",
+     "q": "Quel peuple d'éleveurs fournit aux Haoussas de la viande, du yaourt et du beurre ?",
+     "bonne": "Les Peuls",
+     "fausses": [
+      "Les Yorubas",
+      "Les Igbos",
+      "Les Ashantis"
+     ],
+     "info": "Les Haoussas, eux, cultivent surtout des céréales.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa",
+     "pas_avec": []
+    },
+    {
+     "n": 54,
+     "niveau": "Rare",
+     "q": "Dans la construction haoussa, qu'est-ce que le « tubali » ?",
+     "bonne": "Une brique de terre",
+     "fausses": [
+      "Un toit de chaume",
+      "Une porte en bois",
+      "Un puits de pierre"
+     ],
+     "info": "On la moule, puis on la laisse sécher.",
+     "source": "https://archnet.org/sites/20542",
+     "pas_avec": []
+    },
+    {
+     "n": 55,
+     "niveau": "Rare",
+     "q": "À quoi servaient d'abord les pointes de terre sur les toits des maisons haoussas ?",
+     "bonne": "À grimper sur le toit",
+     "fausses": [
+      "À attirer la pluie",
+      "À chasser les oiseaux",
+      "À garder le grain"
+     ],
+     "info": "Elles aidaient les maçons à construire et à réparer. On les appelle « zankwaye ».",
+     "source": "https://archnet.org/sites/20542",
+     "pas_avec": []
+    },
+    {
+     "n": 56,
+     "niveau": "Rare",
+     "q": "À quoi des maçons haoussas comparent-ils un bâtiment sans pointes sur le toit ?",
+     "bonne": "À un taureau sans cornes",
+     "fausses": [
+      "À un cheval sans selle",
+      "À une pirogue sans rame",
+      "À un arbre sans feuilles"
+     ],
+     "info": "Ils disent aussi : un chef sans sa coiffe.",
+     "source": "https://archnet.org/sites/20542",
+     "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Rare",
+     "q": "Avec quoi fait-on les « funkaso » haoussas ?",
+     "bonne": "De la farine de blé",
+     "fausses": [
+      "De la chair de poisson",
+      "Des feuilles de baobab",
+      "De la noix de coco"
+     ],
+     "info": "Ce sont des sortes de galettes.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "pas_avec": []
+    },
+    {
+     "n": 58,
+     "niveau": "Rare",
+     "q": "À la grande fête de pêche d'Argungu, qu'appelle-t-on « kabanci » ?",
+     "bonne": "Des concours sur l'eau",
+     "fausses": [
+      "Des courses de chameaux",
+      "Des concours de broderie",
+      "Des combats de coqs"
+     ],
+     "info": "On y voit de la pêche à la main, des courses de pirogues et la capture de canards.",
+     "source": "https://ich.unesco.org/en/RL/argungu-international-fishing-and-cultural-festival-00901",
+     "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Rare",
+     "q": "En haoussa, « kishiya » veut dire coépouse. De quel mot vient-il ?",
+     "bonne": "La jalousie",
+     "fausses": [
+      "La sœur",
+      "La cuisine",
+      "Le partage"
+     ],
+     "info": "L'islam permet à un homme d'avoir jusqu'à quatre épouses.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa",
+     "pas_avec": []
+    },
+    {
+     "n": 60,
+     "niveau": "Rare",
+     "q": "Que mélange-t-on à la terre pour faire les briques des maisons haoussas ?",
+     "bonne": "De la paille",
+     "fausses": [
+      "Du sel",
+      "De la laine",
+      "Du sable de mer"
+     ],
+     "info": "On laisse reposer le mélange avant de mouler les briques.",
+     "source": "https://archnet.org/sites/20542",
+     "pas_avec": []
+    },
+    {
+     "n": 61,
+     "niveau": "Rare",
+     "q": "À Argungu, au nord-ouest du Nigeria, sur quoi veille le « Sarkin Ruwa » ?",
+     "bonne": "Sur la rivière",
+     "fausses": [
+      "Sur le marché",
+      "Sur les chevaux",
+      "Sur la mosquée"
+     ],
+     "info": "Il s'occupe de la propreté de l'eau.",
+     "source": "https://ich.unesco.org/en/RL/argungu-international-fishing-and-cultural-festival-00901",
+     "pas_avec": []
     }
    ]
   },
@@ -15690,6 +15832,150 @@
       "https://www.biography.com/musicians/fela-kuti"
      ],
      "pas_avec": []
+    },
+    {
+     "n": 52,
+     "niveau": "Moyen",
+     "q": "Chez les Yorubas, que représentent les statuettes appelées « ere ibeji » ?",
+     "bonne": "Des jumeaux disparus",
+     "fausses": [
+      "Des rois d'Oyo",
+      "Des chasseurs",
+      "Des animaux sacrés"
+     ],
+     "info": "La mère les lave, les habille et les nourrit.",
+     "source": "https://www.metmuseum.org/fr/art/collection/search/311125",
+     "pas_avec": []
+    },
+    {
+     "n": 53,
+     "niveau": "Moyen",
+     "q": "Chez les Yorubas, comment appelle-t-on le jumeau né en second ?",
+     "bonne": "Kehinde",
+     "fausses": [
+      "Fagbemi",
+      "Oduduwa",
+      "Obokun"
+     ],
+     "info": "Le premier-né s'appelle Taiwo.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      26
+     ]
+    },
+    {
+     "n": 54,
+     "niveau": "Rare",
+     "q": "Quel dieu yoruba protège les jumeaux ?",
+     "bonne": "Shango",
+     "fausses": [
+      "Ogun",
+      "Eshu",
+      "Obatala"
+     ],
+     "info": "On croit que les jumeaux peuvent apporter la richesse à leur famille.",
+     "source": "https://www.metmuseum.org/fr/art/collection/search/311125",
+     "pas_avec": []
+    },
+    {
+     "n": 55,
+     "niveau": "Rare",
+     "q": "Dans un mariage yoruba, qui est l'« alarena » ?",
+     "bonne": "L'intermédiaire entre les familles",
+     "fausses": [
+      "Le frère cadet de la mariée",
+      "Le joueur de tambour",
+      "Le vendeur de tissus"
+     ],
+     "info": "Par tradition, un jeune homme ne va pas parler directement aux parents de la jeune fille.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": []
+    },
+    {
+     "n": 56,
+     "niveau": "Rare",
+     "q": "Après un mariage yoruba traditionnel, pendant combien de jours la mariée fait-elle des visites rituelles chez ses parents ?",
+     "bonne": "84 jours",
+     "fausses": [
+      "3 jours",
+      "10 jours",
+      "365 jours"
+     ],
+     "info": "Les mariages ont souvent lieu après les grosses pluies.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Rare",
+     "q": "Mot à mot, comment les Yorubas appellent-ils leur meilleur ami ?",
+     "bonne": "Ami-pas-vu-pas-dormi",
+     "fausses": [
+      "Ami-du-long-chemin",
+      "Ami-aux-deux-ombres",
+      "Ami-du-même-plat"
+     ],
+     "info": "On ne s'endort pas sans l'avoir vu !",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": []
+    },
+    {
+     "n": 58,
+     "niveau": "Rare",
+     "q": "Chez les Yorubas, qui est le « bale » ?",
+     "bonne": "Le chef du clan",
+     "fausses": [
+      "Le gardien du marché",
+      "Le plus jeune fils",
+      "Le sculpteur du roi"
+     ],
+     "info": "C'est l'homme le plus âgé. Le mot veut dire « père de la maison ».",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Rare",
+     "q": "Sur quel métier à tisser les femmes yorubas travaillent-elles par tradition ?",
+     "bonne": "Un métier vertical",
+     "fausses": [
+      "Un métier horizontal",
+      "Un métier rond",
+      "Un métier à pédales"
+     ],
+     "info": "Les hommes, eux, utilisent un métier horizontal et étroit, avec des pédales.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": []
+    },
+    {
+     "n": 60,
+     "niveau": "Rare",
+     "q": "Dans la tradition yoruba, pourquoi asperge-t-on d'eau un nouveau-né ?",
+     "bonne": "Pour le faire crier",
+     "fausses": [
+      "Pour l'endormir",
+      "Pour le parfumer",
+      "Pour le peser"
+     ],
+     "info": "Quelques jours plus tard vient la cérémonie du nom.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": []
+    },
+    {
+     "n": 61,
+     "niveau": "Rare",
+     "q": "En yoruba, « aro » peut vouloir dire cymbale, teinture indigo, lamentation… ou quoi d'autre, selon le ton ?",
+     "bonne": "Grenier",
+     "fausses": [
+      "Lion",
+      "Pirogue",
+      "Miroir"
+     ],
+     "info": "C'est le ton de la voix qui fait la différence.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/yoruba",
+     "pas_avec": [
+      33
+     ]
     }
    ]
   },
@@ -16608,6 +16894,150 @@
       "https://ojs.tchpc.tcd.ie/index.php/ire/article/download/3387/896/9429",
       "https://abmagazine.accaglobal.com/content/abmagazine/global/articles/2021/apr/comment/apprenticeships-with-a-twist.html"
      ],
+     "pas_avec": []
+    },
+    {
+     "n": 53,
+     "niveau": "Moyen",
+     "q": "Chez les Igbos, que sont les « mmanwu » ?",
+     "bonne": "Des esprits masqués",
+     "fausses": [
+      "Des tissus de fête",
+      "Des plats d'igname",
+      "Des chants de berger"
+     ],
+     "info": "Ils peuvent aussi régler des disputes.",
+     "source": "https://www.prm.ox.ac.uk/node/3928016",
+     "pas_avec": []
+    },
+    {
+     "n": 54,
+     "niveau": "Moyen",
+     "q": "Qu'est-ce que l'« uli » des femmes igbos ?",
+     "bonne": "Un art du dessin",
+     "fausses": [
+      "Une danse de guerre",
+      "Un marché de nuit",
+      "Une soupe d'herbes"
+     ],
+     "info": "Elles le peignaient sur la peau et sur les murs.",
+     "source": "https://www.prm.ox.ac.uk/node/3928016",
+     "pas_avec": [
+      50
+     ]
+    },
+    {
+     "n": 55,
+     "niveau": "Rare",
+     "q": "Combien de temps restait un dessin « uli » sur la peau, chez les Igbos ?",
+     "bonne": "Environ une semaine",
+     "fausses": [
+      "Environ une heure",
+      "Environ un an",
+      "Toute la vie"
+     ],
+     "info": "Sur les murs, la saison des pluies l'effaçait.",
+     "source": "https://www.prm.ox.ac.uk/node/3928016",
+     "pas_avec": []
+    },
+    {
+     "n": 56,
+     "niveau": "Rare",
+     "q": "Selon la tradition igbo, qui a offert l'art « uli » aux femmes ?",
+     "bonne": "La déesse de la terre",
+     "fausses": [
+      "Le dieu du soleil",
+      "Un roi voyageur",
+      "Un forgeron d'Awka"
+     ],
+     "info": "Les filles l'apprenaient en devenant adultes.",
+     "source": "https://www.prm.ox.ac.uk/node/3928016",
+     "pas_avec": [
+      15
+     ]
+    },
+    {
+     "n": 57,
+     "niveau": "Rare",
+     "q": "Avant de porter le masque géant Ijele, combien de temps les porteurs restent-ils à l'écart ?",
+     "bonne": "Trois mois",
+     "fausses": [
+      "Trois jours",
+      "Un an",
+      "Dix ans"
+     ],
+     "info": "Ils suivent un régime spécial pour prendre des forces.",
+     "source": "https://ich.unesco.org/en/RL/ijele-masquerade-00194",
+     "pas_avec": []
+    },
+    {
+     "n": 58,
+     "niveau": "Rare",
+     "q": "Quelle est la hauteur du masque igbo Ijele ?",
+     "bonne": "Environ 4 mètres",
+     "fausses": [
+      "Environ 1 mètre",
+      "Environ 12 mètres",
+      "Environ 25 mètres"
+     ],
+     "info": "Il est fait de tissus colorés sur une armature en bambou.",
+     "source": "https://ich.unesco.org/en/RL/ijele-masquerade-00194",
+     "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Rare",
+     "q": "Pour préparer le masque Ijele, cent hommes travaillent pendant combien de temps ?",
+     "bonne": "Six mois",
+     "fausses": [
+      "Six jours",
+      "Deux semaines",
+      "Cinq ans"
+     ],
+     "info": "Ils construisent aussi une maison pour l'abriter.",
+     "source": "https://ich.unesco.org/en/RL/ijele-masquerade-00194",
+     "pas_avec": []
+    },
+    {
+     "n": 60,
+     "niveau": "Rare",
+     "q": "Chez les Igbos, qu'est-ce que l'« ichi » que portaient des hommes ?",
+     "bonne": "Des marques sur la peau",
+     "fausses": [
+      "Un bonnet de laine",
+      "Une ceinture de perles",
+      "Un manteau de plumes"
+     ],
+     "info": "Les marques des femmes, avant le mariage, s'appelaient « mbubu ».",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo",
+     "pas_avec": []
+    },
+    {
+     "n": 61,
+     "niveau": "Rare",
+     "q": "Chez les Igbos, en quoi est fait le sifflet rond appelé « ugene » ?",
+     "bonne": "En terre cuite",
+     "fausses": [
+      "En ivoire",
+      "En noix de coco",
+      "En bambou"
+     ],
+     "info": "Il a à peu près la taille d'une boule de billard.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo",
+     "pas_avec": []
+    },
+    {
+     "n": 62,
+     "niveau": "Rare",
+     "q": "Que veut dire le prénom igbo Onwubiko ?",
+     "bonne": "Que la mort pardonne",
+     "fausses": [
+      "Que la pluie tombe",
+      "Que la paix vienne",
+      "Que le roi vive"
+     ],
+     "info": "Chez les Igbos, un prénom porte souvent un message.",
+     "source": "https://www.encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/people/igbo",
      "pas_avec": []
     }
    ]

@@ -9594,6 +9594,116 @@
 ],
 "info": "The word was coined in 1999, in a Hausa-language magazine.",
 "n": 51
+},
+{
+"q": "In a Hausa meal, what is the “miya”?",
+"bonne": "The sauce",
+"fausses": [
+"The dessert",
+"The drink",
+"The tray"
+],
+"info": "It is often made with tomatoes, onions and peppers.",
+"n": 52
+},
+{
+"q": "Which herding people provides the Hausa with meat, yogurt and butter?",
+"bonne": "The Fulani",
+"fausses": [
+"The Yoruba",
+"The Igbo",
+"The Ashanti"
+],
+"info": "The Hausa mainly grow grain.",
+"n": 53
+},
+{
+"q": "In Hausa building, what is “tubali”?",
+"bonne": "A mud brick",
+"fausses": [
+"A thatched roof",
+"A wooden door",
+"A stone well"
+],
+"info": "It is moulded, then left to dry.",
+"n": 54
+},
+{
+"q": "What were the mud pinnacles on the roofs of Hausa houses first used for?",
+"bonne": "Climbing onto the roof",
+"fausses": [
+"Attracting rain",
+"Scaring birds away",
+"Storing grain"
+],
+"info": "They helped masons to build and repair. They are called “zankwaye”.",
+"n": 55
+},
+{
+"q": "What do Hausa masons compare a building without roof pinnacles to?",
+"bonne": "A bull without horns",
+"fausses": [
+"A horse without a saddle",
+"A canoe without a paddle",
+"A tree without leaves"
+],
+"info": "They also say: a chief without his headgear.",
+"n": 56
+},
+{
+"q": "What are Hausa “funkaso” made with?",
+"bonne": "Wheat flour",
+"fausses": [
+"Fish",
+"Baobab leaves",
+"Coconut"
+],
+"info": "They are a kind of cake.",
+"n": 57
+},
+{
+"q": "At the Argungu festival, what is “kabanci”?",
+"bonne": "Water competitions",
+"fausses": [
+"Camel races",
+"Embroidery contests",
+"Cockfights"
+],
+"info": "They include hand fishing, canoe racing and wild duck catching.",
+"n": 58
+},
+{
+"q": "In Hausa, “kishiya” means co-wife. Which word does it come from?",
+"bonne": "Jealousy",
+"fausses": [
+"Sister",
+"Kitchen",
+"Sharing"
+],
+"info": "Islam allows a man to have up to four wives.",
+"n": 59
+},
+{
+"q": "What is mixed with mud to make the bricks of Hausa houses?",
+"bonne": "Straw",
+"fausses": [
+"Salt",
+"Wool",
+"Sea sand"
+],
+"info": "The mixture is left to mature before the bricks are moulded.",
+"n": 60
+},
+{
+"q": "In Argungu, what does the “Sarkin Ruwa” watch over?",
+"bonne": "The river",
+"fausses": [
+"The market",
+"The horses",
+"The mosque"
+],
+"info": "He looks after the cleanliness of the water.",
+"n": 61
 }
 ]
 },
@@ -10160,6 +10270,116 @@
 ],
 "info": "He sang in Yoruba and in Pidgin English.",
 "n": 51
+},
+{
+"q": "Among the Yoruba, what do the figures called “ere ibeji” represent?",
+"bonne": "Twins who have died",
+"fausses": [
+"Kings of Oyo",
+"Hunters",
+"Sacred animals"
+],
+"info": "The mother washes, dresses and feeds them.",
+"n": 52
+},
+{
+"q": "Among the Yoruba, what is the second-born twin called?",
+"bonne": "Kehinde",
+"fausses": [
+"Fagbemi",
+"Oduduwa",
+"Obokun"
+],
+"info": "The first-born is called Taiwo.",
+"n": 53
+},
+{
+"q": "Which Yoruba god protects twins?",
+"bonne": "Shango",
+"fausses": [
+"Ogun",
+"Eshu",
+"Obatala"
+],
+"info": "Twins are believed to be able to bring wealth to their family.",
+"n": 54
+},
+{
+"q": "In a Yoruba marriage, who is the “alarena”?",
+"bonne": "The go-between for the families",
+"fausses": [
+"The bride's younger brother",
+"The drummer",
+"The cloth seller"
+],
+"info": "Traditionally, a young man does not speak directly to the girl's parents.",
+"n": 55
+},
+{
+"q": "After a traditional Yoruba wedding, for how many days does the bride make ritual visits to her parents' home?",
+"bonne": "84 days",
+"fausses": [
+"3 days",
+"10 days",
+"365 days"
+],
+"info": "Weddings are often held after the heavy rains.",
+"n": 56
+},
+{
+"q": "Word for word, what do the Yoruba call their best friend?",
+"bonne": "Friend-not-see-not-sleep",
+"fausses": [
+"Friend-of-the-long-road",
+"Friend-with-two-shadows",
+"Friend-of-the-same-dish"
+],
+"info": "You don't go to sleep without seeing them!",
+"n": 57
+},
+{
+"q": "Among the Yoruba, who is the “bale”?",
+"bonne": "The head of the clan",
+"fausses": [
+"The market keeper",
+"The youngest son",
+"The king's carver"
+],
+"info": "He is the eldest man. The word means “father of the house”.",
+"n": 58
+},
+{
+"q": "Which loom do Yoruba women traditionally use?",
+"bonne": "A vertical loom",
+"fausses": [
+"A horizontal loom",
+"A round loom",
+"A treadle loom"
+],
+"info": "Men use a narrow, horizontal treadle loom.",
+"n": 59
+},
+{
+"q": "In Yoruba tradition, why is a newborn sprinkled with water?",
+"bonne": "To make it cry",
+"fausses": [
+"To put it to sleep",
+"To perfume it",
+"To weigh it"
+],
+"info": "The naming ceremony comes a few days later.",
+"n": 60
+},
+{
+"q": "In Yoruba, “aro” can mean cymbal, indigo dye, lamentation… or what else, depending on tone?",
+"bonne": "Granary",
+"fausses": [
+"Lion",
+"Canoe",
+"Mirror"
+],
+"info": "The tone of the voice makes the difference.",
+"n": 61
 }
 ]
 },
@@ -10737,6 +10957,116 @@
 ],
 "info": "This system is called “igba boi”.",
 "n": 52
+},
+{
+"q": "Among the Igbo, what are “mmanwu”?",
+"bonne": "Masked spirits",
+"fausses": [
+"Festive cloths",
+"Yam dishes",
+"Herders' songs"
+],
+"info": "They can also settle disputes.",
+"n": 53
+},
+{
+"q": "What is the “uli” of Igbo women?",
+"bonne": "An art of drawing",
+"fausses": [
+"A war dance",
+"A night market",
+"A herb soup"
+],
+"info": "They painted it on skin and on walls.",
+"n": 54
+},
+{
+"q": "How long did an “uli” design last on the skin among the Igbo?",
+"bonne": "About a week",
+"fausses": [
+"About an hour",
+"About a year",
+"A lifetime"
+],
+"info": "On walls, the rainy season washed it away.",
+"n": 55
+},
+{
+"q": "According to Igbo tradition, who gave the art of “uli” to women?",
+"bonne": "The earth goddess",
+"fausses": [
+"The sun god",
+"A travelling king",
+"A blacksmith from Awka"
+],
+"info": "Girls learned it as they came of age.",
+"n": 56
+},
+{
+"q": "Before carrying the giant Ijele mask, how long do the carriers stay in seclusion?",
+"bonne": "Three months",
+"fausses": [
+"Three days",
+"One year",
+"Ten years"
+],
+"info": "They follow a special diet to gain strength.",
+"n": 57
+},
+{
+"q": "How tall is the Igbo Ijele mask?",
+"bonne": "About 4 metres",
+"fausses": [
+"About 1 metre",
+"About 12 metres",
+"About 25 metres"
+],
+"info": "It is made of colourful fabric on a bamboo frame.",
+"n": 58
+},
+{
+"q": "To prepare the Ijele mask, a hundred men work for how long?",
+"bonne": "Six months",
+"fausses": [
+"Six days",
+"Two weeks",
+"Five years"
+],
+"info": "They also build a house to hold it.",
+"n": 59
+},
+{
+"q": "Among the Igbo, what were the “ichi” worn by some men?",
+"bonne": "Marks on the skin",
+"fausses": [
+"A woollen cap",
+"A bead belt",
+"A feather cloak"
+],
+"info": "Women's marks, made before marriage, were called “mbubu”.",
+"n": 60
+},
+{
+"q": "Among the Igbo, what is the round whistle called “ugene” made of?",
+"bonne": "Baked clay",
+"fausses": [
+"Ivory",
+"Coconut shell",
+"Bamboo"
+],
+"info": "It is about the size of a billiard ball.",
+"n": 61
+},
+{
+"q": "What does the Igbo name Onwubiko mean?",
+"bonne": "May death forgive",
+"fausses": [
+"May the rain fall",
+"May peace come",
+"Long live the king"
+],
+"info": "Among the Igbo, a name often carries a message.",
+"n": 62
 }
 ]
 },
