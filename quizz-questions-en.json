@@ -3009,6 +3009,116 @@
 ],
 "info": "A small ceremony is held that day.",
 "n": 65
+},
+{
+"q": "In Dyula, what does “hakili”, a word from Arabic, mean?",
+"bonne": "Intelligence",
+"fausses": [
+"Courage",
+"Tiredness",
+"Travel"
+],
+"info": "Dyula has borrowed several words from Arabic.",
+"n": 66
+},
+{
+"q": "Which month do the Dyula call “sunkalo”?",
+"bonne": "Ramadan",
+"fausses": [
+"The harvest month",
+"The wedding month",
+"The rainy month"
+],
+"info": "People fast during the day.",
+"n": 67
+},
+{
+"q": "Among the Dyula, what do you say to politely decline a shared meal?",
+"bonne": "“I'm full”",
+"fausses": [
+"“I'm in a hurry”",
+"“I'm sick”",
+"“It's too expensive”"
+],
+"info": "Not inviting someone to share your meal is very rude.",
+"n": 68
+},
+{
+"q": "In Dyula, what is a “montoro”, a word from French?",
+"bonne": "A watch",
+"fausses": [
+"A motorbike",
+"A coat",
+"A mount"
+],
+"info": "It comes from the French word “montre”.",
+"n": 69
+},
+{
+"q": "In Dyula, who is called “cekoroba”?",
+"bonne": "An old man",
+"fausses": [
+"A newlywed",
+"A merchant",
+"A blacksmith"
+],
+"info": "It can be used to address an elder.",
+"n": 70
+},
+{
+"q": "In the Dyula tradition of hosting, who is the “lunan”?",
+"bonne": "The visiting stranger",
+"fausses": [
+"The village chief",
+"The Quran teacher",
+"The youngest son"
+],
+"info": "The host takes care of him during the stay.",
+"n": 71
+},
+{
+"q": "Among the Dyula, what are “duaw”?",
+"bonne": "Blessings",
+"fausses": [
+"Cloths",
+"Drums",
+"Taxes"
+],
+"info": "People often exchange them when greeting.",
+"n": 72
+},
+{
+"q": "Among the Dyula, what is a person's “togo”?",
+"bonne": "Their given name",
+"fausses": [
+"Their village",
+"Their trade",
+"Their age"
+],
+"info": "Many come from Arabic, such as Fatoumata or Mammadou.",
+"n": 73
+},
+{
+"q": "During the kurubi dance, what do young Dyula girls beat the rhythm on?",
+"bonne": "Long, thin gourds",
+"fausses": [
+"Glass bottles",
+"Iron pots",
+"Hollow bamboo"
+],
+"info": "They dance during the month of fasting.",
+"n": 74
+},
+{
+"q": "Among the Dyula, what is the “saraka”, made in memory of someone who has died?",
+"bonne": "A gift handed out",
+"fausses": [
+"A griot's song",
+"A journey on foot",
+"A wooden statue"
+],
+"info": "It is given on the 3rd, 7th and 40th days, then a year later.",
+"n": 75
 }
 ]
 },
@@ -5334,6 +5444,116 @@
 ],
 "info": "It is a coastal town south of Dakar.",
 "n": 87
+},
+{
+"q": "What does “mburo” mean in Mandinka?",
+"bonne": "Bread",
+"fausses": [
+"Fish",
+"Rice",
+"Honey"
+],
+"info": "Fish is “nyewo”.",
+"n": 88
+},
+{
+"q": "Which tree do the red fibres of the Kankurang mask come from?",
+"bonne": "The faara",
+"fausses": [
+"The baobab",
+"The mango tree",
+"The coconut tree"
+],
+"info": "The wearer is also dressed in leaves.",
+"n": 89
+},
+{
+"q": "What does the Kankurang hold in his hands when he dances?",
+"bonne": "Two machetes",
+"fausses": [
+"Two torches",
+"A drum",
+"A net"
+],
+"info": "He also utters piercing cries.",
+"n": 90
+},
+{
+"q": "According to tradition, which secret society of hunters does the Kankurang come from?",
+"bonne": "The Komo",
+"fausses": [
+"The Poro",
+"The Sande",
+"The Kore"
+],
+"info": "This is what UNESCO reports.",
+"n": 91
+},
+{
+"q": "When does the whole Kankurang ritual generally take place?",
+"bonne": "In August and September",
+"fausses": [
+"In January and February",
+"In March and April",
+"In November and December"
+],
+"info": "Young people also learn about plants and hunting.",
+"n": 92
+},
+{
+"q": "In a Muslim Mandinka village, who was the “alimamo”?",
+"bonne": "The religious leader",
+"fausses": [
+"The head hunter",
+"The drum master",
+"The keeper of the well"
+],
+"info": "He shared some duties with the village chief.",
+"n": 93
+},
+{
+"q": "What does “Foo watido” mean in Mandinka?",
+"bonne": "Goodbye",
+"fausses": [
+"Enjoy your meal",
+"Congratulations",
+"Sorry"
+],
+"info": "“Suto yediya” means good night.",
+"n": 94
+},
+{
+"q": "Among the Mandinka, until what age does a man stay in his age set?",
+"bonne": "35",
+"fausses": [
+"12",
+"18",
+"70"
+],
+"info": "He joins at the time of his circumcision.",
+"n": 95
+},
+{
+"q": "In the past, among the Mandinka of The Gambia, which crop was women's work?",
+"bonne": "Rice",
+"fausses": [
+"Millet",
+"Coffee",
+"Cocoa"
+],
+"info": "Men grew millet.",
+"n": 96
+},
+{
+"q": "In Mandinka music, what is the “tantango”?",
+"bonne": "A set of three drums",
+"fausses": [
+"A flute duo",
+"A hunter's harp",
+"A herder's song"
+],
+"info": "The word also refers to a single one of these drums.",
+"n": 97
 }
 ]
 },
@@ -8368,6 +8588,116 @@
 ],
 "info": "In it he tells of his childhood in Guinea.",
 "n": 62
+},
+{
+"q": "What shape are traditional Malinke houses often?",
+"bonne": "Round",
+"fausses": [
+"Triangular",
+"Star-shaped",
+"Boat-shaped"
+],
+"info": "They are made of earth bricks, with a thatched roof.",
+"n": 63
+},
+{
+"q": "What is done to a Malinke baby on the day it receives its name?",
+"bonne": "Its head is shaved",
+"fausses": [
+"Its ear is pierced",
+"It is bathed in the river",
+"It wears a mask"
+],
+"info": "The ceremony takes place a week after birth.",
+"n": 64
+},
+{
+"q": "Among the Malinke, what is “woaley”?",
+"bonne": "A board game",
+"fausses": [
+"A canoe race",
+"A wrestling match",
+"A masked dance"
+],
+"info": "It has twelve hollows to hold beans. Elsewhere it is called mancala.",
+"n": 65
+},
+{
+"q": "In what year was the sacred house of Kangaba built?",
+"bonne": "In 1653",
+"fausses": [
+"In 1235",
+"In 1492",
+"In 1898"
+],
+"info": "It shelters objects that are precious to the community.",
+"n": 66
+},
+{
+"q": "How many days does the roof work on the sacred house of Kangaba last?",
+"bonne": "Five",
+"fausses": [
+"One",
+"Twenty",
+"Forty"
+],
+"info": "The old roof is taken down, then replaced.",
+"n": 67
+},
+{
+"q": "What is the title of the keeper of the Sosso-Bala?",
+"bonne": "Balatigui",
+"fausses": [
+"Mansa",
+"Alkalo",
+"Damel"
+],
+"info": "He is the patriarch of the family.",
+"n": 68
+},
+{
+"q": "From what age do children learn the balafon with the keeper of the Sosso-Bala?",
+"bonne": "7",
+"fausses": [
+"2",
+"15",
+"21"
+],
+"info": "Young people leaving for the cities threatens this training.",
+"n": 69
+},
+{
+"q": "For her wedding, what does a Malinke bride tie in her hair?",
+"bonne": "A silver coin",
+"fausses": [
+"An ostrich feather",
+"An iron key",
+"A palm leaf"
+],
+"info": "The wedding takes place on a Thursday or Friday.",
+"n": 70
+},
+{
+"q": "In one version of the epic, who cripples Sundiata out of jealousy?",
+"bonne": "His mother's co-wife",
+"fausses": [
+"His father's griot",
+"The king of Ghana",
+"His twin brother"
+],
+"info": "She was his father's second wife. Sundiata finally walks and becomes a hunter.",
+"n": 71
+},
+{
+"q": "What is morning porridge eaten with in a traditional Malinke family?",
+"bonne": "A calabash spoon",
+"fausses": [
+"An eggshell",
+"A rolled leaf",
+"A pointed stick"
+],
+"info": "It is a corn porridge.",
+"n": 72
 }
 ]
 },

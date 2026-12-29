@@ -4643,6 +4643,157 @@
      "info": "Une petite cérémonie a lieu ce jour-là.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
      "pas_avec": []
+    },
+    {
+     "n": 66,
+     "niveau": "Moyen",
+     "q": "En dioula, que veut dire « hakili », un mot venu de l'arabe ?",
+     "bonne": "L'intelligence",
+     "fausses": [
+      "Le courage",
+      "La fatigue",
+      "Le voyage"
+     ],
+     "info": "Le dioula a pris plusieurs mots à l'arabe.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
+     "pas_avec": []
+    },
+    {
+     "n": 67,
+     "niveau": "Moyen",
+     "q": "Quel mois les Dioulas appellent-ils « sunkalo » ?",
+     "bonne": "Le ramadan",
+     "fausses": [
+      "Le mois des récoltes",
+      "Le mois des mariages",
+      "Le mois des pluies"
+     ],
+     "info": "On jeûne pendant la journée.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
+     "pas_avec": [
+      22
+     ]
+    },
+    {
+     "n": 68,
+     "niveau": "Moyen",
+     "q": "Chez les Dioulas, que dit-on pour refuser poliment de partager un repas ?",
+     "bonne": "« Je n'ai plus faim »",
+     "fausses": [
+      "« Je suis pressé »",
+      "« Je suis malade »",
+      "« C'est trop cher »"
+     ],
+     "info": "Ne pas inviter quelqu'un à partager son repas est très mal vu.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
+     "pas_avec": []
+    },
+    {
+     "n": 69,
+     "niveau": "Rare",
+     "q": "En dioula, qu'est-ce qu'une « montoro », un mot venu du français ?",
+     "bonne": "Une montre",
+     "fausses": [
+      "Une moto",
+      "Un manteau",
+      "Une monture"
+     ],
+     "info": "Le mot « mobili », la voiture, vient aussi du français.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
+     "pas_avec": [
+      47
+     ]
+    },
+    {
+     "n": 70,
+     "niveau": "Rare",
+     "q": "En dioula, qui appelle-t-on « cekoroba » ?",
+     "bonne": "Un homme âgé",
+     "fausses": [
+      "Un jeune marié",
+      "Un marchand",
+      "Un forgeron"
+     ],
+     "info": "On peut s'adresser ainsi à un aîné.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
+     "pas_avec": []
+    },
+    {
+     "n": 71,
+     "niveau": "Rare",
+     "q": "Dans la tradition d'accueil dioula, qui est le « lunan » ?",
+     "bonne": "L'étranger de passage",
+     "fausses": [
+      "Le chef du village",
+      "Le maître du Coran",
+      "Le plus jeune fils"
+     ],
+     "info": "Son hôte prend soin de lui pendant son séjour.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
+     "pas_avec": [
+      40
+     ]
+    },
+    {
+     "n": 72,
+     "niveau": "Rare",
+     "q": "Chez les Dioulas, que sont les « duaw » ?",
+     "bonne": "Des bénédictions",
+     "fausses": [
+      "Des tissus",
+      "Des tambours",
+      "Des impôts"
+     ],
+     "info": "On en échange souvent en se saluant.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
+     "pas_avec": []
+    },
+    {
+     "n": 73,
+     "niveau": "Rare",
+     "q": "Chez les Dioulas, qu'est-ce que le « togo » d'une personne ?",
+     "bonne": "Son prénom",
+     "fausses": [
+      "Son village",
+      "Son métier",
+      "Son âge"
+     ],
+     "info": "Beaucoup viennent de l'arabe, comme Fatoumata ou Mammadou.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula",
+     "pas_avec": [
+      55
+     ]
+    },
+    {
+     "n": 74,
+     "niveau": "Rare",
+     "q": "Pendant la danse du kouroubi, sur quoi les jeunes filles dioulas marquent-elles le rythme ?",
+     "bonne": "De longues calebasses fines",
+     "fausses": [
+      "Des bouteilles en verre",
+      "Des marmites en fer",
+      "Des bambous creux"
+     ],
+     "info": "Elles dansent pendant le mois de jeûne.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula-0",
+     "pas_avec": [
+      21,
+      22
+     ]
+    },
+    {
+     "n": 75,
+     "niveau": "Rare",
+     "q": "Chez les Dioulas, qu'est-ce que le « saraka », fait en souvenir d'un défunt ?",
+     "bonne": "Un don que l'on distribue",
+     "fausses": [
+      "Un chant de griot",
+      "Un voyage à pied",
+      "Une statue de bois"
+     ],
+     "info": "On en fait le 3e, le 7e et le 40e jour, puis un an après.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/dyula-0",
+     "pas_avec": []
     }
    ]
   },
@@ -8284,6 +8435,175 @@
       28,
       68
      ]
+    },
+    {
+     "n": 88,
+     "niveau": "Facile",
+     "q": "Que veut dire « mburo » en mandinka ?",
+     "bonne": "Le pain",
+     "fausses": [
+      "Le poisson",
+      "Le riz",
+      "Le miel"
+     ],
+     "info": "Le poisson se dit « nyewo ».",
+     "source": "https://accessgambia.com/information/traditional-phrases.html",
+     "pas_avec": []
+    },
+    {
+     "n": 89,
+     "niveau": "Rare",
+     "q": "De quel arbre viennent les fibres rouges du masque du Kankurang ?",
+     "bonne": "Le faara",
+     "fausses": [
+      "Le baobab",
+      "Le manguier",
+      "Le cocotier"
+     ],
+     "info": "Celui qui le porte est aussi vêtu de feuilles.",
+     "source": [
+      "https://ich.unesco.org/fr/RL/le-kankurang-rite-dinitiation-mandingue-00143",
+      "https://kuwaittimes.com/article/10724/lifestyle/art-fashion/gambian-festival-revitalizestradition-of-initiatory-rite/amp"
+     ],
+     "pas_avec": [
+      60
+     ]
+    },
+    {
+     "n": 90,
+     "niveau": "Rare",
+     "q": "Que tient le Kankurang dans ses mains quand il danse ?",
+     "bonne": "Deux machettes",
+     "fausses": [
+      "Deux torches",
+      "Un tambour",
+      "Un filet"
+     ],
+     "info": "Il pousse aussi des cris perçants.",
+     "source": [
+      "https://ich.unesco.org/fr/RL/le-kankurang-rite-dinitiation-mandingue-00143",
+      "https://kuwaittimes.com/article/10724/lifestyle/art-fashion/gambian-festival-revitalizestradition-of-initiatory-rite/amp"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 91,
+     "niveau": "Rare",
+     "q": "Selon la tradition, de quelle société secrète de chasseurs vient le Kankurang ?",
+     "bonne": "Le Komo",
+     "fausses": [
+      "Le Poro",
+      "Le Sandé",
+      "Le Koré"
+     ],
+     "info": "C'est ce que rapporte l'UNESCO.",
+     "source": [
+      "https://ich.unesco.org/fr/RL/le-kankurang-rite-dinitiation-mandingue-00143",
+      "https://kuwaittimes.com/article/10724/lifestyle/art-fashion/gambian-festival-revitalizestradition-of-initiatory-rite/amp"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 92,
+     "niveau": "Rare",
+     "q": "À quelle période a généralement lieu tout le rite du Kankurang ?",
+     "bonne": "En août et septembre",
+     "fausses": [
+      "En janvier et février",
+      "En mars et avril",
+      "En novembre et décembre"
+     ],
+     "info": "Les jeunes y apprennent aussi les plantes et la chasse.",
+     "source": [
+      "https://ich.unesco.org/fr/RL/le-kankurang-rite-dinitiation-mandingue-00143",
+      "https://kuwaittimes.com/article/10724/lifestyle/art-fashion/gambian-festival-revitalizestradition-of-initiatory-rite/amp"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 93,
+     "niveau": "Rare",
+     "q": "Dans un village mandinka musulman, qui était l'« alimamo » ?",
+     "bonne": "Le chef religieux",
+     "fausses": [
+      "Le chef des chasseurs",
+      "Le maître des tambours",
+      "Le gardien du puits"
+     ],
+     "info": "Il partageait certaines tâches avec le chef du village.",
+     "source": [
+      "https://www.crf-usa.org/bill-of-rights-in-action/bria-12-1-c-the-mandinko-of-the-gambia",
+      "https://accessgambia.com/information/village.html"
+     ],
+     "pas_avec": [
+      56
+     ]
+    },
+    {
+     "n": 94,
+     "niveau": "Rare",
+     "q": "Que veut dire « Foo watido » en mandinka ?",
+     "bonne": "Au revoir",
+     "fausses": [
+      "Bon appétit",
+      "Félicitations",
+      "Pardon"
+     ],
+     "info": "« Suto yediya », c'est bonne nuit.",
+     "source": "https://accessgambia.com/information/traditional-phrases.html",
+     "pas_avec": []
+    },
+    {
+     "n": 95,
+     "niveau": "Rare",
+     "q": "Chez les Mandinkas, jusqu'à quel âge un homme reste-t-il dans son groupe d'âge ?",
+     "bonne": "35 ans",
+     "fausses": [
+      "12 ans",
+      "18 ans",
+      "70 ans"
+     ],
+     "info": "Il y entre au moment de sa circoncision.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mandinka",
+     "pas_avec": []
+    },
+    {
+     "n": 96,
+     "niveau": "Rare",
+     "q": "Autrefois, chez les Mandinkas de Gambie, quelle culture était le travail des femmes ?",
+     "bonne": "Le riz",
+     "fausses": [
+      "Le mil",
+      "Le café",
+      "Le cacao"
+     ],
+     "info": "Les hommes, eux, cultivaient le mil.",
+     "source": [
+      "https://www.crf-usa.org/bill-of-rights-in-action/bria-12-1-c-the-mandinko-of-the-gambia",
+      "https://accessgambia.com/information/village.html"
+     ],
+     "pas_avec": [
+      79
+     ]
+    },
+    {
+     "n": 97,
+     "niveau": "Rare",
+     "q": "Dans la musique mandinka, qu'est-ce que le « tantango » ?",
+     "bonne": "Un ensemble de trois tambours",
+     "fausses": [
+      "Un duo de flûtes",
+      "Une harpe de chasseur",
+      "Un chant de berger"
+     ],
+     "info": "Le mot désigne aussi un seul de ces tambours.",
+     "source": [
+      "https://omeka-s.grinnell.edu/s/MusicalInstruments/page/tantango",
+      "https://www2.oberlin.edu/faculty/rknight/tantang.htm"
+     ],
+     "pas_avec": [
+      71
+     ]
     }
    ]
   },
@@ -9374,6 +9694,150 @@
      "pas_avec": [
       17
      ]
+    },
+    {
+     "n": 63,
+     "niveau": "Facile",
+     "q": "Quelle forme ont souvent les maisons traditionnelles malinkés ?",
+     "bonne": "Ronde",
+     "fausses": [
+      "Triangulaire",
+      "En étoile",
+      "En forme de bateau"
+     ],
+     "info": "Elles sont en briques de terre, avec un toit de chaume.",
+     "source": "https://www.everyculture.com/wc/Japan-to-Mali/Malinke.html",
+     "pas_avec": []
+    },
+    {
+     "n": 64,
+     "niveau": "Moyen",
+     "q": "Que fait-on au bébé malinké le jour où il reçoit son nom ?",
+     "bonne": "On lui rase la tête",
+     "fausses": [
+      "On lui perce l'oreille",
+      "On le baigne dans le fleuve",
+      "On lui met un masque"
+     ],
+     "info": "La cérémonie a lieu une semaine après la naissance.",
+     "source": "https://www.everyculture.com/wc/Japan-to-Mali/Malinke.html",
+     "pas_avec": []
+    },
+    {
+     "n": 65,
+     "niveau": "Rare",
+     "q": "Chez les Malinkés, qu'est-ce que le « woaley » ?",
+     "bonne": "Un jeu de plateau",
+     "fausses": [
+      "Une course de pirogues",
+      "Un combat de lutteurs",
+      "Une danse de masques"
+     ],
+     "info": "Il a douze creux où l'on met des graines. Ailleurs, on parle de mancala.",
+     "source": "https://www.everyculture.com/wc/Japan-to-Mali/Malinke.html",
+     "pas_avec": []
+    },
+    {
+     "n": 66,
+     "niveau": "Rare",
+     "q": "En quelle année la case sacrée de Kangaba a-t-elle été construite ?",
+     "bonne": "En 1653",
+     "fausses": [
+      "En 1235",
+      "En 1492",
+      "En 1898"
+     ],
+     "info": "Elle abrite des objets précieux pour la communauté.",
+     "source": "https://ich.unesco.org/fr/RL/la-refection-septennale-du-toit-du-kamablon-case-sacree-de-kangaba-00190",
+     "pas_avec": []
+    },
+    {
+     "n": 67,
+     "niveau": "Rare",
+     "q": "Combien de jours durent les travaux du toit de la case sacrée de Kangaba ?",
+     "bonne": "Cinq",
+     "fausses": [
+      "Un",
+      "Vingt",
+      "Quarante"
+     ],
+     "info": "L'ancien toit est enlevé, puis remplacé.",
+     "source": "https://ich.unesco.org/fr/RL/la-refection-septennale-du-toit-du-kamablon-case-sacree-de-kangaba-00190",
+     "pas_avec": []
+    },
+    {
+     "n": 68,
+     "niveau": "Rare",
+     "q": "Quel titre porte le gardien du Sosso-Bala ?",
+     "bonne": "Balatigui",
+     "fausses": [
+      "Mansa",
+      "Alkalo",
+      "Damel"
+     ],
+     "info": "C'est le patriarche de la famille.",
+     "source": "https://ich.unesco.org/fr/RL?RL=00009",
+     "pas_avec": [
+      45
+     ]
+    },
+    {
+     "n": 69,
+     "niveau": "Rare",
+     "q": "À partir de quel âge les enfants apprennent-ils le balafon auprès du gardien du Sosso-Bala ?",
+     "bonne": "7 ans",
+     "fausses": [
+      "2 ans",
+      "15 ans",
+      "21 ans"
+     ],
+     "info": "Le départ des jeunes vers les villes menace cet apprentissage.",
+     "source": "https://ich.unesco.org/fr/RL?RL=00009",
+     "pas_avec": []
+    },
+    {
+     "n": 70,
+     "niveau": "Rare",
+     "q": "Pour son mariage, que noue une mariée malinké dans ses cheveux ?",
+     "bonne": "Une pièce d'argent",
+     "fausses": [
+      "Une plume d'autruche",
+      "Une clé en fer",
+      "Une feuille de palmier"
+     ],
+     "info": "Le mariage a lieu un jeudi ou un vendredi.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malinke",
+     "pas_avec": []
+    },
+    {
+     "n": 71,
+     "niveau": "Rare",
+     "q": "Dans une version de l'épopée, qui rend Soundiata infirme par jalousie ?",
+     "bonne": "La coépouse de sa mère",
+     "fausses": [
+      "Le griot de son père",
+      "Le roi du Ghana",
+      "Son frère jumeau"
+     ],
+     "info": "C'était la deuxième femme de son père. Soundiata finit par marcher et devient chasseur.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malinke",
+     "pas_avec": [
+      8
+     ]
+    },
+    {
+     "n": 72,
+     "niveau": "Rare",
+     "q": "Avec quoi mange-t-on la bouillie du matin, dans une famille malinké traditionnelle ?",
+     "bonne": "Une cuillère en calebasse",
+     "fausses": [
+      "Une coquille d'œuf",
+      "Une feuille roulée",
+      "Un bâton pointu"
+     ],
+     "info": "C'est une bouillie de maïs.",
+     "source": "https://www.everyculture.com/wc/Japan-to-Mali/Malinke.html",
+     "pas_avec": []
     }
    ]
   },
