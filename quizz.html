@@ -392,7 +392,7 @@
         "Arrêter": "Stop",
         "Revanche": "Rematch",
         "Revoir les questions": "Review the questions",
-        "La réponse en vidéo": "The answer on video", "▶ Voir le Short": "▶ Watch the Short (in French)", "Réponse : {0}": "Answer: {0}",
+        "La réponse en vidéo": "The answer on video", "▶ Voir la réponse en Short sur YouTube": "▶ See the answer in a YouTube Short (in French)", "Réponse : {0}": "Answer: {0}",
         "Touche une question pour lire l'explication, voir la source ou signaler une information fausse.": "Tap a question to read the explanation, see the source or report wrong information.",
         "Et maintenant ?": "What now?",
         "Discuter avec d'autres peuples d'Afrique": "Chat with other peoples of Africa",
@@ -794,7 +794,7 @@
             vus.add(q.short);
             const d = document.createElement("div"), t = document.createElement("p"), r = document.createElement("p"), a = document.createElement("a");
             t.textContent = fr(q.q); r.className = "rep"; r.textContent = fr(T("Réponse : {0}", q.bonne));
-            a.className = "bouton"; a.target = "_blank"; a.rel = "noopener"; a.href = lienShort(q.short); a.textContent = T("▶ Voir le Short");
+            a.className = "bouton"; a.target = "_blank"; a.rel = "noopener"; a.href = lienShort(q.short); a.textContent = T("▶ Voir la réponse en Short sur YouTube");
             d.append(t, r, a); z.append(d);
         }
         $("bloc-shorts").hidden = !vus.size;
