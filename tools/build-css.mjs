@@ -27,7 +27,7 @@ const input = `
   --color-ivory-card: #FFFDF9;
   --color-peach-light: #FCEEE8;
   --color-ochre: #D97724;
-  --color-terracotta: #C85A32;
+  --color-terracotta: #B34B26;
   --color-forest: #1E7A4F;
   --color-border-warm: #DFD3C3;
 
