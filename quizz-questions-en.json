@@ -14315,6 +14315,116 @@
 ],
 "info": "A group of drums accompanies them, and often songs.",
 "n": 52
+},
+{
+"q": "Where does the dancer wear the large Baga “banda” mask?",
+"bonne": "On the head",
+"fausses": [
+"On the back",
+"Around the waist",
+"In the left hand"
+],
+"info": "The mask lies flat. A skirt of fibres hides the dancer's body.",
+"n": 53
+},
+{
+"q": "Among the Baga, what does the “zigiren-wöndë” dance headdress represent?",
+"bonne": "A young bride",
+"fausses": [
+"An old queen",
+"A warrior",
+"A fisherman"
+],
+"info": "Young men used to dance it.",
+"n": 54
+},
+{
+"q": "In 1985, on what object did Guinea put the image of the “banda” mask?",
+"bonne": "A banknote",
+"fausses": [
+"A football shirt",
+"A passport",
+"A matchbox"
+],
+"info": "It was the 50 Guinean franc note.",
+"n": 55
+},
+{
+"q": "What do the two short lines often carved below the Nimba mask's cheeks show?",
+"bonne": "That she is Baga",
+"fausses": [
+"That she is in mourning",
+"Her age",
+"The carver's name"
+],
+"info": "They are the mark of this people.",
+"n": 56
+},
+{
+"q": "For some Baga elders, Nimba is not a spirit. What is it?",
+"bonne": "An idea",
+"fausses": [
+"An animal",
+"A star",
+"A queen"
+],
+"info": "It was created by the ancestors. It shows the ideal mother.",
+"n": 57
+},
+{
+"q": "Which animal does the “banda” dancer imitate by stamping his foot?",
+"bonne": "The bull",
+"fausses": [
+"The monkey",
+"The turtle",
+"The crab"
+],
+"info": "He also imitates birds and snakes.",
+"n": 58
+},
+{
+"q": "Which neighbouring people's language is very close to that of the Baga?",
+"bonne": "The Temne",
+"fausses": [
+"The Fulani",
+"The Malinke",
+"The Wolof"
+],
+"info": "The Temne live mostly in Sierra Leone, the neighbouring country.",
+"n": 59
+},
+{
+"q": "A woman is carved on a Baga drum at the Smithsonian. What are the rattles on her ankles made of?",
+"bonne": "Seeds",
+"fausses": [
+"Shells",
+"Bones",
+"Glass"
+],
+"info": "She is dressed as a bride, with necklaces and small bells.",
+"n": 60
+},
+{
+"q": "Along with drums, which iron instrument accompanied the “zigiren-wöndë” dance?",
+"bonne": "The gong",
+"fausses": [
+"The trumpet",
+"The harp",
+"The flute"
+],
+"info": "The dancer swayed, then ran in a circle.",
+"n": 61
+},
+{
+"q": "According to most Baga elders, where did their people create the Nimba mask?",
+"bonne": "On the coast",
+"fausses": [
+"In the mountains",
+"In the desert",
+"On a great river"
+],
+"info": "They are said to have created it after settling near the sea.",
+"n": 62
 }
 ]
 },
@@ -14870,6 +14980,116 @@
 ],
 "info": "Kinship on the mother's side is also known.",
 "n": 50
+},
+{
+"q": "What does “inuwali” mean in Susu?",
+"bonne": "Thank you",
+"fausses": [
+"Good night",
+"Sorry",
+"Help"
+],
+"info": "“Awayire” means “OK”.",
+"n": 51
+},
+{
+"q": "Around 1725, which people drove the Susu out of Fouta Djallon?",
+"bonne": "The Fulani",
+"fausses": [
+"The Baga",
+"The Wolof",
+"The Hausa"
+],
+"info": "The Susu then moved towards the coast.",
+"n": 52
+},
+{
+"q": "Which leaves are used in the Susu sauce “yoka burexe”?",
+"bonne": "Cassava leaves",
+"fausses": [
+"Banana leaves",
+"Mint leaves",
+"Tobacco leaves"
+],
+"info": "“Kansi borè” is peanut sauce.",
+"n": 53
+},
+{
+"q": "Which feast do the Susu call “Donkin Sali”?",
+"bonne": "Eid al-Adha",
+"fausses": [
+"New Year",
+"The harvest festival",
+"Labour Day"
+],
+"info": "It is the Muslim feast of sacrifice.",
+"n": 54
+},
+{
+"q": "Among the Susu, what is the “sangbai”?",
+"bonne": "A drum",
+"fausses": [
+"A flute",
+"A harp",
+"A trumpet"
+],
+"info": "It is played with the hands, without sticks.",
+"n": 55
+},
+{
+"q": "In Susu, which garment is called “guba”?",
+"bonne": "A large robe",
+"fausses": [
+"A small cap",
+"A belt",
+"Short trousers"
+],
+"info": "Trousers are called “wantanyi”.",
+"n": 56
+},
+{
+"q": "What does “bandé” mean in Susu?",
+"bonne": "Cooked rice",
+"fausses": [
+"Fresh milk",
+"Salt water",
+"Hot bread"
+],
+"info": "“Malé” means rice.",
+"n": 57
+},
+{
+"q": "What does “tanun” mean in Susu?",
+"bonne": "Grandfather",
+"fausses": [
+"Little brother",
+"Neighbour",
+"Chief"
+],
+"info": "Grandmother is “mama”.",
+"n": 58
+},
+{
+"q": "In Susu, what is the “kofi kuye”, a rice-field tool?",
+"bonne": "A long shovel",
+"fausses": [
+"A small knife",
+"A round basket",
+"A thick rope"
+],
+"info": "Young men used it to show their strength. It could be 2 metres long.",
+"n": 59
+},
+{
+"q": "In Susu, who is called “tara” in the family?",
+"bonne": "An older brother or sister",
+"fausses": [
+"A distant cousin",
+"A newborn baby",
+"A maternal uncle"
+],
+"info": "A younger brother or sister is called “xunya”.",
+"n": 60
 }
 ]
 },
@@ -15425,6 +15645,116 @@
 ],
 "info": "In French they are called “canaris”.",
 "n": 50
+},
+{
+"q": "According to one explanation, what does the upper bar of the Dogon “kanaga” mask represent?",
+"bonne": "The sky",
+"fausses": [
+"The river",
+"The night",
+"The village"
+],
+"info": "The lower bar represents the earth.",
+"n": 51
+},
+{
+"q": "Among the Dogon, who carves the wooden masks?",
+"bonne": "The blacksmiths",
+"fausses": [
+"The weavers",
+"The potters",
+"The herders"
+],
+"info": "They work with both metal and wood.",
+"n": 52
+},
+{
+"q": "What does “imina” mean in Dogon?",
+"bonne": "Mask",
+"fausses": [
+"Granary",
+"Cliff",
+"Drum"
+],
+"info": "The word also covers the costume and the performance.",
+"n": 53
+},
+{
+"q": "According to Dogon rule, what can never be sold?",
+"bonne": "A house",
+"fausses": [
+"A sheep",
+"A basket",
+"A bag of onions"
+],
+"info": "A man's property usually goes to his eldest son.",
+"n": 54
+},
+{
+"q": "Among the Dogon, what is “ta i”, a part of the wooden lock?",
+"bonne": "The key",
+"fausses": [
+"The handle",
+"The roof",
+"The nail"
+],
+"info": "Its metal pins lift those of the lock.",
+"n": 55
+},
+{
+"q": "In a Dogon myth, what animal did Nommo become to bring the ancestors to earth?",
+"bonne": "A horse",
+"fausses": [
+"A lion",
+"A turtle",
+"An eagle"
+],
+"info": "He carried an ark with the first eight ancestors.",
+"n": 56
+},
+{
+"q": "Among the Dogon, who are the “kumogu”?",
+"bonne": "Seers",
+"fausses": [
+"Weavers",
+"Herders",
+"Traders"
+],
+"info": "Healers are called “dyodyonune”.",
+"n": 57
+},
+{
+"q": "During the Sigui, what is the “dolaba”, the Dogon staff, used for?",
+"bonne": "Sitting",
+"fausses": [
+"Digging a well",
+"Lighting the fire",
+"Calling the rain"
+],
+"info": "T-shaped, it is both a staff and a stool.",
+"n": 58
+},
+{
+"q": "In Dogon tradition, until when does a young wife live with her parents?",
+"bonne": "The birth of the first child",
+"fausses": [
+"The end of the first harvest",
+"The next Sigui",
+"The building of a new granary"
+],
+"info": "The couple then lives in the husband's village.",
+"n": 59
+},
+{
+"q": "Which oil do the Dogon put on a mask's wood to keep it from drying out?",
+"bonne": "Sesame oil",
+"fausses": [
+"Palm oil",
+"Olive oil",
+"Fish oil"
+],
+"info": "The mask is carved from a single piece of wood.",
+"n": 60
 }
 ]
 }
