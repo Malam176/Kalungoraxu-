@@ -80,6 +80,26 @@
     </script>
 
     <style>
+        /* Question du jour */
+        #qj-tag { display: inline-block; font-size: 13px; font-weight: 800; background: #FFFDF9; border: 2px solid #1D1611; border-radius: 999px; padding: 3px 12px; }
+        #qj-q { font-size: clamp(22px, 6.2vw, 30px); line-height: 1.18; margin: 12px 0 14px; }
+        #qj-choix { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        #qj-choix button { min-height: 62px; padding: 10px 12px; border-radius: 14px; border: 2px solid #1D1611; border-bottom-width: 4px; background: #FFFDF9; color: #1D1611; font-weight: 800; font-size: 16px; line-height: 1.25; cursor: pointer; overflow-wrap: anywhere; }
+        #qj-choix button.bon { background: #1E7A4F; color: #fff; }
+        #qj-choix button.faux { background: #F6D5CB; }
+        #qj-choix button:disabled { cursor: default; }
+        #qj-choix button:disabled:not(.bon):not(.faux) { opacity: .6; }
+        #qj-suite p { font-weight: 600; margin: 4px 0 12px; }
+        #qj-suite .verdict { font-size: 21px; font-weight: 900; margin: 14px 0 0; }
+        #qj-suite a { display: block; text-align: center; font-weight: 900; padding: 13px 16px; margin-top: 10px; border: 2px solid #1D1611; border-bottom-width: 4px; border-radius: 14px; background: #FFFDF9; }
+        #qj-suite a.plein { background: #B34B26; color: #fff; }
+        #lien-quizz.second { background: #FFFDF9; color: #1D1611; }
+        @media (prefers-reduced-motion: no-preference) {
+            #qj-choix button.bon { animation: qjbon .42s cubic-bezier(.3,.7,.4,1); }
+            #qj-choix button.faux { animation: qjfaux .36s ease-in-out; }
+            @keyframes qjbon { 35% { transform: scale(1.05); } 65% { transform: scale(.985); } }
+            @keyframes qjfaux { 20% { transform: translateX(-7px); } 40% { transform: translateX(6px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(2px); } }
+        }
         .icone { display: inline-block; width: 1.25em; height: 1.25em; flex: none; vertical-align: -0.25em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
         button:focus-visible, a:focus-visible, summary:focus-visible, input[type=checkbox]:focus-visible { outline: 3px solid #D97724; outline-offset: 2px; }
         @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }
@@ -323,6 +343,13 @@
 
                 <!-- QUIZZ : jouable seul, même si personne n'est en ligne -->
                 <section class="bg-peach-light rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony space-y-3">
+                    <!-- QUESTION DU JOUR : remplie par le script du bas. Si elle ne se charge pas, le bloc du quizz reste comme avant. -->
+                    <div id="qj" hidden>
+                        <p id="qj-tag"></p>
+                        <h2 class="font-serif font-black" id="qj-q"></h2>
+                        <div id="qj-choix"></div>
+                        <div id="qj-suite" role="status"></div>
+                    </div>
                     <h2 class="font-serif text-2xl sm:text-3xl font-black leading-tight" id="quizz-titre">Teste tes connaissances pour mieux connaître l'Afrique</h2>
                     <p id="quizz-texte" class="text-sm font-semibold text-ebony-soft leading-relaxed">10 questions sur l'ethnie de ton choix. Joue seul, ou en direct contre quelqu'un.</p>
                     <a href="/quizz.html" id="lien-quizz" class="block w-full px-5 py-3.5 rounded-xl bg-terracotta hover:bg-[#983C1B] text-white text-center text-base font-black border-2 border-ebony shadow-ebony-sm transition-all cursor-pointer">Jouer au quizz</a>
@@ -1265,6 +1292,47 @@
         }
 
         // =========================================================================
+        // QUESTION DU JOUR (question-du-jour.json, fabriqué par tools/question-du-jour.mjs)
+        // Une question prévue reste 24 h à partir de la sortie de sa vidéo. Sinon, une question de la réserve, la même pour tous ce jour-là.
+        // =========================================================================
+        let qjour = null, qjOrdre = null, qjReponse = null;
+        function afficherQuestionDuJour() {
+            if (!qjour) return;
+            const $ = (i) => document.getElementById(i), en = currentLang === "en", t = qjour[en ? "en" : "fr"];
+            const net = (x) => x.replace(/ ([:;?!»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
+            const el = (nom, texte, classe) => { const e = document.createElement(nom); e.textContent = net(texte); if (classe) e.className = classe; return e; };
+            $("qj").hidden = false; $("quizz-titre").hidden = true;
+            $("qj-tag").textContent = qjour.des ? (en ? "Question from today's video" : "La question de la vidéo du jour") : (en ? "Question of the day" : "La question du jour");
+            $("qj-q").textContent = net(t.q);
+            const z = $("qj-choix"), suite = $("qj-suite"), fini = qjReponse !== null; z.textContent = ""; suite.textContent = "";
+            qjOrdre.forEach(k => {
+                const b = el("button", t.choix[k]); b.type = "button"; b.disabled = fini;
+                if (fini && k === 0) b.className = "bon"; else if (fini && k === qjReponse) b.className = "faux";
+                b.addEventListener("click", () => { qjReponse = k; afficherQuestionDuJour(); });
+                z.append(b);
+            });
+            const lien = $("lien-quizz"); lien.classList.toggle("second", fini);
+            if (!fini) return;
+            lien.textContent = en ? "Choose another people" : "Choisir un autre peuple";
+            suite.append(el("p", qjReponse === 0 ? (en ? "Well done!" : "Bien joué !") : (en ? "Missed!" : "Raté !"), "font-serif verdict"));
+            suite.append(el("p", (qjReponse === 0 ? "" : (en ? "Answer: " : "Réponse : ") + t.choix[0] + ". ") + t.info));
+            const go = el("a", (en ? "Continue: 10 questions on the " : "Continuer : 10 questions sur les ") + t.nom, "plein");
+            go.href = "/quizz.html" + (currentLang === "fr" ? "" : "?l=" + currentLang) + "#peuple=" + qjour.p + "&vu=" + qjour.n; suite.append(go);
+            if (qjour.short) {
+                const v = el("a", en ? "▶ Watch the Short (in French)" : "▶ Voir le Short"); v.target = "_blank"; v.rel = "noopener";
+                v.href = "https://www.youtube.com/shorts/" + qjour.short; suite.append(v);
+            }
+        }
+        fetch("/question-du-jour.json").then(r => r.ok ? r.json() : null).then(d => {
+            if (!d) return;
+            const maintenant = Date.now(), prevue = d.prevues.filter(x => { const a = maintenant - Date.parse(x.des); return a >= 0 && a < 864e5; }).pop();
+            const jour = Math.floor((maintenant - new Date().getTimezoneOffset() * 6e4) / 864e5);
+            qjour = prevue || d.reserve[jour % d.reserve.length]; if (!qjour) return;
+            qjOrdre = [0, 1, 2, 3].map(k => [Math.random(), k]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+            afficherQuestionDuJour();
+        }).catch(() => { /* le bloc du quizz reste comme avant */ });
+
+        // =========================================================================
         // 6. GESTION DES 6 LANGUES
         // =========================================================================
         function setLanguage(lang) {
@@ -1280,6 +1348,7 @@
             document.getElementById("quizz-titre").textContent = en ? "Test your knowledge and get to know Africa better" : "Teste tes connaissances pour mieux connaître l'Afrique";
             document.getElementById("quizz-texte").textContent = en ? "10 questions on the ethnic group of your choice. Play alone, or live against someone." : "10 questions sur l'ethnie de ton choix. Joue seul, ou en direct contre quelqu'un.";
             document.getElementById("lien-quizz").textContent = en ? "Play the quiz" : "Jouer au quizz";
+            afficherQuestionDuJour();
             textesAttente();
             const t = UI_STRINGS[lang];
 

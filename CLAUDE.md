@@ -41,3 +41,9 @@ Travailler sur une branche, ouvrir une PR, et ne fusionner qu'avec l'accord du p
 
 Jamais de Secret Key Turnstile ni de clé `service_role` Supabase dans le code ou en conversation.
 La clé publishable Supabase et la Site Key Turnstile sont publiques par conception.
+
+## Question du jour et Shorts
+
+- `short` dans `quizz-questions.json` : le Short public qui donne vraiment la réponse (relire ses sous-titres). Jamais une vidéo qui pose seulement la question.
+- À chaque nouvelle vidéo : ajouter sa question de fin dans `tools/questions-prevues.json` avec l'heure de sortie, ajouter les `short`, puis lancer `node tools/question-du-jour.mjs` et committer `question-du-jour.json`. Ne pas modifier ce fichier à la main.
+- Le relancer aussi quand une question du quizz change, en français ou en anglais.
