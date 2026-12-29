@@ -133,6 +133,7 @@
         #revue summary::-webkit-details-marker { display: none; }
         #revue summary i { font-style: normal; font-weight: 800; flex: none; width: 16px; color: var(--rouge); }
         #revue summary i.oui { color: var(--foret); }
+        #revue .detail .bouton { width: 100%; box-sizing: border-box; margin-top: 12px; }
         #revue .detail { padding: 0 0 14px 26px; }
 
         #langues { display: flex; gap: 8px; margin-bottom: 18px; }
@@ -784,7 +785,10 @@
         setTimeout(() => z.remove(), 2400);
     }
     // Deux Shorts au plus, chacun une seule fois : d'abord ceux des questions ratées.
-    const lienShort = (id) => "https://www.youtube.com/shorts/" + id;
+    function boutonShort(q) {
+        const a = document.createElement("a"); a.className = "bouton"; a.target = "_blank"; a.rel = "noopener";
+        a.href = "https://www.youtube.com/shorts/" + q.short; a.textContent = T("▶ Voir la réponse en Short sur YouTube"); return a;
+    }
     function remplirShorts() {
         const z = $("shorts"), vus = new Set(); z.textContent = "";
         const ordre = partie.questions.map((q, k) => ({ q, rate: !partie.suivi[k] })).filter(x => x.q.short).sort((a, b) => b.rate - a.rate);
@@ -792,9 +796,8 @@
             if (vus.size === 2) break;
             if (vus.has(q.short)) continue;
             vus.add(q.short);
-            const d = document.createElement("div"), t = document.createElement("p"), r = document.createElement("p"), a = document.createElement("a");
+            const d = document.createElement("div"), t = document.createElement("p"), r = document.createElement("p"), a = boutonShort(q);
             t.textContent = fr(q.q); r.className = "rep"; r.textContent = fr(T("Réponse : {0}", q.bonne));
-            a.className = "bouton"; a.target = "_blank"; a.rel = "noopener"; a.href = lienShort(q.short); a.textContent = T("▶ Voir la réponse en Short sur YouTube");
             d.append(t, r, a); z.append(d);
         }
         $("bloc-shorts").hidden = !vus.size;
@@ -821,7 +824,7 @@
                 aSignaler = { p: partie.p, q }; c.append($("signaler"), $("merci")); $("merci").hidden = true; $("erreur").value = "";
                 $("signaler").hidden = ici; if (!ici) $("erreur").focus();
             });
-            o.append(g, a); c.append(b, f, o, src); d.append(s, c); z.append(d);
+            o.append(g, a); c.append(b, f, ...(q.short ? [boutonShort(q)] : []), o, src); d.append(s, c); z.append(d);
         });
     }
     function majPartage() {
