@@ -11622,6 +11622,116 @@
 ],
 "info": "The pack is on the statue's abdomen.",
 "n": 50
+},
+{
+"q": "What is Kongo “mbika” made with?",
+"bonne": "Squash seeds",
+"fausses": [
+"Tobacco leaves",
+"Coconuts",
+"Green bananas"
+],
+"info": "They are pounded, seasoned with hot pepper and wrapped in banana leaves.",
+"n": 51
+},
+{
+"q": "At a Kongo gathering, who is the “nzonzi”?",
+"bonne": "The orator",
+"fausses": [
+"The cook",
+"The guard",
+"The dancer"
+],
+"info": "He persuades people by citing tradition and proverbs.",
+"n": 52
+},
+{
+"q": "In Kikongo, who is the “ngunza”?",
+"bonne": "A prophet",
+"fausses": [
+"A hunter",
+"A blacksmith",
+"A fisherman"
+],
+"info": "The healer is called “nganga”.",
+"n": 53
+},
+{
+"q": "Among the Kongo, how should a child receive an object?",
+"bonne": "With both hands",
+"fausses": [
+"With the left hand",
+"With eyes closed",
+"With their back turned"
+],
+"info": "Among friends, men often hold hands.",
+"n": 54
+},
+{
+"q": "Where are the hands of the large Kongo Mangaaka figure in New York's Met museum?",
+"bonne": "On the hips",
+"fausses": [
+"On the head",
+"On the knees",
+"Over the eyes"
+],
+"info": "It is the attitude of one who challenges without fear.",
+"n": 55
+},
+{
+"q": "On some Kongo nkisi figures, what are the knots associated with?",
+"bonne": "The capture of a spirit",
+"fausses": [
+"The number of children",
+"The carver's age",
+"The price of the figure"
+],
+"info": "The cloth is an offering of thanks.",
+"n": 56
+},
+{
+"q": "In Kongo tradition, where is the land of the dead?",
+"bonne": "Across the water",
+"fausses": [
+"On top of a volcano",
+"Inside a great hollow tree",
+"Behind the moon"
+],
+"info": "It is said that night-time is daylight for the dead.",
+"n": 57
+},
+{
+"q": "Among the Kongo, what is the “mpu”?",
+"bonne": "A chief's headdress",
+"fausses": [
+"A war drum",
+"A royal sword",
+"A bead necklace"
+],
+"info": "Priests could also wear it.",
+"n": 58
+},
+{
+"q": "In the past, what did some Kongo tombs look like?",
+"bonne": "Small houses",
+"fausses": [
+"Large canoes",
+"Deep wells",
+"Clay ovens"
+],
+"info": "They were furnished with the person's belongings.",
+"n": 59
+},
+{
+"q": "Among the Kongo, what are all cousins called?",
+"bonne": "Brothers and sisters",
+"fausses": [
+"Uncles and aunts",
+"Neighbours",
+"Guests"
+],
+"info": "The Kikongo word is “mpangi”.",
+"n": 60
 }
 ]
 },
@@ -12177,6 +12287,116 @@
 ],
 "info": "It comes after a very long fast.",
 "n": 50
+},
+{
+"q": "Which cereal is mainly used for the Amhara beer called “talla”?",
+"bonne": "Barley",
+"fausses": [
+"Rice",
+"Maize",
+"Wheat"
+],
+"info": "It is a mild beer. Tej is made with honey.",
+"n": 51
+},
+{
+"q": "Traditionally, what do Christian Amhara wear around the neck?",
+"bonne": "A blue cord",
+"fausses": [
+"A gold key",
+"A red scarf",
+"An amber necklace"
+],
+"info": "It is called “meteb”.",
+"n": 52
+},
+{
+"q": "Among the Amhara, what is “dabbo”?",
+"bonne": "A festive bread",
+"fausses": [
+"A spicy stew",
+"A fresh cheese",
+"A fruit juice"
+],
+"info": "Injera is the everyday bread.",
+"n": 53
+},
+{
+"q": "What is “gebs qolo”, kept ready for guests among the Amhara?",
+"bonne": "Parched barley",
+"fausses": [
+"Wild honey",
+"Dried fish",
+"Fresh dates"
+],
+"info": "It is a small snack.",
+"n": 54
+},
+{
+"q": "What does “qonjo”, an Amharic word said to young girls, mean?",
+"bonne": "Beautiful",
+"fausses": [
+"Wise",
+"Fast",
+"Small"
+],
+"info": "Young men are called “ashker”.",
+"n": 55
+},
+{
+"q": "Among the Amhara, what does “abyet!”, shouted to appeal to an authority, mean?",
+"bonne": "Hear me!",
+"fausses": [
+"Run away!",
+"Pay me!",
+"Sit down!"
+],
+"info": "It was a way to appeal to someone higher.",
+"n": 56
+},
+{
+"q": "Against which animal do some Amhara hamlets surround themselves with thorn bushes?",
+"bonne": "The hyena",
+"fausses": [
+"The lion",
+"The elephant",
+"The snake"
+],
+"info": "It roams at night.",
+"n": 57
+},
+{
+"q": "What can the way of draping the “shamma”, the Amhara toga, show?",
+"bonne": "Mood and status",
+"fausses": [
+"The time of day",
+"The number of children",
+"The birthplace"
+],
+"info": "It is not draped the same way when one is proud or sad.",
+"n": 58
+},
+{
+"q": "According to one explanation, “Amhara” comes from the word “amari”. What does it mean?",
+"bonne": "Pleasing and beautiful",
+"fausses": [
+"Tall and strong",
+"Come from afar",
+"Born in the mountains"
+],
+"info": "It is also understood as “gracious”.",
+"n": 59
+},
+{
+"q": "In the Amhara's Ethiopian Church, what is “qene”?",
+"bonne": "Religious poetry",
+"fausses": [
+"A stone bell",
+"A fasting meal",
+"A priest's robe"
+],
+"info": "It is composed by church choristers.",
+"n": 60
 }
 ]
 },
@@ -13408,6 +13628,116 @@
 ],
 "info": "Many families there combine farming and herding.",
 "n": 51
+},
+{
+"q": "Among Somali nomads, what is the “koor” hung on a camel's neck for?",
+"bonne": "Finding it by sound",
+"fausses": [
+"Carrying water",
+"Protecting it from the sun",
+"Counting the days"
+],
+"info": "It is a wooden bell, useful in dense bush.",
+"n": 52
+},
+{
+"q": "Among Somali nomads, who builds the portable house?",
+"bonne": "The women",
+"fausses": [
+"The herders",
+"The elders",
+"The blacksmiths"
+],
+"info": "Once taken apart, it fits on a camel's back.",
+"n": 53
+},
+{
+"q": "Among Somali nomads, who inherits a woman's house when she dies?",
+"bonne": "Her daughters",
+"fausses": [
+"Her brothers",
+"The clan chief",
+"Her eldest son"
+],
+"info": "At marriage, the mother already gives her daughter poles and mats from her own house.",
+"n": 54
+},
+{
+"q": "In Somali music, what is the “durbaan”?",
+"bonne": "A drum",
+"fausses": [
+"A flute",
+"A harp",
+"A trumpet"
+],
+"info": "It is made of hollowed wood and stretched skin.",
+"n": 55
+},
+{
+"q": "In Somali, what is a “fandhaal”?",
+"bonne": "A wooden spoon",
+"fausses": [
+"A curved knife",
+"A bone comb",
+"An oil lamp"
+],
+"info": "It has a long handle.",
+"n": 56
+},
+{
+"q": "In Somali, what is a “gambar”?",
+"bonne": "A stool",
+"fausses": [
+"A stick",
+"A rug",
+"A chest"
+],
+"info": "It is made of wood and leather. Women often sit on it to cook.",
+"n": 57
+},
+{
+"q": "In the past, what was the “loox”, a wooden board, used for among the Somali?",
+"bonne": "Learning the Quran",
+"fausses": [
+"Kneading dough",
+"Playing a seed game",
+"Closing the door"
+],
+"info": "Once the lesson was memorised, the writing was washed off for the next one.",
+"n": 58
+},
+{
+"q": "In Somali villages, what is a “mundul”?",
+"bonne": "A mud hut",
+"fausses": [
+"A deep well",
+"A goat pen",
+"A wooden granary"
+],
+"info": "It has a thatched roof. Nomads live in the aqal.",
+"n": 59
+},
+{
+"q": "What does the Somali word “qabiil” mean?",
+"bonne": "The clan",
+"fausses": [
+"The market",
+"The journey",
+"The desert"
+],
+"info": "Somali clans follow the father's line.",
+"n": 60
+},
+{
+"q": "Among the Somali, who is called “wadaad”?",
+"bonne": "A religious expert",
+"fausses": [
+"A cloth merchant",
+"A ship's captain",
+"A horse trainer"
+],
+"info": "A pilgrimage to a saint's tomb is called “siyaaro”.",
+"n": 61
 }
 ]
 },

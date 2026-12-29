@@ -17915,6 +17915,148 @@
      "pas_avec": [
       24
      ]
+    },
+    {
+     "n": 51,
+     "niveau": "Moyen",
+     "q": "Avec quoi prépare-t-on le « mbika » kongo ?",
+     "bonne": "Des graines de courge",
+     "fausses": [
+      "Des feuilles de tabac",
+      "Des noix de coco",
+      "Des bananes vertes"
+     ],
+     "info": "Elles sont pilées, pimentées et emballées dans des feuilles de bananier.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": []
+    },
+    {
+     "n": 52,
+     "niveau": "Moyen",
+     "q": "Dans une réunion kongo, qui est le « nzonzi » ?",
+     "bonne": "L'orateur",
+     "fausses": [
+      "Le cuisinier",
+      "Le gardien",
+      "Le danseur"
+     ],
+     "info": "Il sait convaincre en citant la tradition et des proverbes.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/kongo",
+     "pas_avec": []
+    },
+    {
+     "n": 53,
+     "niveau": "Rare",
+     "q": "En kikongo, qui est le « ngunza » ?",
+     "bonne": "Un prophète",
+     "fausses": [
+      "Un chasseur",
+      "Un forgeron",
+      "Un pêcheur"
+     ],
+     "info": "Le guérisseur, lui, s'appelle « nganga ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/kongo",
+     "pas_avec": []
+    },
+    {
+     "n": 54,
+     "niveau": "Rare",
+     "q": "Chez les Kongos, comment un enfant doit-il recevoir un objet qu'on lui tend ?",
+     "bonne": "Avec les deux mains",
+     "fausses": [
+      "Avec la main gauche",
+      "En fermant les yeux",
+      "En tournant le dos"
+     ],
+     "info": "Entre amis, les hommes se tiennent souvent par la main.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": []
+    },
+    {
+     "n": 55,
+     "niveau": "Rare",
+     "q": "Où sont posées les mains de la grande statue kongo Mangaaka du musée de New York ?",
+     "bonne": "Sur les hanches",
+     "fausses": [
+      "Sur la tête",
+      "Sur les genoux",
+      "Sur les yeux"
+     ],
+     "info": "C'est l'attitude de celui qui défie sans peur.",
+     "source": "https://www.metmuseum.org/art/collection/search/320053",
+     "pas_avec": []
+    },
+    {
+     "n": 56,
+     "niveau": "Rare",
+     "q": "Sur certaines statues kongos nkisi, à quoi sont liés les nœuds ?",
+     "bonne": "À la capture d'un esprit",
+     "fausses": [
+      "Au nombre d'enfants",
+      "À l'âge du sculpteur",
+      "Au prix de la statue"
+     ],
+     "info": "Le tissu, lui, est une offrande de remerciement.",
+     "source": "https://www.metmuseum.org/toah/works-of-art/1979.206.127",
+     "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Rare",
+     "q": "Dans la tradition kongo, où se trouve le pays des morts ?",
+     "bonne": "De l'autre côté de l'eau",
+     "fausses": [
+      "Au sommet d'un volcan",
+      "Dans un grand arbre creux",
+      "Derrière la lune"
+     ],
+     "info": "On dit que la nuit des vivants est le jour des morts.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/kongo",
+     "pas_avec": []
+    },
+    {
+     "n": 58,
+     "niveau": "Rare",
+     "q": "Chez les Kongos, qu'est-ce que le « mpu » ?",
+     "bonne": "Une coiffe de chef",
+     "fausses": [
+      "Un tambour de guerre",
+      "Une épée royale",
+      "Un collier de perles"
+     ],
+     "info": "Les prêtres pouvaient aussi la porter.",
+     "source": "https://www.metmuseum.org/art/collection/search/320053",
+     "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Rare",
+     "q": "Autrefois, à quoi ressemblaient des tombes kongos ?",
+     "bonne": "À de petites maisons",
+     "fausses": [
+      "À de grandes pirogues",
+      "À des puits profonds",
+      "À des fours en terre"
+     ],
+     "info": "On y mettait des objets personnels du défunt.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bakongo",
+     "pas_avec": [
+      44
+     ]
+    },
+    {
+     "n": 60,
+     "niveau": "Rare",
+     "q": "Chez les Kongos, par quel nom désigne-t-on tous ses cousins ?",
+     "bonne": "Frères et sœurs",
+     "fausses": [
+      "Oncles et tantes",
+      "Voisins",
+      "Invités"
+     ],
+     "info": "Le mot kikongo est « mpangi ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/kongo",
+     "pas_avec": []
     }
    ]
   },
@@ -18794,6 +18936,148 @@
      "pas_avec": [
       1
      ]
+    },
+    {
+     "n": 51,
+     "niveau": "Moyen",
+     "q": "Avec quelle céréale fait-on surtout la bière amhara appelée « talla » ?",
+     "bonne": "L'orge",
+     "fausses": [
+      "Le riz",
+      "Le maïs",
+      "Le blé"
+     ],
+     "info": "C'est une bière légère. Le tej, lui, est fait avec du miel.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": [
+      17
+     ]
+    },
+    {
+     "n": 52,
+     "niveau": "Moyen",
+     "q": "Par tradition, que portent les chrétiens amharas autour du cou ?",
+     "bonne": "Un cordon bleu",
+     "fausses": [
+      "Une clé en or",
+      "Un foulard rouge",
+      "Un collier d'ambre"
+     ],
+     "info": "On l'appelle « meteb ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 53,
+     "niveau": "Rare",
+     "q": "Chez les Amharas, qu'est-ce que le « dabbo » ?",
+     "bonne": "Un pain de fête",
+     "fausses": [
+      "Un ragoût pimenté",
+      "Un fromage frais",
+      "Un jus de fruit"
+     ],
+     "info": "L'injera, elle, se mange tous les jours.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 54,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que le « gebs qolo », gardé prêt pour les invités chez les Amharas ?",
+     "bonne": "De l'orge grillée",
+     "fausses": [
+      "Du miel sauvage",
+      "Du poisson séché",
+      "Des dattes fraîches"
+     ],
+     "info": "C'est un petit en-cas.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 55,
+     "niveau": "Rare",
+     "q": "Que veut dire « qonjo », un mot amharique que l'on dit aux jeunes filles ?",
+     "bonne": "Belle",
+     "fausses": [
+      "Sage",
+      "Rapide",
+      "Petite"
+     ],
+     "info": "Les jeunes hommes, eux, sont appelés « ashker ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 56,
+     "niveau": "Rare",
+     "q": "Chez les Amharas, que veut dire « abyet ! », crié pour demander justice à une autorité ?",
+     "bonne": "Écoutez-moi !",
+     "fausses": [
+      "Fuyez !",
+      "Payez-moi !",
+      "Asseyez-vous !"
+     ],
+     "info": "C'était une façon de faire appel à plus haut que soi.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Rare",
+     "q": "Contre quel animal certains hameaux amharas s'entourent-ils de buissons d'épines ?",
+     "bonne": "La hyène",
+     "fausses": [
+      "Le lion",
+      "L'éléphant",
+      "Le serpent"
+     ],
+     "info": "Il rôde la nuit.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 58,
+     "niveau": "Rare",
+     "q": "Que peut montrer la façon de draper la « shamma », la toge amhara ?",
+     "bonne": "L'humeur et le rang",
+     "fausses": [
+      "L'heure du jour",
+      "Le nombre d'enfants",
+      "Le village de naissance"
+     ],
+     "info": "On ne la drape pas de la même façon quand on est fier ou triste.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Rare",
+     "q": "Selon une explication, « Amhara » vient du mot « amari ». Que veut-il dire ?",
+     "bonne": "Agréable et beau",
+     "fausses": [
+      "Grand et fort",
+      "Venu de loin",
+      "Né dans la montagne"
+     ],
+     "info": "On le comprend aussi comme « gracieux ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
+    },
+    {
+     "n": 60,
+     "niveau": "Rare",
+     "q": "Dans l'Église éthiopienne des Amharas, qu'est-ce que le « qené » ?",
+     "bonne": "Une poésie religieuse",
+     "fausses": [
+      "Une cloche de pierre",
+      "Un repas de jeûne",
+      "Un habit de prêtre"
+     ],
+     "info": "Des chantres la composent.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/amhara",
+     "pas_avec": []
     }
    ]
   },
@@ -20669,6 +20953,152 @@
      "info": "Beaucoup de familles y mêlent culture et élevage.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
      "pas_avec": []
+    },
+    {
+     "n": 52,
+     "niveau": "Moyen",
+     "q": "Chez les nomades somalis, à quoi sert le « koor » accroché au cou du dromadaire ?",
+     "bonne": "À le retrouver au son",
+     "fausses": [
+      "À porter de l'eau",
+      "À le protéger du soleil",
+      "À compter les jours"
+     ],
+     "info": "C'est une cloche en bois, utile dans les buissons épais.",
+     "source": "https://www.somalimuseum.org/artifacts/koor",
+     "pas_avec": []
+    },
+    {
+     "n": 53,
+     "niveau": "Moyen",
+     "q": "Chez les nomades somalis, qui construit la maison transportable ?",
+     "bonne": "Les femmes",
+     "fausses": [
+      "Les bergers",
+      "Les anciens",
+      "Les forgerons"
+     ],
+     "info": "Une fois démontée, elle tient sur le dos d'un dromadaire.",
+     "source": "https://artsandculture.google.com/asset/zQGvJO6SOuA1gg",
+     "pas_avec": []
+    },
+    {
+     "n": 54,
+     "niveau": "Rare",
+     "q": "Chez les nomades somalis, qui hérite de la maison d'une femme à sa mort ?",
+     "bonne": "Ses filles",
+     "fausses": [
+      "Ses frères",
+      "Le chef du clan",
+      "Son fils aîné"
+     ],
+     "info": "Au mariage, la mère donne déjà à sa fille des poteaux et des nattes de sa maison.",
+     "source": "https://artsandculture.google.com/asset/zQGvJO6SOuA1gg",
+     "pas_avec": [
+      53
+     ]
+    },
+    {
+     "n": 55,
+     "niveau": "Rare",
+     "q": "Dans la musique somalie, qu'est-ce que le « durbaan » ?",
+     "bonne": "Un tambour",
+     "fausses": [
+      "Une flûte",
+      "Une harpe",
+      "Une trompette"
+     ],
+     "info": "Il est fait d'un bois creusé et d'une peau tendue.",
+     "source": "https://www.somalimuseum.org/artifacts",
+     "pas_avec": []
+    },
+    {
+     "n": 56,
+     "niveau": "Rare",
+     "q": "En somali, qu'est-ce qu'un « fandhaal » ?",
+     "bonne": "Une cuillère en bois",
+     "fausses": [
+      "Un couteau courbe",
+      "Un peigne en os",
+      "Une lampe à huile"
+     ],
+     "info": "Elle a un long manche.",
+     "source": "https://www.somalimuseum.org/artifacts",
+     "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Rare",
+     "q": "En somali, qu'est-ce qu'un « gambar » ?",
+     "bonne": "Un tabouret",
+     "fausses": [
+      "Un bâton",
+      "Un tapis",
+      "Un coffre"
+     ],
+     "info": "Il est en bois et en cuir. On s'y assoit souvent pour cuisiner.",
+     "source": "https://www.somalimuseum.org/artifacts",
+     "pas_avec": []
+    },
+    {
+     "n": 58,
+     "niveau": "Rare",
+     "q": "Autrefois, à quoi servait le « loox », une planche de bois, chez les Somalis ?",
+     "bonne": "À apprendre le Coran",
+     "fausses": [
+      "À pétrir la pâte",
+      "À jouer aux graines",
+      "À fermer la porte"
+     ],
+     "info": "Une fois la leçon sue par cœur, on lavait l'écriture pour la suivante.",
+     "source": "https://www.somalimuseum.org/artifacts",
+     "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Rare",
+     "q": "Dans les villages somalis, qu'est-ce qu'un « mundul » ?",
+     "bonne": "Une case en terre",
+     "fausses": [
+      "Un puits profond",
+      "Un enclos à chèvres",
+      "Un grenier en bois"
+     ],
+     "info": "Son toit est en chaume. Les nomades, eux, vivent dans l'aqal.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": [
+      16
+     ]
+    },
+    {
+     "n": 60,
+     "niveau": "Rare",
+     "q": "Que veut dire le mot somali « qabiil » ?",
+     "bonne": "Le clan",
+     "fausses": [
+      "Le marché",
+      "Le voyage",
+      "Le désert"
+     ],
+     "info": "Les clans somalis suivent la lignée du père.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": []
+    },
+    {
+     "n": 61,
+     "niveau": "Rare",
+     "q": "Chez les Somalis, qui appelle-t-on « wadaad » ?",
+     "bonne": "Un expert de la religion",
+     "fausses": [
+      "Un marchand de tissus",
+      "Un capitaine de bateau",
+      "Un dresseur de chevaux"
+     ],
+     "info": "Un pèlerinage au tombeau d'un saint s'appelle « siyaaro ».",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somalis",
+     "pas_avec": [
+      42
+     ]
     }
    ]
   },
