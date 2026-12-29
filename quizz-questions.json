@@ -19710,6 +19710,341 @@
      "pas_avec": [
       12
      ]
+    },
+    {
+     "n": 31,
+     "niveau": "Moyen",
+     "q": "Pour faire leur sel, que mélangent traditionnellement les Soussous avec l'eau de mer ?",
+     "bonne": "De la terre salée",
+     "fausses": [
+      "Du sable blanc",
+      "De la cendre",
+      "De la farine de riz"
+     ],
+     "info": "Sans cette terre, ce n'était pas du vrai sel pour eux.",
+     "source": [
+      "https://www.alimentarium.org/fr/magazine/soci%C3%A9t%C3%A9/anthropotechnologie",
+      "https://ergonomie-self.org/wp-content/uploads/2022/07/geslin-philippe.pdf"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 32,
+     "niveau": "Rare",
+     "q": "Pour les Soussous, qu'était le « sel mâle » ?",
+     "bonne": "Un médicament",
+     "fausses": [
+      "Une monnaie",
+      "Une teinture",
+      "Un engrais"
+     ],
+     "info": "Les guérisseurs l'achetaient sur les marchés.",
+     "source": [
+      "https://www.alimentarium.org/fr/magazine/soci%C3%A9t%C3%A9/anthropotechnologie",
+      "https://ergonomie-self.org/wp-content/uploads/2022/07/geslin-philippe.pdf"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 33,
+     "niveau": "Facile",
+     "q": "Que font des femmes soussoues avec le poisson, avant de le vendre ?",
+     "bonne": "Elles le fument",
+     "fausses": [
+      "Elles le peignent",
+      "Elles le sucrent",
+      "Elles l'enterrent"
+     ],
+     "info": "La fumée aide le poisson à se garder.",
+     "source": [
+      "https://www.alimentarium.org/fr/magazine/soci%C3%A9t%C3%A9/anthropotechnologie",
+      "https://ergonomie-self.org/wp-content/uploads/2022/07/geslin-philippe.pdf"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 34,
+     "niveau": "Facile",
+     "q": "Avec le mil, quelle céréale beaucoup de paysans soussous cultivent-ils ?",
+     "bonne": "Le riz",
+     "fausses": [
+      "Le blé",
+      "L'orge",
+      "L'avoine"
+     ],
+     "info": "C'est aussi l'une des grandes cultures de la Guinée.",
+     "source": "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/susu",
+     "pas_avec": []
+    },
+    {
+     "n": 35,
+     "niveau": "Facile",
+     "q": "Quel fruit les Soussous cultivent-ils, avec la mangue et la noix de coco ?",
+     "bonne": "L'ananas",
+     "fausses": [
+      "La pomme",
+      "Le raisin",
+      "La cerise"
+     ],
+     "info": "Il pousse bien dans cette région chaude et humide.",
+     "source": "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/susu",
+     "pas_avec": []
+    },
+    {
+     "n": 36,
+     "niveau": "Moyen",
+     "q": "Par leur nombre, quelle place ont les Soussous parmi les peuples de Guinée ?",
+     "bonne": "La 3e",
+     "fausses": [
+      "La 1re",
+      "La 10e",
+      "La 20e"
+     ],
+     "info": "Ils font partie des trois plus grands peuples du pays.",
+     "source": [
+      "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/susu",
+      "https://www.ethnorema.it/wp-content/uploads/3-03-Willits.pdf"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 37,
+     "niveau": "Moyen",
+     "q": "Dans laquelle de ces régions de Guinée parle-t-on surtout soussou ?",
+     "bonne": "Kindia",
+     "fausses": [
+      "Kankan",
+      "Labé",
+      "Nzérékoré"
+     ],
+     "info": "On le parle aussi à Boffa, Coyah, Dubréka et Forécariah.",
+     "source": "https://www.ethnorema.it/wp-content/uploads/3-03-Willits.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 38,
+     "niveau": "Moyen",
+     "q": "Que veut dire « keren » en soussou ?",
+     "bonne": "Un",
+     "fausses": [
+      "Dix",
+      "Cent",
+      "Zéro"
+     ],
+     "info": "Ensuite viennent « firin » et « saxan ».",
+     "source": [
+      "https://www.omniglot.com/language/numbers/susu.htm",
+      "https://www.ethnorema.it/wp-content/uploads/3-03-Willits.pdf"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 39,
+     "niveau": "Rare",
+     "q": "Que veut dire « solomanaani » en soussou ?",
+     "bonne": "Neuf",
+     "fausses": [
+      "Quatre",
+      "Six",
+      "Cent"
+     ],
+     "info": "On y retrouve « naani », qui veut dire quatre.",
+     "source": [
+      "https://www.omniglot.com/language/numbers/susu.htm",
+      "https://www.ethnorema.it/wp-content/uploads/3-03-Willits.pdf"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 40,
+     "niveau": "Rare",
+     "q": "Que veut dire « mixi » en soussou ?",
+     "bonne": "Une personne",
+     "fausses": [
+      "Un chat",
+      "Une maison",
+      "Un arbre"
+     ],
+     "info": "Au pluriel, on ajoute un « e » : « mixie ».",
+     "source": "https://www.ethnorema.it/wp-content/uploads/3-03-Willits.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 41,
+     "niveau": "Rare",
+     "q": "Combien de tons, c'est-à-dire de hauteurs de voix, compte la langue soussou ?",
+     "bonne": "Deux",
+     "fausses": [
+      "Aucun",
+      "Six",
+      "Neuf"
+     ],
+     "info": "Il y a un ton haut et un ton bas.",
+     "source": "https://www.ethnorema.it/wp-content/uploads/3-03-Willits.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 42,
+     "niveau": "Moyen",
+     "q": "Quel record détient le livre de grammaire soussoue imprimé en 1802 ?",
+     "bonne": "C'est la première grammaire d'une langue d'Afrique de l'Ouest",
+     "fausses": [
+      "C'est le plus lourd livre du monde",
+      "C'est le premier livre écrit en Guinée",
+      "C'est le livre le plus vendu d'Afrique"
+     ],
+     "info": "Son auteur, l'Écossais Henry Brunton, avait appris le soussou sur place.",
+     "source": [
+      "https://translation.bible/wp-content/uploads/2024/06/walls-2004-west-african-languages-and-christian-proclamation-the-early-years.pdf",
+      "https://dspace.library.uu.nl/bitstream/handle/1874/421481/Henry_Brunton.pdf?sequence=1"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 43,
+     "niveau": "Rare",
+     "q": "En quelle année a été imprimé le premier livre de grammaire soussoue ?",
+     "bonne": "1802",
+     "fausses": [
+      "1502",
+      "1902",
+      "1958"
+     ],
+     "info": "Il a été publié à Édimbourg, en Écosse.",
+     "source": [
+      "https://dspace.library.uu.nl/bitstream/handle/1874/421481/Henry_Brunton.pdf?sequence=1",
+      "https://translation.bible/wp-content/uploads/2024/06/walls-2004-west-african-languages-and-christian-proclamation-the-early-years.pdf"
+     ],
+     "pas_avec": [
+      42
+     ]
+    },
+    {
+     "n": 44,
+     "niveau": "Moyen",
+     "q": "Que veut dire « bankhi », un mot soussou déjà écrit dans un livre de 1802 ?",
+     "bonne": "Maison",
+     "fausses": [
+      "Rivière",
+      "Pirogue",
+      "Lion"
+     ],
+     "info": "Ce livre donnait la grammaire et le vocabulaire du soussou.",
+     "source": "https://www.berghahnbooks.com/downloads/OpenAccess/KnoerrUpper/KnoerrUpper_08.pdf",
+     "pas_avec": [
+      42,
+      43
+     ]
+    },
+    {
+     "n": 45,
+     "niveau": "Rare",
+     "q": "« Korouba Faré », enregistrée en 1931, est quelle danse chez les Soussous ?",
+     "bonne": "La danse du sabre",
+     "fausses": [
+      "La danse de la pluie",
+      "La danse des masques",
+      "La danse des récoltes"
+     ],
+     "info": "Son enregistrement est gardé à la Bibliothèque nationale de France.",
+     "source": [
+      "https://gallica.bnf.fr/selections/fr/html/enregistrements-sonores-de-la-guinee-lexposition-coloniale-internationale-de-1931",
+      "https://gallica.bnf.fr/ark:/12148/bpt6k128554n"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 46,
+     "niveau": "Moyen",
+     "q": "À quel moment dansait-on la danse du sabre « Korouba Faré » ?",
+     "bonne": "Au départ au combat",
+     "fausses": [
+      "À la naissance d'un enfant",
+      "À la fin du ramadan",
+      "Au retour de la pêche"
+     ],
+     "info": "Un homme chante, avec un balafon et un djembé.",
+     "source": [
+      "https://gallica.bnf.fr/selections/fr/html/enregistrements-sonores-de-la-guinee-lexposition-coloniale-internationale-de-1931",
+      "https://gallica.bnf.fr/ark:/12148/bpt6k128554n"
+     ],
+     "pas_avec": [
+      45
+     ]
+    },
+    {
+     "n": 47,
+     "niveau": "Moyen",
+     "q": "Quels instruments accompagnent la danse des piroguiers soussous, enregistrée en 1931 ?",
+     "bonne": "Le balafon et le djembé",
+     "fausses": [
+      "Le piano et le violon",
+      "La flûte et la harpe",
+      "L'accordéon et la guitare"
+     ],
+     "info": "La danse s'appelle « Kounké Faré ».",
+     "source": [
+      "https://gallica.bnf.fr/selections/fr/html/enregistrements-sonores-de-la-guinee-lexposition-coloniale-internationale-de-1931",
+      "https://gallica.bnf.fr/ark:/12148/bpt6k128554n"
+     ],
+     "pas_avec": [
+      22,
+      45,
+      46
+     ]
+    },
+    {
+     "n": 48,
+     "niveau": "Rare",
+     "q": "« Di maiyrin sigui », enregistré en soussou en 1931, est quel genre de chant ?",
+     "bonne": "Une berceuse",
+     "fausses": [
+      "Un chant de guerre",
+      "Un hymne national",
+      "Un chant de pêche"
+     ],
+     "info": "On l'accompagne en tapant dans ses mains.",
+     "source": [
+      "https://gallica.bnf.fr/selections/fr/html/enregistrements-sonores-de-la-guinee-lexposition-coloniale-internationale-de-1931",
+      "https://catalogue.bnf.fr/ark:/12148/cb37928590d"
+     ],
+     "pas_avec": []
+    },
+    {
+     "n": 49,
+     "niveau": "Rare",
+     "q": "Dans une danse soussoue pour endormir le bébé, comment marque-t-on le rythme ?",
+     "bonne": "En claquant des doigts",
+     "fausses": [
+      "Avec un grand tambour",
+      "Avec une cloche",
+      "Avec un sifflet"
+     ],
+     "info": "Elle a été enregistrée en 1931.",
+     "source": [
+      "https://gallica.bnf.fr/selections/fr/html/enregistrements-sonores-de-la-guinee-lexposition-coloniale-internationale-de-1931",
+      "https://catalogue.bnf.fr/ark:/12148/cb37928590d"
+     ],
+     "pas_avec": [
+      48
+     ]
+    },
+    {
+     "n": 50,
+     "niveau": "Moyen",
+     "q": "Dans la tradition soussoue, de quel côté de la famille vient la lignée d'un enfant ?",
+     "bonne": "Du côté du père",
+     "fausses": [
+      "Du côté de la mère",
+      "Du côté du village",
+      "Du côté du parrain"
+     ],
+     "info": "On connaît aussi sa parenté du côté de la mère.",
+     "source": [
+      "https://www.universalis.fr/encyclopedie/soussou-susu/",
+      "https://d-nb.info/1249927846/34"
+     ],
+     "pas_avec": []
     }
    ]
   },
