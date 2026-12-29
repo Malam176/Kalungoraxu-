@@ -93,6 +93,17 @@
         #choix button.bon { background: var(--foret); color: #fff; border-color: var(--noir); }
         #choix button.faux { background: #FBE4E1; color: #7C1812; border-color: var(--rouge); }
         #reponse { margin-top: 20px; padding-top: 18px; border-top: 2px solid var(--bord); }
+        /* Petites animations : bonne réponse, mauvaise réponse, résultat */
+        #choix button.bon { animation: rebond .42s cubic-bezier(.3,.7,.4,1); }
+        #choix button.faux { animation: secousse .36s ease-in-out; }
+        #choix.rate button.bon { animation: eclaire .4s ease-out .3s backwards; }
+        @keyframes rebond { 0% { transform: scale(1); } 35% { transform: scale(1.05); } 65% { transform: scale(.985); } 100% { transform: scale(1); } }
+        @keyframes secousse { 20% { transform: translateX(-7px); } 40% { transform: translateX(6px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(2px); } }
+        @keyframes eclaire { 0% { background: var(--ivoire); color: var(--brun); border-color: var(--bord); transform: scale(1); } 55% { transform: scale(1.03); } 100% { transform: scale(1); } }
+        .note.arrive { animation: arrive .4s cubic-bezier(.3,.7,.4,1); transform-origin: left center; }
+        @keyframes arrive { 40% { transform: scale(1.12); } }
+        #confettis { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 50; }
+        #confettis i { position: absolute; top: 0; width: 9px; height: 14px; border-radius: 2px; }
         #verdict { font-family: Fraunces, Georgia, serif; font-weight: 900; font-size: 22px; line-height: 1.2; }
         #info { margin: 6px 0 16px; }
         .outils { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; margin-top: 8px; }
@@ -647,7 +658,7 @@
         $("compte").textContent = (partie.i + 1) + "/10";
         $("niveau").textContent = T("Les {0}", partie.p.nom);
         $("question").textContent = fr(q.q);
-        const zone = $("choix"); zone.textContent = "";
+        const zone = $("choix"); zone.textContent = ""; zone.className = "";
         melanger([q.bonne, ...q.fausses]).forEach(t => {
             const b = document.createElement("button"); b.type = "button";
             const s = document.createElement("span"); s.textContent = fr(t);
@@ -667,6 +678,7 @@
         corriger(bouton, q, juste);
     }
     function corriger(bouton, q, juste) {
+        $("choix").className = juste ? "" : "rate";
         [...$("choix").children].forEach(b => {
             b.disabled = true; b.classList.remove("choisi");
             const bon = b.dataset.t === q.bonne;
@@ -727,6 +739,37 @@
         $("video").textContent = p.video ? T("Voir une vidéo sur les {0}", p.nom) : T("Voir nos vidéos sur YouTube");
         $("copier").textContent = T("Copier le lien");
         majPartage(); montrer("vue-fin"); $("fin-titre").focus({ preventScroll: true });
+        feter(partie);
+    }
+    // La note monte jusqu'au score, puis des confettis à partir de 8/10. Une seule fois par partie, et rien si le téléphone demande moins d'animations.
+    function feter(jeu) {
+        if (jeu.fetee) return;
+        jeu.fetee = true;
+        if (matchMedia("(prefers-reduced-motion: reduce)").matches || !document.body.animate) return;
+        const n = $("fin-note"), chiffre = n.firstChild, score = jeu.score, seul = !n.hidden;
+        const fini = () => { if (score >= 8 && partie === jeu && !$("vue-fin").hidden) confettis(); };
+        if (!seul || !score) return fini();
+        const t0 = performance.now(), duree = Math.min(900, 250 + score * 65);
+        n.classList.remove("arrive"); chiffre.data = "0";
+        const pas = t => {
+            const x = Math.min(1, Math.max(0, (t - t0) / duree));
+            chiffre.data = String(Math.round(score * x));
+            if (x < 1) return requestAnimationFrame(pas);
+            n.classList.add("arrive"); fini();
+        };
+        requestAnimationFrame(pas);
+        setTimeout(() => { chiffre.data = String(score); }, duree + 400); // page en arrière-plan : le vrai score s'affiche quand même
+    }
+    function confettis() {
+        const z = document.createElement("div"); z.id = "confettis"; z.setAttribute("aria-hidden", "true"); document.body.append(z);
+        const couleurs = ["#D97724", "#A94722", "#1E7A4F", "#FFD400", "#00A6C7"], h = innerHeight;
+        for (let k = 0; k < 44; k++) {
+            const c = document.createElement("i"), cote = Math.random() * 90 - 45;
+            c.style.left = Math.random() * 100 + "%"; c.style.background = couleurs[k % couleurs.length]; z.append(c);
+            c.animate([{ transform: "translate(0,-24px) rotate(0)", opacity: 1 }, { opacity: 1, offset: .75 }, { transform: `translate(${cote}px,${h * (.55 + Math.random() * .45)}px) rotate(${360 + Math.random() * 540}deg)`, opacity: 0 }],
+                { duration: 1300 + Math.random() * 700, delay: Math.random() * 250, easing: "cubic-bezier(.25,.4,.6,1)", fill: "both" });
+        }
+        setTimeout(() => z.remove(), 2400);
     }
     function remplirRevue() {
         rangerSignal();
