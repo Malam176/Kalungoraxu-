@@ -126,6 +126,8 @@
         .temps.presse i { background: var(--rouge); }
         #choix button.choisi { border-color: var(--noir); color: var(--noir); background: var(--peche); }
         #absent { margin-top: 18px; padding: 16px; border: 2px solid var(--noir); border-radius: 14px; background: var(--peche); }
+        #shorts > div { background: var(--ivoire); border: 2px solid var(--noir); border-radius: 14px; padding: 14px; margin-top: 12px; }
+        #shorts p { margin: 0; } #shorts .rep { font-weight: 800; margin: 6px 0 12px; } #shorts .bouton { width: 100%; box-sizing: border-box; }
         #revue details { border-bottom: 2px solid var(--bord); }
         #revue summary { cursor: pointer; padding: 12px 0; font-weight: 700; display: flex; gap: 10px; list-style: none; }
         #revue summary::-webkit-details-marker { display: none; }
@@ -282,6 +284,10 @@
                 <button type="button" class="plein" id="revanche">Revanche</button>
                 <p id="revanche-etat" class="petit doux" role="status" hidden></p>
             </div>
+            <div class="bloc" id="bloc-shorts" hidden>
+                <h2>La réponse en vidéo</h2>
+                <div id="shorts"></div>
+            </div>
             <div class="bloc" id="bloc-partage">
                 <h2 id="partage-titre"></h2>
                 <p class="doux" id="partage-texte"></p>
@@ -386,6 +392,7 @@
         "Arrêter": "Stop",
         "Revanche": "Rematch",
         "Revoir les questions": "Review the questions",
+        "La réponse en vidéo": "The answer on video", "▶ Voir le Short": "▶ Watch the Short (in French)", "Réponse : {0}": "Answer: {0}",
         "Touche une question pour lire l'explication, voir la source ou signaler une information fausse.": "Tap a question to read the explanation, see the source or report wrong information.",
         "Et maintenant ?": "What now?",
         "Discuter avec d'autres peuples d'Afrique": "Chat with other peoples of Africa",
@@ -500,13 +507,16 @@
     function tirer(p) {
         const dispo = p.questions.filter(q => !q.retiree);
         let vues = new Set(memoire.vues[p.id] || []), mieux = null;
+        // À chaque partie, une question dont la réponse est dans un Short, tant qu'il en reste une pas encore vue.
+        const short = melanger(dispo.filter(q => q.short && !vues.has(q.n)))[0];
         for (let essai = 0; essai < 250; essai++) {
-            const pris = [];
+            const pris = short ? [short] : [];
             for (const niveau of Object.keys(DOSAGE)) {
                 const lot = melanger(dispo.filter(q => q.niveau === niveau)).sort((a, b) => vues.has(a.n) - vues.has(b.n));
-                let reste = DOSAGE[niveau];
+                let reste = DOSAGE[niveau] - (short && short.niveau === niveau ? 1 : 0);
                 for (const q of lot) {
                     if (!reste) break;
+                    if (q === short) continue;
                     if (pris.some(x => q.pas_avec.includes(x.n) || x.pas_avec.includes(q.n))) continue;
                     pris.push(q); reste--;
                 }
@@ -516,7 +526,8 @@
             if (!mieux || deja < mieux.deja) mieux = { pris, deja };
             if (!deja) break;
         }
-        return mieux.pris;
+        const rang = Object.keys(DOSAGE); // le tri garde l'ordre du plus facile au moins connu
+        return short ? mieux.pris.sort((a, b) => rang.indexOf(a.niveau) - rang.indexOf(b.niveau)) : mieux.pris;
     }
 
     // ---- Défi : tout est dans la partie du lien après « # », qui n'est jamais envoyée au site.
@@ -737,6 +748,7 @@
         remplirRevue();
         $("video").href = p.video ? "https://www.youtube.com/shorts/" + p.video : "https://www.youtube.com/@Kalungoraxu";
         $("video").textContent = p.video ? T("Voir une vidéo sur les {0}", p.nom) : T("Voir nos vidéos sur YouTube");
+        remplirShorts();
         $("copier").textContent = T("Copier le lien");
         majPartage(); montrer("vue-fin"); $("fin-titre").focus({ preventScroll: true });
         feter(partie);
@@ -770,6 +782,24 @@
                 { duration: 1300 + Math.random() * 700, delay: Math.random() * 250, easing: "cubic-bezier(.25,.4,.6,1)", fill: "both" });
         }
         setTimeout(() => z.remove(), 2400);
+    }
+    // Deux Shorts au plus, chacun une seule fois : d'abord ceux des questions ratées.
+    const lienShort = (id) => "https://www.youtube.com/shorts/" + id;
+    function remplirShorts() {
+        const z = $("shorts"), vus = new Set(); z.textContent = "";
+        const ordre = partie.questions.map((q, k) => ({ q, rate: !partie.suivi[k] })).filter(x => x.q.short).sort((a, b) => b.rate - a.rate);
+        for (const { q } of ordre) {
+            if (vus.size === 2) break;
+            if (vus.has(q.short)) continue;
+            vus.add(q.short);
+            const d = document.createElement("div"), t = document.createElement("p"), r = document.createElement("p"), a = document.createElement("a");
+            t.textContent = fr(q.q); r.className = "rep"; r.textContent = fr(T("Réponse : {0}", q.bonne));
+            a.className = "bouton"; a.target = "_blank"; a.rel = "noopener"; a.href = lienShort(q.short); a.textContent = T("▶ Voir le Short");
+            d.append(t, r, a); z.append(d);
+        }
+        $("bloc-shorts").hidden = !vus.size;
+        // Pas deux boutons vers la même vidéo sur l'écran de fin.
+        if (vus.has(partie.p.video)) { $("video").href = "https://www.youtube.com/@Kalungoraxu"; $("video").textContent = T("Voir nos vidéos sur YouTube"); }
     }
     function remplirRevue() {
         rangerSignal();
@@ -1097,7 +1127,13 @@
     $("signaler").addEventListener("submit", envoyerErreur);
     const ouvrir = () => {
         const inv = lireInvitation(); if (inv) return vueInvite(inv);
-        defi = lireDefi(); defi ? vueDefi() : vueChoix();
+        defi = lireDefi(); if (defi) return vueDefi();
+        // Depuis la question du jour de l'accueil : #peuple=yorubas&vu=27 lance la partie sans reposer cette question.
+        const m = new URLSearchParams(location.hash.slice(1)), p = peuples.find(x => x.id === m.get("peuple"));
+        if (!p) return vueChoix();
+        const vu = Number(m.get("vu")), l = memoire.vues[p.id] || [];
+        if (p.questions.some(q => q.n === vu) && !l.includes(vu)) { memoire.vues[p.id] = [...l, vu]; retenir(); }
+        history.replaceState(null, "", location.pathname); choisi = p; lancer(p, tirer(p));
     };
     $("mode-seul").addEventListener("click", () => lancer(choisi, tirer(choisi)));
     $("mode-ami").addEventListener("click", () => vueHote());
