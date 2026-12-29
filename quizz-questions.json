@@ -10182,10 +10182,11 @@
       "Les Fons",
       "Les Touaregs"
      ],
-     "info": "Ils plaisantent aussi avec les Toucouleurs.",
+     "info": "Ils plaisantent aussi avec les Peuls.",
      "source": [
       "https://lequotidien.sn/caravane-de-la-paix-les-rois-doussouye-et-du-sine-apotres-de-la-bonne-parole/",
-      "https://fr.allafrica.com/stories/202009050424.html"
+      "https://fr.allafrica.com/stories/202009050424.html",
+      "https://lepetitjournal.com/dakar/comprendre-senegal/ethnies-les-groupes-ethniques-au-senegal-75335"
      ],
      "pas_avec": [
       54
@@ -10201,8 +10202,11 @@
       "Un pagne rayé",
       "Un petit tambour"
      ],
-     "info": "C'est un plat très aimé des Sérères.",
-     "source": "https://accessgambia.com/information/food-recipes.html",
+     "info": "« Chéré » est un mot wolof. En sérère, on dit « saañ ».",
+     "source": [
+      "https://accessgambia.com/information/food-recipes.html",
+      "https://shs.hal.science/halshs-00601393v2"
+     ],
      "pas_avec": []
     },
     {
@@ -10555,8 +10559,11 @@
       "Du haoussa",
       "Du zoulou"
      ],
-     "info": "Il a aussi beaucoup échangé avec le wolof.",
-     "source": "https://asjp.clld.org/languages/SEREER_2",
+     "info": "Il est aussi en contact étroit avec le wolof.",
+     "source": [
+      "https://asjp.clld.org/languages/SEREER_2",
+      "https://parc.ipp.pt/index.php/Polissema/article/view/5303"
+     ],
      "pas_avec": [
       67
      ]
@@ -11213,7 +11220,7 @@
     {
      "n": 71,
      "niveau": "Rare",
-     "q": "Pendant l'initiation sérère, le « Kalma » est surnommé « la maman des initiés ». Que contrôle-t-il ?",
+     "q": "Pendant l'initiation, dans des villages sérères comme Sakhor, le « Kalma » est surnommé « la maman des initiés ». Que contrôle-t-il ?",
      "bonne": "La nourriture",
      "fausses": [
       "Les tambours",
