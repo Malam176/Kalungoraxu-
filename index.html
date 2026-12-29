@@ -1319,7 +1319,7 @@
             const go = el("a", (en ? "Continue: 10 questions on the " : "Continuer : 10 questions sur les ") + t.nom, "plein");
             go.href = "/quizz.html" + (currentLang === "fr" ? "" : "?l=" + currentLang) + "#peuple=" + qjour.p + "&vu=" + qjour.n; suite.append(go);
             if (qjour.short) {
-                const v = el("a", en ? "▶ Watch the Short (in French)" : "▶ Voir le Short"); v.target = "_blank"; v.rel = "noopener";
+                const v = el("a", en ? "▶ See the answer in a YouTube Short (in French)" : "▶ Voir la réponse en Short sur YouTube"); v.target = "_blank"; v.rel = "noopener";
                 v.href = "https://www.youtube.com/shorts/" + qjour.short; suite.append(v);
             }
         }
