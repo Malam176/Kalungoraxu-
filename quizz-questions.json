@@ -5744,6 +5744,150 @@
      "pas_avec": [
       12
      ]
+    },
+    {
+     "n": 54,
+     "niveau": "Facile",
+     "q": "Quel est l'emblème du roi Agadja, premier roi d'Abomey à rencontrer des Européens ?",
+     "bonne": "Un bateau",
+     "fausses": [
+      "Un éléphant",
+      "Une étoile",
+      "Un masque"
+     ],
+     "info": "C'est une caravelle, le voilier des Européens.",
+     "source": "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 55,
+     "niveau": "Facile",
+     "q": "Quel objet les artistes fons décorent-ils en le gravant ou en le sculptant ?",
+     "bonne": "La calebasse",
+     "fausses": [
+      "L'œuf de poule",
+      "La noix de cola",
+      "L'arête de poisson"
+     ],
+     "info": "Ils sont aussi connus pour leurs tentures et leurs objets en laiton.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/ewe-and-fon",
+     "pas_avec": []
+    },
+    {
+     "n": 56,
+     "niveau": "Moyen",
+     "q": "Chez les Fons, qu'est-ce que le « dokpwe » ?",
+     "bonne": "Un groupe d'entraide",
+     "fausses": [
+      "Un plat d'igname",
+      "Un bijou royal",
+      "Un chant de deuil"
+     ],
+     "info": "C'est une coopérative : on se met ensemble pour travailler.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/ewe-and-fon",
+     "pas_avec": []
+    },
+    {
+     "n": 57,
+     "niveau": "Moyen",
+     "q": "Quel est l'emblème du roi Adandozan ?",
+     "bonne": "Un grand parasol",
+     "fausses": [
+      "Un requin",
+      "Un tambour",
+      "Un arc"
+     ],
+     "info": "Sa devise : le roi fait de l'ombre à ses ennemis.",
+     "source": "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+     "pas_avec": [
+      9
+     ]
+    },
+    {
+     "n": 58,
+     "niveau": "Moyen",
+     "q": "Que fait le roi Béhanzin de ses palais plutôt que de les laisser à l'armée française ?",
+     "bonne": "Il y met le feu",
+     "fausses": [
+      "Il les vend",
+      "Il les inonde",
+      "Il les offre à un voisin"
+     ],
+     "info": "Seuls les palais de Ghézo et de Glèlè ont été entretenus. Ils abritent un musée.",
+     "source": "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 59,
+     "niveau": "Moyen",
+     "q": "Au royaume d'Abomey, qui avait le droit de construire une maison à étage ?",
+     "bonne": "La famille royale",
+     "fausses": [
+      "Les marchands",
+      "Les prêtres",
+      "Les étrangers"
+     ],
+     "info": "Les premiers palais pouvaient atteindre dix mètres de haut.",
+     "source": "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 60,
+     "niveau": "Rare",
+     "q": "Dans la tradition fon, combien de temps après la mort d'un adulte s'achèvent ses funérailles ?",
+     "bonne": "Trois ans",
+     "fausses": [
+      "Trois jours",
+      "Un mois",
+      "Vingt ans"
+     ],
+     "info": "Ainsi, son âme n'est pas perdue pour le clan.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/fon-and-ewe-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 61,
+     "niveau": "Rare",
+     "q": "Dans la religion fon, que sont les « tovodu » ?",
+     "bonne": "Les dieux de la famille",
+     "fausses": [
+      "Les dieux de la mer",
+      "Les tambours sacrés",
+      "Les prêtres du roi"
+     ],
+     "info": "Ce sont surtout des ancêtres. On les honore chaque année par des danses et des chants.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/fon-and-ewe-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 62,
+     "niveau": "Rare",
+     "q": "Quel est l'emblème du roi Agoli-Agbo ?",
+     "bonne": "Un pied qui bute sur une pierre",
+     "fausses": [
+      "Une main qui tient un œuf",
+      "Un œil grand ouvert",
+      "Un poing levé vers le ciel"
+     ],
+     "info": "L'idée : la dynastie a trébuché, mais elle n'est pas tombée.",
+     "source": "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+     "pas_avec": [
+      49
+     ]
+    },
+    {
+     "n": 63,
+     "niveau": "Rare",
+     "q": "Quel oiseau est l'emblème du roi Kpengla ?",
+     "bonne": "L'akpan",
+     "fausses": [
+      "Le pélican",
+      "La pintade",
+      "Le coq"
+     ],
+     "info": "Un fusil fait aussi partie de ses emblèmes.",
+     "source": "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+     "pas_avec": []
     }
    ]
   },
@@ -10739,7 +10883,7 @@
     },
     {
      "n": 53,
-     "niveau": "Facile",
+     "niveau": "Moyen",
      "q": "À part le Sénégal, dans quel pays trouve-t-on aussi des Sérères ?",
      "bonne": "La Gambie",
      "fausses": [
@@ -11007,6 +11151,154 @@
       54
      ],
      "short": "DcjFYWy2eCU"
+    },
+    {
+     "n": 68,
+     "niveau": "Moyen",
+     "q": "Quel jour de la semaine est un jour de repos sacré dans la tradition sérère ?",
+     "bonne": "Le lundi",
+     "fausses": [
+      "Le mardi",
+      "Le samedi",
+      "Le dimanche"
+     ],
+     "info": "Le jeudi est aussi un jour calme : les cérémonies y sont interdites.",
+     "source": "https://dicames.online/jspui/bitstream/20.500.12177/11813/1/SeneFatou.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 69,
+     "niveau": "Rare",
+     "q": "Chez les Sérères, quand danse-t-on le « Sandang » ?",
+     "bonne": "À la fin de l'initiation",
+     "fausses": [
+      "Le jour des semailles",
+      "À la naissance d'un enfant",
+      "Au retour de la pêche"
+     ],
+     "info": "Les initiés remercient ainsi leurs parents et leur maître.",
+     "source": "https://dicames.online/jspui/bitstream/20.500.12177/11813/1/SeneFatou.pdf",
+     "pas_avec": [
+      26
+     ]
+    },
+    {
+     "n": 70,
+     "niveau": "Rare",
+     "q": "Pendant l'initiation sérère, qui est le « Kumax » ?",
+     "bonne": "Le responsable des initiés",
+     "fausses": [
+      "Le plus jeune initié",
+      "Le père du roi",
+      "Le marchand de tissus"
+     ],
+     "info": "Il leur enseigne les coutumes. On l'appelle aussi « chef du bois ».",
+     "source": "https://dicames.online/jspui/bitstream/20.500.12177/11813/1/SeneFatou.pdf",
+     "pas_avec": [
+      26
+     ]
+    },
+    {
+     "n": 71,
+     "niveau": "Rare",
+     "q": "Pendant l'initiation sérère, le « Kalma » est surnommé « la maman des initiés ». Que contrôle-t-il ?",
+     "bonne": "La nourriture",
+     "fausses": [
+      "Les tambours",
+      "Les costumes",
+      "Les visites"
+     ],
+     "info": "C'est un homme, et il goûte les repas.",
+     "source": "https://dicames.online/jspui/bitstream/20.500.12177/11813/1/SeneFatou.pdf",
+     "pas_avec": [
+      26
+     ]
+    },
+    {
+     "n": 72,
+     "niveau": "Rare",
+     "q": "Que symbolise le pagne tissé chez les Sérères ?",
+     "bonne": "La vie",
+     "fausses": [
+      "La guerre",
+      "La richesse",
+      "La pluie"
+     ],
+     "info": "Il sert de référence dans les costumes de danse.",
+     "source": "https://dicames.online/jspui/bitstream/20.500.12177/11813/1/SeneFatou.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 73,
+     "niveau": "Rare",
+     "q": "De quelle couleur est le tissu qui couvre le « Tulub », tambour sacré du village sérère de Sakhor ?",
+     "bonne": "Blanc",
+     "fausses": [
+      "Rouge",
+      "Noir",
+      "Vert"
+     ],
+     "info": "On le pose au milieu de la fête, mais personne n'en joue.",
+     "source": "https://dicames.online/jspui/bitstream/20.500.12177/11813/1/SeneFatou.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 74,
+     "niveau": "Rare",
+     "q": "Que porte-t-on cousu au dos de la tunique, dans la danse sérère du Sandang ?",
+     "bonne": "Des miroirs",
+     "fausses": [
+      "Des clochettes",
+      "Des plumes",
+      "Des coquillages"
+     ],
+     "info": "Les danseurs croisent aussi des talismans autour de leurs reins.",
+     "source": "https://dicames.online/jspui/bitstream/20.500.12177/11813/1/SeneFatou.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 75,
+     "niveau": "Rare",
+     "q": "Chez les Sérères de Fatick, qu'est-ce que le « Missjobaay » ?",
+     "bonne": "Un rite de chasse",
+     "fausses": [
+      "Un repas de noces",
+      "Un jeu d'enfants",
+      "Un marché de nuit"
+     ],
+     "info": "Il a lieu avant la saison des pluies et il est lié au Xooy.",
+     "source": "https://ich.unesco.org/doc/src/47673-FR.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 76,
+     "niveau": "Rare",
+     "q": "Chez les Sérères Noon, qu'est-ce que le « mbilim » ?",
+     "bonne": "Une danse de joie",
+     "fausses": [
+      "Un plat de poisson",
+      "Un tissu de deuil",
+      "Un champ de mil"
+     ],
+     "info": "On la danse lors des grandes cérémonies.",
+     "source": "https://ich.unesco.org/doc/src/47673-FR.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 77,
+     "niveau": "Rare",
+     "q": "Dans le rite sérère du Mboy, qui est le « paar », chargé d'annoncer le décès ?",
+     "bonne": "Le chef des tambours",
+     "fausses": [
+      "Le fils aîné",
+      "Le chef des pêcheurs",
+      "Le plus vieux voisin"
+     ],
+     "info": "Ce rite honore les personnes mortes à un grand âge.",
+     "source": "https://dicames.online/jspui/bitstream/20.500.12177/11813/1/SeneFatou.pdf",
+     "pas_avec": [
+      64
+     ]
     }
    ]
   },
@@ -12103,6 +12395,151 @@
       "https://bampfa.org/node/241498",
       "https://quinzaine-cineastes.fr/en/film/emitai"
      ],
+     "pas_avec": []
+    },
+    {
+     "n": 64,
+     "niveau": "Rare",
+     "q": "Que veut dire « kasumay » en diola ?",
+     "bonne": "La paix",
+     "fausses": [
+      "Le riz",
+      "La forêt",
+      "Le courage"
+     ],
+     "info": "« Gumboru », lui, veut dire le pain.",
+     "source": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40600.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 65,
+     "niveau": "Rare",
+     "q": "En diola, qu'est-ce que la « kawa » ?",
+     "bonne": "La sève fraîche du palmier",
+     "fausses": [
+      "Le café du matin",
+      "La boue des rizières",
+      "La fumée du foyer"
+     ],
+     "info": "En fermentant au soleil, elle devient du vin de palme.",
+     "source": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40600.pdf",
+     "pas_avec": [
+      37,
+      11
+     ]
+    },
+    {
+     "n": 66,
+     "niveau": "Rare",
+     "q": "Chez les Diolas, qu'est-ce que l'« ekonkon » ?",
+     "bonne": "La lutte et sa danse",
+     "fausses": [
+      "Le mariage et son repas",
+      "La pêche et ses filets",
+      "La poterie et ses fours"
+     ],
+     "info": "Le mot partage sa racine avec « ekonting », l'instrument : « kon », frapper.",
+     "source": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40600.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 67,
+     "niveau": "Rare",
+     "q": "En diola, « emit » veut dire « ciel ». Quel autre sens a ce mot ?",
+     "bonne": "L'année",
+     "fausses": [
+      "Le feu",
+      "Le village",
+      "Le sommeil"
+     ],
+     "info": "Le nom de Dieu, Emitai, vient de ce mot.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/diola-religion",
+     "pas_avec": [
+      4
+     ]
+    },
+    {
+     "n": 68,
+     "niveau": "Rare",
+     "q": "Qu'est-ce que le « kajando » des Diolas ?",
+     "bonne": "Un outil pour la terre",
+     "fausses": [
+      "Un tambour de guerre",
+      "Un chapeau de paille",
+      "Une pirogue légère"
+     ],
+     "info": "C'est une sorte de pelle à long manche. Il sert à retourner l'herbe et à creuser.",
+     "source": "https://folkways-media.si.edu/docs/folkways/artwork/FW04323.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 69,
+     "niveau": "Rare",
+     "q": "Quand les Diolas font-ils le rite appelé « Nyakul Emit » ?",
+     "bonne": "Pendant une sécheresse",
+     "fausses": [
+      "Après une naissance",
+      "Avant un mariage",
+      "À la nouvelle lune"
+     ],
+     "info": "Les prières s'adressent à Emitai, le dieu créateur.",
+     "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/diola-religion",
+     "pas_avec": []
+    },
+    {
+     "n": 70,
+     "niveau": "Rare",
+     "q": "Dans la musique diola, que sont les « uleau » ?",
+     "bonne": "Des claquoirs en palmier",
+     "fausses": [
+      "Des flûtes en os",
+      "Des cloches en fer",
+      "Des cornes de bœuf"
+     ],
+     "info": "Ce sont surtout les femmes qui en jouent.",
+     "source": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40600.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 71,
+     "niveau": "Rare",
+     "q": "Autrefois, en quoi étaient faites les cordes de l'ekonting ?",
+     "bonne": "En racines de palmier",
+     "fausses": [
+      "En crin de cheval",
+      "En fil de cuivre",
+      "En cheveux tressés"
+     ],
+     "info": "Aujourd'hui, on utilise du fil de pêche en nylon.",
+     "source": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40600.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 72,
+     "niveau": "Rare",
+     "q": "Selon un proverbe diola, un bâton a beau rester longtemps dans la rivière, que ne devient-il jamais ?",
+     "bonne": "Un crocodile",
+     "fausses": [
+      "Un poisson",
+      "Une pirogue",
+      "Un arbre"
+     ],
+     "info": "Un autre proverbe dit : si le chien n'est pas chez lui, il n'aboie pas.",
+     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jola",
+     "pas_avec": []
+    },
+    {
+     "n": 73,
+     "niveau": "Rare",
+     "q": "Lors des danses diolas décrites dans les années 1960, que jette une jeune fille aux pieds du garçon qui lui plaît ?",
+     "bonne": "Son foulard",
+     "fausses": [
+      "Sa sandale",
+      "Une fleur",
+      "Un grain de riz"
+     ],
+     "info": "S'il veut la revoir, il le garde.",
+     "source": "https://folkways-media.si.edu/docs/folkways/artwork/FW04323.pdf",
      "pas_avec": []
     }
    ]
