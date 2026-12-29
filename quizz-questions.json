@@ -7163,7 +7163,7 @@
      ],
      "info": "Le pluriel est « jalolu ».",
      "source": [
-      "https://gambia.actionaid.org/sites/gambia/files/publications/Historical%20Dictionary%20of%20the%20Gambia.pdf",
+      "https://hrcak.srce.hr/file/53148",
       "https://accessgambia.com/information/mandinka.html"
      ],
      "pas_avec": [
@@ -8189,10 +8189,7 @@
       "Léopold Sédar Senghor"
      ],
      "info": "Avant la politique, il était vétérinaire.",
-     "source": [
-      "https://encyclopaediaafricana.com/the-gambia/",
-      "https://accessgambia.com/information/mandinka.html"
-     ],
+     "source": "https://www.post-gazette.com/news/obituaries/2019/09/02/dawda-jawara-gambia-founding-father-dies-95/stories/201909020115/",
      "pas_avec": []
     },
     {
@@ -8496,15 +8493,15 @@
     {
      "n": 82,
      "niveau": "Rare",
-     "q": "Quel président et poète disait descendre d'une famille fondée par les nyanchos ?",
+     "q": "Quel président et poète disait que les ancêtres de son père étaient des Malinkés venus du Gabou (Kaabu) ?",
      "bonne": "Léopold Sédar Senghor",
      "fausses": [
       "Sékou Touré",
       "Modibo Keïta",
       "Kwame Nkrumah"
      ],
-     "info": "Le Kaabu a laissé des traces jusque chez les Sérères.",
-     "source": "https://archives.au.int/bitstream/handle/123456789/6326/Kaabu%20oral%20history%20project%20proposal_E.pdf",
+     "info": "Il le raconte dans ses entretiens « La poésie de l’action ».",
+     "source": "https://excerpts.numilog.com/books/9791037603920.pdf",
      "pas_avec": [
       29,
       77
