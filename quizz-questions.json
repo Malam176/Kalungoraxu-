@@ -4850,7 +4850,7 @@
      "info": "Ses palais sont au patrimoine mondial de l'UNESCO.",
      "source": [
       "https://www.universalis.fr/encyclopedie/abomey/",
-      "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf"
+      "https://www.getty.edu/publications-reports/item/244X48"
      ],
      "pas_avec": [
       9,
@@ -4923,7 +4923,7 @@
      ],
      "info": "Selon sa devise, les dents du lion font peur à tous.",
      "source": [
-      "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+      "https://www.getty.edu/publications-reports/item/244X48",
       "https://www.endangeredalphabets.net/?p=4764"
      ],
      "pas_avec": []
@@ -4940,7 +4940,7 @@
      ],
      "info": "L'idée : la foudre frappe le palmier, mais l'ananas y échappe.",
      "source": [
-      "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+      "https://www.getty.edu/publications-reports/item/244X48",
       "https://www.endangeredalphabets.net/?p=4764"
      ],
      "pas_avec": []
@@ -4957,7 +4957,7 @@
      ],
      "info": "L'idée : un buffle habillé est difficile à déshabiller.",
      "source": [
-      "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+      "https://www.getty.edu/publications-reports/item/244X48",
       "https://www.endangeredalphabets.net/?p=4764"
      ],
      "pas_avec": []
@@ -4975,7 +4975,7 @@
      "info": "Son demi-frère Ghézo l'a renversé en 1818.",
      "source": [
       "https://www.gouv.bj/article/1018/",
-      "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf"
+      "https://www.getty.edu/publications-reports/item/244X48"
      ],
      "pas_avec": [
       2,
@@ -4993,7 +4993,10 @@
       "À Cuba"
      ],
      "info": "C'était dans l'incendie du musée national de Rio.",
-     "source": "https://www.culture.gouv.fr/presse/communiques-de-presse/Communique-de-soutien-au-ministre-de-la-Culture-et-au-peuple-Bresilien-suite-au-sinistre-du-musee-national-d-archeologie-et-d-anthropologie-de-Rio",
+     "source": [
+      "https://www.nationalgeographicbrasil.com/photography/2018/09/veja-pecas-do-museu-nacional-que-se-perderam-no-incendio-dinossauro-fossil-rio-de-janeiro",
+      "https://www.culture.gouv.fr/presse/communiques-de-presse/Communique-de-soutien-au-ministre-de-la-Culture-et-au-peuple-Bresilien-suite-au-sinistre-du-musee-national-d-archeologie-et-d-anthropologie-de-Rio"
+     ],
      "pas_avec": [
       9
      ]
@@ -5130,7 +5133,7 @@
       "Les contes pour enfants"
      ],
      "info": "Ils sont faits en terre sur les murs.",
-     "source": "https://www.getty.edu/publications/resources/virtuallibrary/0892365692.pdf",
+     "source": "https://www.getty.edu/publications-reports/item/244X48",
      "pas_avec": [
       2
      ]
@@ -5198,7 +5201,7 @@
      ],
      "info": "L'idée : le monde tient l'œuf que la terre désire.",
      "source": [
-      "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+      "https://www.getty.edu/publications-reports/item/244X48",
       "https://www.endangeredalphabets.net/?p=4764"
      ],
      "pas_avec": [
@@ -5217,7 +5220,7 @@
      ],
      "info": "Il invite à la patience.",
      "source": [
-      "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+      "https://www.getty.edu/publications-reports/item/244X48",
       "https://www.endangeredalphabets.net/?p=4764"
      ],
      "pas_avec": []
@@ -5542,7 +5545,7 @@
      "info": "Elle venait des plantations du royaume.",
      "source": [
       "https://www.universalis.fr/encyclopedie/dahomey-royaume-du/",
-      "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf"
+      "https://www.getty.edu/publications-reports/item/244X48"
      ],
      "pas_avec": []
     },
@@ -5611,7 +5614,7 @@
      "info": "Son fils Agassou serait né d'une fille du roi de Tado.",
      "source": [
       "https://www.gouv.bj/article/1018/",
-      "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf"
+      "https://www.getty.edu/publications-reports/item/244X48"
      ],
      "pas_avec": [
       2,
@@ -5684,7 +5687,7 @@
      "info": "La France dominait déjà le royaume.",
      "source": [
       "https://www.gouv.bj/article/1018/",
-      "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf"
+      "https://www.getty.edu/publications-reports/item/244X48"
      ],
      "pas_avec": [
       2,
@@ -5728,13 +5731,13 @@
      "n": 52,
      "niveau": "Rare",
      "q": "Dans la tradition fon, qui sont les « aziza » ?",
-     "bonne": "De petits êtres de la forêt",
+     "bonne": "De petits êtres magiques",
      "fausses": [
       "Des reines du palais",
       "Des étoiles filantes",
       "Des tambours sacrés"
      ],
-     "info": "On dit qu'ils ont donné des secrets magiques aux humains.",
+     "info": "On dit qu'ils vivent dans les fourmilières et les fromagers, et qu'ils donnent des secrets magiques aux humains.",
      "source": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/fon-and-ewe-religion",
      "pas_avec": []
     },
@@ -5768,7 +5771,7 @@
       "Un masque"
      ],
      "info": "C'est une caravelle, le voilier des Européens.",
-     "source": "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+     "source": "https://www.getty.edu/publications-reports/item/244X48",
      "pas_avec": []
     },
     {
@@ -5810,7 +5813,7 @@
       "Un arc"
      ],
      "info": "Sa devise : le roi fait de l'ombre à ses ennemis.",
-     "source": "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+     "source": "https://www.getty.edu/publications-reports/item/244X48",
      "pas_avec": [
       9
      ]
@@ -5825,8 +5828,8 @@
       "Il les inonde",
       "Il les offre à un voisin"
      ],
-     "info": "Seuls les palais de Ghézo et de Glèlè ont été entretenus. Ils abritent un musée.",
-     "source": "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+     "info": "Les palais de Ghézo et de Glèlè abritent le musée historique d'Abomey.",
+     "source": "https://www.getty.edu/publications-reports/item/244X48",
      "pas_avec": []
     },
     {
@@ -5840,7 +5843,7 @@
       "Les étrangers"
      ],
      "info": "Les premiers palais pouvaient atteindre dix mètres de haut.",
-     "source": "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+     "source": "https://www.getty.edu/publications-reports/item/244X48",
      "pas_avec": []
     },
     {
@@ -5882,7 +5885,7 @@
       "Un poing levé vers le ciel"
      ],
      "info": "L'idée : la dynastie a trébuché, mais elle n'est pas tombée.",
-     "source": "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+     "source": "https://www.getty.edu/publications-reports/item/244X48",
      "pas_avec": [
       49
      ]
@@ -5898,7 +5901,7 @@
       "Le coq"
      ],
      "info": "Un fusil fait aussi partie de ses emblèmes.",
-     "source": "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/palace2.pdf",
+     "source": "https://www.getty.edu/publications-reports/item/244X48",
      "pas_avec": []
     }
    ]
