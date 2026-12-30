@@ -52,6 +52,7 @@ La clé publishable Supabase et la Site Key Turnstile sont publiques par concept
 
 - `soninkes.html` est écrite à la main (quatre mots par jour, relus par Malamini). Les autres (`peuls.html`, `bambaras.html`…) sont fabriquées : modifier `tools/pages-peuples/donnees.mjs`, puis lancer `node tools/pages-peuples.mjs`. Ne pas les modifier à la main.
 - Version anglaise : `en/<nom anglais>.html`, fabriquée par la même commande avec les textes de `tools/pages-peuples/donnees-en.mjs` (Soninkés compris : mots, sources et carte lus dans `soninkes.html`). Toute modification en français doit l'être aussi en anglais.
+- Couverture (haut de la page et bord) : `peuples/fond-<peuple>.webp`, décrite avec l'auteur et la licence dans `tools/pages-peuples/couvertures.mjs`. Une vraie photo d'un tissu, d'un lieu ou d'un objet du peuple, libre de droits. S'il y a un doute sur le peuple, prendre une autre image.
 - Mots d'une autre langue que le soninké : quatre mots fixes, avec une source, tant que personne ne peut les relire.
 - Images des vidéos (`peuples/<vidéo>.jpg`, 432 x 768) : la vraie vignette verticale, `https://i.ytimg.com/vi/<vidéo>/sardefault.jpg`, jamais `oardefault.jpg` (image du milieu de la vidéo). Si elle n'existe pas, vérifier à l'œil.
 - Nouveau peuple : l'ajouter aussi dans `PAGES` (`quizz.html`) et dans `sitemap.xml`.

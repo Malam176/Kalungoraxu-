@@ -35,3 +35,6 @@ carte({out:D+'malinkes.svg',h:350,x0:-12.8,x1:-5.2,y1:14,lat:11.5,pays:['Guinea'
 carte({out:D+'diolas.svg',h:350,x0:-17.35,x1:-14.95,y1:13.6,lat:12.8,pays:['Senegal','Gambia','Guinea-Bissau'],alt:'Carte : le pays diola, en Casamance, au sud du Sénégal, avec Oussouye et Kabrousse',
  noms:[['GAMBIE',-15.75,13.38],['SÉNÉGAL',-15.35,12.95],['GUINÉE-BISSAU',-15.45,12.24]],
  villes:[['Banjul',-16.58,13.45,-9,-8,'end'],['Bignona',-16.23,12.81,11,-3,'start'],['Ziguinchor',-16.27,12.58,11,6,'start'],['Oussouye',-16.55,12.485,-6,-13,'end','#1E7A4F'],['Kabrousse',-16.72,12.35,-6,24,'end','#1E7A4F']]});
+carte({out:D+'manjaks.svg',h:350,x0:-17.15,x1:-14.95,y1:12.85,lat:12.2,pays:['Senegal','Guinea-Bissau'],alt:'Carte : le pays manjak, sur la côte de la Guinée-Bissau, entre les fleuves Cacheu et Mansoa, avec Bassarel',
+ zone:[[-16.18,12.1],[-15.98,12.06]],ep:58,noms:[['SÉNÉGAL',-15.7,12.72],['GUINÉE-BISSAU',-15.35,12.2]],
+ villes:[['Ziguinchor',-16.27,12.58,-11,6,'end'],['Cacheu',-16.17,12.27,8,-8,'start'],['Bassarel',-16.18,12.12,-11,12,'end','#1E7A4F'],['Canchungo',-16.03,12.07,10,20,'start'],['Bissau',-15.6,11.86,11,6,'start']]});

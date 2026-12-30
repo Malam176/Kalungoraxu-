@@ -16,6 +16,7 @@
 <link rel="icon" href="/icons/apple-touch-icon.png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+<link rel="preload" as="image" href="/peuples/fond-diolas.webp">
 <style>
 :root{color-scheme:only light;--noir:#1D1611;--brun:#4F4238;--creme:#FAF6F0;--ivoire:#FFFDF9;--peche:#FCEEE8;--terre:#A94722;--foret:#1E7A4F;--bord:#DFD3C3;--rouge:#B3261E}
 *{box-sizing:border-box;min-width:0}
@@ -41,6 +42,7 @@ header{border-bottom:2px solid var(--noir)}header .col{display:flex;align-items:
 #q{background:var(--peche);border-block:2px solid var(--noir)}#ch{display:grid;gap:11px;margin:16px 0}#ch .b{justify-content:space-between;text-align:left;width:100%}#ch .bon{background:var(--foret);color:#fff}#ch .faux{background:#FBE4E1;color:#7C1812;border-color:var(--rouge)}#ch .b:disabled{box-shadow:none;transform:none;cursor:default}
 #vid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:4px 16px 12px;scroll-padding:16px}#vid a{flex:0 0 200px;scroll-snap-align:start;color:var(--noir);text-decoration:none;font-weight:800;line-height:1.35}#vid img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border:2px solid var(--noir);border-radius:14px;margin-bottom:8px}
 #suite{border-top:2px solid var(--bord)}#suite nav{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:26px}
+#haut{position:relative;color:#fff;background-color:#1D1611}#haut .col{position:relative}#haut h1{color:#FFD24A;text-shadow:0 3px 0 #1D1611,0 0 16px rgba(0,0,0,.6)}#haut .g{text-shadow:0 1px 6px #000;font-weight:700}#haut .al{color:#fff}#haut .plein{border-color:#FFFDF9}#haut{--h:clamp(210px,34vw,400px)}#haut:before{content:"";position:absolute;inset:0 0 auto;height:var(--h);background:linear-gradient(transparent 62%,#1D1611),url(/peuples/fond-diolas.webp) 35% 50%/cover}#haut .col{padding-top:calc(var(--h) - 26px)}
 </style></head><body>
 <div id="page">
 <header><div class="col"><img src="/icons/apple-touch-icon.png" alt="" width="40" height="40"><b>Kalungoraxu</b><a class="b" href="/?l=en">Home</a></div></header>
@@ -70,9 +72,10 @@ header{border-bottom:2px solid var(--noir)}header .col{display:flex;align-items:
 <section id="q"><div class="col"><h2>Which colour does the king of Oussouye always wear?</h2><div id="ch"></div>
 <div id="rep" role="status"></div><a class="b plein" href="/quizz.html?l=en#peuple=diolas&amp;vu=9">Play the other questions</a></div></section>
 <div class="col"><h2>Our videos about the Jola</h2><div id="vid" tabindex="0" aria-label="Videos, scroll sideways"><a href="https://youtube.com/shorts/DcjFYWy2eCU"><img src="/peuples/DcjFYWy2eCU.jpg" alt="" width="432" height="768" loading="lazy">Serer and Jola: what if they were two sisters?</a></div></div>
-<section id="suite"><div class="col"><h2>Continue with another people</h2><nav><a class="b" href="/en/serer.html">Serer</a><a class="b" href="/en/mandinka.html">Mandinka</a><a class="b" href="/quizz.html?l=en#peuple=manjaks">Manjak</a><a class="b" href="/en/wolof.html">Wolof</a></nav>
+<section id="suite"><div class="col"><h2>Continue with another people</h2><nav><a class="b" href="/en/serer.html">Serer</a><a class="b" href="/en/mandinka.html">Mandinka</a><a class="b" href="/en/manjak.html">Manjak</a><a class="b" href="/en/wolof.html">Wolof</a></nav>
 <h2>Want to talk about it?</h2><p>Come and chat with people from other African ethnic groups. The palaver tree meets at 9 pm, Paris time.</p><a class="b" href="/?l=en">Open the chat</a>
-<p class="src" style="margin-top:22px">Found a mistake on this page? Write to kalungoraxu@gmail.com</p></div></section>
+<p class="src" style="margin-top:22px">Found a mistake on this page? Write to kalungoraxu@gmail.com</p>
+<p class="src">Cover image: In the rice fields of Kabrousse, in Casamance. <a href="https://commons.wikimedia.org/wiki/File:Les_rizi%C3%A8res.jpg">Sembedekabrousse</a>, CC BY-SA 4.0, cropped.</p></div></section>
 </div>
 <script>{
 const $=i=>document.getElementById(i);

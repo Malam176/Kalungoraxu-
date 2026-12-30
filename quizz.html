@@ -768,7 +768,7 @@
         montrer("vue-choix");
     }
     // Pages de présentation (en français) : ajouter ici chaque nouveau peuple.
-    const PAGES = { soninkes: "/soninkes.html", peuls: "/peuls.html", bambaras: "/bambaras.html", wolofs: "/wolofs.html", mandinkas: "/mandinkas.html", dioulas: "/dioulas.html", sereres: "/sereres.html", malinkes: "/malinkes.html", diolas: "/diolas.html" };
+    const PAGES = { soninkes: "/soninkes.html", peuls: "/peuls.html", bambaras: "/bambaras.html", wolofs: "/wolofs.html", mandinkas: "/mandinkas.html", dioulas: "/dioulas.html", sereres: "/sereres.html", malinkes: "/malinkes.html", diolas: "/diolas.html", manjaks: "/manjaks.html" };
     function vueMode(p) {
         choisi = p; $("mode-titre").textContent = TP(p, "Les {0}", p.nom); $("mode-texte").hidden = !p.mixte; const pg = PAGES[p.id] && (langue === "en" ? `/en/${p.nom.toLowerCase()}.html` : PAGES[p.id]); $("mode-page").hidden = !pg; if (pg) { $("mode-page").href = pg; $("mode-page").textContent = langue === "en" ? "Discover the " + p.nom : "Découvrir les " + p.nom; } choixLongueur(); montrer("vue-mode");
     }

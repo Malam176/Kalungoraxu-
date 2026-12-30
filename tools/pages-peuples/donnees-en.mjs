@@ -393,11 +393,56 @@ diolas: {
         60: ['In Jola tradition, Sibet was a queen of the Floup.', 'What power was she believed to have?', 'The power to call the rain.'],
         46: ['The Kumpo is a mask from Casamance. Two other masks act as its escort.', 'Which ones?', 'Samay and Niasse.']
     }
+},
+manjaks: {
+    pays: 'Guinea-Bissau, Senegal, The Gambia',
+    description: 'Where the Manjak live, their woven cloths, the king of kings of Bassarel, four words in Manjak, a new fact every day and a quiz. With sources.',
+    accroche: 'The people of <b>woven cloth</b>, on the coast of Guinea-Bissau.',
+    ou: ['The Manjak homeland is in north-western Guinea-Bissau, between the <b>Cacheu</b> River, the Mansoa River and the Atlantic Ocean. Many Manjak people also live in Senegal, The Gambia and France.',
+        'In green on the map: <b>Bassarel</b>, the village of the “king of kings”. Its position is approximate.'],
+    bloc: { titre: 'Three cloths to know', liste: [['Bambaram', 'Four woven strips for carrying the baby, after the first child is born.'], ['Ufassal', 'The cloth of married women. It is worn from the waist down.'], ['Kanjand', 'The funeral cloth. It is used to wrap the deceased.']] },
+    recit: { titre: 'Bassarel, the king of kings', textes: ['In the past, the Manjak homeland had several kingdoms. Many kings recognised the authority of the king of <b>Bassarel</b> and paid him tribute. He was called the “king of kings”.', 'In 1914, the Portuguese colonial army defeated him. He was deported to Sao Tome, an island off the coast of Africa, and his court was destroyed.', 'The title still exists, but it no longer has the power it once had.'] },
+    langue: 'Manjak', mots: ['woven cloth', 'the diviner and healer', 'the mother’s line', 'God, “the king of the sky”'],
+    motsNote: 'There are several forms of Manjak. From one village to another, these words may be said or spelled differently.',
+    videos: ['Gomis, Mendy: where do these names come from?'],
+    jours: {
+        43: ['A Manjak cloth from Calequisse, in Guinea-Bissau, is kept in one of the greatest museums in the world.', 'Which one?', 'The Metropolitan Museum, New York.'],
+        65: ['A Manjak funeral cloth is made of several strips. According to belief, a certain number of strips would make women of the clan ill.', 'What must be avoided?', 'An odd number of strips.'],
+        54: ['In Manjak dance, the feet and hands always go in the same direction, as a sign of humility. This is how a Manjak man from Dakar explains it.', 'Which way?', 'Towards the ground.'],
+        10: ['The Manjak grow a crop in fields won from the mangrove.', 'Which one?', 'Rice.'],
+        12: ['Many Manjak people have worked in the car factories of a European country.', 'Which country?', 'France, around Paris.'],
+        61: ['The initiation of boys takes place in a sacred grove. Some young people even come back from France to take part.', 'How often does it take place?', 'About every 20 years.'],
+        5: ['In Guinea-Bissau, people write “Gomes”. In Senegal, the same name is spelled differently.', 'How?', 'Gomis.'],
+        81: ['In 1985, in Dakar, a designer learned weaving from a Manjak craftsman. She then had the cloth strips made wider for furnishings.', 'Who is she?', 'Aïssa Dione.'],
+        74: ['For a Manjak marriage proposal, people bring drinks, candles, matches, a needle and cloths.', 'What are these gifts placed in?', 'A calabash.'],
+        20: ['The Manjak weaver makes narrow strips by hand.', 'How is a large cloth made?', 'Several strips are sewn together.'],
+        34: ['In 1959, workers went on strike at Pidjiguiti, in Bissau. The police opened fire on them. Many were Manjak.', 'What was their job?', 'Dockers at the port.'],
+        79: ['In Guinea-Bissau weaving, the shuttle carries the thread through the loom.', 'What does it look like?', 'A small canoe.'],
+        60: ['A nut is harvested in Manjak orchards. A drink is also made from the fruit.', 'Which nut?', 'The cashew nut.'],
+        29: ['The film-maker Alain Gomis has a surname common among the Manjak. In 2017, he won the top prize at FESPACO, in Burkina Faso.', 'With which film?', '“Felicite”.'],
+        55: ['In the past, among the Manjak, men wove the cloths.', 'And who spun the cotton?', 'The women.'],
+        53: ['Wolof people often call the Manjak “Njaago”.', 'Why is it better to say “Manjak”?', 'Some Manjak people find “Njaago” hurtful.'],
+        68: ['The Manjak homeland lies between two rivers, in north-western Guinea-Bissau.', 'Which ones?', 'The Cacheu and the Mansoa.'],
+        40: ['In Bissau, a monument shaped like a big fist honours the dockers of 1959.', 'What is it called?', 'The Hand of Timba.'],
+        75: ['Manjak women buy precious items little by little and keep them in their trunk.', 'What are they?', 'Woven cloths.'],
+        59: ['In France, an active Manjak community lives around a port city.', 'Which one?', 'Le Havre.'],
+        72: ['The patterns of Manjak cloth are mostly geometric.', 'What colours is it often?', 'Black and white.'],
+        21: ['In Senegal, woven cloth is a thick fabric, worn at life’s major stages.', 'What is it called?', 'Seru rabal.'],
+        46: ['In 2021, the goalkeeper Edouard Mendy won the Champions League. Mendy is a name shared by many Manjak people.', 'With which club?', 'Chelsea.'],
+        71: ['The “kasara” is a Manjak cult in which women play a major part.', 'What does it protect against?', 'Witchcraft.'],
+        3: ['Many Manjak people are called Gomes, Mendes or Pereira. These names date from colonial times.', 'Which language do they come from?', 'Portuguese.'],
+        28: ['Two neighbouring peoples speak a language very close to Manjak: the Papel and another one.', 'Which one?', 'The Mankanya.'],
+        51: ['The Manjak collect a drink from palm trees. They also offer it at ceremonies.', 'Which one?', 'Palm wine.'],
+        14: ['In Casamance, near Ziguinchor, a village is called Mandina Manjack.', 'Which other village bears the name of the Manjak people?', 'Santhiaba Manjaque.'],
+        24: ['In Guinea-Bissau, people still speak of the “regulo”.', 'Who is he?', 'A king or local chief.'],
+        67: ['In 2026, Manjak is spoken in a film by Alain Gomis. Part of it takes place in his father’s homeland.', 'What is its title?', '“Dao”.']
+    }
 }
 };
 
 // Noms des sources, quand ils changent en anglais.
 export const SOURCES = {
+    'W. van Binsbergen, étude sur les Manjaks': 'W. van Binsbergen, study on the Manjak', "Étude de l'université Unilab": 'Study, Unilab university (in Portuguese)', "Quaderns de l'Institut Català d'Antropologia": 'Quaderns, Institut Català d’Antropologia', 'Étude sur les rois manjaks (Iscte, Lisbonne)': 'Study on the Manjak kings (Iscte, Lisbon)', 'Iscte, Lisbonne': 'Iscte, Lisbon',
     'Leçons de pulaar, Corps de la paix': 'Pulaar lessons, Peace Corps', 'Leçons de bambara, Corps de la paix': 'Bambara lessons, Peace Corps', 'Leçons de wolof, Corps de la paix': 'Wolof lessons, Peace Corps', 'Leçons de soninké, Corps de la paix': 'Soninke lessons, Peace Corps',
     "Étude sur le N'Ko": 'Study on N’Ko', "NPR, sur l'origine du banjo": 'NPR, on the origin of the banjo', 'Revue Akofena': 'Akofena journal',
     'Université Laval, « Mali »': 'Université Laval, “Mali” (in French)', 'Étude sur la lutte (CORE)': 'Study on wrestling (CORE)', 'Union africaine, projet Kaabu': 'African Union, Kaabu project', 'Revue musicale (Hrčak)': 'Music journal (Hrčak)', 'Dictionnaire historique de la Gambie': 'Historical Dictionary of The Gambia',
@@ -411,6 +456,7 @@ export const CARTES = {
     'Ségou': 'Segou', 'Ké-Macina': 'Ke-Macina', 'Djenné': 'Djenne', 'Sédhiou': 'Sedhiou', 'Sélibaby': 'Selibaby', 'Fouta-Toro': 'Futa Toro', 'Fouta-Djalon': 'Futa Jallon', 'Adamaoua': 'Adamawa', 'Djolof': 'Jolof', 'Îles du Saloum': 'Saloum Islands'
 };
 export const LEGENDES = {
+    manjaks: 'Map: Manjak homeland, on the coast of Guinea-Bissau, between the Cacheu and Mansoa rivers, with Bassarel',
     malinkes: 'Map: Malinke country, between eastern Guinea and southern Mali, with Kangaba and its sacred hut', diolas: 'Map: Jola country, in Casamance, southern Senegal, with Oussouye and Kabrousse',
     soninkes: 'Map: Soninke country, from Bakel in Senegal to Nara in Mali, with Selibaby in Mauritania', peuls: 'Map: countries where Fula is spoken, from Senegal to Chad, with five great regions of their history',
     bambaras: 'Map of Mali: Bambara country along the Niger River, from Bamako to Ke-Macina, around Segou', wolofs: 'Map: Wolof country, in western Senegal, with the old kingdoms of Waalo, Jolof, Cayor and Baol',
