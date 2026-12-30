@@ -6842,14 +6842,14 @@
 "n": 29
 },
 {
-"q": "Which Jola group lives in Guinea-Bissau?",
+"q": "Which Jola group also lives in Guinea-Bissau?",
 "bonne": "The Floup",
 "fausses": [
 "The Bijago",
 "The Balanta",
 "The Papel"
 ],
-"info": "People also say Felupe.",
+"info": "People also say Felupe. Others live in Senegal, near Oussouye.",
 "n": 30
 },
 {
@@ -7051,14 +7051,14 @@
 "n": 48
 },
 {
-"q": "In the legend of the two sisters, who is the ancestor of the Jola?",
+"q": "In one version of the legend of the two sisters, who is the ancestor of the Jola?",
 "bonne": "Aguene",
 "fausses": [
 "Yennenga",
 "Abla Pokou",
 "Sogolon"
 ],
-"info": "Diambogne, her sister in the version told in Senegal, is said to be that of the Serer.",
+"info": "Diambogne, her sister, is said to be that of the Serer. Other accounts tell the legend differently.",
 "n": 49
 },
 {
