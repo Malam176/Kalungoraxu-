@@ -83,11 +83,11 @@ const $=i=>document.getElementById(i),U='/quizz.html#peuple=';
 const V=[['gTMJwwPNS9k','Soninké et Ghana : l’empire de Wagadou'],['xaWr5x8vFy0','Un maître d’école vendu en Amérique'],['YDFO8rE2u0U','Ce mot soninké est arrivé jusqu’au Cameroun !'],['UhJBxwV9t4s','Diakhanké et Soninké : un seul peuple au départ ?']];
 $('vid').innerHTML=V.map(v=>`<a href="https://youtube.com/shorts/${v[0]}"><img src="/peuples/${v[0]}.jpg" alt="" loading="lazy">${v[1]}</a>`).join('');
 $('au').innerHTML=[['bambaras','Bambaras'],['peuls','Peuls'],['wolofs','Wolofs'],['mandinkas','Mandinkas']].map(p=>`<a class="b" href="/${p[0]}.html">${p[1]}</a>`).join('');
-const C=['La récolte du mil','La langue soninké','La fête des griots',"La fin de l'empire du Ghana"],ok=1;
+const C=['La récolte du mil','La journée internationale de la langue soninké','La fête des griots',"La fin de l'empire du Ghana"],ok=1;
 $('ch').innerHTML=C.map(c=>`<button class="b" type="button">${c}</button>`).join('');
 const B=[...$('ch').children];
 B.forEach((b,i)=>b.addEventListener('click',()=>{B.forEach((x,j)=>{x.disabled=true;if(j===ok)x.className='b bon'});if(i!==ok)b.className='b faux';
-$('rep').innerHTML=`<p><b>${i===ok?'Bonne réponse !':'Raté ! C’est la langue soninké.'}</b> L'UNESCO a fixé cette date en 2023. La première fête a eu lieu en 2024. <a href="https://www.unesco.org/en/articles/international-soninke-language-day">Voir la source</a></p>`}));
+$('rep').innerHTML=`<p><b>${i===ok?'Bonne réponse !':'Raté ! C’est la journée internationale de la langue soninké.'}</b> L'UNESCO a fixé cette date en 2023. La première fête a eu lieu en 2024. <a href="https://www.unesco.org/en/articles/international-soninke-language-day">Voir la source</a></p>`}));
 const J=[
 ['Quatre mots pour se saluer',[['Nawaari','merci'],['Bisimilla','bienvenue'],['An wuyi jam','bonjour, le matin'],['Sunka','bonsoir']],"Une historienne, Monique Chastanet, a passé plusieurs années à identifier une plante oubliée. C'est un proverbe soninké qui l'a mise sur la piste.",'Quelle plante ?','Le sésame.','https://shs.hal.science/halshs-00696680v1'],
 ['Quatre mots pour compter',[['Baane','un'],['Fillo','deux'],['Sikko','trois'],['Naxato','quatre']],"Au XIe siècle, un instrument creusé dans un long tronc, le « duba », annonçait l'audience du roi du Ghana. C'est le savant al-Bakri qui le raconte.",'Quel instrument ?','Un tambour.','https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_ghana'],
