@@ -46,7 +46,11 @@ textarea{min-height:120px;resize:vertical}
 <p>Si tu laisses ton e-mail, on t’écrit quand la page de ton peuple est prête.</p>
 <p>Pas de promesse de date : une page demande des recherches sérieuses. Mais aucune proposition n’est ignorée.</p>
 </div>
-<form id="prop">
+<form id="prop" action="https://api.web3forms.com/submit" method="POST"> <input type="hidden" name="access_key" value="7560b8f6-c5ed-458d-921b-32d896a6647f">
+<input type="hidden" name="subject" value="Proposition de peuple — Kalungoraxu">
+<input type="hidden" name="from_name" value="Site Kalungoraxu">
+<input type="hidden" name="redirect" value="https://kalungoraxu.vercel.app/merci.html">
+<input type="checkbox" name="botcheck" style="display:none">
 <label>Le peuple que tu proposes *
 <input name="peuple" required autocomplete="off" placeholder="Par exemple : les Haoussas">
 </label>
@@ -67,29 +71,10 @@ textarea{min-height:120px;resize:vertical}
 <button class="b plein" id="envoyer" type="submit">Envoyer ma proposition</button>
 <p class="src">Un souci avec le formulaire ? Écris à <a href="mailto:kalungoraxu@gmail.com">kalungoraxu@gmail.com</a>.</p>
 </form>
-<div id="merci" class="cache" role="status">
-<h2>Merci, c’est bien reçu !</h2>
-<p>Ta proposition est partie. On la lira avec attention — et si tu as laissé ton e-mail, on t’écrira quand la page de ton peuple sera prête.</p>
-<p><a class="b" href="/peuples.html">Voir tous les peuples</a></p>
-</div>
-<div id="secours" class="cache" role="alert">
-<h2>L’envoi automatique n’a pas marché</h2>
-<p>Ce n’est pas grave : ta proposition compte quand même. Envoie-la par e-mail, le message est déjà préparé.</p>
-<p><a class="b plein" id="lien-secours" href="mailto:kalungoraxu@gmail.com">Envoyer par e-mail</a></p>
-</div>
+<p class="src">Un souci avec le formulaire ? Écris-nous directement : <a href="mailto:kalungoraxu@gmail.com?subject=Proposition%20de%20peuple">kalungoraxu@gmail.com</a> — ta proposition compte autant.</p>
 <p style="margin-top:22px"><a href="/peuples.html">← Retour à tous les peuples</a> · <a lang="en" hreflang="en" href="/en/propose.html">Read this page in English</a></p>
 </div></main>
 </div>
 
-<script>
-const f=document.getElementById('prop'),ok=document.getElementById('merci'),ko=document.getElementById('secours'),btn=document.getElementById('envoyer');
-f.addEventListener('submit',async e=>{e.preventDefault();btn.disabled=true;btn.textContent='Envoi en cours…';
-const v=id=>document.getElementById(id).value.trim();
-const data={access_key:'7560b8f6-c5ed-458d-921b-32d896a6647f',subject:'Proposition de peuple — Kalungoraxu',from_name:'Site Kalungoraxu','Peuple proposé':v('peuple'),'Pays ou région':v('pays'),'Message du visiteur':v('message'),'Prénom ou pseudo':v('nom'),'E-mail du visiteur':v('email'),botcheck:''};
-try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});const j=await r.json();if(!j.success)throw 0;
-f.style.display='none';ok.style.display='block';window.scrollTo({top:0,behavior:'smooth'});}
-catch(err){const corps='Peuple proposé : '+v('peuple')+'%0D%0A'+'Pays ou région : '+v('pays')+'%0D%0A%0D%0A'+encodeURIComponent(v('message'))+'%0D%0A%0D%0A'+'Prénom ou pseudo : '+v('nom')+'%0D%0A'+'E-mail : '+v('email');
-document.getElementById('secours-mail').href='mailto:kalungoraxu@gmail.com?subject='+encodeURIComponent('Proposition de peuple : '+v('peuple'))+'&body='+corps;
-ko.style.display='block';btn.disabled=false;btn.textContent='Réessayer';}});
-</script>
+
 </body></html>
