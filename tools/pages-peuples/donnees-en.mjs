@@ -437,6 +437,68 @@ manjaks: {
         24: ['In Guinea-Bissau, people still speak of the “regulo”.', 'Who is he?', 'A king or local chief.'],
         67: ['In 2026, Manjak is spoken in a film by Alain Gomis. Part of it takes place in his father’s homeland.', 'What is its title?', '“Dao”.']
     }
+},
+yorubas: {
+    pays: "Nigeria, Benin, Togo",
+    description: "Where the Yoruba live, Ile-Ife, the orishas, the story of creation, four words in Yoruba, a new fact every day and a quiz.",
+    accroche: "The people of <b>Ile-Ife</b> and the orishas. Their culture crossed the ocean, all the way to Cuba and Brazil.",
+    ou: ["The Yoruba live mostly in south-western <b>Nigeria</b>. Others live in Benin and Togo.", "In green on the map: <b>Ile-Ife</b>, the cradle of the Yoruba according to tradition."],
+    bloc: { titre: "Three words to know", liste: [["Orisha", "A deity. Tradition counts 401 of them."], ["Gèlèdè", "A masked ceremony that pays tribute to mothers."], ["Ere ibeji", "A figurine that represents a lost twin. The mother washes it, dresses it and feeds it."]] },
+    recit: { titre: "The hen that spread the earth", textes: ["According to a Yoruba story, in the beginning there is only water. A first envoy is to come down from the sky to create the earth, but he falls asleep after drinking. His brother, <b>Oduduwa</b>, takes his place.", "Oduduwa comes down a chain, with a little earth in a snail shell. A five-toed hen scratches at this earth and spreads it everywhere.", "The chameleon then checks that the ground is firm. There are other versions of this story."] },
+    langue: "Yoruba", mots: ["king", "deity", "priest of Ifa", "father of the house"],
+    videos: ["Kengne, Idowu: the child born after twins"]
+},
+dogons: {
+    pays: "Mali",
+    description: "Where the Dogon live, the Bandiagara cliff, the masks, the Sigui, four words in Dogon, a new fact every day and a quiz.",
+    accroche: "The people of the <b>Bandiagara</b> cliff. Their masks dance to accompany the dead.",
+    ou: ["The Dogon live mostly in <b>Mali</b>, around the Bandiagara cliff: on the plateau, in the cliff and on the plain. Others live in Burkina Faso.", "In green on the map: <b>Bandiagara</b>. UNESCO has listed 289 villages there as World Heritage."],
+    bloc: { titre: "Three words to know", liste: [["Toguna", "The shelter in the centre of the village, where people talk. Its roof is so low that no one can stand up."], ["Sigui", "The great festival that comes round every 60 years. Depending on the source, the next one is expected in 2027 or 2028."], ["Kanaga", "A mask with two bars. According to one explanation, the top one is the sky and the bottom one the earth."]] },
+    recit: { titre: "The first mask belonged to a woman", textes: ["According to a Dogon myth, it was a woman who found and wore the first mask. Still according to this story, her husband stole it from her.", "The <b>satimbe</b> mask recalls the role of women: the figure of a woman stands at its top. Its name means “sister on the head”.", "According to tradition, women do not go near the masks. Only one is admitted to the mask society: the <b>Yasigine</b>."] },
+    langue: "Dogon", mots: ["mask", "granary ladder", "key", "the great family house"],
+    motsNote: "There are at least 32 Dogon dialects. From one village to another, these words may be said differently.",
+    videos: []
+},
+soussous: {
+    pays: "Guinea, Sierra Leone",
+    description: "Where the Susu live, the Yankadi, the sabre dance, their road to the ocean, four words in Susu, a new fact every day and a quiz.",
+    accroche: "A people of the coast, in <b>Guinea</b>. In Conakry, people from every community speak their language.",
+    ou: ["The Susu live mostly on the coast of <b>Guinea</b>. They are also found in north-western Sierra Leone.", "In green on the map: <b>Futa Jallon</b>, where they lived before the coast."],
+    bloc: { titre: "Three music words", liste: [["Korouba Faré", "The sabre dance. It was danced when leaving for battle. It was recorded in 1931."], ["Yankadi", "A slow dance, where young people from neighbouring villages met. Then comes the faster Makru."], ["Sangbai", "A drum. It is played with the hands, without sticks."]] },
+    recit: { titre: "From the mountains to the ocean", textes: ["In the 13th century, the Susu live in the upper Senegal region. Their road to the coast will take centuries.", "They settle in the mountains of <b>Futa Jallon</b>. Around 1725, the Fulani drive them out, and they leave for the ocean.", "On the coast, they often mix with their neighbours, the Baga. Many live there from fishing and salt."] },
+    langue: "Susu", mots: ["thank you", "person", "house", "one"],
+    videos: []
+},
+igbos: {
+    pays: "Nigeria",
+    description: "Where the Igbo live, the yam festival, the Ijele mask, the Women's War, four words in Igbo, a new fact every day and a quiz.",
+    accroche: "The people of the <b>yam</b> festival and of the giant <b>Ijele</b> mask, about 4 metres tall.",
+    ou: ["The Igbo live mostly in south-eastern <b>Nigeria</b>. The Niger River separates the eastern Igbo from the western Igbo.", "In green on the map: <b>Igbo-Ukwu</b>, where bronzes and more than 165,000 ancient beads were found."],
+    bloc: { titre: "Three words to know", liste: [["Iri Ji", "The festival of the first yam harvest. People give thanks before eating."], ["Ijele", "A giant mask, recognised by UNESCO. A hundred men prepare it for six months."], ["Uli", "The women's art of drawing, on skin and on walls."]] },
+    recit: { titre: "1929, the Women's War", textes: ["In <b>1929</b>, a census makes Igbo women suspicious. They fear they will have to pay a tax to the British colonial power.", "To call for revolt, they send each other palm leaves. No one may attack the women who carry them.", "There are thousands of them. They also use an old punishment, “sitting on a man”: singing and dancing at his home until he gives in."] },
+    langue: "Igbo", mots: ["God", "descendants of the same father", "masked spirit", "healer and diviner"],
+    videos: ["The first yam for the ancestors"]
+},
+kongos: {
+    pays: "Congo-Brazzaville, DR Congo, Angola",
+    description: "Where the Kongo live, the kingdom of Kongo, Mbanza Kongo, an ambassador in Rome, four words in Kikongo, a new fact every day and a quiz.",
+    accroche: "The people of the old kingdom of <b>Kongo</b>, near the mouth of the great river that recalls its name.",
+    ou: ["The Kongo live mostly in <b>Angola</b>, <b>DR Congo</b> and <b>Congo-Brazzaville</b>. The old kingdom stretched across these three countries.", "In green on the map: <b>Mbanza Kongo</b>, the capital of the kingdom."],
+    bloc: { titre: "Three words to know", liste: [["Nkisi", "An object charged with spiritual force. Nails are driven into some statues to awaken the spirit."], ["Mpu", "The chiefs' headdress. Priests could wear it too."], ["Nzimbu", "The shells used as currency in the kingdom."]] },
+    recit: { titre: "Antonio Manuel, an ambassador in Rome", textes: ["In the early 17th century, the kingdom of Kongo sends an ambassador to the pope: <b>Antonio Manuel</b>.", "He first travels through Brazil. There, he has an enslaved Kongo nobleman set free.", "He reaches Rome and dies there in <b>1608</b>. Pope Paul V gives him the last rites."] },
+    langue: "Kikongo", mots: ["hello", "brother, sister, cousin", "healer and diviner", "speaker"],
+    motsNote: "Kikongo has many forms. From one region to another, these words may change.",
+    videos: ["Kongo and Duala: they made wood speak", "Zulu and Kongo: almost the same word for “human”"]
+},
+fons: {
+    pays: "Benin, Togo",
+    description: "Where the Fon live, Abomey, the kings of Danhome, the Agojie, four words in Fon, a new fact every day and a quiz.",
+    accroche: "The people of the kingdom of <b>Danhome</b>. Each king had his own emblem and motto.",
+    ou: ["The Fon live mostly in southern <b>Benin</b>. Others live in Togo.", "In green on the map: <b>Abomey</b>, the capital of the kingdom, and <b>Tado</b>, the town their ancestors came from according to oral tradition."],
+    bloc: { titre: "Three words to know", liste: [["Agojié", "The kingdom's women warriors. Europeans called them the Amazons."], ["Fa", "The art of divination. It is used to know one's destiny."], ["Hoho", "Twins. They are highly respected in Vodun."]] },
+    recit: { titre: "Adandozan, the king who was erased", textes: ["In <b>1818</b>, King Adandozan is overthrown by his half-brother, Ghezo. He is then erased from the official history of Abomey.", "Yet he had given a throne, kept very far away: in the national museum in <b>Rio</b>, Brazil.", "In <b>2018</b>, a fire ravages the museum. The throne is lost in the flames."] },
+    langue: "Fon", mots: ["priest of Fa", "twins", "head of the army", "mutual aid group"],
+    videos: ["From Abomey to Rio: the lost throne of a Fon king"]
 }
 };
 
@@ -447,6 +509,10 @@ export const SOURCES = {
     "Étude sur le N'Ko": 'Study on N’Ko', "NPR, sur l'origine du banjo": 'NPR, on the origin of the banjo', 'Revue Akofena': 'Akofena journal',
     'Université Laval, « Mali »': 'Université Laval, “Mali” (in French)', 'Étude sur la lutte (CORE)': 'Study on wrestling (CORE)', 'Union africaine, projet Kaabu': 'African Union, Kaabu project', 'Revue musicale (Hrčak)': 'Music journal (Hrčak)', 'Dictionnaire historique de la Gambie': 'Historical Dictionary of The Gambia',
     'UNESCO, mosquées du nord ivoirien': 'UNESCO, mosques of northern Ivory Coast', 'Étude sur les îles du Saloum': 'Study on the Saloum Islands', 'Union africaine, « Lances mâles »': 'African Union, “Lances mâles”', 'BnF, revue Takam Tikou': 'BnF, Takam Tikou journal',
-    'Étude sur le patrimoine sérère (Évora)': 'Study on Serer heritage (Évora)', 'Étude sur les danses sérères': 'Study on Serer dances'
+    'Étude sur le patrimoine sérère (Évora)': 'Study on Serer heritage (Évora)', 'Étude sur les danses sérères': 'Study on Serer dances',
+    'UNESCO, « Le Gèlèdè »': 'UNESCO, “Gelede”', 'UNESCO, « Le système de divination Ifa »': 'UNESCO, “Ifa divination system”', 'UNESCO, « Falaises de Bandiagara »': 'UNESCO, “Cliff of Bandiagara”', 'Cornell, « Serrure »': 'Cornell, “Lock and latch”',
+    'Clio, « Les Dogons »': 'Clio, “Les Dogons” (in French)', 'Musée de La Nouvelle-Orléans (NOMA)': 'New Orleans Museum of Art (NOMA)', "Université de l'Iowa": 'University of Iowa', 'Universalis, « Soussou »': 'Universalis, “Soussou” (in French)',
+    'Gallica, Bibliothèque nationale de France': 'Gallica, National Library of France (in French)', 'Ethnorêma, étude sur le soussou': 'Ethnorêma, study on Susu', 'Berghahn, livre de 1802': 'Berghahn, on a book from 1802', "Étude sur les perles d'Igbo-Ukwu": 'Study on the Igbo-Ukwu beads', 'UNESCO, « La mascarade Ijele »': 'UNESCO, “Ijele masquerade”',
+    'AfricaMuseum, « Le royaume Kongo »': 'AfricaMuseum, “The Kongo kingdom” (in French)', 'Gouvernement du Bénin': 'Government of Benin (in French)', 'Fondation Zinsou': 'Zinsou Foundation', 'La Nouvelle Tribune': 'La Nouvelle Tribune (in French)', 'Universalis, « Abomey »': 'Universalis, “Abomey” (in French)', 'Universalis, « Ifè »': 'Universalis, “Ifè” (in French)', 'UNESCO, « Le Sosso-Bala »': 'UNESCO, “The Sosso-Bala”'
 };
 

@@ -65,7 +65,7 @@ body #mots li,body #mj li,body #info{border:9px solid transparent;background:lin
 <div><dt>Kamablon</dt><dd>The sacred hut of Kangaba. Its name means “vestibule of speech”.</dd></div>
 <div><dt>Sosso-Bala</dt><dd>The sacred balafon. It is said to have belonged to King Soumaoro Kante.</dd></div>
 <div><dt>N’Ko</dt><dd>The alphabet of the Manding languages. Its name means “I say”.</dd></div></dl>
-<p class="src">Sources: <a href="https://ich.unesco.org/fr/RL/la-refection-septennale-du-toit-du-kamablon-case-sacree-de-kangaba-00190">UNESCO, “Le Kamablon”</a>, <a href="https://ich.unesco.org/fr/RL?RL=00009">UNESCO, “Le Sosso-Bala”</a>, <a href="https://doi.org/10.2307/3172028">Study on N’Ko</a></p></div></section>
+<p class="src">Sources: <a href="https://ich.unesco.org/fr/RL/la-refection-septennale-du-toit-du-kamablon-case-sacree-de-kangaba-00190">UNESCO, “Le Kamablon”</a>, <a href="https://ich.unesco.org/fr/RL?RL=00009">UNESCO, “The Sosso-Bala”</a>, <a href="https://doi.org/10.2307/3172028">Study on N’Ko</a></p></div></section>
 <div class="col"><h2>The child who could not walk</h2>
 <p>According to the epic, young <b>Sundiata</b> cannot walk, and people mock him and his mother, Sogolon. One day, he leans on an iron bar and stands up.</p>
 <p>Later, he goes into exile with his mother. Then people come to ask him to fight Soumaoro Kante, king of Sosso. Around 1235, he defeats him at Kirina and founds the Mali Empire.</p>
@@ -126,7 +126,7 @@ let vu;
 // Le jour change à minuit, à l'heure du visiteur. La liste J recommence quand elle est finie.
 const show=()=>{const t=new Date();if(vu===t.toDateString())return;vu=t.toDateString();const N=J.length,d=J[((Math.round(Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())/864e5)-20817)%N+N)%N];
 const f=t.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});$('date').textContent=f[0].toUpperCase()+f.slice(1);
-$('info').innerHTML=`<p>${d[0]}</p><p><b>${d[1]}</b></p><button class="b" type="button" id="voir">See the answer</button>`;
+$('info').innerHTML=`${d[0]&&'<p>'+d[0]+'</p>'}<p><b>${d[1]}</b></p><button class="b" type="button" id="voir">See the answer</button>`;
 $('voir').addEventListener('click',()=>{const r=document.createElement('p');r.innerHTML=`<b>${d[2]}</b> <a href="${d[3]}">See the source</a>`;r.tabIndex=-1;$('voir').replaceWith(r);r.focus()})};
 show();document.addEventListener('visibilitychange',show);setInterval(show,60000);
 }</script>

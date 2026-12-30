@@ -125,7 +125,7 @@ let vu;
 // Le jour change à minuit, à l'heure du visiteur. La liste J recommence quand elle est finie.
 const show=()=>{const t=new Date();if(vu===t.toDateString())return;vu=t.toDateString();const N=J.length,d=J[((Math.round(Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())/864e5)-20817)%N+N)%N];
 const f=t.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'}).replace(' 1 ',' 1er ');$('date').textContent=f[0].toUpperCase()+f.slice(1);
-$('info').innerHTML=`<p>${d[0]}</p><p><b>${d[1]}</b></p><button class="b" type="button" id="voir">Voir la réponse</button>`;
+$('info').innerHTML=`${d[0]&&'<p>'+d[0]+'</p>'}<p><b>${d[1]}</b></p><button class="b" type="button" id="voir">Voir la réponse</button>`;
 $('voir').addEventListener('click',()=>{const r=document.createElement('p');r.innerHTML=`<b>${d[2]}</b> <a href="${d[3]}">Voir la source</a>`;r.tabIndex=-1;$('voir').replaceWith(r);r.focus()})};
 show();document.addEventListener('visibilitychange',show);setInterval(show,60000);
 }</script>

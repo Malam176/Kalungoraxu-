@@ -60,6 +60,13 @@
         .theme[href*="wolof"], .theme[href*="dioula"], .theme[href*="dyula"] { background-size: 135px auto; background-position: calc(50% + 34px) calc(50% + 34px); } /* médaillons entiers */
         .theme span { font: 400 clamp(22px, 6.6vw, 28px)/1.1 "Lilita One", "Plus Jakarta Sans", sans-serif; color: #fff; -webkit-text-stroke: 7px var(--noir); paint-order: stroke fill; }
         #mode-page { min-height: 58px; padding: 8px 12px; } #mode-page span { font-size: 20px; -webkit-text-stroke-width: 6px; } /* plus petit avant de jouer : « Jouer seul » reste devant */
+        /* Thème du peuple choisi : autour de la page et dans un bandeau. Le fond des questions reste uni, pour bien lire. */
+        #bandeau { display: none; border-bottom: 2px solid var(--noir); background: linear-gradient(rgba(20,12,6,.62), rgba(20,12,6,.62)), var(--fond) 50% 0 / 460px; color: #FFC93C; font: 900 clamp(25px, 7.4vw, 34px)/1.15 Fraunces, Georgia, serif; }
+        #bandeau .colonne { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px; padding-top: 13px; padding-bottom: 15px; }
+        #bandeau i { font: 400 21px/1.2 system-ui, sans-serif; letter-spacing: 2px; } #bandeau i.long { font-size: min(21px, 4.7vw); letter-spacing: 0; }
+        .habille #cadre { background: var(--noir) var(--fond) 50% 0 / 460px; }
+        .habille #bandeau { display: block; }
+        .habille #niveau, .habille #mode-titre { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } /* déjà écrit dans le bandeau, gardé pour les lecteurs d'écran */
         .lien { background: none; border: 0; box-shadow: none; min-height: 44px; padding: 8px 4px; font-weight: 700; font-size: 14px; color: var(--brun); text-decoration: underline; text-underline-offset: 3px; }
         .lien:active { transform: none; }
         .source { margin-top: 4px; scroll-margin-bottom: 20px; font-size: 14px; overflow-wrap: anywhere; }
@@ -213,6 +220,7 @@
         <a class="bouton retour" id="haut-retour" href="/">Accueil</a>
     </div></header>
 
+    <div id="bandeau" aria-hidden="true"><div class="colonne"><span></span><i></i></div></div>
     <main class="colonne">
         <div id="langues" role="group" aria-label="Langue / Language" hidden>
             <button type="button" data-l="fr" lang="fr" aria-pressed="true">Français</button>
@@ -592,7 +600,7 @@
         $("aide").hidden = false;
     }
     const melanger = (t) => { t = t.slice(); for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
-    const montrer = (vue) => { VUES.forEach(v => $(v).hidden = v !== vue); $("langues").hidden = !(vue === "vue-choix" || vue === "vue-mode" || vue === "vue-defi" || (vue === "vue-salon" && !$("salon-rejoindre").hidden)); $("etat").hidden = true; window.scrollTo(0, 0); };
+    const montrer = (vue) => { habiller(vue); VUES.forEach(v => $(v).hidden = v !== vue); $("langues").hidden = !(vue === "vue-choix" || vue === "vue-mode" || vue === "vue-defi" || (vue === "vue-salon" && !$("salon-rejoindre").hidden)); $("etat").hidden = true; window.scrollTo(0, 0); };
     // Espaces insécables : jamais de « ? » ou de « : » seul en début de ligne.
     const fr = (t) => String(t).replace(/ ([:;?!»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
     const nomPropre = (s) => String(s || "").replace(/[\u0000-\u001f\u007f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 20);
@@ -686,6 +694,7 @@
 
     // ---- Nom lisible de chaque source, affiché avant d'ouvrir la page.
     const SITES = {
+        "vodunbenin.org": "Vodun Bénin", "ufdcimages.uflib.ufl.edu": "Université de Floride", "sfcv.org": "San Francisco Classical Voice", "musicianguide.com": "Musician Guide",
         "unesco.org": "UNESCO", "lemangeur-ocha.com": "Le Mangeur (Ocha)", "elysee.fr": "Élysée (France)", "ericlafforgue.com": "Éric Lafforgue, reporter", "culture.gouv.fr": "Ministère de la Culture (France)", "cambridge.org": "Cambridge University Press", "asjp.clld.org": "ASJP, base de langues", "journals.openedition.org": "OpenEdition, revues", "financialafrik.com": "Financial Afrik", "unn.edu.ng": "Université du Nigeria, Nsukka", "worldhistory.org": "World History Encyclopedia",
         "ich.unesco.org": "UNESCO, patrimoine immatériel", "whc.unesco.org": "UNESCO, patrimoine mondial", "au-senegal.com": "Au Sénégal", "seneplus.com": "SenePlus",
         "ceas.iscte.pt": "Revue Etnográfica (Lisbonne)", "endangeredalphabets.net": "Endangered Alphabets", "pagnific.com": "Pagnific", "lesoleil.sn": "Le Soleil (Sénégal)", "sorosoro.org": "Sorosoro",
@@ -783,7 +792,7 @@
         montrer("vue-choix");
     }
     // Pages de présentation (en français) : ajouter ici chaque nouveau peuple.
-    const PAGES = { soninkes: "/soninkes.html", peuls: "/peuls.html", bambaras: "/bambaras.html", wolofs: "/wolofs.html", mandinkas: "/mandinkas.html", dioulas: "/dioulas.html", sereres: "/sereres.html", malinkes: "/malinkes.html", diolas: "/diolas.html", manjaks: "/manjaks.html" };
+    const PAGES = { soninkes: "/soninkes.html", peuls: "/peuls.html", bambaras: "/bambaras.html", wolofs: "/wolofs.html", mandinkas: "/mandinkas.html", dioulas: "/dioulas.html", sereres: "/sereres.html", malinkes: "/malinkes.html", diolas: "/diolas.html", manjaks: "/manjaks.html", yorubas: "/yorubas.html", dogons: "/dogons.html", soussous: "/soussous.html", igbos: "/igbos.html", kongos: "/kongos.html", fons: "/fons.html" };
     const pageDe = (p) => PAGES[p.id] && (langue === "en" ? `/en/${p.nom.toLowerCase()}.html` : PAGES[p.id]);
     function lienPage(a, p) {
         const pg = pageDe(p); a.hidden = !pg;
@@ -791,6 +800,13 @@
         // Le thème de la page du peuple habille le bouton ; le texte a un contour noir pour rester lisible.
         const e = document.createElement("span"); e.textContent = langue === "en" ? "Discover the " + p.nom : "Découvrir les " + p.nom;
         a.href = pg; a.replaceChildren(e); a.style.backgroundImage = `url(/peuples/fond-${p.id}.webp)`;
+    }
+    // Seuls les peuples qui ont une page ont un thème. Les autres et « Découverte de l'Afrique » gardent le fond habituel.
+    function habiller(vue) {
+        const p = vue === "vue-choix" ? null : vue === "vue-defi" ? defi && defi.p : vue === "vue-mode" || vue === "vue-salon" ? choisi : partie && partie.p, oui = !!p && !!PAGES[p.id], h = document.documentElement;
+        h.classList.toggle("habille", oui); if (!oui) return;
+        h.style.setProperty("--fond", `url(/peuples/fond-${p.id}.webp)`);
+        $("bandeau").querySelector("span").textContent = fr(TP(p, "Les {0}", p.nom)); const d = $("bandeau").querySelector("i"); d.textContent = p.drapeaux.map(c => DRAPEAUX[c] || "").join(""); d.classList.toggle("long", p.drapeaux.length > 8);
     }
     function vueMode(p) {
         choisi = p; $("mode-titre").textContent = TP(p, "Les {0}", p.nom); $("mode-texte").hidden = !p.mixte; lienPage($("mode-page"), p); choixLongueur(); montrer("vue-mode");

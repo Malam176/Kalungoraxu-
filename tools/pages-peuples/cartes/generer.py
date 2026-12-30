@@ -1,6 +1,6 @@
 # Dessine les cartes des pages par peuple (relief, frontières, zoom depuis l'Afrique).
 # pip install numpy pillow scipy shapely, puis : python3 tools/pages-peuples/cartes/generer.py, puis node tools/pages-peuples.mjs
-# SANS_IMAGES=1 : refait seulement les textes et les tracés. Frontières et fleuves : Natural Earth. Relief : Terrain Tiles (Mapzen, AWS).
+# SEUL="yorubas fons" : refait seulement ces cartes. SANS_IMAGES=1 : refait seulement les textes et les tracés. Frontières et fleuves : Natural Earth. Relief : Terrain Tiles (Mapzen, AWS).
 import json,math,os,subprocess
 import numpy as np
 from PIL import Image,ImageDraw,ImageFile
@@ -105,7 +105,8 @@ TX={'fr':("Revoir","Revoir le zoom depuis l’Afrique","Touche un point sur la c
 MAIN='<svg viewBox="0 0 24 24" fill="#FFFDF9" stroke="#1D1611" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11.5V4.8a1.8 1.8 0 0 1 3.6 0v5.700l5 1.100a2.400 2.400 0 0 1 1.800 2.800l-.8 4.100a3.400 3.400 0 0 1-3.300 2.700h-2.900a4 4 0 0 1-3.200-1.600L5 14.600a1.700 1.700 0 0 1 2.600-2.100z"/></svg>'
 nb=lambda t:t.replace('« ','«\u00a0').replace(' »','\u00a0»').replace(' :','\u00a0:')
 images=not os.environ.get('SANS_IMAGES')
-if images:raster(AF[0],AF[2],AF[1],AF[1]-(AF[2]-AF[0])*470/560*math.cos(math.radians(12.4)),1300,[],'afrique.webp',74)
+if os.environ.get('SEUL'):M={k:M[k] for k in os.environ['SEUL'].split()}
+if images and not os.environ.get('SEUL'):raster(AF[0],AF[2],AF[1],AF[1]-(AF[2]-AF[0])*470/560*math.cos(math.radians(12.4)),1300,[],'afrique.webp',74)
 for i,o in M.items():
     for l in('fr','en'):
         p=dict(o)
