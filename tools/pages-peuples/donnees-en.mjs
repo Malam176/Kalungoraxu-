@@ -499,10 +499,41 @@ fons: {
     recit: { titre: "Adandozan, the king who was erased", textes: ["In <b>1818</b>, King Adandozan is overthrown by his half-brother, Ghezo. He is then erased from the official history of Abomey.", "Yet he had given a throne, kept very far away: in the national museum in <b>Rio</b>, Brazil.", "In <b>2018</b>, a fire ravages the museum. The throne is lost in the flames."] },
     langue: "Fon", mots: ["priest of Fa", "twins", "head of the army", "mutual aid group"],
     videos: ["From Abomey to Rio: the lost throne of a Fon king"]
+},
+lubas: {
+    pays: "DR Congo",
+    description: "Where the Luba live, their kingdom, the lukasa and its beads, four words in Kiluba, a new fact every day and a question.",
+    accroche: "A great kingdom in the heart of Africa. Its history was read with a fingertip, on a beaded board: the <b>lukasa</b>.",
+    ou: ["The Luba live mostly in the south of <b>DR Congo</b>, in Katanga and Kasai. Those in Katanga speak Kiluba. Those in Kasai have their own language, Tshiluba.", "In green on the map: the <b>Upemba Depression</b>, a great plain of lakes and marshes. Blacksmiths and fishermen were already living there around the 6th century."],
+    bloc: { titre: "Three words to know", liste: [["Lukasa", "The memory board, made of wood and beads. It is read by touching the beads, and the telling can change with the audience."], ["Mbudye", "The association that keeps the history of the kingdom and its kings."], ["Mulopwe", "The king. His power is sacred."]] },
+    recit: { titre: "Kalala Ilunga, the warrior who became king", textes: ["According to tradition, a cruel ruler once reigned: <b>Nkongolo</b>. The story also tells of a hunter from the east, Mbidi Kiluwe.", "<b>Kalala Ilunga</b>, a warrior, overthrew Nkongolo and became the first Luba king. The kings after him claimed to descend from him.", "Tradition also credits him with a new way of forging iron. Axes and spears became signs of power."] },
+    langue: "Kiluba", mots: ["king, chief", "a spirit of the land", "the priest of these spirits", "family on the father’s side"],
+    motsNote: "These words come from Kiluba, spoken in Katanga. In Kasai, people speak Tshiluba.",
+    videos: []
+},
+toucouleurs: {
+    pays: "Senegal, Mauritania",
+    description: "Where the Tukulor live, Futa Toro, the fishermen’s chants, the letter of 1789, four words in Pulaar, a new fact every day and a question.",
+    accroche: "A people of the <b>Senegal River</b> valley. In 1789, one of their leaders defied the slave traders.",
+    ou: ["The Tukulor live mostly in <b>Futa Toro</b>, in the Senegal River valley. The river separates Senegal and Mauritania: they live on both banks.", "They speak Pulaar, like their Fulani neighbours. Many simply call themselves <b>Haalpulaar</b>. In green on the map: <b>Halwar</b>, the village where El Hadj Umar Tall was born."],
+    bloc: { titre: "Three groups in society", liste: [["The Torobe", "The “men of prayer”. From 1776, power passed to them."], ["The Subalbe", "The fishermen of the river. Their great chant is called pekane."], ["The Sebbe", "Free men: farmers, hunters and warriors."]] },
+    recit: { titre: "1789: “Give us back our children”", textes: ["In <b>1776</b>, a dynasty more than two centuries old fell in Futa Toro. Muslim clerics took power. Their leader held the title of almamy.", "In <b>1789</b>, Almamy <b>Abdul Kader Kane</b> wrote to the French governor in Saint-Louis. Children from his land had been taken, and he demanded their return.", "Otherwise, he warned, all those who came to his region to buy slaves would be killed."] },
+    langue: "Pulaar", mots: ["water", "fish", "milk", "night"],
+    videos: []
+},
+bamilekes: {
+    pays: "Cameroon",
+    description: "Where the Bamileke live, their chiefdoms, the elephant mask, the capture of the future king, four words, a new fact every day and a question.",
+    accroche: "About a hundred chiefdoms on the high plateaus of <b>Cameroon</b>, and a royal mask embroidered with beads: the <b>elephant</b>.",
+    ou: ["The Bamileke live mostly in western <b>Cameroon</b>, on high plateaus, about 1,400 metres above sea level. Each chiefdom has its own name and its own king.", "In green on the map: <b>Bandjoun</b>. Its great house is on a list of sites that Cameroon wants to propose as World Heritage."],
+    bloc: { titre: "Three words to know", liste: [["Fo", "The king of a chiefdom."], ["Kuosi", "The society allowed to dance with the elephant masks."], ["Ndop", "The blue and white cloth of kings, dyed with indigo."]] },
+    recit: { titre: "To become king, you must be “arrested”", textes: ["Among the Bamileke, the new king is not simply announced: he is <b>captured</b>.", "He is then kept in a temporary house, with two of his queens, for about <b>nine weeks</b>.", "When he comes out, a ritual presents him like a newborn. He will only be fully king once he has had at least one son and one daughter."] },
+    langue: "Bamileke", mots: ["king", "father", "mother", "the creator god"],
+    motsNote: "There is no single Bamileke language: one researcher counted 24. From one chiefdom to another, these words may be said differently.",
+    videos: ["Kengne, Idowu: the child born after twins"]
 }
 };
 
-// Noms des sources, quand ils changent en anglais.
 export const SOURCES = {
     'W. van Binsbergen, étude sur les Manjaks': 'W. van Binsbergen, study on the Manjak', "Étude de l'université Unilab": 'Study, Unilab university (in Portuguese)', "Quaderns de l'Institut Català d'Antropologia": 'Quaderns, Institut Català d’Antropologia', 'Étude sur les rois manjaks (Iscte, Lisbonne)': 'Study on the Manjak kings (Iscte, Lisbon)', 'Iscte, Lisbonne': 'Iscte, Lisbon',
     'Leçons de pulaar, Corps de la paix': 'Pulaar lessons, Peace Corps', 'Leçons de bambara, Corps de la paix': 'Bambara lessons, Peace Corps', 'Leçons de wolof, Corps de la paix': 'Wolof lessons, Peace Corps', 'Leçons de soninké, Corps de la paix': 'Soninke lessons, Peace Corps',
@@ -513,6 +544,7 @@ export const SOURCES = {
     'UNESCO, « Le Gèlèdè »': 'UNESCO, “Gelede”', 'UNESCO, « Le système de divination Ifa »': 'UNESCO, “Ifa divination system”', 'UNESCO, « Falaises de Bandiagara »': 'UNESCO, “Cliff of Bandiagara”', 'Cornell, « Serrure »': 'Cornell, “Lock and latch”',
     'Clio, « Les Dogons »': 'Clio, “Les Dogons” (in French)', 'Musée de La Nouvelle-Orléans (NOMA)': 'New Orleans Museum of Art (NOMA)', "Université de l'Iowa": 'University of Iowa', 'Universalis, « Soussou »': 'Universalis, “Soussou” (in French)',
     'Gallica, Bibliothèque nationale de France': 'Gallica, National Library of France (in French)', 'Ethnorêma, étude sur le soussou': 'Ethnorêma, study on Susu', 'Berghahn, livre de 1802': 'Berghahn, on a book from 1802', "Étude sur les perles d'Igbo-Ukwu": 'Study on the Igbo-Ukwu beads', 'UNESCO, « La mascarade Ijele »': 'UNESCO, “Ijele masquerade”',
-    'AfricaMuseum, « Le royaume Kongo »': 'AfricaMuseum, “The Kongo kingdom” (in French)', 'Gouvernement du Bénin': 'Government of Benin (in French)', 'Fondation Zinsou': 'Zinsou Foundation', 'La Nouvelle Tribune': 'La Nouvelle Tribune (in French)', 'Universalis, « Abomey »': 'Universalis, “Abomey” (in French)', 'Universalis, « Ifè »': 'Universalis, “Ifè” (in French)', 'UNESCO, « Le Sosso-Bala »': 'UNESCO, “The Sosso-Bala”'
+    'AfricaMuseum, « Le royaume Kongo »': 'AfricaMuseum, “The Kongo kingdom” (in French)', 'Gouvernement du Bénin': 'Government of Benin (in French)', 'Fondation Zinsou': 'Zinsou Foundation', 'La Nouvelle Tribune': 'La Nouvelle Tribune (in French)', 'Universalis, « Abomey »': 'Universalis, “Abomey” (in French)', 'Universalis, « Ifè »': 'Universalis, “Ifè” (in French)', 'UNESCO, « Le Sosso-Bala »': 'UNESCO, “The Sosso-Bala”',
+    'AfricaMuseum, « Upemba Depression »': 'AfricaMuseum, “Upemba Depression”', 'Met Museum, « Luba et Lunda »': 'Met Museum, “The Luba and Lunda Empires”', 'Universalis, « Toucouleur »': 'Universalis, “Toucouleur” (in French)', 'IRD, atlas de la vallée du Sénégal': 'IRD, atlas of the Senegal valley (in French)',
+    'Au-Senegal, « El Hadj Omar »': 'Au-Senegal, “El Hadj Omar” (in French)', 'Sorbonne, sur le pékane': 'Sorbonne, on pekane (in French)', 'Smithsonian, lettre de 1789': 'Smithsonian, letter of 1789', 'UNESCO, liste indicative du Cameroun': 'UNESCO, tentative list of Cameroon (in French)', 'Smarthistory, « masque éléphant »': 'Smarthistory, “Elephant mask”'
 };
-

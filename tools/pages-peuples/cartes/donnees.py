@@ -99,3 +99,23 @@ M.update({
  dep={'Abomey':(352,332,14,7,'start'),'Porto-Novo':(372,392,14,8,'start'),'Ouidah':(262,438,-14,8,'end'),'Tado':(222,350,-14,7,'end')},debut=0,
  legende="En rouge : là où ils vivent surtout. En jaune vif : le Bénin. En jaune clair : le Togo, où ils vivent aussi."),
 })
+M.update({
+'lubas':dict(titre='Les Lubas',x0=8,x1=36,y1=7,lat=-6,rang=6,grands=['Congo','Lualaba'],petit=1,pays=['COD'],alt='Carte animée : de toute l’Afrique vers le sud de la RD Congo, où vivent surtout les Lubas',
+ zones=[[(22.6,-5.7),(24.2,-5.4),(26,-6.2),(27.5,-7),(27.7,-8.6),(26.6,-9.6),(25,-9.6),(24.2,-8.1),(23,-7.2)]],nom=[('LUBAS',20.2,-8.6,0)],
+ noms=[('RD CONGO',22.6,-0.8,'j'),('ANGOLA',17.5,-12.2,''),('ZAMBIE',27.2,-13.6,''),('CENTRAFRIQUE',21,5.9,'')],
+ lieux=[('Mbuji-Mayi',23.6,-6.13,0,0,'end',0,"Une grande ville du Kasaï, où vivent beaucoup de Lubas. On y parle le tshiluba."),('Kabongo',25.58,-7.33,0,0,'start',0,"Au Katanga, près du lieu où le royaume serait né. Au sud, on tire du sel des marais."),('Sanga',26.55,-8.2,0,0,'start',0,"Près du lac Kisale. On y a fouillé de très vieilles tombes, avec des bijoux en cuivre."),('Upemba',26.4,-8.75,0,0,'start',1,"Une grande plaine de lacs et de marais, traversée par le fleuve. On y vit surtout de la pêche.")],
+ dep={'Mbuji-Mayi':(262,226,-14,7,'end'),'Kabongo':(424,250,14,7,'start'),'Sanga':(438,298,14,7,'start'),'Upemba':(424,348,14,8,'start')},debut=3,
+ legende="En rouge : là où ils vivent surtout. En jaune : la RD Congo."),
+'toucouleurs':dict(titre='Les Toucouleurs',x0=-18.4,x1=-9.4,y1=19,lat=16,rang=7,grands=['Sénégal'],petit=1,plat=1,main=['SEN'],pays=['SEN','MRT'],alt='Carte animée : de toute l’Afrique vers la vallée du fleuve Sénégal, où vivent surtout les Toucouleurs',
+ zones=[('l',[(-15.2,16.6),(-14.5,16.63),(-13.9,16.2),(-13.35,15.75),(-12.95,15.3)],.2)],nom=[('TOUCOULEURS',-14.0,13.75,0)],
+ noms=[('SÉNÉGAL',-14.9,14.8,'j'),('MAURITANIE',-11.9,17.8,'j k'),('MALI',-10.5,14.6,''),('GAMBIE',-15.6,13.45,''),('GUINÉE',-11.8,12.05,'')],
+ lieux=[('Podor',-14.96,16.65,0,0,'end',0,"Une ville au bord du fleuve, au Fouta-Toro."),('Halwar',-14.72,16.55,0,0,'start',1,"Le village où est né El Hadj Omar Tall, à la fin du XVIIIe siècle. L'emplacement est approximatif."),('Kaédi',-13.5,16.15,0,0,'start',0,"Une ville sur la rive mauritanienne. La vallée est surtout peuplée de Haalpulaar."),('Matam',-13.25,15.65,0,0,'start',0,"Une ville de la vallée, côté sénégalais."),('Saint-Louis',-16.5,16.02,0,0,'start',0,"C'est au gouverneur français de cette ville que l'almamy écrit, en 1789.")],
+ dep={'Podor':(196,92,-14,7,'end'),'Halwar':(262,84,14,7,'start'),'Kaédi':(362,142,14,7,'start'),'Matam':(376,226,14,8,'start'),'Saint-Louis':(104,246,-6,28,'middle')},debut=1,
+ legende="En rouge : là où ils vivent surtout. En jaune vif : le Sénégal. En jaune clair : la Mauritanie, où ils vivent aussi."),
+'bamilekes':dict(titre='Les Bamilékés',x0=6.5,x1=15.5,y1=9,lat=5,rang=7,petit=1,pays=['CMR'],alt='Carte animée : de toute l’Afrique vers les hauts plateaux de l’ouest du Cameroun, où vivent surtout les Bamilékés',
+ zones=[[(9.85,5.5),(10.1,5.75),(10.45,5.65),(10.55,5.4),(10.68,5.05),(10.4,4.95),(10.1,5.05),(9.9,5.25)]],nom=[('BAMILÉKÉS',10.5,3.75,0)],
+ noms=[('CAMEROUN',13.1,4.3,'j'),('NIGERIA',7.9,7.6,''),('GABON',11.8,1.75,'')],
+ lieux=[('Dschang',10.05,5.45,0,0,'end',0,"Selon une explication, le mot « Bamiléké » viendrait du nom de ses habitants."),('Bafoussam',10.42,5.48,0,0,'start',0,"La grande ville de l'ouest du Cameroun."),('Bandjoun',10.41,5.35,0,0,'start',1,"Une grande chefferie. Le Cameroun a placé sa grande case sur sa liste pour le patrimoine mondial."),('Baham',10.37,5.275,0,0,'end',0,"Une autre chefferie. Sa grande case mesure environ 300 mètres carrés."),('Foumban',10.9,5.73,0,0,'start',0,"La ville des Bamouns, leurs voisins. Les deux peuples honorent leurs rois avec le même tissu, le ndop.")],
+ dep={'Dschang':(154,196,-14,7,'end'),'Bafoussam':(318,214,14,7,'start'),'Bandjoun':(322,258,14,8,'start'),'Baham':(158,264,-14,8,'end'),'Foumban':(322,168,14,6,'start')},debut=2,
+ legende="En rouge : là où ils vivent surtout. En jaune : le Cameroun."),
+})

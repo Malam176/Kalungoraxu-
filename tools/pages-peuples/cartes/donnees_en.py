@@ -42,3 +42,13 @@ EN.update({
 'fons':dict(alt=A+'southern Benin, where most Fon people live',legende=R+"In bright yellow: Benin. In pale yellow: Togo, where they also live.",
  lieux=["The capital of the old kingdom of Danhome. Its royal palaces have been on the UNESCO World Heritage List since 1985.","The town of the python temple. Right opposite stands a Catholic basilica.","This town was founded by Prince Te-Agbanlin, after a dispute over the throne of Allada.","According to oral tradition, the ancestors of the Fon came from Tado, near the border between Togo and Benin. Its position is approximate."]),
 })
+NOM.update(lubas='LUBA',toucouleurs='TUKULOR',bamilekes='BAMILEKE')
+NOMS.update({'ZAMBIE':'ZAMBIA','TANZANIE':'TANZANIA','CENTRAFRIQUE':'CENTRAL AFRICAN REP.','CAMEROUN':'CAMEROON','Kaédi':'Kaedi'})
+EN.update({
+'lubas':dict(alt=A+'the south of DR Congo, where most Luba people live',legende=R+"In yellow: DR Congo.",
+ lieux=["A big city in Kasai, home to many Luba people. Tshiluba is spoken there.","In Katanga, near the place where the kingdom is said to have begun. To the south, salt is taken from the marshes.","Near Lake Kisale. Very old graves were excavated there, with copper jewellery.","A great plain of lakes and marshes, crossed by the river. People there live mostly from fishing."]),
+'toucouleurs':dict(alt=A+'the Senegal River valley, where most Tukulor people live',legende=R+"In bright yellow: Senegal. In pale yellow: Mauritania, where they also live.",
+ lieux=["A town on the river, in Futa Toro.","The village where El Hadj Umar Tall was born, at the end of the 18th century. The location is approximate.","A town on the Mauritanian bank. The valley is mostly home to Haalpulaar people.","A town in the valley, on the Senegalese side.","The almamy wrote to the French governor of this town in 1789."]),
+'bamilekes':dict(alt=A+'the high plateaus of western Cameroon, where most Bamileke people live',legende=R+"In yellow: Cameroon.",
+ lieux=["According to one explanation, the word “Bamileke” comes from the name of its inhabitants.","The big city of western Cameroon.","A great chiefdom. Cameroon has put its great house on its list for World Heritage.","Another chiefdom. Its great house covers about 300 square metres.","The town of the Bamum, their neighbours. Both peoples honour their kings with the same cloth, ndop."]),
+})

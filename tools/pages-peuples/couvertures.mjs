@@ -18,7 +18,10 @@ const COUVERTURES = {
     dogons: { fr: 'Porte de grenier dogon en bois sculpté', en: 'Carved wooden Dogon granary door', auteur: 'Mickey Mystique', licence: 'CC BY-SA 4.0', url: wiki('Barn door, Dogon people, 01.jpg') },
     fons: { fr: 'Bas-relief d’une maison d’Abomey, photographié en 1930', en: 'Bas-relief on a house in Abomey, photographed in 1930', auteur: 'Frédéric Gadmer', licence: 'CC BY-SA 4.0', url: wiki("Bas-relief d'une résidence du quartier de Gbécon-Hounli, non loin du palais princier de Guézo, figure du cavalier acrobate Aloukiki - A63609S.jpg") },
     igbos: { fr: 'Motif dessiné pour cette page, inspiré de l’« uli », l’art du dessin des femmes igbos', en: 'Pattern drawn for this page, inspired by “uli”, the drawing art of Igbo women' },
-    soussous: { fr: 'Motif dessiné pour cette page, inspiré du balafon', en: 'Pattern drawn for this page, inspired by the balafon' }
+    soussous: { fr: 'Motif dessiné pour cette page, inspiré du balafon', en: 'Pattern drawn for this page, inspired by the balafon' },
+    lubas: { fr: 'Motif dessiné pour cette page, inspiré du lukasa, la planche de mémoire en bois et en perles', en: 'Pattern drawn for this page, inspired by the lukasa, the memory board made of wood and beads' },
+    toucouleurs: { fr: 'Motif fait pour cette page avec un marabout toucouleur dessiné par l’abbé Boilat', en: 'Pattern made for this page with a Tukulor marabout drawn by Abbe Boilat', auteur: '« Esquisses sénégalaises », 1853', auteurEn: '“Esquisses sénégalaises”, 1853', licence: 'domaine public', licenceEn: 'public domain', url: wiki('MaraboutToucouleur.jpg') },
+    bamilekes: { fr: 'Motif fait pour cette page avec la photo des perles d’un masque éléphant bamiléké', en: 'Pattern made for this page with a photo of the beads on a Bamileke elephant mask', auteur: 'Cleveland Museum of Art', licence: 'CC0', url: 'https://www.clevelandart.org/art/1985.1082' }
 };
 export const style = id => {
     const u = `url(/peuples/fond-${id}.webp)`, voile = (c, o) => `linear-gradient(rgba(${c},${o}),rgba(${c},${o})),${u} 50% 0/460px`;
