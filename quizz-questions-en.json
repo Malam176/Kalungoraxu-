@@ -750,6 +750,17 @@
 ],
 "info": "It was an important stop for the caravans.",
 "n": 68
+},
+{
+"n": 69,
+"q": "Which Soninke man, raised in the Kayes region, founded his own record label in Paris?",
+"bonne": "Gaye Mody Camara",
+"fausses": [
+"Mory Kanté",
+"Boubacar Traoré",
+"Toumani Diabaté"
+],
+"info": "He came to France in 1977 and first sold wax cloth and kola nuts. His label is called Camara Production."
 }
 ]
 },
