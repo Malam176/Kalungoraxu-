@@ -369,6 +369,7 @@
                 #peuple-jour{display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 14px;background:#1E7A4F;color:#fff;border:2px solid #1D1611;border-radius:14px;box-shadow:0 4px 0 0 #1D1611;font-weight:700;white-space:nowrap;text-decoration:none}
                 #peuple-jour[hidden]{display:none}#pj-titre{font-size:14px}#pj-nom{font:900 19px/1.15 Fraunces,Georgia,serif}#pj-drapeaux{font-size:14px;letter-spacing:0;flex:1;overflow:hidden}@media(max-width:379px){#peuple-jour{gap:6px;padding-inline:11px}#pj-titre{font-size:13px}#pj-nom{font-size:18px}}#pj-fleche{font-size:24px;line-height:1}#pj-decouvrir{display:none}
                 #peuple-jour:focus-visible{outline:3px solid #D97724;outline-offset:2px}
+                #tous-peuples{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:8px 14px;background:#FFFDF9;color:#1D1611;border:2px solid #1D1611;border-radius:14px;box-shadow:0 4px 0 0 #1D1611;font-size:16px;font-weight:800;text-decoration:none}#tous-peuples[hidden]{display:none}#tous-peuples span+span{font-size:24px;line-height:1}#tous-peuples:focus-visible{outline:3px solid #D97724;outline-offset:2px}@media(min-width:800px){#tous-peuples{grid-column:1/-1}}
                 @media(max-width:359px){#pj-drapeaux{display:none}#pj-fleche{margin-left:auto}}
                 @media(min-width:800px){#duo:not(.seul){grid-template-columns:minmax(0,1fr) 270px;gap:20px}#peuple-jour{flex-direction:column;align-items:stretch;justify-content:center;gap:10px;padding:22px;border-radius:16px;white-space:normal}#pj-nom{font-size:36px}#pj-titre{font-size:15px}#pj-drapeaux{font-size:24px;letter-spacing:5px;flex:none}#pj-fleche{display:none}#pj-decouvrir{display:block;margin-top:10px;background:#FFFDF9;color:#1D1611;border:2px solid #1D1611;border-radius:12px;padding:11px;text-align:center;font-weight:800;box-shadow:0 3px 0 0 #1D1611}}
                 </style>
@@ -388,6 +389,7 @@
                 </section>
 
                 <a id="peuple-jour" href="/soninkes.html" hidden><span id="pj-titre">Peuple du jour</span> <span id="pj-nom"></span> <span id="pj-drapeaux" aria-hidden="true"></span><span id="pj-fleche" aria-hidden="true">›</span><span id="pj-decouvrir">Découvrir</span></a>
+                <a id="tous-peuples" href="/peuples.html" hidden><span id="tp-texte"></span><span aria-hidden="true">›</span></a>
                 </div>
 
                 <!-- 2. BANNIÈRE PRINCIPALE AVEC PHOTO PERSONNELLE INTACTE (SANS FILTRE) -->
@@ -1772,6 +1774,7 @@
             const [id, nom, drapeaux, anglais] = LISTE[jour % LISTE.length], en = currentLang === "en";
             a.href = en ? `/en/${anglais.toLowerCase()}.html` : `/${id}.html`; a.hidden = !en && currentLang !== "fr"; document.getElementById("duo").classList.toggle("seul", a.hidden);
             document.getElementById("pj-nom").textContent = en ? anglais : nom; document.getElementById("pj-titre").textContent = en ? "People of the day" : "Peuple du jour"; document.getElementById("pj-decouvrir").textContent = en ? "Discover" : "Découvrir"; document.getElementById("pj-drapeaux").textContent = drapeaux;
+            const tous = document.getElementById("tous-peuples"); tous.hidden = a.hidden; tous.href = en ? "/en/peoples.html" : "/peuples.html"; document.getElementById("tp-texte").textContent = en ? `See all the peoples (${LISTE.length})` : `Voir tous les peuples (${LISTE.length})`;
         }
         function textesAttente() {
             document.getElementById("rdv-court").textContent = texteRendezVousCourt();
