@@ -82,34 +82,14 @@ textarea{min-height:120px;resize:vertical}
 </div>
 
 <script>
-const f=document.getElementById('prop');
-f.addEventListener('submit',async e=>{
-  e.preventDefault();
-  const b=document.getElementById('envoyer'); b.disabled=true; b.textContent='Envoi en cours\u2026';
-  const d=new FormData(f);
-  const corps={
-    _subject:'Proposition de peuple \u2014 Kalungoraxu',
-    _template:'table',
-    _honey:'',
-    'Peuple proposé':d.get('peuple'),
-    'Pays ou région':d.get('pays'),
-    'Message du visiteur':d.get('message'),
-    'Prénom ou pseudo':d.get('nom'),
-    'E-mail du visiteur':d.get('email')
-  };
-  if(d.get('email')) corps._replyto=d.get('email');
-  try{
-    const r=await fetch('https://formsubmit.co/ajax/kalungoraxu@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(corps)});
-    if(!r.ok) throw new Error('envoi');
-    f.classList.add('cache');
-    document.getElementById('merci').classList.remove('cache');
-    window.scrollTo({top:0,behavior:'smooth'});
-  }catch(err){
-    const texte=encodeURIComponent('Bonjour,\n\nJe propose ce peuple : {peuple}\n'.replace('{peuple}',d.get('peuple')||''));
-    document.getElementById('lien-secours').href='mailto:kalungoraxu@gmail.com?subject='+encodeURIComponent('Proposition de peuple \u2014 Kalungoraxu')+'&body='+texte;
-    document.getElementById('secours').classList.remove('cache');
-    b.disabled=false; b.textContent='Réessayer';
-  }
-});
+const f=document.getElementById('prop'),ok=document.getElementById('merci'),ko=document.getElementById('secours'),btn=document.getElementById('envoyer');
+f.addEventListener('submit',async e=>{e.preventDefault();btn.disabled=true;btn.textContent='Envoi en cours…';
+const v=id=>document.getElementById(id).value.trim();
+const data={access_key:'7560b8f6-c5ed-458d-921b-32d896a6647f',subject:'Proposition de peuple — Kalungoraxu',from_name:'Site Kalungoraxu','Peuple proposé':v('peuple'),'Pays ou région':v('pays'),'Message du visiteur':v('message'),'Prénom ou pseudo':v('nom'),'E-mail du visiteur':v('email'),botcheck:''};
+try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});const j=await r.json();if(!j.success)throw 0;
+f.style.display='none';ok.style.display='block';window.scrollTo({top:0,behavior:'smooth'});}
+catch(err){const corps='Peuple proposé : '+v('peuple')+'%0D%0A'+'Pays ou région : '+v('pays')+'%0D%0A%0D%0A'+encodeURIComponent(v('message'))+'%0D%0A%0D%0A'+'Prénom ou pseudo : '+v('nom')+'%0D%0A'+'E-mail : '+v('email');
+document.getElementById('secours-mail').href='mailto:kalungoraxu@gmail.com?subject='+encodeURIComponent('Proposition de peuple : '+v('peuple'))+'&body='+corps;
+ko.style.display='block';btn.disabled=false;btn.textContent='Réessayer';}});
 </script>
 </body></html>
