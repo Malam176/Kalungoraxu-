@@ -197,7 +197,7 @@
         @media (min-width: 560px) { #peuples { gap: 22px 12px; } .peuple { padding: 16px 14px 14px; } .peuple .bas { font-size: 13px; } .peuple .record { font-size: 12px; } .peuple .drapeaux { font-size: 17px; letter-spacing: 2px; } .pile.deux { grid-template-columns: 1fr 1fr; } main { padding-top: 32px; } }
         @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
         /* Affiché dans la page d'attente du chat : pas de liens vers l'accueil, la personne est déjà dans la file */
-    .integre header, .integre a.bouton[href="/"] { display: none !important; }
+    .integre header, .integre #mode-page, .integre a.bouton[href="/"] { display: none !important; }
     </style>
 </head>
 <body>
@@ -246,6 +246,7 @@
                 <button type="button" id="mode-ami"><b>En direct avec un ami</b><span>Envoie-lui un lien, vous jouez en même temps.</span></button>
                 <button type="button" id="mode-hasard"><b>En direct contre quelqu'un</b><span>Une personne au hasard, qui attend aussi. Toujours 10 questions.</span></button>
             </div>
+            <a class="bouton large" id="mode-page" style="margin-top:14px" hidden></a>
             <button type="button" class="lien large" id="mode-retour" style="margin-top:14px">Choisir un autre peuple</button>
         </section>
 
@@ -766,8 +767,10 @@
         demanderEffacer(false); $("effacer-zone").hidden = !Object.keys(memoire.record).length; $("effacer-fait").textContent = "";
         montrer("vue-choix");
     }
+    // Pages de présentation (en français) : ajouter ici chaque nouveau peuple.
+    const PAGES = { soninkes: "/soninkes.html" };
     function vueMode(p) {
-        choisi = p; $("mode-titre").textContent = TP(p, "Les {0}", p.nom); $("mode-texte").hidden = !p.mixte; choixLongueur(); montrer("vue-mode");
+        choisi = p; $("mode-titre").textContent = TP(p, "Les {0}", p.nom); $("mode-texte").hidden = !p.mixte; const pg = langue === "fr" && PAGES[p.id]; $("mode-page").hidden = !pg; if (pg) { $("mode-page").href = pg; $("mode-page").textContent = "Découvrir les " + p.nom; } choixLongueur(); montrer("vue-mode");
     }
     // Efface seulement les records : les questions déjà vues restent retenues, pour ne pas retomber sur les mêmes.
     function demanderEffacer(oui) { $("effacer").hidden = oui; $("effacer-sur").hidden = !oui; }
