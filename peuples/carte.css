@@ -14,3 +14,5 @@
 .carte .fiche{color:#fff;padding:14px 16px 16px;min-height:142px}.carte .fiche>div{max-width:588px;margin:auto}.carte .fiche b{display:block;font:900 24px/1.25 Fraunces,Georgia,serif;color:#FFC93C}
 .carte .legende{margin:0;background:#FFFDF9;color:#1D1611;font-size:15px;line-height:1.45;padding:12px max(16px,calc(50% - 294px));border-top:2px solid #1D1611}
 @media(prefers-reduced-motion:no-preference){.carte .aide svg{animation:tap 1.8s infinite}}@keyframes tap{0%,60%,100%{transform:none}30%{transform:translateY(-5px)}}
+/* Samsung Internet : les noms et les points sont dans une image, les vrais restent pour toucher et pour la lecture d'écran. */
+.carte.images .xl text,.carte.images .xl .tr,.carte.images .xl .o{opacity:0}

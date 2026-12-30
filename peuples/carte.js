@@ -2,6 +2,10 @@
 {const calme=matchMedia('(prefers-reduced-motion:reduce)').matches,bo=x=>Math.min(1,Math.max(0,x));
 for(const R of document.querySelectorAll('.carte')){
 const $=s=>R.querySelector(s),z=$('.xz'),A=z.getAttribute('viewBox').split(' ').map(Number),L=[...R.querySelectorAll('.mi')],T=JSON.parse($('script').textContent),fiche=$('.fiche').firstChild,O=(e,v)=>e&&e.setAttribute('opacity',v);let n=0,charge=false,ou=0;
+// Samsung Internet : son mode nuit change de force les couleurs des tracés, pas celles des images. Il reçoit la même carte en images (tools/pages-peuples/cartes/nuit.py).
+if(/SamsungBrowser/i.test(navigator.userAgent)){const r=$('.reg'),h=r.dataset.h.slice(0,-5)+'-nuit',a=$('.afr'),im=(o,u,m)=>{const e=document.createElementNS(z.namespaceURI,'image');for(const k in m)e.setAttribute(k,m[k]);e.setAttribute('preserveAspectRatio','none');e.style.pointerEvents='none';e.dataset.h=h+u+'.webp';o.append(e)},v={width:560,height:470};
+R.classList.add('images');R.querySelectorAll('mask').forEach(m=>m.style.maskType='alpha');r.dataset.h=h+'.webp';r.removeAttribute('mask');$('.xr>g').remove();
+im($('.xl'),'-'+(document.documentElement.lang==='en'?'en':'fr'),v);$('.aj').replaceChildren();im($('.aj'),'-pays',Object.fromEntries(['x','y','width','height'].map(k=>[k,a.getAttribute(k)])))}
 // Toutes les images se chargent dès l'ouverture de la page. Le zoom les attend, 2,5 secondes au plus.
 const img=u=>new Promise(f=>{const i=new Image;i.onload=i.onerror=f;i.src=u}),suite=[...R.querySelectorAll('[data-h]')];
 const tout=Promise.all([img($('.afr').getAttribute('href')),...suite.map(e=>{e.setAttribute('href',e.dataset.h);return img(e.dataset.h)})]),pret=Promise.race([tout,new Promise(f=>setTimeout(f,2500))]);
