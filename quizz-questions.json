@@ -7921,7 +7921,7 @@
       "« Les Ambassadeurs »",
       "« Racines du Manden »"
      ],
-     "info": "On y entend Sidiki Diabaté et Djelimoussa Sissoko.",
+     "info": "On y entend Sidiki Diabaté et Djelimady Sissoko.",
      "source": "https://www.letemps.ch/culture/ballake-sissoko-kora-corps",
      "pas_avec": [
       40
@@ -9495,7 +9495,7 @@
       "« Les Ambassadeurs »",
       "« Racines du Manden »"
      ],
-     "info": "On y entend Sidiki Diabaté et Djelimoussa Sissoko.",
+     "info": "On y entend Sidiki Diabaté et Djelimady Sissoko.",
      "source": "https://www.letemps.ch/culture/ballake-sissoko-kora-corps",
      "pas_avec": [
       39
@@ -9697,8 +9697,11 @@
       "Zanzibar",
       "Marrakech"
      ],
-     "info": "Mansa Moussa a ramené des érudits et des artistes de son pèlerinage.",
-     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malinke",
+     "info": "Mansa Moussa a ramené des érudits et des architectes de son pèlerinage.",
+     "source": [
+      "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malinke",
+      "https://www.worldhistory.org/trans/fr/1-13621/mansa-moussa/"
+     ],
      "pas_avec": [
       1,
       2
@@ -9830,7 +9833,7 @@
      ],
      "info": "Il est né en 1949 à Djoliba, au Mali.",
      "source": [
-      "https://www.musicinafrica.net/node/6707",
+      "https://encyclopedia.com/education/dictionaries-thesauruses-pictures-and-press-releases/keita-salif",
       "https://lematin.ma/culture/salif-keita-rejoint-les-tetes-daffiche-du-festival-mawazine/271755"
      ],
      "pas_avec": []
@@ -9978,7 +9981,7 @@
       "Le roi du Ghana",
       "Son frère jumeau"
      ],
-     "info": "C'était la deuxième femme de son père. Soundiata finit par marcher et devient chasseur.",
+     "info": "C'était l'autre épouse de son père. Soundiata finit par marcher et devient chasseur.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malinke",
      "pas_avec": [
       8
