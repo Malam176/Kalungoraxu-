@@ -362,6 +362,16 @@
                 <!-- DISCUTER : amène directement à l'étape 1 (texte selon l'heure : texteBoutonDiscuter) -->
                 <button type="button" id="aller-chat" class="block w-full px-5 py-3.5 rounded-xl bg-ebony text-ivory-card text-center text-base font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">💬 Discuter • rendez-vous à 21 h</button>
 
+                <!-- QUESTION ET PEUPLE DU JOUR : une ligne fine sous la question sur téléphone, à côté sur grand écran. -->
+                <style>
+                #duo{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+                #peuple-jour{display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 14px;background:#1E7A4F;color:#fff;border:2px solid #1D1611;border-radius:14px;box-shadow:0 4px 0 0 #1D1611;font-weight:700;white-space:nowrap;text-decoration:none}
+                #peuple-jour[hidden]{display:none}#pj-titre{font-size:14px}#pj-nom{font:900 19px/1.15 Fraunces,Georgia,serif}#pj-drapeaux{font-size:14px;letter-spacing:0;flex:1;overflow:hidden}@media(max-width:379px){#peuple-jour{gap:6px;padding-inline:11px}#pj-titre{font-size:13px}#pj-nom{font-size:18px}}#pj-fleche{font-size:24px;line-height:1}#pj-decouvrir{display:none}
+                #peuple-jour:focus-visible{outline:3px solid #D97724;outline-offset:2px}
+                @media(max-width:359px){#pj-drapeaux{display:none}#pj-fleche{margin-left:auto}}
+                @media(min-width:800px){#duo:not(.seul){grid-template-columns:minmax(0,1fr) 270px;gap:20px}#peuple-jour{flex-direction:column;align-items:stretch;justify-content:center;gap:10px;padding:22px;border-radius:16px;white-space:normal}#pj-nom{font-size:36px}#pj-titre{font-size:15px}#pj-drapeaux{font-size:24px;letter-spacing:5px;flex:none}#pj-fleche{display:none}#pj-decouvrir{display:block;margin-top:10px;background:#FFFDF9;color:#1D1611;border:2px solid #1D1611;border-radius:12px;padding:11px;text-align:center;font-weight:800;box-shadow:0 3px 0 0 #1D1611}}
+                </style>
+                <div id="duo">
                 <!-- QUIZZ : jouable seul, même si personne n'est en ligne -->
                 <section class="bg-peach-light rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony space-y-3">
                     <!-- QUESTION DU JOUR : remplie par le script du bas. Si elle ne se charge pas, le bloc du quizz reste comme avant. -->
@@ -375,6 +385,9 @@
                     <p id="quizz-texte" class="text-sm font-semibold text-ebony-soft leading-relaxed">Seul ou en direct contre quelqu'un</p>
                     <a href="/quizz.html" id="lien-quizz" class="block w-full px-5 py-3.5 rounded-xl bg-terracotta hover:bg-[#983C1B] text-white text-center text-base font-black border-2 border-ebony shadow-ebony-sm transition-all cursor-pointer">Jouer au quizz</a>
                 </section>
+
+                <a id="peuple-jour" href="/soninkes.html" hidden><span id="pj-titre">Peuple du jour</span> <span id="pj-nom"></span> <span id="pj-drapeaux" aria-hidden="true"></span><span id="pj-fleche" aria-hidden="true">›</span><span id="pj-decouvrir">Découvrir</span></a>
+                </div>
 
                 <!-- 2. BANNIÈRE PRINCIPALE AVEC PHOTO PERSONNELLE INTACTE (SANS FILTRE) -->
                 <section class="relative w-full min-h-[340px] sm:min-h-[450px] lg:min-h-[520px] rounded-2xl border-2 border-ebony shadow-ebony overflow-hidden flex flex-col justify-end bg-stone-200">
@@ -525,7 +538,6 @@
                     <p id="ui-tradition-desc" class="text-xs sm:text-sm font-semibold text-ebony-soft leading-relaxed">
                         Le mot Kalungoraxu est un mot soninké qui désigne une alliance ancestrale sacrée de cousinage à plaisanterie entre peuples d'Afrique (Kalungoraxu en soninké, Sanankuya en malinké, Sinankunya en bambara, Kal en wolof, Dendiraagal en pulaar). On se taquine avec bienveillance pour désamorcer les tensions, célébrer nos racines et sceller la fraternité.
                     </p>
-                    <a id="lien-soninkes" href="/soninkes.html" class="block w-full px-5 py-3.5 rounded-xl bg-terracotta hover:bg-[#983C1B] text-white text-center text-base font-black border-2 border-ebony shadow-ebony-sm transition-all cursor-pointer">Découvrir les Soninkés</a>
                 </section>
 
 
@@ -1356,7 +1368,7 @@
             currentLang = lang;
             document.documentElement.lang = lang;
             document.getElementById("lien-quizz").href = "/quizz.html" + (lang === "fr" ? "" : "?l=" + lang);
-            document.getElementById("lien-soninkes").style.display = lang === "fr" ? "" : "none"; // page en français seulement
+            peupleDuJour();
             const en = lang === "en";
             document.querySelectorAll("[data-bloc]").forEach(b => { b.innerHTML = en ? EN_BLOCS[b.dataset.bloc] : FR_BLOCS[b.dataset.bloc]; });
             const texte = encodeURIComponent(PARTAGE[en ? "en" : "fr"]), url = encodeURIComponent("https://kalungoraxu.vercel.app");
@@ -1745,6 +1757,18 @@
                 ? `🌳 Every evening: ${HEURE_RDV}:00 in Paris, ${gmt}:00 in Dakar, Bamako and Abidjan`
                 : `🌳 Tous les soirs : ${HEURE_RDV} h à Paris, ${gmt} h à Dakar, Bamako et Abidjan`;
         }
+        // Peuple du jour : un peuple différent chaque jour, à l'heure du visiteur. Ajouter ici chaque nouvelle page.
+        // Pages en français seulement : la ligne est cachée dans les autres langues.
+        function peupleDuJour() {
+            const LISTE = [
+                ["wolofs", "Wolofs", "🇸🇳🇬🇲🇲🇷"], ["soninkes", "Soninkés", "🇲🇱🇸🇳🇲🇷🇬🇲🇬🇳"], ["sereres", "Sérères", "🇸🇳🇬🇲🇲🇷"], ["bambaras", "Bambaras", "🇲🇱🇨🇮🇧🇫"],
+                ["mandinkas", "Mandinkas", "🇬🇲🇸🇳🇲🇱🇬🇼"], ["peuls", "Peuls", "🇸🇳🇬🇳🇲🇱🇳🇬…"], ["dioulas", "Dioulas", "🇨🇮🇧🇫🇲🇱"]
+            ];
+            const t = new Date(), jour = Math.round(Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) / 864e5), a = document.getElementById("peuple-jour");
+            const [id, nom, drapeaux] = LISTE[jour % LISTE.length];
+            a.href = `/${id}.html`; a.hidden = currentLang !== "fr"; document.getElementById("duo").classList.toggle("seul", a.hidden);
+            document.getElementById("pj-nom").textContent = nom; document.getElementById("pj-drapeaux").textContent = drapeaux;
+        }
         function textesAttente() {
             document.getElementById("rdv-court").textContent = texteRendezVousCourt();
             document.getElementById("aller-chat").textContent = texteBoutonDiscuter();
@@ -1757,7 +1781,7 @@
                 ? (en ? "Close the quiz" : "Fermer le quizz")
                 : (en ? "Play the quiz while waiting" : "Jouer au quizz en attendant");
         }
-        setInterval(() => { document.querySelectorAll(".rendez-vous").forEach(p => { p.textContent = texteRendezVous(); }); document.getElementById("aller-chat").textContent = texteBoutonDiscuter(); document.getElementById("rdv-court").textContent = texteRendezVousCourt(); }, 60000);
+        setInterval(() => { document.querySelectorAll(".rendez-vous").forEach(p => { p.textContent = texteRendezVous(); }); document.getElementById("aller-chat").textContent = texteBoutonDiscuter(); document.getElementById("rdv-court").textContent = texteRendezVousCourt(); peupleDuJour(); }, 60000);
         function basculerQuizzAttente() {
             const cadre = document.getElementById("attente-cadre");
             if (cadre.firstChild) { fermerQuizzAttente(); textesAttente(); return; }
