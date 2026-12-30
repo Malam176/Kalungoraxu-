@@ -1170,6 +1170,23 @@
      "info": "C'était une étape importante des caravanes.",
      "source": "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century",
      "pas_avec": []
+    },
+    {
+     "n": 69,
+     "niveau": "Rare",
+     "q": "Quel Soninké, qui a grandi dans la région de Kayes, a créé sa maison de disques à Paris ?",
+     "bonne": "Gaye Mody Camara",
+     "fausses": [
+      "Mory Kanté",
+      "Boubacar Traoré",
+      "Toumani Diabaté"
+     ],
+     "info": "Arrivé en France en 1977, il a d'abord vendu du wax et des noix de cola. Son label s'appelle Camara Production.",
+     "source": [
+      "https://hotmule.bandcamp.com/album/wagadu-grooves-the-hypnotic-sound-of-camara-1987-2016",
+      "https://theshfl.com/album/Wagadu-Grooves-The-Hypnotic-Sound-of-Camara-19872016-1"
+     ],
+     "pas_avec": []
     }
    ]
   },
