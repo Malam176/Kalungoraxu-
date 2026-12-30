@@ -16,6 +16,7 @@
 <link rel="icon" href="/icons/apple-touch-icon.png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+<link rel="preload" as="image" href="/peuples/fond-peuls.webp">
 <style>
 :root{color-scheme:only light;--noir:#1D1611;--brun:#4F4238;--creme:#FAF6F0;--ivoire:#FFFDF9;--peche:#FCEEE8;--terre:#A94722;--foret:#1E7A4F;--bord:#DFD3C3;--rouge:#B3261E}
 *{box-sizing:border-box;min-width:0}
@@ -41,6 +42,7 @@ header{border-bottom:2px solid var(--noir)}header .col{display:flex;align-items:
 #q{background:var(--peche);border-block:2px solid var(--noir)}#ch{display:grid;gap:11px;margin:16px 0}#ch .b{justify-content:space-between;text-align:left;width:100%}#ch .bon{background:var(--foret);color:#fff}#ch .faux{background:#FBE4E1;color:#7C1812;border-color:var(--rouge)}#ch .b:disabled{box-shadow:none;transform:none;cursor:default}
 #vid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:4px 16px 12px;scroll-padding:16px}#vid a{flex:0 0 200px;scroll-snap-align:start;color:var(--noir);text-decoration:none;font-weight:800;line-height:1.35}#vid img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border:2px solid var(--noir);border-radius:14px;margin-bottom:8px}
 #suite{border-top:2px solid var(--bord)}#suite nav{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:26px}
+#haut{position:relative;color:#fff;background-color:#1D1611}#haut .col{position:relative}#haut h1{color:#FFD24A;text-shadow:0 3px 0 #1D1611,0 0 16px rgba(0,0,0,.6)}#haut .g{text-shadow:0 1px 6px #000;font-weight:700}#haut .al{color:#fff}#haut .plein{border-color:#FFFDF9}#haut{background:#1D1611 url(/peuples/fond-peuls.webp) 50% 50%/cover}#haut:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(20,12,6,.55),rgba(20,12,6,.74))}body{background:#1D1611 url(/peuples/fond-peuls.webp) 50% 0/520px}
 </style></head><body>
 <div id="page">
 <header><div class="col"><img src="/icons/apple-touch-icon.png" alt="" width="40" height="40"><b>Kalungoraxu</b><a class="b" href="/?l=en">Home</a></div></header>
@@ -71,7 +73,8 @@ header{border-bottom:2px solid var(--noir)}header .col{display:flex;align-items:
 <div class="col"><h2>Our videos about the Fulani</h2><div id="vid" tabindex="0" aria-label="Videos, scroll sideways"><a href="https://youtube.com/shorts/W708bvulkrE"><img src="/peuples/W708bvulkrE.jpg" alt="" width="432" height="768" loading="lazy">The Fulani: one people, a thousand paths</a><a href="https://youtube.com/shorts/YDFO8rE2u0U"><img src="/peuples/YDFO8rE2u0U.jpg" alt="" width="432" height="768" loading="lazy">This Soninke word reached Cameroon!</a><a href="https://youtube.com/shorts/UzGHjltuExY"><img src="/peuples/UzGHjltuExY.jpg" alt="" width="432" height="768" loading="lazy">Khassonke and Fulani: shared ancestors?</a></div></div>
 <section id="suite"><div class="col"><h2>Continue with another people</h2><nav><a class="b" href="/en/soninke.html">Soninke</a><a class="b" href="/en/bambara.html">Bambara</a><a class="b" href="/en/wolof.html">Wolof</a><a class="b" href="/quizz.html?l=en#peuple=haoussas">Hausa</a></nav>
 <h2>Want to talk about it?</h2><p>Come and chat with people from other African ethnic groups. The palaver tree meets at 9 pm, Paris time.</p><a class="b" href="/?l=en">Open the chat</a>
-<p class="src" style="margin-top:22px">Found a mistake on this page? Write to kalungoraxu@gmail.com</p></div></section>
+<p class="src" style="margin-top:22px">Found a mistake on this page? Write to kalungoraxu@gmail.com</p>
+<p class="src">Cover image: Fulani “kaasa” blanket. <a href="https://www.clevelandart.org/art/2024.72">Cleveland Museum of Art</a>, CC0, cropped.</p></div></section>
 </div>
 <script>{
 const $=i=>document.getElementById(i);

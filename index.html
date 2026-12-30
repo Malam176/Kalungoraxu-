@@ -1762,8 +1762,8 @@
         // [page, nom, drapeaux, nom anglais] : la page anglaise s'appelle /en/<nom anglais en minuscules>.html
         function peupleDuJour() {
             const LISTE = [
-                ["dioulas", "Dioulas", "🇨🇮🇧🇫🇲🇱", "Dyula"], ["wolofs", "Wolofs", "🇸🇳🇬🇲🇲🇷", "Wolof"], ["soninkes", "Soninkés", "🇲🇱🇸🇳🇲🇷🇬🇲🇬🇳", "Soninke"], ["diolas", "Diolas", "🇸🇳🇬🇲🇬🇼", "Jola"], ["bambaras", "Bambaras", "🇲🇱🇨🇮🇧🇫", "Bambara"],
-                ["sereres", "Sérères", "🇸🇳🇬🇲🇲🇷", "Serer"], ["malinkes", "Malinkés", "🇬🇳🇲🇱🇨🇮🇸🇳", "Malinke"], ["peuls", "Peuls", "🇸🇳🇬🇳🇲🇱🇳🇬…", "Fulani"], ["mandinkas", "Mandinkas", "🇬🇲🇸🇳🇲🇱🇬🇼", "Mandinka"]
+                ["manjaks", "Manjaks", "🇬🇼🇸🇳🇬🇲", "Manjak"], ["diolas", "Diolas", "🇸🇳🇬🇲🇬🇼", "Jola"], ["bambaras", "Bambaras", "🇲🇱🇨🇮🇧🇫", "Bambara"], ["sereres", "Sérères", "🇸🇳🇬🇲🇲🇷", "Serer"], ["malinkes", "Malinkés", "🇬🇳🇲🇱🇨🇮🇸🇳", "Malinke"],
+                ["peuls", "Peuls", "🇸🇳🇬🇳🇲🇱🇳🇬…", "Fulani"], ["mandinkas", "Mandinkas", "🇬🇲🇸🇳🇲🇱🇬🇼", "Mandinka"], ["dioulas", "Dioulas", "🇨🇮🇧🇫🇲🇱", "Dyula"], ["wolofs", "Wolofs", "🇸🇳🇬🇲🇲🇷", "Wolof"], ["soninkes", "Soninkés", "🇲🇱🇸🇳🇲🇷🇬🇲🇬🇳", "Soninke"]
             ];
             const t = new Date(), jour = Math.round(Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) / 864e5), a = document.getElementById("peuple-jour");
             const [id, nom, drapeaux, anglais] = LISTE[jour % LISTE.length], en = currentLang === "en";

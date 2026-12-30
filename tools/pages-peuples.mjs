@@ -6,6 +6,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import peuples from './pages-peuples/donnees.mjs';
 import anglais, { SOURCES, CARTES, LEGENDES } from './pages-peuples/donnees-en.mjs';
+import { style as couverture, credit, image } from './pages-peuples/couvertures.mjs';
 
 const racine = new URL('..', import.meta.url), lire = f => readFileSync(new URL(f, racine), 'utf8');
 const quizz = JSON.parse(lire('quizz-questions.json')).peuples, noms = Object.fromEntries(quizz.map(p => [p.id, p.nom]));
@@ -63,6 +64,7 @@ function fabriquer(langue, id, p, carte) {
 <link rel="icon" href="/icons/apple-touch-icon.png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+<link rel="preload" as="image" href="${image(id)}">
 ${style}
 <style>
 header{border-bottom:2px solid var(--noir)}header .col{display:flex;align-items:center;gap:12px;padding-block:10px}header img{width:40px;border:2px solid;border-radius:11px}header b{flex:1;font:900 20px Fraunces,Georgia,serif}header .b{min-height:44px;padding:6px 14px;font-size:14px}
@@ -74,6 +76,7 @@ ${p.motsJour ? '#jour h3{font:900 21px/1.2 Fraunces,Georgia,serif;margin:0 0 10p
 #q{background:var(--peche);border-block:2px solid var(--noir)}#ch{display:grid;gap:11px;margin:16px 0}#ch .b{justify-content:space-between;text-align:left;width:100%}#ch .bon{background:var(--foret);color:#fff}#ch .faux{background:#FBE4E1;color:#7C1812;border-color:var(--rouge)}#ch .b:disabled{box-shadow:none;transform:none;cursor:default}
 #vid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:4px 16px 12px;scroll-padding:16px}#vid a{flex:0 0 200px;scroll-snap-align:start;color:var(--noir);text-decoration:none;font-weight:800;line-height:1.35}#vid img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border:2px solid var(--noir);border-radius:14px;margin-bottom:8px}
 #suite{border-top:2px solid var(--bord)}#suite nav{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:26px}
+${couverture(id)}
 </style></head><body>
 <div id="page">
 <header><div class="col"><img src="/icons/apple-touch-icon.png" alt="" width="40" height="40"><b>Kalungoraxu</b><a class="b" href="${T.lienAccueil}">${T.accueil}</a></div></header>
@@ -99,7 +102,8 @@ ${p.motsNote ? `<p>${p.motsNote}</p>\n` : ''}${src(p.motsSource)}</div></section
 <div class="col"><h2>${T.videos(p.nom)}</h2><div id="vid" tabindex="0" aria-label="${T.defiler}">${p.videos.map(([v, t]) => `<a href="https://youtube.com/shorts/${v}"><img src="/peuples/${v}.jpg" alt="" width="432" height="768" loading="lazy">${t}</a>`).join('')}</div></div>
 <section id="suite"><div class="col"><h2>${T.autre}</h2><nav>${p.autres.map(a => `<a class="b" href="${pages.includes(a) ? chemin[langue](a) : `${T.quizz}#peuple=${a}`}">${(langue === 'en' ? nomsEn : noms)[a]}</a>`).join('')}</nav>
 <h2>${T.parler}</h2><p>${T.chat}</p><a class="b" href="${T.lienAccueil}">${T.ouvrir}</a>
-<p class="src" style="margin-top:22px">${T.erreur}</p></div></section>
+<p class="src" style="margin-top:22px">${T.erreur}</p>
+<p class="src">${credit(id, langue)}</p></div></section>
 </div>
 <script>{
 const $=i=>document.getElementById(i);
@@ -161,4 +165,12 @@ for (const id of pages) {
         p.jours = base.jours.map(([n]) => { if (!t.jours[n]) throw new Error(`${id} : information ${n} absente en anglais`); return [n, ...t.jours[n]]; });
     }
     fabriquer('en', id, p, carteEn(carte, id));
+}
+
+// La page française des Soninkés est écrite à la main : seules sa couverture et la source de l'image sont posées ici.
+{
+    let p = lire('soninkes.html');
+    const poser = (nom, contenu) => { const r = new RegExp(`<!--${nom}-->[\\s\\S]*?<!--/${nom}-->`); if (!r.test(p)) throw new Error(`soninkes.html : repère ${nom} introuvable`); p = p.replace(r, () => `<!--${nom}-->${contenu}<!--/${nom}-->`); };
+    poser('couverture', `<style>${couverture('soninkes')}</style>`); poser('credit', `<p class="src">${credit('soninkes', 'fr')}</p>`);
+    writeFileSync(new URL('soninkes.html', racine), p);
 }
