@@ -384,12 +384,9 @@
                             <span class="text-terracotta uppercase tracking-wider font-black">ARBRE À PALABRE •</span>
                             <span>Brisez la glace entre cultures africaines en un clic.</span>
                         </p>
+                        <!-- Rendez-vous de 21 h en version courte (texteRendezVousCourt) -->
+                        <p id="rdv-court" class="text-xs sm:text-sm font-extrabold text-ebony leading-snug">🌳 Tous les soirs à 21 h à Paris</p>
                     </div>
-                </section>
-
-                <!-- RENDEZ-VOUS QUOTIDIEN : pour que les gens se croisent (heure calculée par texteRendezVous) -->
-                <section class="bg-emerald-50 rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony">
-                    <p class="rendez-vous text-sm font-extrabold text-ebony leading-relaxed">🌳 L'arbre à palabre : rendez-vous tous les soirs à 21 h (heure de Paris).</p>
                 </section>
 
                 <!-- 3. ÉTAPE 1 : TON PSEUDO (OPTIONNEL) -->
@@ -1738,7 +1735,18 @@
             const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
             document.getElementById("etape-1").scrollIntoView({ behavior: calme ? "auto" : "smooth", block: "start" });
         });
+        // Version courte, sur la photo de l'accueil.
+        function texteRendezVousCourt() {
+            const now = new Date(), en = currentLang === "en";
+            const paris = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", hourCycle: "h23" }).format(now));
+            const gmt = HEURE_RDV - ((paris - now.getUTCHours() + 24) % 24);
+            if (paris === HEURE_RDV) return en ? "🌳 It's time: start a chat!" : "🌳 C'est l'heure : lance la discussion !";
+            return en
+                ? `🌳 Every evening: ${HEURE_RDV}:00 in Paris, ${gmt}:00 in Dakar, Bamako and Abidjan`
+                : `🌳 Tous les soirs : ${HEURE_RDV} h à Paris, ${gmt} h à Dakar, Bamako et Abidjan`;
+        }
         function textesAttente() {
+            document.getElementById("rdv-court").textContent = texteRendezVousCourt();
             document.getElementById("aller-chat").textContent = texteBoutonDiscuter();
             const en = currentLang === "en", joue = !!document.querySelector("#attente-cadre iframe");
             document.querySelectorAll(".rendez-vous").forEach(p => { p.textContent = texteRendezVous(); });
@@ -1749,7 +1757,7 @@
                 ? (en ? "Close the quiz" : "Fermer le quizz")
                 : (en ? "Play the quiz while waiting" : "Jouer au quizz en attendant");
         }
-        setInterval(() => { document.querySelectorAll(".rendez-vous").forEach(p => { p.textContent = texteRendezVous(); }); document.getElementById("aller-chat").textContent = texteBoutonDiscuter(); }, 60000);
+        setInterval(() => { document.querySelectorAll(".rendez-vous").forEach(p => { p.textContent = texteRendezVous(); }); document.getElementById("aller-chat").textContent = texteBoutonDiscuter(); document.getElementById("rdv-court").textContent = texteRendezVousCourt(); }, 60000);
         function basculerQuizzAttente() {
             const cadre = document.getElementById("attente-cadre");
             if (cadre.firstChild) { fermerQuizzAttente(); textesAttente(); return; }
