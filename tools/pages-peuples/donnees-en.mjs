@@ -48,9 +48,10 @@ soninkes: {
 peuls: {
     pays: 'Senegal, Mauritania, The Gambia, Guinea, Guinea-Bissau, Mali, Burkina Faso, Niger, Nigeria, Benin, Cameroon, Chad',
     description: 'Where the Fulani live, their names, the legend of the first cows, four words in Pulaar, a new fact every day and a quiz. With sources.',
-    accroche: 'A great people of zebu herders, settled from one end of the Sahel to the other, <b>from Senegal to Chad</b>.',
-    ou: ['Fulani people live in every country of West Africa, and further still, as far as Chad. There are many in Senegal, Guinea, Niger, northern Nigeria and northern Cameroon.',
-        'On the map, five great regions of their history: <b>Futa Toro</b>, <b>Futa Jallon</b>, <b>Macina</b>, <b>Sokoto</b> and <b>Adamawa</b>.'],
+    accroche: 'A great people of zebu herders, settled from one end of the Sahel to the other, <b>from Senegal to Sudan</b>.',
+    ou: ['Fulani people live in every country of West Africa, and further still, as far as Chad and Sudan. There are many in Senegal, Guinea, Niger, northern Nigeria and northern Cameroon.',
+        'On the map, five great regions of their history: <b>Futa Toro</b>, <b>Futa Jallon</b>, <b>Macina</b>, <b>Sokoto</b> and <b>Adamawa</b>.',
+        'In Futa Toro, many call themselves <b>Haalpulaar</b>, “those who speak Pulaar”. They are also called Tukulor. Their history is tied to that of the Fulani.'],
     bloc: { titre: 'One people, several names', liste: [['Fulɓe', 'The name they give themselves. One person is a Pullo.'], ['Peuls', 'The French word. It comes from “pël”, the name the Wolof give them.'], ['Fulani', 'The name used in English. It is thought to have come through the Hausa.']] },
     recit: { titre: 'The first cows came out of the water', textes: ['Old Fulani traditions say that the first cows came out of a river. The first Fulani family is said to have come out of the water with them.', 'The family then set off across Africa. Its children are said to have founded the different Fulani groups.'] },
     langue: 'Pulaar', mots: ['good morning', 'good evening', 'woman', 'man'],
