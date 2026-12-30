@@ -4249,7 +4249,7 @@
 "A woollen cap",
 "A fishing boat"
 ],
-"info": "Its body is carved from wood and covered with skin.",
+"info": "An animal skin is stretched over its body.",
 "n": 39
 },
 {
@@ -4561,7 +4561,7 @@
 "n": 67
 },
 {
-"q": "What is the “sotchi” of Wolof women?",
+"q": "What is the “soccu” (or “sothiou”) of Wolof women?",
 "bonne": "A toothstick",
 "fausses": [
 "A hair comb",

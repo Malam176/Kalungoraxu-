@@ -6578,7 +6578,7 @@
       "Un bonnet de laine",
       "Un bateau de pêche"
      ],
-     "info": "Son corps, creusé dans le bois, est couvert de peau.",
+     "info": "Une peau d'animal est tendue sur sa caisse.",
      "source": [
       "https://www.metmuseum.org/art/collection/search/501093",
       "https://au-senegal.com/instruments-de-musique-et-danses-traditionnels,3634.html"
@@ -7049,7 +7049,7 @@
     {
      "n": 68,
      "niveau": "Rare",
-     "q": "Qu'est-ce que le « sotchi » des femmes wolofs ?",
+     "q": "Qu'est-ce que le « soccu » (ou « sothiou ») des femmes wolofs ?",
      "bonne": "Un bâtonnet pour les dents",
      "fausses": [
       "Un peigne pour les cheveux",
@@ -7057,7 +7057,10 @@
       "Un fuseau pour le coton"
      ],
      "info": "On le choisit sur des arbres parfumés.",
-     "source": "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1990_13.pdf",
+     "source": [
+      "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1990_13.pdf",
+      "https://www.seneweb.com/fr/news/24/jeune-et-alimentation-servez-vous-dun-cure-dent-ou-soccu-pour-abonnir-lhaleine_n_50122.html"
+     ],
      "pas_avec": []
     },
     {
