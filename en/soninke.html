@@ -79,8 +79,8 @@ body #mots li,body #mj li,body #info{border:9px solid transparent;background:lin
 </div>
 <script>{
 const $=i=>document.getElementById(i);
-const R="The Soninke language",I="UNESCO set this date in 2023. The first celebration took place in 2024.",S="https://www.unesco.org/en/articles/international-soninke-language-day";
-const C=["The Soninke language","The end of the Ghana Empire","The millet harvest","The griots' festival"].map(c=>[Math.random(),c]).sort((a,b)=>a[0]-b[0]).map(c=>c[1]);
+const R="World Soninke Language Day",I="UNESCO set this date in 2023. The first celebration took place in 2024.",S="https://www.unesco.org/en/articles/international-soninke-language-day";
+const C=["World Soninke Language Day","The end of the Ghana Empire","The millet harvest","The griots' festival"].map(c=>[Math.random(),c]).sort((a,b)=>a[0]-b[0]).map(c=>c[1]);
 $('ch').innerHTML=C.map(c=>`<button class="b" type="button">${c}</button>`).join('');
 const B=[...$('ch').children];
 B.forEach((b,i)=>b.addEventListener('click',()=>{B.forEach((x,j)=>{x.disabled=true;if(C[j]===R)x.className='b bon'});if(C[i]!==R)b.className='b faux';
