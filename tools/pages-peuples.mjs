@@ -19,7 +19,8 @@ const site = 'https://kalungoraxu.vercel.app', chemin = { fr: id => `/${id}.html
 const e = s => s.replace(/&(?!\w+;)/g, '&amp;').replace(/"/g, '&quot;');
 const liens = l => l.map(([n, u]) => `<a href="${e(u)}">${n}</a>`).join(', ');
 
-// Pages anglaises : « notranslate », sinon Chrome les retraduit tout seul en français chez un visiteur francophone.
+// Pages anglaises : « notranslate » seulement si le téléphone est en français, sinon Chrome les retraduit tout seul en français.
+// Dans les autres langues (espagnol, portugais…), la traduction de Chrome reste possible.
 // Tout ce qui est écrit dans la page en dehors du contenu.
 const TEXTES = {
     fr: {
@@ -49,7 +50,7 @@ function fabriquer(langue, id, p, carte) {
     const jouer = `${T.quizz}#peuple=${id}`;
     const html = `<!DOCTYPE html>
 <!-- Page fabriquée par tools/pages-peuples.mjs : ne pas la modifier à la main. -->
-<html lang="${langue}"${langue === 'en' ? ' translate="no"' : ''}><head><meta charset="utf-8">${langue === 'en' ? '<meta name="google" content="notranslate">' : ''}<meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="${langue}"><head><meta charset="utf-8">${langue === 'en' ? '<script>if(/^fr/i.test(navigator.language)){document.documentElement.translate=false;document.head.insertAdjacentHTML("beforeend","<meta name=google content=notranslate>")}</script>' : ''}<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="only light">
 <title>${T.titre(p.nom)} | Kalungoraxu</title>
 <meta name="description" content="${e(p.description)}">
