@@ -9,6 +9,7 @@ Deux sources possibles pour une question délicate : `source` devient une liste 
 Chaque nouveau site cité comme source doit avoir son nom lisible dans `SITES` (`quizz.html`).
 Ne jamais renuméroter une question : les défis déjà envoyés utilisent son numéro (`n`).
 Quizz en direct : canaux Supabase Realtime `quizz-salon-<code>` et `quizz-hasard` (messages éphémères, rien en base). Au hasard, ne jamais échanger de pseudo ni de texte libre.
+Ne pas écrire « en pays soninké », « le pays dogon » (ni « Soninke country ») : ce sont des peuples, pas des pays. Dire « chez les Soninkés », « la région des Soninkés ».
 Langue du propriétaire : français. Réponses courtes, il lit sur téléphone.
 
 ## Styles (obligatoire)

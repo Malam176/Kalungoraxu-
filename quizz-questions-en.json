@@ -374,7 +374,7 @@
 "Niger",
 "Guinea-Bissau"
 ],
-"info": "Guidimakha is one of the great Soninke lands.",
+"info": "Guidimakha is one of the great Soninke regions.",
 "n": 34
 },
 {
@@ -488,7 +488,7 @@
 "n": 44
 },
 {
-"q": "In Soninke country, what are famine years given so people remember them?",
+"q": "Among the Soninke, what are famine years given so people remember them?",
 "bonne": "A name",
 "fausses": [
 "A drum",
@@ -697,7 +697,7 @@
 "n": 63
 },
 {
-"q": "In the west of Soninke country, “his donkey” is “a fare”. And in the east?",
+"q": "Among the western Soninke, “his donkey” is “a fare”. And among the eastern Soninke?",
 "bonne": "A hare",
 "fausses": [
 "A gare",
@@ -7672,7 +7672,7 @@
 "n": 29
 },
 {
-"q": "Which president of Guinea-Bissau was born in Calequisse, in Manjak country?",
+"q": "Which president of Guinea-Bissau was born in Calequisse, among the Manjak?",
 "bonne": "Jose Mario Vaz",
 "fausses": [
 "Amilcar Cabral",
@@ -7914,14 +7914,14 @@
 "n": 51
 },
 {
-"q": "Which ocean lies to the west of the Manjak homeland?",
+"q": "Which ocean lies to the west of the Manjak region?",
 "bonne": "The Atlantic Ocean",
 "fausses": [
 "The Indian Ocean",
 "The Pacific Ocean",
 "The Arctic Ocean"
 ],
-"info": "The Manjak homeland lies between two rivers and the sea.",
+"info": "Most Manjak people live between two rivers and the sea.",
 "n": 52
 },
 {
@@ -8090,7 +8090,7 @@
 "n": 67
 },
 {
-"q": "Between which rivers does the Manjak homeland lie?",
+"q": "Between which rivers does the Manjak region lie?",
 "bonne": "The Cacheu and the Mansoa",
 "fausses": [
 "The Senegal and the Niger",
@@ -8326,7 +8326,7 @@
 "n": 6
 },
 {
-"q": "Which large town in Upper Guinea is at the heart of Malinke country?",
+"q": "Which large town in Upper Guinea is at the heart of the Malinke region?",
 "bonne": "Kankan",
 "fausses": [
 "Boke",
@@ -15119,18 +15119,18 @@
 "nom": "Dogon",
 "questions": [
 {
-"q": "In which country is the “Dogon Country”?",
+"q": "In which country do most Dogon people live?",
 "bonne": "Mali",
 "fausses": [
 "Senegal",
 "Kenya",
 "Benin"
 ],
-"info": "UNESCO has listed it as World Heritage.",
+"info": "UNESCO has listed their Bandiagara cliffs as World Heritage.",
 "n": 1
 },
 {
-"q": "What is the great cliff of the Dogon Country called?",
+"q": "What is the great cliff where Dogon people live called?",
 "bonne": "Bandiagara",
 "fausses": [
 "Timbuktu",
@@ -15350,7 +15350,7 @@
 "n": 21
 },
 {
-"q": "How often is the market held in the Dogon Country?",
+"q": "How often is the market held among the Dogon?",
 "bonne": "Every 4 or 5 days",
 "fausses": [
 "Every day",

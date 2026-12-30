@@ -612,7 +612,7 @@
       "Le Niger",
       "La Guinée-Bissau"
      ],
-     "info": "Le Guidimakha est l'un des grands pays soninkés.",
+     "info": "Le Guidimakha est l'une des grandes régions soninkées.",
      "source": "https://www.sorosoro.org/le-soninke/",
      "pas_avec": [
       1,
@@ -804,7 +804,7 @@
     {
      "n": 45,
      "niveau": "Moyen",
-     "q": "En pays soninké, que donne-t-on aux années de famine pour s'en souvenir ?",
+     "q": "Chez les Soninkés, que donne-t-on aux années de famine pour s'en souvenir ?",
      "bonne": "Un nom",
      "fausses": [
       "Un tambour",
@@ -1102,7 +1102,7 @@
     {
      "n": 64,
      "niveau": "Rare",
-     "q": "À l'ouest du pays soninké, « son âne » se dit « a fare ». Et à l'est ?",
+     "q": "Chez les Soninkés de l'ouest, « son âne » se dit « a fare ». Et chez ceux de l'est ?",
      "bonne": "A hare",
      "fausses": [
       "A gare",
@@ -8908,7 +8908,7 @@
     {
      "n": 7,
      "niveau": "Facile",
-     "q": "Quelle grande ville de Haute-Guinée est au cœur du pays malinké ?",
+     "q": "Quelle grande ville de Haute-Guinée est au cœur de la région malinkée ?",
      "bonne": "Kankan",
      "fausses": [
       "Boké",
@@ -13113,7 +13113,7 @@
     {
      "n": 30,
      "niveau": "Moyen",
-     "q": "Quel président de Guinée-Bissau est né à Calequisse, en pays manjak ?",
+     "q": "Quel président de Guinée-Bissau est né à Calequisse, chez les Manjaks ?",
      "bonne": "José Mário Vaz",
      "fausses": [
       "Amílcar Cabral",
@@ -13470,14 +13470,14 @@
     {
      "n": 52,
      "niveau": "Facile",
-     "q": "Quel océan se trouve à l'ouest du pays manjak ?",
+     "q": "Quel océan se trouve à l'ouest de la région des Manjaks ?",
      "bonne": "L'océan Atlantique",
      "fausses": [
       "L'océan Indien",
       "L'océan Pacifique",
       "L'océan Arctique"
      ],
-     "info": "Le pays manjak est entre deux fleuves et la mer.",
+     "info": "Les Manjaks vivent surtout entre deux fleuves et la mer.",
      "source": "https://www.quest-journal.net/shikanda/topicalities/rel%20bk%20for%20web/e.pdf",
      "pas_avec": [
       68
@@ -13733,7 +13733,7 @@
     {
      "n": 68,
      "niveau": "Rare",
-     "q": "Entre quels fleuves se trouve le pays manjak ?",
+     "q": "Entre quels fleuves se trouve la région des Manjaks ?",
      "bonne": "Le Cacheu et le Mansoa",
      "fausses": [
       "Le Sénégal et le Niger",
@@ -14005,7 +14005,7 @@
       "Le christianisme",
       "L'hindouisme"
      ],
-     "info": "Elle s'est installée peu à peu dans le pays haoussa au Moyen Âge.",
+     "info": "Elle s'est installée peu à peu chez les Haoussas au Moyen Âge.",
      "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
      "pas_avec": [
       43
@@ -14124,7 +14124,7 @@
     {
      "n": 10,
      "niveau": "Facile",
-     "q": "Dans quel type de paysage se trouve le pays haoussa ?",
+     "q": "Dans quel type de paysage se trouve la région des Haoussas ?",
      "bonne": "La savane",
      "fausses": [
       "La haute montagne",
@@ -14367,7 +14367,7 @@
     {
      "n": 24,
      "niveau": "Moyen",
-     "q": "Comment appelle-t-on les quartiers haoussas installés hors du pays haoussa ?",
+     "q": "Comment appelle-t-on les quartiers haoussas installés hors de leur région d'origine ?",
      "bonne": "Zongo",
      "fausses": [
       "Médina",
@@ -14760,7 +14760,7 @@
       "Élever des autruches",
       "Fabriquer du papier"
      ],
-     "info": "Elle protégeait le pays haoussa à l'ouest.",
+     "info": "Elle protégeait la région des Haoussas à l'ouest.",
      "source": [
       "https://www.ebsco.com/research-starters/language-and-linguistics/first-hausa-state-established/",
       "https://resources.saylor.org/wwwresources/archived/site/wp-content/uploads/2012/07/HIST101-10.2.2-HausaKingdom-FINAL.pdf"
@@ -15889,7 +15889,7 @@
     {
      "n": 51,
      "niveau": "Rare",
-     "q": "Quel musicien du pays yoruba a créé l'afrobeat ?",
+     "q": "Quel musicien yoruba a créé l'afrobeat ?",
      "bonne": "Fela Kuti",
      "fausses": [
       "Manu Dibango",
@@ -16066,7 +16066,7 @@
     {
      "n": 1,
      "niveau": "Facile",
-     "q": "Dans quel pays se trouve le pays igbo ?",
+     "q": "Dans quel pays vivent surtout les Igbos ?",
      "bonne": "Au Nigeria",
      "fausses": [
       "Au Ghana",
@@ -16084,7 +16084,7 @@
     {
      "n": 2,
      "niveau": "Facile",
-     "q": "Dans quelle partie du Nigeria se trouve le pays igbo ?",
+     "q": "Dans quelle partie du Nigeria vivent surtout les Igbos ?",
      "bonne": "Le sud-est",
      "fausses": [
       "Le nord-ouest",
@@ -16100,7 +16100,7 @@
     {
      "n": 3,
      "niveau": "Facile",
-     "q": "Quel grand fleuve traverse le pays igbo ?",
+     "q": "Quel grand fleuve traverse la région des Igbos ?",
      "bonne": "Le Niger",
      "fausses": [
       "Le Nil",
@@ -16222,7 +16222,7 @@
     {
      "n": 10,
      "niveau": "Facile",
-     "q": "Quelle boisson tire-t-on des palmiers en pays igbo ?",
+     "q": "Quelle boisson tire-t-on des palmiers chez les Igbos ?",
      "bonne": "Le vin de palme",
      "fausses": [
       "Le thé vert",
@@ -16415,7 +16415,7 @@
     {
      "n": 21,
      "niveau": "Moyen",
-     "q": "En quelle année a eu lieu la « Guerre des femmes » en pays igbo ?",
+     "q": "En quelle année a eu lieu la « Guerre des femmes » chez les Igbos ?",
      "bonne": "1929",
      "fausses": [
       "1804",
@@ -16581,7 +16581,7 @@
     {
      "n": 30,
      "niveau": "Moyen",
-     "q": "Quelle guerre a touché le pays igbo de 1967 à 1970 ?",
+     "q": "Quelle guerre a touché la région des Igbos de 1967 à 1970 ?",
      "bonne": "La guerre du Biafra",
      "fausses": [
       "La guerre des Boers",
@@ -16927,7 +16927,7 @@
       "Sur les tambours",
       "Sur les cornes des vaches"
      ],
-     "info": "Cet art était surtout pratiqué dans le nord du pays igbo.",
+     "info": "Cet art était surtout pratiqué chez les Igbos du nord.",
      "source": [
       "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/igbo",
       "https://re-entanglements.net/uli/"
@@ -18225,7 +18225,7 @@
     {
      "n": 5,
      "niveau": "Facile",
-     "q": "Dans quel paysage se trouve le pays amhara ?",
+     "q": "Dans quel paysage se trouve la région des Amharas ?",
      "bonne": "Les hautes montagnes",
      "fausses": [
       "Un désert de sable",
@@ -18282,7 +18282,7 @@
       "Chaka",
       "Ramsès II"
      ],
-     "info": "Il venait du Choa, une région du pays amhara.",
+     "info": "Il venait du Choa, une région amhara.",
      "source": [
       "https://www.universalis.fr/encyclopedie/adoua-bataille-d/",
       "https://ebsco.com/research-starters/history/ethiopia-repels-italian-invasion"
@@ -19197,7 +19197,7 @@
     {
      "n": 2,
      "niveau": "Facile",
-     "q": "Quel océan borde le pays swahili ?",
+     "q": "Quel océan borde la région des Swahilis ?",
      "bonne": "L'océan Indien",
      "fausses": [
       "L'océan Atlantique",
@@ -20621,7 +20621,7 @@
     {
      "n": 26,
      "niveau": "Moyen",
-     "q": "Quels sont les deux grands fleuves du pays somali ?",
+     "q": "Quels sont les deux grands fleuves de la région des Somalis ?",
      "bonne": "Le Jubba et le Shabelle",
      "fausses": [
       "Le Tigre et l'Euphrate",
@@ -20852,7 +20852,7 @@
     {
      "n": 40,
      "niveau": "Rare",
-     "q": "Quels deux ports très anciens se trouvent dans le nord du pays somali ?",
+     "q": "Quels deux ports très anciens se trouvent chez les Somalis du nord ?",
      "bonne": "Zeila et Berbera",
      "fausses": [
       "Lagos et Accra",
@@ -20971,7 +20971,7 @@
     {
      "n": 47,
      "niveau": "Rare",
-     "q": "Comment appelle-t-on le canjeero dans le nord du pays somali ?",
+     "q": "Comment les Somalis du nord appellent-ils le canjeero ?",
      "bonne": "Laxoox",
      "fausses": [
       "Muufo",
@@ -21029,7 +21029,7 @@
     {
      "n": 51,
      "niveau": "Rare",
-     "q": "Quelles céréales cultive-t-on surtout dans le sud du pays somali ?",
+     "q": "Quelles céréales cultivent surtout les Somalis du sud ?",
      "bonne": "Le sorgho et le maïs",
      "fausses": [
       "L'orge et le seigle",
@@ -23099,21 +23099,21 @@
     {
      "n": 1,
      "niveau": "Facile",
-     "q": "Dans quel pays se trouve le « pays dogon » ?",
+     "q": "Dans quel pays vivent surtout les Dogons ?",
      "bonne": "Au Mali",
      "fausses": [
       "Au Sénégal",
       "Au Kenya",
       "Au Bénin"
      ],
-     "info": "L'UNESCO l'a classé au patrimoine mondial.",
+     "info": "L'UNESCO a classé leurs falaises de Bandiagara au patrimoine mondial.",
      "source": "https://whc.unesco.org/fr/list/516/",
      "pas_avec": []
     },
     {
      "n": 2,
      "niveau": "Facile",
-     "q": "Comment s'appelle la grande falaise du pays dogon ?",
+     "q": "Comment s'appelle la grande falaise où vivent des Dogons ?",
      "bonne": "Bandiagara",
      "fausses": [
       "Tombouctou",
@@ -23407,7 +23407,7 @@
     {
      "n": 22,
      "niveau": "Rare",
-     "q": "Tous les combien de jours a lieu le marché, en pays dogon ?",
+     "q": "Tous les combien de jours a lieu le marché, chez les Dogons ?",
      "bonne": "Tous les 4 ou 5 jours",
      "fausses": [
       "Tous les jours",
