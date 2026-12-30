@@ -54,4 +54,4 @@ La clé publishable Supabase et la Site Key Turnstile sont publiques par concept
 - Mots d'une autre langue que le soninké : quatre mots fixes, avec une source, tant que personne ne peut les relire.
 - Images des vidéos (`peuples/<vidéo>.jpg`, 432 x 768) : la vraie vignette verticale, `https://i.ytimg.com/vi/<vidéo>/sardefault.jpg`, jamais `oardefault.jpg` (image du milieu de la vidéo). Si elle n'existe pas, vérifier à l'œil.
 - Nouveau peuple : l'ajouter aussi dans `PAGES` (`quizz.html`) et dans `sitemap.xml`.
-- « Peuple du jour » sur l'accueil : à ajouter quand il y a 7 pages. Sur téléphone, une seule ligne fine sous la question du jour ; sur ordinateur, à côté.
+- « Peuple du jour » sur l'accueil : ajouter chaque nouvelle page dans `LISTE` (`peupleDuJour`, `index.html`). Caché hors du français, car ces pages sont en français.

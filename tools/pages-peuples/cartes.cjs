@@ -23,3 +23,9 @@ carte({out:D+'wolofs.svg',h:330,x0:-18.6,x1:-11.4,y1:17.2,lat:15,pays:['Senegal'
 carte({out:D+'mandinkas.svg',h:330,x0:-17.6,x1:-11.2,y1:14.9,lat:13,pays:['Gambia','Senegal','Guinea-Bissau','Mali'],alt:'Carte : le pays mandinka, le long du fleuve Gambie, en Casamance et en Guinée-Bissau, avec Kansala, ancienne capitale du Kaabu',
  noms:[['SÉNÉGAL',-14.4,14.35],['GUINÉE-BISSAU',-15,11.95],['MALI',-11.65,13.9]],
  villes:[['Juffureh',-16.38,13.34,-2,-12,'middle'],['Janjanbureh',-14.76,13.54,0,-12,'middle'],['Sédhiou',-15.56,12.71,-9,18,'end'],['Kansala',-14.2,12.55,11,6,'start','#1E7A4F']]});
+carte({out:D+'dioulas.svg',h:380,x0:-10,x1:0.5,y1:14.7,lat:11,pays:['Ivory Coast',"Côte d'Ivoire",'Burkina Faso','Mali'],alt:'Carte : le pays dioula, entre le nord de la Côte d’Ivoire, le Burkina Faso et le Mali, avec Kong',
+ noms:[['MALI',-7.5,12.6],['BURKINA FASO',-1.4,12.4],['CÔTE D’IVOIRE',-6.6,8.35]],
+ villes:[['Kong',-4.61,9.15,-11,6,'end','#1E7A4F'],['Bobo-Dioulasso',-4.3,11.18,11,6,'start'],['Bondoukou',-2.8,8.04,11,6,'start'],['Djenné',-4.55,13.9,11,6,'start']]});
+carte({out:D+'sereres.svg',h:340,x0:-17.75,x1:-14.9,y1:15.05,lat:14.3,pays:['Senegal','Gambia'],alt:'Carte : le pays sérère, dans le centre-ouest du Sénégal, avec Diakhao et Kahone, anciennes capitales du Sine et du Saloum',
+ noms:[['SÉNÉGAL',-15.4,14.75],['GAMBIE',-15.45,13.52]],
+ villes:[['Dakar',-17.44,14.7,2,26,'middle'],['Joal-Fadiouth',-16.83,14.16,-11,6,'end'],['Fatick',-16.41,14.34,-11,4,'end'],['Diakhao',-16.28,14.47,8,-8,'start','#1E7A4F'],['Kahone',-16.03,14.16,11,6,'start','#1E7A4F'],['Îles du Saloum',-16.62,13.82,14,6,'start']]});

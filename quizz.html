@@ -768,7 +768,7 @@
         montrer("vue-choix");
     }
     // Pages de présentation (en français) : ajouter ici chaque nouveau peuple.
-    const PAGES = { soninkes: "/soninkes.html", peuls: "/peuls.html", bambaras: "/bambaras.html", wolofs: "/wolofs.html", mandinkas: "/mandinkas.html" };
+    const PAGES = { soninkes: "/soninkes.html", peuls: "/peuls.html", bambaras: "/bambaras.html", wolofs: "/wolofs.html", mandinkas: "/mandinkas.html", dioulas: "/dioulas.html", sereres: "/sereres.html" };
     function vueMode(p) {
         choisi = p; $("mode-titre").textContent = TP(p, "Les {0}", p.nom); $("mode-texte").hidden = !p.mixte; const pg = langue === "fr" && PAGES[p.id]; $("mode-page").hidden = !pg; if (pg) { $("mode-page").href = pg; $("mode-page").textContent = "Découvrir les " + p.nom; } choixLongueur(); montrer("vue-mode");
     }
