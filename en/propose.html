@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>Suggest a people | Kalungoraxu</title>
+<meta name="description" content="A people is missing on Kalungoraxu? Suggest it here: every suggestion is read, and you get an email when its page is ready.">
+<link rel="canonical" href="https://kalungoraxu.vercel.app/en/propose.html"><link rel="alternate" hreflang="fr" href="https://kalungoraxu.vercel.app/proposer.html"><link rel="alternate" hreflang="en" href="https://kalungoraxu.vercel.app/en/propose.html">
+<meta name="theme-color" content="#FAF6F0"><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icons/apple-touch-icon.png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+<style>
+:root{color-scheme:only light;--noir:#1D1611;--brun:#4F4238;--creme:#FAF6F0;--ivoire:#FFFDF9;--peche:#FCEEE8;--terre:#A94722;--foret:#1E7A4F;--bord:#DFD3C3;--rouge:#B3261E}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--noir);background:#2B1D14 url(/quizz-fond.webp) 0 0/360px;font:600 16px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:900;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,10vw,48px)}h2{font-size:26px;margin-bottom:12px}p{margin:0 0 12px}
+a{color:var(--terre)}
+#page{margin:8px;background:var(--creme);border:2.5px solid var(--noir);border-radius:16px;overflow:hidden}
+.col{max-width:620px;margin:auto;padding:24px 16px}
+.b{font:inherit;font-weight:800;color:var(--noir);background:var(--ivoire);border:2px solid var(--noir);border-radius:14px;padding:12px 18px;min-height:48px;text-decoration:none;display:flex;align-items:center;justify-content:center;text-align:center;box-shadow:0 3px 0 var(--noir);cursor:pointer}
+.b:active{transform:translateY(3px);box-shadow:none}.plein{background:var(--terre);color:#fff;font-size:18px;min-height:56px}
+:focus-visible{outline:3px solid #D97724;outline-offset:2px}
+.src{font-size:14px;color:var(--brun);font-weight:500;margin:10px 0 0}.src a{display:inline-block;padding:5px 0;font-weight:700}
+header{border-bottom:2px solid var(--noir)}header .col{display:flex;align-items:center;gap:12px;padding-block:10px}header img{width:40px;height:40px}header .b{margin-left:auto;min-height:44px;padding:8px 14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+form{display:grid;gap:14px;margin-top:18px}
+label{font-weight:800;display:grid;gap:6px}
+label span{font-weight:600;color:var(--brun);font-size:14px}
+input,textarea{font:inherit;font-weight:600;color:var(--noir);background:var(--ivoire);border:2px solid var(--noir);border-radius:14px;padding:12px 14px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.etapes{display:grid;gap:8px;margin:16px 0 4px}
+.etapes p{margin:0;padding-left:26px;position:relative}
+.etapes p::before{content:"\2713";position:absolute;left:0;color:var(--foret);font-weight:900}
+.cache{display:none}
+#merci,#secours{background:var(--peche);border:2px solid var(--noir);border-radius:14px;padding:18px;margin-top:18px}
+
+</style></head>
+<body><div id="page">
+<header><div class="col"><img src="/icons/apple-touch-icon.png" alt="" width="40" height="40"><b>Kalungoraxu</b><a class="b" href="/">Home</a></div></header>
+<main><div class="col">
+<h1>Suggest a people</h1>
+
+<p>Every people on this site started with an encounter. If yours is not here yet, tell us here: <b>every suggestion is read, truly</b>. New pages — and new videos — often start from there.</p>
+<div class="etapes">
+<p>We read every suggestion, one by one.</p>
+<p>If you leave your email, we will write to you when your people's page is ready.</p>
+<p>No promised date: a page takes serious research. But no suggestion is ever ignored.</p>
+</div>
+<form id="prop">
+<label>The people you suggest *
+<input name="peuple" required autocomplete="off" placeholder="For example: the Hausa">
+</label>
+<label>Where do they live? <span>Country, region…</span>
+<input name="pays" autocomplete="off" placeholder="For example: Niger and Nigeria">
+</label>
+<label>Tell us more <span>What you know about this people, or why it matters to you.</span>
+<textarea name="message" placeholder="Its history, its traditions, a word in its language…"></textarea>
+</label>
+<label>Your first name or nickname <span>Optional.</span>
+<input name="nom" autocomplete="off">
+</label>
+<label>Your email <span>Optional — only to tell you when the page is ready. No advertising, ever.</span>
+<input name="email" type="email" autocomplete="email" placeholder="you@email.example">
+</label>
+<input type="text" name="_honey" class="cache" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="b plein" id="envoyer" type="submit">Send my suggestion</button>
+<p class="src">Something wrong with the form? Write to <a href="mailto:kalungoraxu@gmail.com">kalungoraxu@gmail.com</a>.</p>
+</form>
+<div id="merci" class="cache" role="status">
+<h2>Thank you, received!</h2>
+<p>Your suggestion is on its way. We will read it with care — and if you left your email, we will write when your people's page is ready.</p>
+<p><a class="b" href="/en/peoples.html">See all the peoples</a></p>
+</div>
+<div id="secours" class="cache" role="alert">
+<h2>The automatic sending did not work</h2>
+<p>No problem: your suggestion still counts. Send it by email — the message is already prepared.</p>
+<p><a class="b plein" id="lien-secours" href="mailto:kalungoraxu@gmail.com">Send by email</a></p>
+</div>
+<p style="margin-top:22px"><a href="/en/peoples.html">← Back to all the peoples</a> · <a lang="fr" hreflang="fr" href="/proposer.html">Lire cette page en français</a></p>
+</div></main>
+</div>
+
+<script>
+const f=document.getElementById('prop');
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const b=document.getElementById('envoyer'); b.disabled=true; b.textContent='Sending\u2026';
+  const d=new FormData(f);
+  const corps={
+    _subject:'People suggestion \u2014 Kalungoraxu',
+    _template:'table',
+    _honey:'',
+    'Suggested people':d.get('peuple'),
+    'Country or region':d.get('pays'),
+    'Visitor's message':d.get('message'),
+    'First name or nickname':d.get('nom'),
+    'Visitor's email':d.get('email')
+  };
+  if(d.get('email')) corps._replyto=d.get('email');
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/kalungoraxu@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(corps)});
+    if(!r.ok) throw new Error('envoi');
+    f.classList.add('cache');
+    document.getElementById('merci').classList.remove('cache');
+    window.scrollTo({top:0,behavior:'smooth'});
+  }catch(err){
+    const texte=encodeURIComponent('Hello,\n\nI suggest this people: {peuple}\n'.replace('{peuple}',d.get('peuple')||''));
+    document.getElementById('lien-secours').href='mailto:kalungoraxu@gmail.com?subject='+encodeURIComponent('People suggestion \u2014 Kalungoraxu')+'&body='+texte;
+    document.getElementById('secours').classList.remove('cache');
+    b.disabled=false; b.textContent='Try again';
+  }
+});
+</script>
+</body></html>
