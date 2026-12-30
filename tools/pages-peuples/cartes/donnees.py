@@ -59,3 +59,43 @@ N={
  dep={'Bamako':(352,116,14,7,'start'),'Kangaba':(362,160,14,8,'start'),'Niagassola':(248,142,-14,4,'end'),'Kouroussa':(222,224,-14,8,'end'),'Kankan':(306,262,10,27,'middle')},debut=1,legende="En rouge : le Manden, leur région d'origine. En jaune : les pays."),
 }
 M={**{k:N[k] for k in N},**M}
+
+# Yorubas, Dogons, Soussous, Igbos, Kongos et Fons (30 décembre 2026)
+NG=[('NIGERIA',9.4,10.6,'j'),('NIGER',9,14.6,''),('CAMEROUN',12.6,5.4,'')]
+M.update({
+'yorubas':dict(titre='Les Yorubas',x0=-0.6,x1=14.9,y1=15.4,lat=9,rang=7,grands=['Niger'],petit=1,mini='d',main=['NGA'],pays=['NGA','BEN','TGO'],alt='Carte animée : de toute l’Afrique vers le sud-ouest du Nigeria et le Bénin, où vivent surtout les Yorubas',
+ zones=[[(2.65,6.6),(2.45,7.6),(2.6,8.7),(3.5,9.1),(4.8,8.9),(5.6,8.2),(5.7,7.3),(4.9,6.6),(4.4,6.3),(3.4,6.4)]],nom=[('YORUBAS',3.0,4.7,0)],
+ noms=NG+[('BÉNIN',2.3,10.6,'j k'),('TOGO',0.95,8.1,'j k')],
+ lieux=[('Ilé-Ifè',4.56,7.48,0,0,'start',1,"Le berceau des Yorubas, selon la tradition. On appelle aussi cette ville Ifè. Son roi porte le titre d'oni."),('Oyo',3.93,7.85,0,0,'end',0,"Elle porte le nom de l'empire d'Oyo, l'un des plus puissants de la côte ouest-africaine au XVIIe siècle."),('Osogbo',4.56,7.77,0,0,'start',0,"Sa forêt sacrée honore la divinité Oshun. La rivière qui la traverse porte son nom."),('Ilesha',4.74,7.62,0,0,'start',0,"Selon la tradition, Obokun, le plus jeune fils d'Oduduwa, en est devenu le roi."),('Abeokuta',3.35,7.15,0,0,'end',0,"La ville où est né Wole Soyinka, prix Nobel de littérature en 1986.")],
+ dep={'Oyo':(140,226,0,-14,'middle'),'Osogbo':(226,232,14,7,'start'),'Ilesha':(262,276,14,7,'start'),'Ilé-Ifè':(240,320,14,8,'start'),'Abeokuta':(126,324,-14,8,'end')},debut=0,
+ legende="En rouge : là où ils vivent surtout. En jaune vif : le Nigeria. En jaune clair : le Bénin et le Togo, où ils vivent aussi."),
+'dogons':dict(titre='Les Dogons',x0=-13.6,x1=5.2,y1=25.4,lat=14,rang=7,grands=['Niger'],petit=1,pays=['MLI'],alt='Carte animée : de toute l’Afrique vers la falaise de Bandiagara, au Mali, où vivent surtout les Dogons',
+ zones=[('l',[(-3.95,13.95),(-3.3,14.4),(-2.85,14.95)],.6)],nom=[('DOGONS',-0.4,13.6,0)],
+ noms=[('MALI',-0.6,18.8,'j'),('MAURITANIE',-9.6,19.2,''),('ALGÉRIE',0.6,24.4,''),('NIGER',3.9,13.2,''),('BURKINA FASO',-0.7,12.1,'')],
+ lieux=[('Bandiagara',-3.61,14.35,0,0,'start',1,"La grande falaise porte son nom. L'UNESCO y a classé 289 villages, sur le plateau, dans la falaise et dans la plaine."),('Mopti',-4.2,14.49,0,0,'end',0,"Une ville proche, au bord de l'eau. Les Bozos, des voisins des Dogons, vivent surtout de la pêche, près du fleuve Niger."),('Le Mandé',-8.42,11.93,0,0,'end',0,"La région d'où viennent leurs ancêtres. Ils en sont partis après la fin de l'empire du Mali.")],
+ dep={'Bandiagara':(366,306,14,7,'start'),'Mopti':(236,316,-14,7,'end'),'Le Mandé':(168,418,14,8,'start')},debut=0,
+ legende="En rouge : là où ils vivent surtout. En jaune : le Mali."),
+'soussous':dict(titre='Les Soussous',x0=-16.3,x1=-7.4,y1=13.4,lat=10,rang=7,petit=1,main=['GIN'],pays=['GIN','SLE'],alt='Carte animée : de toute l’Afrique vers la côte de la Guinée, où vivent surtout les Soussous',
+ zones=[[(-14.55,10.75),(-13.9,11.0),(-12.7,10.6),(-12.35,9.8),(-12.8,8.95),(-13.35,8.95),(-14.5,9.9)]],nom=[('SOUSSOUS',-15.0,8.9,0)],
+ noms=[('GUINÉE',-10.3,10.8,'j'),('SIERRA LEONE',-11.75,8.25,'j k'),('SÉNÉGAL',-13.6,13.05,''),('MALI',-8.4,13.0,''),('LIBERIA',-9.9,7.2,'')],
+ lieux=[('Conakry',-13.7,9.54,-14,8,'end',0,"La capitale de la Guinée. Le soussou y sert de langue commune entre les peuples."),('Boffa',-14.04,10.18,-14,4,'end',0,"Sur la côte de Guinée. On parle surtout soussou dans cette région."),('Kindia',-12.86,10.05,14,8,'start',0,"Dans cette région de Guinée, on parle surtout soussou."),('Fouta-Djalon',-12.2,11.4,14,7,'start',1,"Les montagnes où les Soussous ont vécu avant la côte. Vers 1725, les Peuls les en ont chassés."),('Nyagassola',-9.12,12.32,-14,-4,'end',1,"Ce village garde le Sosso-Bala, le balafon sacré de Soumaoro Kanté, le roi du Sosso. Une famille de griots Kouyaté veille sur lui.")],debut=0,
+ legende="En rouge : là où ils vivent surtout. En jaune vif : la Guinée. En jaune clair : la Sierra Leone, où ils vivent aussi."),
+'igbos':dict(titre='Les Igbos',x0=-0.6,x1=14.9,y1=15.4,lat=9,rang=7,grands=['Niger'],petit=1,pays=['NGA'],alt='Carte animée : de toute l’Afrique vers le sud-est du Nigeria, où vivent surtout les Igbos',
+ zones=[[(6.25,6.3),(6.4,5.6),(6.9,4.95),(7.5,5.1),(7.9,5.8),(8.05,6.5),(7.6,6.95),(6.9,6.95),(6.4,6.7)]],nom=[('IGBOS',6.0,3.35,0)],
+ noms=NG+[('BÉNIN',2.3,10.6,'')],
+ lieux=[('Onitsha',6.79,6.14,0,0,'end',0,"Dans cette ville, l'« omu », la souveraine des femmes, régnait à côté du roi."),('Nsukka',7.39,6.86,0,0,'start',0,"La ville de l'université du Nigeria. Le romancier Chinua Achebe y a enseigné."),('Enugu',7.5,6.45,0,0,'start',0,"L'une des grandes villes des Igbos, dans le sud-est du Nigeria."),('Awka',7.07,6.21,0,0,'start',0,"Ses forgerons étaient célèbres. Ils voyageaient très loin pour travailler."),('Igbo-Ukwu',7.02,6.02,0,0,'start',1,"On y a découvert plus de 165 000 perles anciennes et des bronzes très finement décorés."),('Owerri',7.03,5.48,0,0,'end',0,"Une ville des Igbos, dans le sud-est du Nigeria.")],
+ dep={'Onitsha':(226,310,-14,4,'end'),'Owerri':(218,364,-14,8,'end'),'Nsukka':(318,254,14,7,'start'),'Enugu':(362,298,14,7,'start'),'Awka':(366,342,14,8,'start'),'Igbo-Ukwu':(346,388,14,8,'start')},debut=4,
+ legende="En rouge : là où ils vivent surtout. En jaune : le Nigeria."),
+'kongos':dict(titre='Les Kongos',x0=2.2,x1=32.8,y1=6.4,lat=6,rang=6,grands=['Congo','Lualaba'],petit=1,mini='d',pays=['COD','COG','AGO'],alt='Carte animée : de toute l’Afrique vers l’embouchure du fleuve Congo, où vivent surtout les Kongos',
+ zones=[[(11.9,-4.6),(12.7,-4.0),(14.2,-4.1),(15.5,-4.4),(16.1,-5.6),(15.8,-7.2),(14.8,-7.9),(13.3,-8.1),(12.7,-6.9),(12.2,-5.7)]],nom=[('KONGOS',7.6,-3.6,0)],
+ noms=[('RD CONGO',23.2,-0.2,'j'),('CONGO',15.6,1.6,'j'),('ANGOLA',18,-12.6,'j'),('CAMEROUN',12.6,4.9,''),('GABON',11.2,0.6,'')],
+ lieux=[('Mbanza Kongo',14.25,-6.27,0,0,'start',1,"La capitale de l'ancien royaume du Kongo, aujourd'hui en Angola. L'UNESCO l'a classée en 2017."),('Kinshasa',15.3,-4.33,0,0,'start',0,"La capitale de la RD Congo. Joseph Kasavubu, d'origine kongo, fut le premier président du pays, en 1960."),('Brazzaville',15.24,-4.25,0,0,'middle',0,"La capitale du Congo-Brazzaville, face à Kinshasa, de l'autre côté du fleuve Congo."),('Soyo',12.37,-6.13,0,0,'end',0,"Le nom de l'une des six provinces principales de l'ancien royaume."),('Luanda',13.23,-8.84,0,0,'end',0,"La capitale de l'Angola. Une grande partie des coquillages nzimbu, la monnaie du royaume, venait de l'île de Luanda.")],
+ dep={'Mbanza Kongo':(290,264,14,8,'start'),'Kinshasa':(290,218,14,8,'start'),'Brazzaville':(270,172,14,2,'start'),'Soyo':(142,236,-14,7,'end'),'Luanda':(158,304,-14,8,'end')},debut=0,
+ legende="En rouge : là où ils vivent surtout. En jaune : les pays."),
+'fons':dict(titre='Les Fons',x0=-2.4,x1=6.4,y1=12.6,lat=9,rang=8,petit=1,main=['BEN'],pays=['BEN','TGO'],alt='Carte animée : de toute l’Afrique vers le sud du Bénin, où vivent surtout les Fons',
+ zones=[[(1.7,7.6),(2.3,7.7),(2.6,7.3),(2.6,6.8),(2.4,6.35),(1.95,6.33),(1.75,6.9)]],nom=[('FONS',3.9,5.85,0)],
+ noms=[('BÉNIN',2.35,9.9,'j'),('TOGO',0.95,8.9,'j k'),('GHANA',-1.3,8.6,''),('NIGERIA',4.9,9.2,''),('BURKINA FASO',-0.4,12.0,'')],
+ lieux=[('Abomey',1.99,7.19,0,0,'start',1,"La capitale de l'ancien royaume du Danhomè. Ses palais royaux sont au patrimoine mondial de l'UNESCO depuis 1985."),('Ouidah',2.08,6.36,0,0,'end',0,"La ville du temple des pythons. Juste en face, il y a une basilique catholique."),('Porto-Novo',2.63,6.5,0,0,'start',0,"Cette ville a été fondée par le prince Tè-Agbanlin, après une dispute pour le trône d'Allada."),('Tado',1.6,7.15,0,0,'end',1,"Selon la tradition orale, les ancêtres des Fons viennent de Tado, près de la frontière entre le Togo et le Bénin. L'emplacement est approximatif.")],
+ dep={'Abomey':(352,332,14,7,'start'),'Porto-Novo':(372,392,14,8,'start'),'Ouidah':(262,438,-14,8,'end'),'Tado':(222,350,-14,7,'end')},debut=0,
+ legende="En rouge : là où ils vivent surtout. En jaune vif : le Bénin. En jaune clair : le Togo, où ils vivent aussi."),
+})

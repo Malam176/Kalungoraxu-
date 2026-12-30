@@ -12,7 +12,13 @@ const COUVERTURES = {
     dioulas: { fr: 'Motif fait pour cette page avec une photo de la grande mosquée de Kong', en: 'Pattern made for this page with a photo of the great mosque of Kong', auteur: 'Ivoire8', licence: 'CC BY-SA 3.0', url: wiki('Kong3.jpg') },
     malinkes: { fr: 'Motif fait pour cette page avec le mot « N’Ko », écrit dans l’alphabet de Solomana Kanté', en: 'Pattern made for this page with the word “N’Ko”, written in Solomana Kante’s alphabet' },
     mandinkas: { fr: 'Motif fait pour cette page avec la photo d’une vraie kora', en: 'Pattern made for this page with the photo of a real kora', auteur: 'Figlio di dio', licence: 'CC BY-SA 4.0', url: wiki('La Kora vu de face.jpg') },
-    diolas: { fr: 'Les fibres de palmier du Kumpo, masque diola de Casamance', en: 'The palm fibres of the Kumpo, a Jola mask from Casamance', auteur: 'KONE IF', licence: 'CC BY 4.0', url: wiki('Kumpo,Masques Diola de la Casamance.jpg') }
+    diolas: { fr: 'Les fibres de palmier du Kumpo, masque diola de Casamance', en: 'The palm fibres of the Kumpo, a Jola mask from Casamance', auteur: 'KONE IF', licence: 'CC BY 4.0', url: wiki('Kumpo,Masques Diola de la Casamance.jpg') },
+    yorubas: { fr: 'Sac de devin yoruba, brodé de perles', en: 'Yoruba diviner’s bag, embroidered with beads', auteur: 'Cleveland Museum of Art', licence: 'CC0', url: 'https://www.clevelandart.org/art/1993.234' },
+    kongos: { fr: 'Coiffe de chef kongo « mpu », en raphia', en: 'Kongo chief’s cap “mpu”, in raffia', auteur: 'Cleveland Museum of Art', licence: 'CC0', url: 'https://www.clevelandart.org/art/1997.180' },
+    dogons: { fr: 'Porte de grenier dogon en bois sculpté', en: 'Carved wooden Dogon granary door', auteur: 'Mickey Mystique', licence: 'CC BY-SA 4.0', url: wiki('Barn door, Dogon people, 01.jpg') },
+    fons: { fr: 'Bas-relief d’une maison d’Abomey, photographié en 1930', en: 'Bas-relief on a house in Abomey, photographed in 1930', auteur: 'Frédéric Gadmer', licence: 'CC BY-SA 4.0', url: wiki("Bas-relief d'une résidence du quartier de Gbécon-Hounli, non loin du palais princier de Guézo, figure du cavalier acrobate Aloukiki - A63609S.jpg") },
+    igbos: { fr: 'Motif dessiné pour cette page, inspiré de l’« uli », l’art du dessin des femmes igbos', en: 'Pattern drawn for this page, inspired by “uli”, the drawing art of Igbo women' },
+    soussous: { fr: 'Motif dessiné pour cette page, inspiré du balafon', en: 'Pattern drawn for this page, inspired by the balafon' }
 };
 export const style = id => {
     const u = `url(/peuples/fond-${id}.webp)`, voile = (c, o) => `linear-gradient(rgba(${c},${o}),rgba(${c},${o})),${u} 50% 0/460px`;

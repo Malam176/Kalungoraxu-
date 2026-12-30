@@ -46,7 +46,9 @@ function fabriquer(langue, id, p, carte) {
     const traduite = langue === 'en' && quizzEn[id].questions.find(x => x.n === p.question);
     if (langue === 'en' && !traduite) throw new Error(`${id} : question ${p.question} absente en anglais`);
     const mini = langue === 'en' ? { ...q(p.question), ...traduite } : fr(q(p.question));
-    const jours = p.jours.map(([n, texte, demande, reponse, mots]) => [texte, demande, reponse, typeof n === 'number' ? s1(q(n)) : n, ...(mots ? [mots] : [])]);
+    // Un numéro seul : la question du quizz sert d'information du jour. La réponse et son détail s'affichent ensuite.
+    const phrase = x => x + (/[.!?»”]$/.test(x) ? ' ' : '. ');
+    const jours = p.jours.map(j => { if (typeof j !== 'number') return j; const x = langue === 'en' ? { ...q(j), ...quizzEn[id].questions.find(y => y.n === j) } : fr(q(j)); return [j, '', x.q, phrase(x.bonne) + (x.info || '')]; }).map(([n, texte, demande, reponse, mots]) => [texte, demande, reponse, typeof n === 'number' ? s1(q(n)) : n, ...(mots ? [mots] : [])]);
     const jouer = `${T.quizz}#peuple=${id}`;
     const html = `<!DOCTYPE html>
 <!-- Page fabriquée par tools/pages-peuples.mjs : ne pas la modifier à la main. -->
@@ -101,7 +103,7 @@ ${p.mots ? `<section id="mots"><div class="col"><h2>${T.mots(p.langue)}</h2><ul>
 ${p.motsNote ? `<p>${p.motsNote}</p>\n` : ''}${src(p.motsSource)}</div></section>
 ` : ''}<section id="q"><div class="col"><h2>${mini.q}</h2><div id="ch"></div>
 <div id="rep" role="status"></div><a class="b plein" href="${jouer}&amp;vu=${mini.n}">${T.suite}</a></div></section>
-<div class="col"><h2>${T.videos(p.nom)}</h2><div id="vid" tabindex="0" aria-label="${T.defiler}">${p.videos.map(([v, t]) => `<a href="https://youtube.com/shorts/${v}"><img src="/peuples/${v}.jpg" alt="" width="432" height="768" loading="lazy">${t}</a>`).join('')}</div></div>
+${p.videos.length ? `<div class="col"><h2>${T.videos(p.nom)}</h2><div id="vid" tabindex="0" aria-label="${T.defiler}">${p.videos.map(([v, t]) => `<a href="https://youtube.com/shorts/${v}"><img src="/peuples/${v}.jpg" alt="" width="432" height="768" loading="lazy">${t}</a>`).join('')}</div></div>` : ''}
 <section id="suite"><div class="col"><h2>${T.autre}</h2><nav>${p.autres.map(a => `<a class="b" href="${pages.includes(a) ? chemin[langue](a) : `${T.quizz}#peuple=${a}`}">${(langue === 'en' ? nomsEn : noms)[a]}</a>`).join('')}</nav>
 <h2>${T.parler}</h2><p>${T.chat}</p><a class="b" href="${T.lienAccueil}">${T.ouvrir}</a>
 <p class="src" style="margin-top:22px">${T.erreur}</p>
@@ -121,7 +123,7 @@ let vu;
 // Le jour change à minuit, à l'heure du visiteur. La liste J recommence quand elle est finie.
 const show=()=>{const t=new Date();if(vu===t.toDateString())return;vu=t.toDateString();const N=J.length,d=J[((Math.round(Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())/864e5)-20817)%N+N)%N];
 const f=${T.date};$('date').textContent=f[0].toUpperCase()+f.slice(1);
-${p.motsJour ? `$('theme').textContent=d[4][0];$('sm').innerHTML=d[4][2]||${JSON.stringify(p.motsJour.source)};$('mj').innerHTML=d[4][1].map(m=>\`<li><b lang="snk">\${m[0]}</b>\${m[1]}\`).join('');\n` : ''}$('info').innerHTML=\`<p>\${d[0]}</p><p><b>\${d[1]}</b></p><button class="b" type="button" id="voir">${T.voir}</button>\`;
+${p.motsJour ? `$('theme').textContent=d[4][0];$('sm').innerHTML=d[4][2]||${JSON.stringify(p.motsJour.source)};$('mj').innerHTML=d[4][1].map(m=>\`<li><b lang="snk">\${m[0]}</b>\${m[1]}\`).join('');\n` : ''}$('info').innerHTML=\`\${d[0]&&'<p>'+d[0]+'</p>'}<p><b>\${d[1]}</b></p><button class="b" type="button" id="voir">${T.voir}</button>\`;
 $('voir').addEventListener('click',()=>{const r=document.createElement('p');r.innerHTML=\`<b>\${d[2]}</b> <a href="\${d[3]}">${T.voirSource}</a>\`;r.tabIndex=-1;$('voir').replaceWith(r);r.focus()})};
 show();document.addEventListener('visibilitychange',show);setInterval(show,60000);
 }</script>
@@ -162,9 +164,9 @@ for (const id of pages) {
         p.motsJour = { titre: 'Today among the Soninke', source: 'Words: <a href="https://files.peacecorps.gov/multimedia/audio/languagelessons/mauritania/MR_Soninke_Language_Lessons.pdf">Soninke lessons, Peace Corps</a>' };
         p.jours = J.map((j, i) => { const [theme, mots, ...reste] = t.trente[i]; memes(j[1], mots, `mots du jour ${i + 1}`); return [j[5], ...reste, [theme, j[1].map(([m], k) => [m, mots[k]]), ...(j[1][0][0] === 'Tunka' ? [motsHistoire] : [])]]; });
     } else {
-        memes(base.mots, t.mots, 'mots'); memes(base.jours, Object.keys(t.jours), 'jours');
+        memes(base.mots, t.mots, 'mots'); if (typeof base.jours[0] !== 'number') memes(base.jours, Object.keys(t.jours), 'jours');
         p.mots = base.mots.map(([m], i) => [m, t.mots[i]]); p.motsSource = source(base.motsSource);
-        p.jours = base.jours.map(([n]) => { if (!t.jours[n]) throw new Error(`${id} : information ${n} absente en anglais`); return [n, ...t.jours[n]]; });
+        p.jours = base.jours.map(j => { if (typeof j === 'number') return j; const [n] = j; if (!t.jours[n]) throw new Error(`${id} : information ${n} absente en anglais`); return [n, ...t.jours[n]]; });
     }
     fabriquer('en', id, p, carte(id, 'en'));
 }
