@@ -1,0 +1,16 @@
+/* Cartes des pages par peuple. Fragments fabriqués par tools/pages-peuples/cartes/generer.py. */
+.carte{background:#0C1F47;border-bottom:2px solid #1D1611}
+.carte .vue{position:relative;max-width:760px;margin:auto;overflow:hidden}
+.carte .xz{display:block;width:100%;touch-action:manipulation}
+.carte .v,.carte .p,.carte .f,.carte .nm{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;paint-order:stroke;stroke-linejoin:round}
+.carte .v{font-size:25px;stroke-width:6px;fill:#1D1611}.carte .p{font-size:17px;stroke-width:4px;fill:#E3EDFF;stroke:#14295A}.carte .p.j{fill:#5A3D00;stroke:#FFD768}.carte .f{font-size:19px;font-style:italic;stroke-width:4px;fill:#0B4CB0;stroke:#FFD768}
+.carte .tr path{stroke:#FFFDF9;stroke-width:5;stroke-linecap:round}.carte .tr path+path{stroke:#1D1611;stroke-width:2}.carte .tr circle{fill:#1D1611;stroke:#FFFDF9;stroke-width:1.8}.carte .p.k{stroke:#FFF3D2}.carte .nm{font-size:20px;letter-spacing:2px;fill:#B3260A;stroke:#FFF3C4;stroke-width:5px}
+.carte .pt .v{font-size:21px;stroke-width:5px}.carte .pt .bm{stroke-width:4.5}.carte .pt .bo{stroke-width:2.6}.carte .pt .p{font-size:16px}.carte .nm.cl{fill:#fff;stroke:#8E1403}.carte .dr{left:auto!important;right:8px}
+.carte .bo{fill:none;stroke:#7FA6E8;stroke-width:2.2;stroke-linejoin:round}.carte .bm{fill:none;stroke:#0C1F47;stroke-width:3;stroke-linejoin:round}.carte .ea g{stroke:#1F7BF0;stroke-linecap:round;stroke-linejoin:round}.carte .ea>path{fill:#1F7BF0}
+.carte .q{cursor:pointer;outline:none}.carte .q .o{fill:#1D1611;stroke:#FFFDF9;stroke-width:3.5}.carte .q.gr .o{fill:#1E7A4F}.carte .q .h{fill:#FFC93C;opacity:0}.carte .q.on .h{opacity:1;r:21px;stroke:#1D1611;stroke-width:2.5}.carte .pt .q.on .h{r:14px;stroke:#1D1611;stroke-width:2.5}.carte .q:focus-visible .o{stroke:#D97724;stroke-width:6}
+@media(prefers-reduced-motion:no-preference){.carte .q:not(.on) .h{animation:pu 2.4s infinite}}@keyframes pu{0%{opacity:.8;r:8px}70%,100%{opacity:0;r:26px}}
+.carte .xb{position:absolute;left:8px;bottom:8px;width:78px;padding:0;border:2px solid #1D1611;border-radius:12px;background:#FFFDF9;overflow:hidden;font:800 14px/1 "Plus Jakarta Sans",sans-serif;color:#1D1611;box-shadow:0 3px 0 #1D1611;transition:opacity .4s;opacity:0}.carte .xb svg{display:block;width:100%}.carte .xb span{display:block;padding:7px 0;border-top:2px solid #1D1611}
+.carte .xb.dr{left:auto;right:8px}.carte .aide{background:#FFC93C;color:#1D1611;font-weight:800;padding:10px 16px;border-block:2px solid #1D1611;display:flex;gap:10px;align-items:center;justify-content:center;line-height:1.3}.carte .aide svg{flex:none;width:26px;height:26px}
+.carte .fiche{color:#fff;padding:14px 16px 16px;min-height:142px}.carte .fiche>div{max-width:588px;margin:auto}.carte .fiche b{display:block;font:900 24px/1.25 Fraunces,Georgia,serif;color:#FFC93C}
+.carte .legende{margin:0;background:#FFFDF9;color:#1D1611;font-size:15px;line-height:1.45;padding:12px max(16px,calc(50% - 294px));border-top:2px solid #1D1611}
+@media(prefers-reduced-motion:no-preference){.carte .aide svg{animation:tap 1.8s infinite}}@keyframes tap{0%,60%,100%{transform:none}30%{transform:translateY(-5px)}}

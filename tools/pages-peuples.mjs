@@ -1,11 +1,11 @@
 // Fabrique les pages par peuple (peuls.html, bambaras.html…) et leur version anglaise (en/fulani.html…) :  node tools/pages-peuples.mjs
-// Contenu : tools/pages-peuples/donnees.mjs. Carte : tools/pages-peuples/<peuple>.svg. Vignettes : peuples/<vidéo>.jpg.
+// Contenu : tools/pages-peuples/donnees.mjs. Carte : tools/pages-peuples/cartes/<peuple>.<langue>.html, fabriquée par cartes/generer.py. Vignettes : peuples/<vidéo>.jpg.
 // Textes anglais : tools/pages-peuples/donnees-en.mjs.
 // La page des Soninkés (soninkes.html) est écrite à part, car elle a aussi quatre mots par jour, relus par un Soninké.
-// Sa version anglaise (en/soninke.html) est fabriquée ici : mots, sources et carte sont lus dans soninkes.html.
+// Sa version anglaise (en/soninke.html) est fabriquée ici : mots et sources sont lus dans soninkes.html.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import peuples from './pages-peuples/donnees.mjs';
-import anglais, { SOURCES, CARTES, LEGENDES } from './pages-peuples/donnees-en.mjs';
+import anglais, { SOURCES } from './pages-peuples/donnees-en.mjs';
 import { style as couverture, credit, image } from './pages-peuples/couvertures.mjs';
 
 const racine = new URL('..', import.meta.url), lire = f => readFileSync(new URL(f, racine), 'utf8');
@@ -25,14 +25,14 @@ const liens = l => l.map(([n, u]) => `<a href="${e(u)}">${n}</a>`).join(', ');
 const TEXTES = {
     fr: {
         locale: 'fr_FR', les: n => `Les ${n}`, titre: n => `Les ${n} : histoire, culture et quizz`, accueil: 'Accueil', lienAccueil: '/', autreLangue: 'Read this page in English', jouer: n => `Jouer au quizz des ${n}`, quizz: '/quizz.html',
-        ou: 'Où vivent-ils ?', carte: 'Carte simplifiée. Fond : Natural Earth.', source: l => `Source${l.length > 1 ? 's' : ''} :`, sources: 'Sources :', info: "L'information du jour", mots: l => `Quatre mots en ${l}`,
+        ou: 'Où vivent-ils ?', carte: 'Carte simplifiée, régions approximatives. Frontières et fleuves : Natural Earth. Relief : Terrain Tiles (Mapzen, AWS).', source: l => `Source${l.length > 1 ? 's' : ''} :`, sources: 'Sources :', info: "L'information du jour", mots: l => `Quatre mots en ${l}`,
         suite: 'Continuer le quizz', videos: n => `Nos vidéos sur les ${n}`, defiler: 'Vidéos, à faire défiler', autre: 'Continue avec un autre peuple', parler: "Envie d'en parler ?", chat: "Viens discuter avec d'autres peuples d'Afrique. L'arbre à palabre, c'est à 21 h, heure de Paris.", ouvrir: 'Ouvrir le chat',
         erreur: 'Une erreur sur cette page ? Écris à kalungoraxu@gmail.com', bon: 'Bonne réponse !', rate: 'Raté ! La réponse : ', point: '.', voirSource: 'Voir la source', voir: 'Voir la réponse',
         date: "t.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'}).replace(' 1 ',' 1er ')"
     },
     en: {
         locale: 'en_GB', les: n => `The ${n}`, titre: n => `The ${n}: history, culture and quiz`, accueil: 'Home', lienAccueil: '/?l=en', autreLangue: 'Lire cette page en français', jouer: n => `Play the ${n} quiz`, quizz: '/quizz.html?l=en',
-        ou: 'Where do they live?', carte: 'Simplified map. Base map: Natural Earth.', source: l => `Source${l.length > 1 ? 's' : ''}:`, sources: 'Sources:', info: 'Fact of the day', mots: l => `Four words in ${l}`,
+        ou: 'Where do they live?', carte: 'Simplified map, approximate regions. Borders and rivers: Natural Earth. Relief: Terrain Tiles (Mapzen, AWS).', source: l => `Source${l.length > 1 ? 's' : ''}:`, sources: 'Sources:', info: 'Fact of the day', mots: l => `Four words in ${l}`,
         suite: 'Continue the quiz', videos: n => `Our videos about the ${n}`, defiler: 'Videos, scroll sideways', autre: 'Continue with another people', parler: 'Want to talk about it?', chat: 'Come and chat with people from other African ethnic groups. The palaver tree meets at 9 pm, Paris time.', ouvrir: 'Open the chat',
         erreur: 'Found a mistake on this page? Write to kalungoraxu@gmail.com', bon: 'Correct!', rate: 'Not quite! The answer: ', point: '.', voirSource: 'See the source', voir: 'See the answer',
         date: "t.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})"
@@ -67,11 +67,11 @@ function fabriquer(langue, id, p, carte) {
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
 <link rel="preload" as="image" href="${image(id)}">
+<link rel="stylesheet" href="/peuples/carte.css"><script defer src="/peuples/carte.js"></script>
 ${style}
 <style>
 header{border-bottom:2px solid var(--noir)}header .col{display:flex;align-items:center;gap:12px;padding-block:10px}header img{width:40px;border:2px solid;border-radius:11px}header b{flex:1;font:900 20px Fraunces,Georgia,serif}header .b{min-height:44px;padding:6px 14px;font-size:14px}
 #haut{background:var(--peche);border-bottom:2px solid var(--noir)}#haut .f{font-size:25px;letter-spacing:4px;line-height:1.35;margin:6px 0 10px}#haut .g{font-size:18px;margin-bottom:18px}#haut .al{display:flex;align-items:center;justify-content:center;min-height:44px;margin:8px 0 -14px}
-.carte{border-bottom:2px solid var(--noir);background:#BFD9DC}.carte svg{display:block;width:100%;max-width:760px;margin:auto}.v,.p{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;paint-order:stroke;stroke-linejoin:round}.v{font-size:19px;fill:#1D1611;stroke:#FFFDF9;stroke-width:5px}.p{font-size:16px;fill:#5B3A1C}
 #noms{background:var(--terre);color:#fff;border-block:2px solid var(--noir)}#noms dl{margin:0;display:grid;gap:14px}#noms dt{font:900 23px/1.2 Fraunces,Georgia,serif}#noms dd{margin:2px 0 0}#noms .src,#noms a{color:#fff}
 #jour{border-top:2px solid var(--noir);background:var(--foret);color:#fff}#jour .d{font-size:18px;margin:0 0 16px}#info{background:var(--ivoire);color:var(--noir);border:2px solid var(--noir);border-radius:14px;padding:16px}#info p:last-child{margin:0}#info .b{width:100%}
 ${p.motsJour ? '#jour h3{font:900 21px/1.2 Fraunces,Georgia,serif;margin:0 0 10px}#mj{color:var(--noir)}#jour #mj{margin-bottom:22px}#jour .src,#jour .src a{color:#fff}\n' : ''}#mots{border-top:2px solid var(--noir)}#mots ul,#mj{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}#mots li,#mj li{background:var(--ivoire);border:2px solid var(--noir);border-radius:14px;padding:12px 14px}#mots li b,#mj li b{display:block;font:900 23px/1.2 Fraunces,Georgia,serif;color:var(--terre)}
@@ -86,7 +86,7 @@ ${couverture(id)}
 <p class="g">${p.accroche}</p>
 <a class="b plein" href="${jouer}">${T.jouer(p.nom)}</a>
 <a class="al" lang="${autre}" hreflang="${autre}" href="${chemin[autre](id)}">${T.autreLangue}</a></div></section>
-<div class="carte">${carte}</div>
+${carte}
 <div class="col"><h2>${T.ou}</h2>
 ${p.ou.map(t => `<p>${t}</p>`).join('\n')}
 <p class="src">${T.carte}<br>${T.sources} ${liens(p.ouSource)}</p></div>
@@ -142,15 +142,15 @@ const hauts = [...page.matchAll(/<p class="src">[^\n]*?Source : <a href="([^"]+)
 if (hauts.length !== 3) throw new Error('soninkes.html : trois sources attendues (carte, noms, légende)');
 const soninkes = {
     drapeaux: lu(/<div class="f"[^>]*>([^<]+)</, 'drapeaux'), ouSource: hauts[0], bloc: { source: hauts[1] }, recit: { source: hauts[2] }, question: 18,
-    videos: V, autres: ['bambaras', 'peuls', 'wolofs', 'mandinkas'], carte: lu(/<div class="carte">(<svg[\s\S]*?<\/svg>)/, 'carte')
+    videos: V, autres: ['bambaras', 'peuls', 'wolofs', 'mandinkas']
 };
 
 const source = l => l.map(([n, u]) => [SOURCES[n] || n.replace(/«\s?/g, '“').replace(/\s?»/g, '”'), u.replace('whc.unesco.org/fr/', 'whc.unesco.org/en/')]);
-const carteEn = (svg, id) => svg.replace(/(<text[^>]*>)([^<]*)/g, (_, a, b) => a + (CARTES[b] || b)).replace(/aria-label="[^"]*"/, `aria-label="${LEGENDES[id]}"`);
+const carte = (id, langue) => lire(`tools/pages-peuples/cartes/${id}.${langue}.html`).trim();
 mkdirSync(new URL('en/', racine), { recursive: true });
 for (const id of pages) {
-    const base = peuples[id] || soninkes, t = anglais[id], carte = base.carte || lire(`tools/pages-peuples/${id}.svg`).trim();
-    if (peuples[id]) fabriquer('fr', id, fr(base), carte);
+    const base = peuples[id] || soninkes, t = anglais[id];
+    if (peuples[id]) fabriquer('fr', id, fr(base), carte(id, 'fr'));
     const memes = (a, b, quoi) => { if (a.length !== b.length) throw new Error(`${id} : ${quoi}, le français et l'anglais n'ont pas le même nombre`); };
     memes(base.videos, t.videos, 'vidéos');
     const p = {
@@ -166,13 +166,13 @@ for (const id of pages) {
         p.mots = base.mots.map(([m], i) => [m, t.mots[i]]); p.motsSource = source(base.motsSource);
         p.jours = base.jours.map(([n]) => { if (!t.jours[n]) throw new Error(`${id} : information ${n} absente en anglais`); return [n, ...t.jours[n]]; });
     }
-    fabriquer('en', id, p, carteEn(carte, id));
+    fabriquer('en', id, p, carte(id, 'en'));
 }
 
-// La page française des Soninkés est écrite à la main : seules sa couverture et la source de l'image sont posées ici.
+// La page française des Soninkés est écrite à la main : seules sa carte, sa couverture et la source de l'image sont posées ici.
 {
     let p = lire('soninkes.html');
     const poser = (nom, contenu) => { const r = new RegExp(`<!--${nom}-->[\\s\\S]*?<!--/${nom}-->`); if (!r.test(p)) throw new Error(`soninkes.html : repère ${nom} introuvable`); p = p.replace(r, () => `<!--${nom}-->${contenu}<!--/${nom}-->`); };
-    poser('couverture', `<style>${couverture('soninkes')}</style>`); poser('credit', `<p class="src">${credit('soninkes', 'fr')}</p>`);
+    poser('carte', carte('soninkes', 'fr')); poser('couverture', `<style>${couverture('soninkes')}</style>`); poser('credit', `<p class="src">${credit('soninkes', 'fr')}</p>`);
     writeFileSync(new URL('soninkes.html', racine), p);
 }
