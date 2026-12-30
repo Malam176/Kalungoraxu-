@@ -1758,16 +1758,17 @@
                 : `🌳 Tous les soirs : ${HEURE_RDV} h à Paris, ${gmt} h à Dakar, Bamako et Abidjan`;
         }
         // Peuple du jour : un peuple différent chaque jour, à l'heure du visiteur. Ajouter ici chaque nouvelle page.
-        // Pages en français seulement : la ligne est cachée dans les autres langues.
+        // Pages en français et en anglais : la ligne est cachée dans les autres langues.
+        // [page, nom, drapeaux, nom anglais] : la page anglaise s'appelle /en/<nom anglais en minuscules>.html
         function peupleDuJour() {
             const LISTE = [
-                ["wolofs", "Wolofs", "🇸🇳🇬🇲🇲🇷"], ["soninkes", "Soninkés", "🇲🇱🇸🇳🇲🇷🇬🇲🇬🇳"], ["sereres", "Sérères", "🇸🇳🇬🇲🇲🇷"], ["bambaras", "Bambaras", "🇲🇱🇨🇮🇧🇫"],
-                ["mandinkas", "Mandinkas", "🇬🇲🇸🇳🇲🇱🇬🇼"], ["peuls", "Peuls", "🇸🇳🇬🇳🇲🇱🇳🇬…"], ["dioulas", "Dioulas", "🇨🇮🇧🇫🇲🇱"]
+                ["wolofs", "Wolofs", "🇸🇳🇬🇲🇲🇷", "Wolof"], ["soninkes", "Soninkés", "🇲🇱🇸🇳🇲🇷🇬🇲🇬🇳", "Soninke"], ["sereres", "Sérères", "🇸🇳🇬🇲🇲🇷", "Serer"], ["bambaras", "Bambaras", "🇲🇱🇨🇮🇧🇫", "Bambara"],
+                ["mandinkas", "Mandinkas", "🇬🇲🇸🇳🇲🇱🇬🇼", "Mandinka"], ["peuls", "Peuls", "🇸🇳🇬🇳🇲🇱🇳🇬…", "Fulani"], ["dioulas", "Dioulas", "🇨🇮🇧🇫🇲🇱", "Dyula"]
             ];
             const t = new Date(), jour = Math.round(Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) / 864e5), a = document.getElementById("peuple-jour");
-            const [id, nom, drapeaux] = LISTE[jour % LISTE.length];
-            a.href = `/${id}.html`; a.hidden = currentLang !== "fr"; document.getElementById("duo").classList.toggle("seul", a.hidden);
-            document.getElementById("pj-nom").textContent = nom; document.getElementById("pj-drapeaux").textContent = drapeaux;
+            const [id, nom, drapeaux, anglais] = LISTE[jour % LISTE.length], en = currentLang === "en";
+            a.href = en ? `/en/${anglais.toLowerCase()}.html` : `/${id}.html`; a.hidden = !en && currentLang !== "fr"; document.getElementById("duo").classList.toggle("seul", a.hidden);
+            document.getElementById("pj-nom").textContent = en ? anglais : nom; document.getElementById("pj-titre").textContent = en ? "People of the day" : "Peuple du jour"; document.getElementById("pj-decouvrir").textContent = en ? "Discover" : "Découvrir"; document.getElementById("pj-drapeaux").textContent = drapeaux;
         }
         function textesAttente() {
             document.getElementById("rdv-court").textContent = texteRendezVousCourt();
@@ -2237,7 +2238,8 @@
             renderMyEthnicities();
             renderTargetEthnicities();
             updateIdentityPreview();
-            setLanguage("fr");
+            // Les pages anglaises des peuples reviennent ici avec ?l=en.
+            setLanguage(new URLSearchParams(location.search).get("l") === "en" ? "en" : "fr");
             initPresence();
             const chatInputEl = document.getElementById("chatInput");
             if (chatInputEl) chatInputEl.addEventListener("input", () => { if (chatInputEl.value.trim()) notifyTyping(); });
