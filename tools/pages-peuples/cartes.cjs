@@ -29,3 +29,9 @@ carte({out:D+'dioulas.svg',h:380,x0:-10,x1:0.5,y1:14.7,lat:11,pays:['Ivory Coast
 carte({out:D+'sereres.svg',h:340,x0:-17.75,x1:-14.9,y1:15.05,lat:14.3,pays:['Senegal','Gambia'],alt:'Carte : le pays sérère, dans le centre-ouest du Sénégal, avec Diakhao et Kahone, anciennes capitales du Sine et du Saloum',
  noms:[['SÉNÉGAL',-15.4,14.75],['GAMBIE',-15.45,13.52]],
  villes:[['Dakar',-17.44,14.7,2,26,'middle'],['Joal-Fadiouth',-16.83,14.16,-11,6,'end'],['Fatick',-16.41,14.34,-11,4,'end'],['Diakhao',-16.28,14.47,8,-8,'start','#1E7A4F'],['Kahone',-16.03,14.16,11,6,'start','#1E7A4F'],['Îles du Saloum',-16.62,13.82,14,6,'start']]});
+carte({out:D+'malinkes.svg',h:350,x0:-12.8,x1:-5.2,y1:14,lat:11.5,pays:['Guinea','Mali','Ivory Coast',"Côte d'Ivoire",'Senegal'],alt:'Carte : le pays malinké, entre l’est de la Guinée et le sud du Mali, avec Kangaba et sa case sacrée',
+ zone:[[-9.6,10.5],[-8.95,11.3],[-8.35,12.1]],ep:52,noms:[['GUINÉE',-11.6,11.1],['MALI',-6.4,13.2],['CÔTE D’IVOIRE',-6.4,9.75],['SÉNÉGAL',-12.25,13.45]],
+ villes:[['Bamako',-8,12.64,11,-3,'start'],['Kangaba',-8.42,11.93,11,8,'start','#1E7A4F'],['Niagassola',-9.12,12.32,-10,-4,'end'],['Kouroussa',-9.88,10.65,-11,4,'end'],['Kankan',-9.31,10.39,8,20,'start']]});
+carte({out:D+'diolas.svg',h:350,x0:-17.35,x1:-14.95,y1:13.6,lat:12.8,pays:['Senegal','Gambia','Guinea-Bissau'],alt:'Carte : le pays diola, en Casamance, au sud du Sénégal, avec Oussouye et Kabrousse',
+ noms:[['GAMBIE',-15.75,13.38],['SÉNÉGAL',-15.35,12.95],['GUINÉE-BISSAU',-15.45,12.24]],
+ villes:[['Banjul',-16.58,13.45,-9,-8,'end'],['Bignona',-16.23,12.81,11,-3,'start'],['Ziguinchor',-16.27,12.58,11,6,'start'],['Oussouye',-16.55,12.485,-6,-13,'end','#1E7A4F'],['Kabrousse',-16.72,12.35,-6,24,'end','#1E7A4F']]});
