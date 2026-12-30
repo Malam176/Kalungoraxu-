@@ -47,3 +47,10 @@ La clé publishable Supabase et la Site Key Turnstile sont publiques par concept
 - `short` dans `quizz-questions.json` : le Short public qui donne vraiment la réponse (relire ses sous-titres). Jamais une vidéo qui pose seulement la question.
 - À chaque nouvelle vidéo : ajouter sa question de fin dans `tools/questions-prevues.json` avec l'heure de sortie, ajouter les `short`, puis lancer `node tools/question-du-jour.mjs` et committer `question-du-jour.json`. Ne pas modifier ce fichier à la main.
 - Le relancer aussi quand une question du quizz change, en français ou en anglais.
+
+## Pages par peuple
+
+- `soninkes.html` est écrite à la main (quatre mots par jour, relus par Malamini). Les autres (`peuls.html`, `bambaras.html`…) sont fabriquées : modifier `tools/pages-peuples/donnees.mjs`, puis lancer `node tools/pages-peuples.mjs`. Ne pas les modifier à la main.
+- Mots d'une autre langue que le soninké : quatre mots fixes, avec une source, tant que personne ne peut les relire.
+- Nouveau peuple : l'ajouter aussi dans `PAGES` (`quizz.html`) et dans `sitemap.xml`.
+- « Peuple du jour » sur l'accueil : à ajouter quand il y a 7 pages. Sur téléphone, une seule ligne fine sous la question du jour ; sur ordinateur, à côté.

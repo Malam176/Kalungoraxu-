@@ -1,0 +1,19 @@
+// Dessine les cartes des pages par peuple. Nécessite : npm i world-atlas@2 topojson-client@3 (hors du dépôt).
+// node tools/pages-peuples/cartes.cjs, puis node tools/pages-peuples.mjs
+const t=require('topojson-client'),w=require('world-atlas/countries-50m.json'),fs=require('fs');
+const G=t.feature(w,w.objects.countries).features;
+function carte(o){const W=560,H=o.h,k=W/(o.x1-o.x0),ky=k/Math.cos(o.lat*Math.PI/180),P=(a,b)=>[(a-o.x0)*k,(o.y1-b)*ky];let s='';
+ for(const f of G){const c=f.geometry.type=='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates;let d='';
+  for(const p of c)for(const r of p){const q=r.map(z=>P(...z));if(!q.some(z=>z[0]>-150&&z[0]<W+150&&z[1]>-150&&z[1]<H+150))continue;d+='M'+q.map(z=>z.map(v=>Math.max(-400,Math.min(1200,v)).toFixed(o.dec??1)).join(' ')).join('L')+'Z'}
+  if(d)s+=`<path d="${d}" fill="${o.pays.includes(f.properties.name)?'#E9A15B':'#EFE3D2'}"/>`}
+ const f=v=>v.toFixed(1);let z='';
+ if(o.zone)z=`<path d="M${o.zone.map(p=>P(...p).map(f).join(' ')).join('L')}" fill="none" stroke="#A94722" stroke-opacity=".5" stroke-width="${o.ep}" stroke-linecap="round" stroke-linejoin="round"/>`;
+ const N=(o.noms||[]).map(([n,a,b])=>{const[x,y]=P(a,b);return `<text x="${f(x)}" y="${f(y)}" text-anchor="middle" class="p">${n}</text>`}).join('');
+ const V=o.villes.map(([n,a,b,dx,dy,an,c])=>{const[x,y]=P(a,b);return `<circle cx="${f(x)}" cy="${f(y)}" r="5" fill="${c||'#1D1611'}" stroke="#FFFDF9" stroke-width="2"/><text x="${f(x+dx)}" y="${f(y+dy)}" text-anchor="${an}" class="v">${n}</text>`}).join('');
+ fs.writeFileSync(o.out,`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${o.alt}"><g stroke="#1D1611" stroke-width="1.2" stroke-linejoin="round">${s}</g>${z}${N}${V}</svg>\n`)}
+const D=__dirname+'/';
+carte({out:D+'peuls.svg',h:320,x0:-18.5,x1:25,y1:24,lat:12,dec:0,pays:['Senegal','Mauritania','Gambia','Guinea','Guinea-Bissau','Mali','Burkina Faso','Niger','Nigeria','Benin','Cameroon','Chad'],alt:"Carte : des pays où l'on parle peul, du Sénégal au Tchad, avec cinq grandes régions de leur histoire",
+ villes:[['Fouta-Toro',-14.2,16.2,-8,-13,'start'],['Fouta-Djalon',-12.2,11.2,-2,24,'middle'],['Macina',-4.6,14.3,11,7,'start'],['Sokoto',5.24,13.06,0,-12,'middle'],['Adamaoua',12.8,8.3,0,24,'middle']]});
+carte({out:D+'bambaras.svg',h:330,x0:-12.8,x1:-0.5,y1:17.2,lat:13.5,pays:['Mali'],alt:'Carte du Mali : le pays bambara au bord du fleuve Niger, de Bamako à Ké-Macina, autour de Ségou',
+ zone:[[-8,12.64],[-7.3,12.95],[-6.26,13.43],[-5.36,13.96]],ep:44,noms:[['MALI',-3.2,16],['CÔTE D’IVOIRE',-6,9.75],['BURKINA FASO',-2,12.3],['GUINÉE',-10.3,10.8]],
+ villes:[['Bamako',-8,12.64,-10,16,'end'],['Ségou',-6.26,13.43,4,27,'start'],['Ké-Macina',-5.36,13.96,12,0,'start'],['Nioro',-9.59,15.23,0,-12,'middle','#1E7A4F']]});
