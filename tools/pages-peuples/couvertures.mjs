@@ -1,29 +1,28 @@
-// Couverture de chaque page de peuple : peuples/fond-<peuple>.webp (haut de la page et bord).
-// Seulement de vraies photos d'un tissu, d'un lieu ou d'un objet du peuple, libres de droits, avec l'auteur et la licence.
-// tissu : true = motif posé derrière le titre. Sinon, une photo en bandeau au-dessus du titre ; pos = cadrage.
+// Thème de chaque page de peuple : peuples/fond-<peuple>.webp, en haut, autour de la page et dans les cadres.
+// Soit la vraie photo d'un tissu ou d'une matière du peuple, soit un motif fabriqué pour la page à partir d'une chose sûre
+// (photo, dessin ancien, alphabet) : dans ce cas le crédit le dit, on ne le présente jamais comme un tissu traditionnel.
 const wiki = n => `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(n.replace(/ /g, '_'))}`;
 const COUVERTURES = {
-    manjaks: { tissu: true, fr: 'Pagne tissé manjak (British Museum)', en: 'Manjak woven cloth (British Museum)', auteur: 'Brigade Piron', licence: 'CC BY 3.0', url: wiki('Cabral textile, British Museum.jpg') },
-    peuls: { tissu: true, fr: 'Couverture peule « kaasa »', en: 'Fulani “kaasa” blanket', auteur: 'Cleveland Museum of Art', licence: 'CC0', url: 'https://www.clevelandart.org/art/2024.72' },
-    bambaras: { tissu: true, fr: 'Bogolan du Mali', en: 'Bogolan cloth from Mali', auteur: 'Rhodapenmarck', licence: 'CC BY-SA 4.0', url: wiki('Bògòlanfini.jpg') },
-    soninkes: { pos: '40% 30%', fr: 'Femmes soninkées, région de Kayes (Mali), 1972', en: 'Soninke women, Kayes region (Mali), 1972', auteur: 'F. van der Kraaij, ASC Leiden', licence: 'CC BY-SA 4.0', url: wiki('ASC Leiden - F. van der Kraaij Collection - 01 - 053 - Six femmes Sarakolé (Soninké ou Marka) souriantes - Région de Kayes, Mali, 1972.tif') },
-    wolofs: { pos: '50% 30%', fr: 'Ndaté Yalla, reine du Waalo, dessinée par l’abbé Boilat', en: 'Ndate Yalla, queen of Waalo, drawn by Abbe Boilat', auteur: '« Esquisses sénégalaises », 1853', auteurEn: '“Esquisses sénégalaises”, 1853', licence: 'domaine public', licenceEn: 'public domain', url: wiki('Senegal-reine-du-walo.jpg') },
-    sereres: { pos: '65% 60%', fr: 'Fadiouth, l’île aux coquillages, 1982', en: 'Fadiouth, the island of shells, 1982', auteur: 'John Atherton', licence: 'CC BY-SA 2.0', url: wiki('Fadiouth from cemetery island, Senegal.jpg') },
-    dioulas: { pos: '50% 70%', fr: 'La grande mosquée de Kong', en: 'The great mosque of Kong', auteur: 'Ivoire8', licence: 'CC BY-SA 3.0', url: wiki('Kong3.jpg') },
-    malinkes: { pos: '50% 20%', fr: 'Kouroukan Fouga, à Kangaba (Mali), lieu de la Charte du Manden selon la tradition', en: 'Kurukan Fuga, in Kangaba (Mali), the place of the Manden Charter according to tradition', auteur: 'Lancine.kounfantoh.fofana', licence: 'CC BY-SA 4.0', url: wiki('ߞߙߎ߬ߞߊ߲߬ߝߎߥߊ߫ ߘߏ߲߬ߘߊ.jpg') },
-    mandinkas: { pos: '50% 45%', fr: 'Une kora', en: 'A kora', auteur: 'Figlio di dio', licence: 'CC BY-SA 4.0', url: wiki('La Kora vu de face.jpg') },
-    diolas: { pos: '35% 50%', fr: 'Dans les rizières de Kabrousse, en Casamance', en: 'In the rice fields of Kabrousse, in Casamance', auteur: 'Sembedekabrousse', licence: 'CC BY-SA 4.0', url: wiki('Les rizières.jpg') }
+    manjaks: { fr: 'Pagne tissé manjak (British Museum)', en: 'Manjak woven cloth (British Museum)', auteur: 'Brigade Piron', licence: 'CC BY 3.0', url: wiki('Cabral textile, British Museum.jpg') },
+    peuls: { fr: 'Couverture peule « kaasa »', en: 'Fulani “kaasa” blanket', auteur: 'Cleveland Museum of Art', licence: 'CC0', url: 'https://www.clevelandart.org/art/2024.72' },
+    bambaras: { fr: 'Bogolan du Mali', en: 'Bogolan cloth from Mali', auteur: 'Rhodapenmarck', licence: 'CC BY-SA 4.0', url: wiki('Bògòlanfini.jpg') },
+    soninkes: { fr: 'Motif dessiné pour cette page, inspiré des tissus cousus et teints à l’indigo par les femmes soninkées', en: 'Pattern drawn for this page, inspired by the cloth stitched and dyed with indigo by Soninke women' },
+    wolofs: { fr: 'Motif fait pour cette page avec le portrait de Ndaté Yalla, reine du Waalo, par l’abbé Boilat', en: 'Pattern made for this page with the portrait of Ndate Yalla, queen of Waalo, by Abbe Boilat', auteur: '« Esquisses sénégalaises », 1853', auteurEn: '“Esquisses sénégalaises”, 1853', licence: 'domaine public', licenceEn: 'public domain', url: wiki('Senegal-reine-du-walo.jpg') },
+    sereres: { fr: 'Coquillages de Joal-Fadiouth', en: 'Shells of Joal-Fadiouth', auteur: 'AdjoEsse', licence: 'CC BY-SA 4.0', url: wiki('Le Cimetière mixte de Joal-Fadiouth 02.jpg') },
+    dioulas: { fr: 'Motif fait pour cette page avec une photo de la grande mosquée de Kong', en: 'Pattern made for this page with a photo of the great mosque of Kong', auteur: 'Ivoire8', licence: 'CC BY-SA 3.0', url: wiki('Kong3.jpg') },
+    malinkes: { fr: 'Motif fait pour cette page avec le mot « N’Ko », écrit dans l’alphabet de Solomana Kanté', en: 'Pattern made for this page with the word “N’Ko”, written in Solomana Kante’s alphabet' },
+    mandinkas: { fr: 'Motif fait pour cette page avec la photo d’une vraie kora', en: 'Pattern made for this page with the photo of a real kora', auteur: 'Figlio di dio', licence: 'CC BY-SA 4.0', url: wiki('La Kora vu de face.jpg') },
+    diolas: { fr: 'Les fibres de palmier du Kumpo, masque diola de Casamance', en: 'The palm fibres of the Kumpo, a Jola mask from Casamance', auteur: 'KONE IF', licence: 'CC BY 4.0', url: wiki('Kumpo,Masques Diola de la Casamance.jpg') }
 };
 export const style = id => {
-    const c = COUVERTURES[id], u = `url(/peuples/fond-${id}.webp)`;
-    const titre = '#haut{position:relative;color:#fff;background-color:#1D1611}#haut .col{position:relative}#haut h1{color:#FFD24A;text-shadow:0 3px 0 #1D1611,0 0 16px rgba(0,0,0,.6)}#haut .g{text-shadow:0 1px 6px #000;font-weight:700}#haut .al{color:#fff}#haut .plein{border-color:#FFFDF9}';
-    // Tissu : derrière tout le haut, et autour de la page. Photo : en bandeau au-dessus du titre, avec le fond habituel du site autour.
-    return titre + (c.tissu
-        ? `#haut{background:#1D1611 ${u} 50% 50%/cover}#haut:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(20,12,6,.55),rgba(20,12,6,.74))}body{background:#1D1611 ${u} 50% 0/520px}`
-        : `#haut{--h:clamp(210px,34vw,400px)}#haut:before{content:"";position:absolute;inset:0 0 auto;height:var(--h);background:linear-gradient(transparent 62%,#1D1611),${u} ${c.pos || '50% 50%'}/cover}#haut .col{padding-top:calc(var(--h) - 26px)}`);
+    const u = `url(/peuples/fond-${id}.webp)`, voile = (c, o) => `linear-gradient(rgba(${c},${o}),rgba(${c},${o})),${u} 50% 0/460px`;
+    return `body{background:#1D1611 ${u} 50% 0/460px}body #page{background:${voile('250,246,240', '.92')}}header{background:rgba(250,246,240,.6)}
+body #haut,body #noms,body #jour{background:${voile('20,12,6', id === 'mandinkas' ? '.5' : '.66')};color:#fff}body #q{background:${voile('252,238,232', '.9')}}
+body #haut h1,body #noms h2,body #noms dt,body #jour h2,body #jour h3{color:#FFD24A;text-shadow:0 2px 6px #000}body #haut h1{text-shadow:0 3px 0 #1D1611,0 0 16px rgba(0,0,0,.6)}body #haut .g,body #noms dd,body #noms .src,body #jour .d,body #jour .src{text-shadow:0 1px 5px #000}body #haut .g{font-weight:700}body #haut .al,body #noms .src a,body #jour .src a{color:#fff}body #haut .plein{border-color:#FFFDF9}
+body #mots li,body #mj li,body #info{border:9px solid transparent;background:linear-gradient(#FFFDF9,#FFFDF9) padding-box,${u} 50% 50%/300px border-box;box-shadow:0 0 0 2px #1D1611}body #jour #mots li,body #jour #mj li,body #info{box-shadow:0 0 0 2px #FFFDF9}body #vid img{border:7px solid transparent;background:${u} 50%/300px border-box;box-shadow:0 0 0 2px #1D1611}`;
 };
 export const credit = (id, l) => {
-    const c = COUVERTURES[id], en = l === 'en';
-    return `${en ? 'Cover image' : 'Image du haut'}${en ? '' : '\u00a0'}: ${en ? c.en : c.fr.replace(/« /g, '«\u00a0').replace(/ »/g, '\u00a0»')}. <a href="${c.url}">${(en && c.auteurEn) || c.auteur}</a>, ${(en && c.licenceEn) || c.licence}${en ? ', cropped.' : ', recadrée.'}`;
+    const c = COUVERTURES[id], en = l === 'en', auteur = c.auteur ? `. <a href="${c.url}">${(en && c.auteurEn) || c.auteur}</a>, ${(en && c.licenceEn) || c.licence}, ${en ? 'edited' : 'retouché'}` : '';
+    return `${en ? 'Page theme:' : 'Thème de la page\u00a0:'} ${en ? c.en : c.fr.replace(/« /g, '«\u00a0').replace(/ »/g, '\u00a0»')}${auteur}.`;
 };
 export const image = id => `/peuples/fond-${id}.webp`;
