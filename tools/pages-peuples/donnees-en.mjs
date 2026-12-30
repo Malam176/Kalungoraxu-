@@ -450,16 +450,3 @@ export const SOURCES = {
     'Étude sur le patrimoine sérère (Évora)': 'Study on Serer heritage (Évora)', 'Étude sur les danses sérères': 'Study on Serer dances'
 };
 
-// Textes écrits sur les cartes.
-export const CARTES = {
-    'CÔTE D’IVOIRE': 'IVORY COAST', 'GUINÉE': 'GUINEA', 'GUINÉE-BISSAU': 'GUINEA-BISSAU', 'SÉNÉGAL': 'SENEGAL', 'GAMBIE': 'GAMBIA', 'MAURITANIE': 'MAURITANIA',
-    'Ségou': 'Segou', 'Ké-Macina': 'Ke-Macina', 'Djenné': 'Djenne', 'Sédhiou': 'Sedhiou', 'Sélibaby': 'Selibaby', 'Fouta-Toro': 'Futa Toro', 'Fouta-Djalon': 'Futa Jallon', 'Adamaoua': 'Adamawa', 'Djolof': 'Jolof', 'Îles du Saloum': 'Saloum Islands'
-};
-export const LEGENDES = {
-    manjaks: 'Map: Manjak homeland, on the coast of Guinea-Bissau, between the Cacheu and Mansoa rivers, with Bassarel',
-    malinkes: 'Map: Malinke country, between eastern Guinea and southern Mali, with Kangaba and its sacred hut', diolas: 'Map: Jola country, in Casamance, southern Senegal, with Oussouye and Kabrousse',
-    soninkes: 'Map: Soninke country, from Bakel in Senegal to Nara in Mali, with Selibaby in Mauritania', peuls: 'Map: countries where Fula is spoken, from Senegal to Chad, with five great regions of their history',
-    bambaras: 'Map of Mali: Bambara country along the Niger River, from Bamako to Ke-Macina, around Segou', wolofs: 'Map: Wolof country, in western Senegal, with the old kingdoms of Waalo, Jolof, Cayor and Baol',
-    mandinkas: 'Map: Mandinka country, along the Gambia River, in Casamance and Guinea-Bissau, with Kansala, old capital of Kaabu', dioulas: 'Map: Dyula country, between northern Ivory Coast, Burkina Faso and Mali, with Kong',
-    sereres: 'Map: Serer country, in west-central Senegal, with Diakhao and Kahone, old capitals of Sine and Saloum'
-};
