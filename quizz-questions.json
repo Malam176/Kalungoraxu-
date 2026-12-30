@@ -11531,7 +11531,10 @@
       "Le lait de coco"
      ],
      "info": "En diola, on l'appelle « bunuk ».",
-     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jola",
+     "source": [
+      "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jola",
+      "https://accessgambia.com/information/jola.html"
+     ],
      "pas_avec": [
       37
      ]
@@ -11842,15 +11845,18 @@
     {
      "n": 30,
      "niveau": "Moyen",
-     "q": "Quel groupe diola vit en Guinée-Bissau ?",
+     "q": "Quel groupe diola vit aussi en Guinée-Bissau ?",
      "bonne": "Les Floups",
      "fausses": [
       "Les Bijagos",
       "Les Balantes",
       "Les Papels"
      ],
-     "info": "On dit aussi Felupes.",
-     "source": "https://www.axl.cefan.ulaval.ca/afrique/senegal.htm",
+     "info": "On dit aussi Felupes. D'autres vivent au Sénégal, vers Oussouye.",
+     "source": [
+      "https://www.axl.cefan.ulaval.ca/afrique/senegal.htm",
+      "https://au-senegal.com/sibet-reine-des-floup,1515.html"
+     ],
      "pas_avec": [
       60
      ]
@@ -12164,14 +12170,14 @@
     {
      "n": 49,
      "niveau": "Rare",
-     "q": "Dans la légende des deux sœurs, qui est l'ancêtre des Diolas ?",
+     "q": "Dans une version de la légende des deux sœurs, qui est l'ancêtre des Diolas ?",
      "bonne": "Aguène",
      "fausses": [
       "Yennenga",
       "Abla Pokou",
       "Sogolon"
      ],
-     "info": "Diambogne, sa sœur dans la version racontée au Sénégal, serait celle des Sérères.",
+     "info": "Diambogne, sa sœur, serait celle des Sérères. D'autres récits racontent la légende autrement.",
      "source": [
       "https://lequotidien.sn/caravane-de-la-paix-les-rois-doussouye-et-du-sine-apotres-de-la-bonne-parole/",
       "https://www.seneweb.com/fr/news/Culture/histoire-aguene-et-diambogne-ou-la-legende-dun-naufrage-qui-separe-deux-soeurs_n_148218.html"
