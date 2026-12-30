@@ -181,3 +181,59 @@ for (const id of pages) {
     poser('carte', carte('soninkes', 'fr')); poser('couverture', `<style>${couverture('soninkes')}</style>`); poser('credit', `<p class="src">${credit('soninkes', 'fr')}</p>`);
     writeFileSync(new URL('soninkes.html', racine), p);
 }
+
+// Page de tous les peuples (peuples.html, en/peoples.html) : une case pour chaque peuple de LISTE (« Peuple du jour », index.html), par ordre alphabétique.
+// Images des cases : tools/pages-peuples/cases.py.
+{
+    const liste = new Function(`return ${lire('index.html').match(/const LISTE = (\[[\s\S]*?\n\s*\]);/)[1]}`)();
+    const paysSoninkes = page.match(/class="f"[^>]*aria-label="([^"]+)"/)[1];
+    const TP = {
+        fr: { lang: 'fr', url: '/peuples.html', autreUrl: '/en/peoples.html', titre: 'Les peuples du site', titreSeo: 'Tous les peuples : histoire, carte et culture', desc: n => `${n} peuples d’Afrique à découvrir : où ils vivent, leur histoire, leurs mots et une information chaque jour.`, phrase: n => `Déjà <b>${n} peuples</b> à découvrir, par ordre alphabétique. D’autres arrivent.`, cherche: 'Chercher un peuple ou un pays', rien: 'Pas encore de page pour cette recherche.', absent: 'Ton peuple n’est pas là ?', dis: 'L’Afrique compte bien plus de peuples. Dis-nous lequel tu veux voir ici.', ecrire: 'Proposer un peuple', sujet: 'Un peuple à ajouter sur Kalungoraxu', credit: 'L’auteur de chaque motif est indiqué en bas de la page du peuple.' },
+        en: { lang: 'en', url: '/en/peoples.html', autreUrl: '/peuples.html', titre: 'Peoples on this site', titreSeo: 'All the peoples: history, map and culture', desc: n => `${n} African peoples to discover: where they live, their history, their words and a new fact every day.`, phrase: n => `Already <b>${n} peoples</b> to discover, in alphabetical order. More are coming.`, cherche: 'Search for a people or a country', rien: 'No page for this search yet.', absent: 'Is your people missing?', dis: 'Africa has many more peoples. Tell us which one you want to see here.', ecrire: 'Suggest a people', sujet: 'A people to add on Kalungoraxu', credit: 'The author of each pattern is named at the bottom of the people’s page.' }
+    };
+    for (const l of ['fr', 'en']) {
+        const T = TP[l], G = TEXTES[l], cases = liste.map(([id, nom, drapeaux, en]) => ({ id, nom: l === 'en' ? en : nom, drapeaux, url: chemin[l](id), mots: [nom, en, id === 'soninkes' ? paysSoninkes : peuples[id].pays, anglais[id].pays || ''].join(' ') })).sort((a, b) => a.nom.localeCompare(b.nom, l));
+        if (cases.length !== pages.length) throw new Error('LISTE (index.html) : il manque un peuple qui a une page');
+        writeFileSync(new URL(T.url.slice(1), racine), `<!DOCTYPE html>
+<!-- Page fabriquée par tools/pages-peuples.mjs : ne pas la modifier à la main. -->
+<html lang="${l}"><head><meta charset="utf-8">${l === 'en' ? '<script>if(/^fr/i.test(navigator.language)){document.documentElement.translate=false;document.head.insertAdjacentHTML("beforeend","<meta name=google content=notranslate>")}</script>' : ''}<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>${T.titreSeo} | Kalungoraxu</title>
+<meta name="description" content="${T.desc(cases.length)}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Kalungoraxu"><meta property="og:locale" content="${G.locale}"><meta property="og:title" content="${T.titreSeo}"><meta property="og:description" content="${T.desc(cases.length)}"><meta property="og:url" content="${site}${T.url}"><meta property="og:image" content="${site}/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="${site}${T.url}"><link rel="alternate" hreflang="fr" href="${site}${TP.fr.url}"><link rel="alternate" hreflang="en" href="${site}${TP.en.url}">
+<meta name="theme-color" content="#FAF6F0"><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icons/apple-touch-icon.png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+${style}
+<style>
+header{border-bottom:2px solid var(--noir)}header .col{display:flex;align-items:center;gap:12px;padding-block:10px}header img{width:40px;border:2px solid;border-radius:11px}header b{flex:1;font:900 20px Fraunces,Georgia,serif}header .b{min-height:44px;padding:6px 14px;font-size:14px}
+h1{font-size:clamp(34px,10vw,50px);margin-bottom:10px}#tete p{font-size:17px}#tete a{display:inline-flex;align-items:center;min-height:44px}
+#ch{width:100%;font:inherit;font-size:17px;color:var(--noir);background:var(--ivoire);border:2px solid var(--noir);border-radius:14px;min-height:52px;padding:10px 16px}#ch::placeholder{color:#6B5D51;opacity:1}
+#tete{padding-bottom:14px}#cases{list-style:none;margin:0;padding:0 0 6px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#cases li[hidden]{display:none}
+#cases a{display:flex;flex-direction:column;justify-content:flex-end;height:128px;padding:10px 12px;border:2px solid var(--noir);border-radius:16px;box-shadow:0 4px 0 var(--noir);color:#fff;text-decoration:none;background:#2B1D14 center/cover;position:relative;overflow:hidden}#cases a:active{transform:translateY(3px);box-shadow:none}
+#cases a::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(20,12,6,.12),rgba(20,12,6,.5) 45%,rgba(20,12,6,.9))}#cases b,#cases span{position:relative}
+#cases b{font:900 clamp(18px,5.5vw,23px)/1.15 Fraunces,Georgia,serif;color:#FFD24A;text-shadow:0 2px 5px #000}#cases span{font-size:16px;line-height:1.5}
+#liste .col{padding-top:0}#rien{font-size:17px;margin:6px 0 18px}#absent{background:var(--peche);border-top:2px solid var(--noir)}
+@media(min-width:620px){.col{max-width:860px}#cases{grid-template-columns:repeat(4,minmax(0,1fr))}#cases b{font-size:21px}}
+</style></head><body>
+<div id="page">
+<header><div class="col"><img src="/icons/apple-touch-icon.png" alt="" width="40" height="40"><b>Kalungoraxu</b><a class="b" href="${G.lienAccueil}">${G.accueil}</a></div></header>
+<main><div class="col" id="tete"><h1>${T.titre}</h1><p>${T.phrase(cases.length)}</p>
+<input id="ch" type="search" placeholder="${T.cherche}" aria-label="${T.cherche}" autocomplete="off" enterkeyhint="search">
+<a lang="${l === 'fr' ? 'en' : 'fr'}" hreflang="${l === 'fr' ? 'en' : 'fr'}" href="${T.autreUrl}">${G.autreLangue}</a></div>
+<div id="liste"><div class="col"><p id="rien" role="status"></p><ul id="cases">
+${cases.map(c => `<li data-m="${e(c.mots)}"><a href="${c.url}" style="background-image:url(/peuples/case-${c.id}.webp)"><b>${c.nom}</b><span aria-hidden="true">${c.drapeaux}</span></a></li>`).join('\n')}
+</ul></div></div></main>
+<section id="absent"><div class="col"><h2>${T.absent}</h2><p>${T.dis}</p><a class="b plein" href="mailto:kalungoraxu@gmail.com?subject=${encodeURIComponent(T.sujet)}">${T.ecrire}</a><p class="src" style="margin-top:20px">${T.credit}</p></div></section>
+</div>
+<script>{const net=s=>s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').trim(),L=[...document.querySelectorAll('#cases li')],r=document.getElementById('rien'),c=document.getElementById('ch'),
+f=()=>{const q=net(c.value);let n=0;for(const l of L){l.hidden=!net(l.dataset.m).includes(q);n+=!l.hidden}r.textContent=n?'':${JSON.stringify(T.rien)};r.hidden=!!n};c.addEventListener('input',f);f()}</script>
+<!-- Statistiques de visites (Vercel Web Analytics, sans cookie) : seulement l'adresse de la page. -->
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.va("beforeSend",e=>({...e,url:e.url.split(/[?#]/)[0]}));</script>
+<script defer src="/_vercel/insights/script.js"></script></body></html>
+`);
+        console.log(`${T.url.slice(1)} : ${cases.length} peuples`);
+    }
+}
