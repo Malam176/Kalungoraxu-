@@ -178,12 +178,13 @@
     </style>
 </head>
 <body class="antialiased selection:bg-ochre selection:text-white">
-    <!-- Écran de démarrage de l'appli installée : une fois par ouverture, jamais dans le navigateur. Un toucher le ferme. -->
+    <!-- Écran de démarrage de l'appli installée : une fois par ouverture, jamais dans le navigateur ni en revenant d'une autre page du site. Un toucher le ferme. -->
     <script>
     (() => {
         try {
             if (!(matchMedia("(display-mode: standalone)").matches || navigator.standalone) || sessionStorage.getItem("demarre")) return;
             sessionStorage.setItem("demarre", "1");
+            if (document.referrer.startsWith(location.origin + "/")) return;
         } catch (e) { return; }
         const d = document.createElement("div"), i = new Image(), barre = document.querySelector('meta[name="theme-color"]'), clair = barre.content;
         d.id = "demarrage"; d.setAttribute("aria-hidden", "true"); i.alt = "";
@@ -191,8 +192,8 @@
         i.style.cssText = "display:block;width:100%;height:100%;max-width:none;object-fit:cover;opacity:0;transition:opacity .2s";
         let parti = false;
         const partir = () => { if (parti) return; parti = true; barre.content = clair; d.style.opacity = "0"; d.style.pointerEvents = "none"; setTimeout(() => d.remove(), 400); };
-        i.onload = () => { i.style.opacity = "1"; setTimeout(partir, 1500); };
-        i.onerror = partir; d.onclick = partir; setTimeout(partir, 2800); // réseau lent : on n'attend jamais plus
+        i.onload = () => { i.style.opacity = "1"; setTimeout(partir, 700); };
+        i.onerror = partir; d.onclick = partir; setTimeout(partir, 1500); // réseau lent : on n'attend jamais plus
         barre.content = "#0A122E"; i.src = "/icons/demarrage.svg"; d.append(i); document.body.append(d);
     })();
     </script>
