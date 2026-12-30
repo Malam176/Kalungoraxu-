@@ -1,11 +1,12 @@
 // Fabrique les pages par peuple (peuls.html, bambaras.html…) et leur version anglaise (en/fulani.html…) :  node tools/pages-peuples.mjs
-// Contenu : tools/pages-peuples/donnees.mjs. Carte : tools/pages-peuples/cartes/<peuple>.<langue>.html, fabriquée par cartes/generer.py. Vignettes : peuples/<vidéo>.jpg.
+// Contenu : tools/pages-peuples/donnees.mjs. Peuples sans quizz : questions et informations du jour dans tools/pages-peuples/sans-quizz.mjs. Carte : tools/pages-peuples/cartes/<peuple>.<langue>.html, fabriquée par cartes/generer.py. Vignettes : peuples/<vidéo>.jpg.
 // Textes anglais : tools/pages-peuples/donnees-en.mjs.
 // La page des Soninkés (soninkes.html) est écrite à part, car elle a aussi quatre mots par jour, relus par un Soninké.
 // Sa version anglaise (en/soninke.html) est fabriquée ici : mots et sources sont lus dans soninkes.html.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import peuples from './pages-peuples/donnees.mjs';
 import anglais, { SOURCES } from './pages-peuples/donnees-en.mjs';
+import sansQuizz from './pages-peuples/sans-quizz.mjs';
 import { style as couverture, credit, image } from './pages-peuples/couvertures.mjs';
 
 const racine = new URL('..', import.meta.url), lire = f => readFileSync(new URL(f, racine), 'utf8');
@@ -15,6 +16,7 @@ const style = lire('soninkes.html').match(/<style>\s*:root[\s\S]*?<\/style>/)[0]
 // Espaces insécables : pas de « ? » ni de guillemet seul en début de ligne.
 const fr = x => typeof x === 'string' ? x.replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : Array.isArray(x) ? x.map(fr) : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, fr(v)])) : x;
 const quizzEn = JSON.parse(lire('quizz-questions-en.json')).peuples, nomsEn = Object.fromEntries(Object.entries(quizzEn).map(([k, v]) => [k, v.nom]));
+for (const [id, p] of Object.entries(sansQuizz)) { if (noms[id]) throw new Error(`${id} a maintenant un quizz : le retirer de sans-quizz.mjs`); noms[id] = p.nom; nomsEn[id] = p.nomEn; }
 const site = 'https://kalungoraxu.vercel.app', chemin = { fr: id => `/${id}.html`, en: id => `/en/${nomsEn[id].toLowerCase()}.html` };
 const e = s => s.replace(/&(?!\w+;)/g, '&amp;').replace(/"/g, '&quot;');
 const liens = l => l.map(([n, u]) => `<a href="${e(u)}">${n}</a>`).join(', ');
@@ -24,14 +26,14 @@ const liens = l => l.map(([n, u]) => `<a href="${e(u)}">${n}</a>`).join(', ');
 // Tout ce qui est écrit dans la page en dehors du contenu.
 const TEXTES = {
     fr: {
-        locale: 'fr_FR', les: n => `Les ${n}`, titre: n => `Les ${n} : histoire, culture et quizz`, accueil: 'Accueil', lienAccueil: '/', autreLangue: 'Read this page in English', jouer: n => `Jouer au quizz des ${n}`, quizz: '/quizz.html',
+        locale: 'fr_FR', les: n => `Les ${n}`, titre: n => `Les ${n} : histoire, culture et quizz`, accueil: 'Accueil', lienAccueil: '/', autreLangue: 'Read this page in English', jouer: n => `Jouer au quizz des ${n}`, jouerSans: 'Jouer au quizz sur l’Afrique', suiteSans: 'Continuer avec le quizz', quizz: '/quizz.html',
         ou: 'Où vivent-ils ?', carte: 'Carte simplifiée, régions approximatives. Frontières et fleuves : Natural Earth. Relief : Terrain Tiles (Mapzen, AWS).', source: l => `Source${l.length > 1 ? 's' : ''} :`, sources: 'Sources :', info: "L'information du jour", mots: l => `Quatre mots en ${l}`,
         suite: 'Continuer le quizz', videos: n => `Nos vidéos sur les ${n}`, defiler: 'Vidéos, à faire défiler', autre: 'Continue avec un autre peuple', parler: "Envie d'en parler ?", chat: "Viens discuter avec d'autres peuples d'Afrique. L'arbre à palabre, c'est à 21 h, heure de Paris.", ouvrir: 'Ouvrir le chat',
         erreur: 'Une erreur sur cette page ? Écris à kalungoraxu@gmail.com', bon: 'Bonne réponse !', rate: 'Raté ! La réponse : ', point: '.', voirSource: 'Voir la source', voir: 'Voir la réponse',
         date: "t.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'}).replace(' 1 ',' 1er ')"
     },
     en: {
-        locale: 'en_GB', les: n => `The ${n}`, titre: n => `The ${n}: history, culture and quiz`, accueil: 'Home', lienAccueil: '/?l=en', autreLangue: 'Lire cette page en français', jouer: n => `Play the ${n} quiz`, quizz: '/quizz.html?l=en',
+        locale: 'en_GB', les: n => `The ${n}`, titre: n => `The ${n}: history, culture and quiz`, accueil: 'Home', lienAccueil: '/?l=en', autreLangue: 'Lire cette page en français', jouer: n => `Play the ${n} quiz`, jouerSans: 'Play the Africa quiz', suiteSans: 'Go on with the quiz', quizz: '/quizz.html?l=en',
         ou: 'Where do they live?', carte: 'Simplified map, approximate regions. Borders and rivers: Natural Earth. Relief: Terrain Tiles (Mapzen, AWS).', source: l => `Source${l.length > 1 ? 's' : ''}:`, sources: 'Sources:', info: 'Fact of the day', mots: l => `Four words in ${l}`,
         suite: 'Continue the quiz', videos: n => `Our videos about the ${n}`, defiler: 'Videos, scroll sideways', autre: 'Continue with another people', parler: 'Want to talk about it?', chat: 'Come and chat with people from other African ethnic groups. The palaver tree meets at 9 pm, Paris time.', ouvrir: 'Open the chat',
         erreur: 'Found a mistake on this page? Write to kalungoraxu@gmail.com', bon: 'Correct!', rate: 'Not quite! The answer: ', point: '.', voirSource: 'See the source', voir: 'See the answer',
@@ -41,15 +43,16 @@ const TEXTES = {
 
 function fabriquer(langue, id, p, carte) {
     const T = TEXTES[langue], autre = langue === 'fr' ? 'en' : 'fr', src = l => `<p class="src">${T.source(l)} ${liens(l)}</p>`;
-    const Q = quizz.find(x => x.id === id).questions, q = n => { const x = Q.find(y => y.n === n); if (!x || x.retiree) throw new Error(`${id} : question ${n} absente ou retirée`); return x; };
+    const sans = sansQuizz[id], Q = sans ? [] : quizz.find(x => x.id === id).questions, q = n => { const x = Q.find(y => y.n === n); if (!x || x.retiree) throw new Error(`${id} : question ${n} absente ou retirée`); return x; };
     const s1 = x => Array.isArray(x.source) ? x.source[0] : x.source;
-    const traduite = langue === 'en' && quizzEn[id].questions.find(x => x.n === p.question);
-    if (langue === 'en' && !traduite) throw new Error(`${id} : question ${p.question} absente en anglais`);
-    const mini = langue === 'en' ? { ...q(p.question), ...traduite } : fr(q(p.question));
+    const traduite = !sans && langue === 'en' && quizzEn[id].questions.find(x => x.n === p.question);
+    if (!sans && langue === 'en' && !traduite) throw new Error(`${id} : question ${p.question} absente en anglais`);
+    const local = sans && (langue === 'en' ? sans.en : fr(sans.fr));
+    const mini = sans ? { q: local[0], bonne: local[1], fausses: local[2], info: local[3], source: sans.source } : langue === 'en' ? { ...q(p.question), ...traduite } : fr(q(p.question));
     // Un numéro seul : la question du quizz sert d'information du jour. La réponse et son détail s'affichent ensuite.
     const phrase = x => x + (/[.!?»”]$/.test(x) ? ' ' : '. ');
-    const jours = p.jours.map(j => { if (typeof j !== 'number') return j; const x = langue === 'en' ? { ...q(j), ...quizzEn[id].questions.find(y => y.n === j) } : fr(q(j)); return [j, '', x.q, phrase(x.bonne) + (x.info || '')]; }).map(([n, texte, demande, reponse, mots]) => [texte, demande, reponse, typeof n === 'number' ? s1(q(n)) : n, ...(mots ? [mots] : [])]);
-    const jouer = `${T.quizz}#peuple=${id}`;
+    const jours = sans ? sans.jours.map(([s, f, a]) => [...(langue === 'en' ? a : fr(f)), s]) : p.jours.map(j => { if (typeof j !== 'number') return j; const x = langue === 'en' ? { ...q(j), ...quizzEn[id].questions.find(y => y.n === j) } : fr(q(j)); return [j, '', x.q, phrase(x.bonne) + (x.info || '')]; }).map(([n, texte, demande, reponse, mots]) => [texte, demande, reponse, typeof n === 'number' ? s1(q(n)) : n, ...(mots ? [mots] : [])]);
+    const jouer = sans ? T.quizz : `${T.quizz}#peuple=${id}`;
     const html = `<!DOCTYPE html>
 <!-- Page fabriquée par tools/pages-peuples.mjs : ne pas la modifier à la main. -->
 <html lang="${langue}"><head><meta charset="utf-8">${langue === 'en' ? '<script>if(/^fr/i.test(navigator.language)){document.documentElement.translate=false;document.head.insertAdjacentHTML("beforeend","<meta name=google content=notranslate>")}</script>' : ''}<meta name="viewport" content="width=device-width,initial-scale=1">
@@ -86,7 +89,7 @@ ${couverture(id)}
 <header><div class="col"><img src="/icons/apple-touch-icon.png" alt="" width="40" height="40"><b>Kalungoraxu</b><a class="b" href="${T.lienAccueil}">${T.accueil}</a></div></header>
 <section id="haut"><div class="col"><h1>${T.les(p.nom)}</h1><div class="f" role="img" aria-label="${p.pays}">${p.drapeaux}</div>
 <p class="g">${p.accroche}</p>
-<a class="b plein" href="${jouer}">${T.jouer(p.nom)}</a>
+<a class="b plein" href="${jouer}">${sans ? T.jouerSans : T.jouer(p.nom)}</a>
 <a class="al" lang="${autre}" hreflang="${autre}" href="${chemin[autre](id)}">${T.autreLangue}</a></div></section>
 ${carte}
 <div class="col"><h2>${T.ou}</h2>
@@ -102,7 +105,7 @@ ${src(p.recit.source)}</div>
 ${p.mots ? `<section id="mots"><div class="col"><h2>${T.mots(p.langue)}</h2><ul>${p.mots.map(([a, b]) => `<li><b lang="${p.codeLangue}">${a}</b>${b}</li>`).join('')}</ul>
 ${p.motsNote ? `<p>${p.motsNote}</p>\n` : ''}${src(p.motsSource)}</div></section>
 ` : ''}<section id="q"><div class="col"><h2>${mini.q}</h2><div id="ch"></div>
-<div id="rep" role="status"></div><a class="b plein" href="${jouer}&amp;vu=${mini.n}">${T.suite}</a></div></section>
+<div id="rep" role="status"></div><a class="b plein" href="${jouer}${sans ? '' : `&amp;vu=${mini.n}`}">${sans ? T.suiteSans : T.suite}</a></div></section>
 ${p.videos.length ? `<div class="col"><h2>${T.videos(p.nom)}</h2><div id="vid" tabindex="0" aria-label="${T.defiler}">${p.videos.map(([v, t]) => `<a href="https://youtube.com/shorts/${v}"><img src="/peuples/${v}.jpg" alt="" width="432" height="768" loading="lazy">${t}</a>`).join('')}</div></div>` : ''}
 <section id="suite"><div class="col"><h2>${T.autre}</h2><nav>${p.autres.map(a => `<a class="b" href="${pages.includes(a) ? chemin[langue](a) : `${T.quizz}#peuple=${a}`}">${(langue === 'en' ? nomsEn : noms)[a]}</a>`).join('')}</nav>
 <h2>${T.parler}</h2><p>${T.chat}</p><a class="b" href="${T.lienAccueil}">${T.ouvrir}</a>
@@ -164,9 +167,9 @@ for (const id of pages) {
         p.motsJour = { titre: 'Today among the Soninke', source: 'Words: <a href="https://files.peacecorps.gov/multimedia/audio/languagelessons/mauritania/MR_Soninke_Language_Lessons.pdf">Soninke lessons, Peace Corps</a>' };
         p.jours = J.map((j, i) => { const [theme, mots, ...reste] = t.trente[i]; memes(j[1], mots, `mots du jour ${i + 1}`); return [j[5], ...reste, [theme, j[1].map(([m], k) => [m, mots[k]]), ...(j[1][0][0] === 'Tunka' ? [motsHistoire] : [])]]; });
     } else {
-        memes(base.mots, t.mots, 'mots'); if (typeof base.jours[0] !== 'number') memes(base.jours, Object.keys(t.jours), 'jours');
+        memes(base.mots, t.mots, 'mots'); if (base.jours && typeof base.jours[0] !== 'number') memes(base.jours, Object.keys(t.jours), 'jours');
         p.mots = base.mots.map(([m], i) => [m, t.mots[i]]); p.motsSource = source(base.motsSource);
-        p.jours = base.jours.map(j => { if (typeof j === 'number') return j; const [n] = j; if (!t.jours[n]) throw new Error(`${id} : information ${n} absente en anglais`); return [n, ...t.jours[n]]; });
+        p.jours = (base.jours || []).map(j => { if (typeof j === 'number') return j; const [n] = j; if (!t.jours[n]) throw new Error(`${id} : information ${n} absente en anglais`); return [n, ...t.jours[n]]; });
     }
     fabriquer('en', id, p, carte(id, 'en'));
 }

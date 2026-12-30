@@ -1765,7 +1765,8 @@
             const LISTE = [
                 ["manjaks", "Manjaks", "🇬🇼🇸🇳🇬🇲", "Manjak"], ["diolas", "Diolas", "🇸🇳🇬🇲🇬🇼", "Jola"], ["bambaras", "Bambaras", "🇲🇱🇨🇮🇧🇫", "Bambara"], ["sereres", "Sérères", "🇸🇳🇬🇲🇲🇷", "Serer"], ["malinkes", "Malinkés", "🇬🇳🇲🇱🇨🇮🇸🇳", "Malinke"],
                 ["peuls", "Peuls", "🇸🇳🇬🇳🇲🇱🇳🇬…", "Fulani"], ["mandinkas", "Mandinkas", "🇬🇲🇸🇳🇲🇱🇬🇼", "Mandinka"], ["dioulas", "Dioulas", "🇨🇮🇧🇫🇲🇱", "Dyula"], ["wolofs", "Wolofs", "🇸🇳🇬🇲🇲🇷", "Wolof"], ["soninkes", "Soninkés", "🇲🇱🇸🇳🇲🇷🇬🇲🇬🇳", "Soninke"],
-                ["yorubas", "Yorubas", "🇳🇬🇧🇯🇹🇬", "Yoruba"], ["dogons", "Dogons", "🇲🇱", "Dogon"], ["soussous", "Soussous", "🇬🇳🇸🇱", "Susu"], ["igbos", "Igbos", "🇳🇬", "Igbo"], ["kongos", "Kongos", "🇨🇬🇨🇩🇦🇴", "Kongo"], ["fons", "Fons", "🇧🇯🇹🇬", "Fon"]
+                ["yorubas", "Yorubas", "🇳🇬🇧🇯🇹🇬", "Yoruba"], ["dogons", "Dogons", "🇲🇱", "Dogon"], ["soussous", "Soussous", "🇬🇳🇸🇱", "Susu"], ["igbos", "Igbos", "🇳🇬", "Igbo"], ["kongos", "Kongos", "🇨🇬🇨🇩🇦🇴", "Kongo"], ["fons", "Fons", "🇧🇯🇹🇬", "Fon"],
+                ["lubas", "Lubas", "🇨🇩", "Luba"], ["toucouleurs", "Toucouleurs", "🇸🇳🇲🇷", "Tukulor"], ["bamilekes", "Bamilékés", "🇨🇲", "Bamileke"]
             ];
             const t = new Date(), jour = Math.round(Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) / 864e5), a = document.getElementById("peuple-jour");
             const [id, nom, drapeaux, anglais] = LISTE[jour % LISTE.length], en = currentLang === "en";

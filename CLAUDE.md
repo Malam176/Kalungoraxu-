@@ -59,5 +59,6 @@ La clé publishable Supabase et la Site Key Turnstile sont publiques par concept
 - Information du jour : `jours` peut contenir seulement des numéros de questions du quizz ; le texte vient alors du quizz, en français et en anglais.
 - Mots d'une autre langue que le soninké : quatre mots fixes, avec une source, tant que personne ne peut les relire.
 - Images des vidéos (`peuples/<vidéo>.jpg`, 432 x 768) : la vraie vignette verticale, `https://i.ytimg.com/vi/<vidéo>/sardefault.jpg`, jamais `oardefault.jpg` (image du milieu de la vidéo). Si elle n'existe pas, vérifier à l'œil.
+- Peuple sans quizz (Lubas, Toucouleurs, Bamilékés) : sa question et ses informations du jour sont dans `tools/pages-peuples/sans-quizz.mjs`, chacune avec sa source. Ne pas l'ajouter dans `PAGES` tant qu'il n'a pas de quizz.
 - Nouveau peuple : l'ajouter aussi dans `PAGES` (`quizz.html`) et dans `sitemap.xml`.
 - « Peuple du jour » sur l'accueil : ajouter chaque nouvelle page dans `LISTE` (`peupleDuJour`, `index.html`). Avec le nom anglais. Caché en wolof, pulaar, bambara et soninké.
