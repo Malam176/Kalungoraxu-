@@ -14690,15 +14690,18 @@
     {
      "n": 45,
      "niveau": "Rare",
-     "q": "Que veut dire « sabon gari » dans les villes haoussas ?",
+     "q": "Dans une ville haoussa, qu'est-ce que le « sabon gari » ?",
      "bonne": "Le quartier des étrangers",
      "fausses": [
       "Le palais du roi",
       "Le marché aux chevaux",
       "La grande mosquée"
      ],
-     "info": "Des Yorubas et des Igbos y habitent souvent.",
-     "source": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+     "info": "Mot à mot : « ville nouvelle ». Des Yorubas et des Igbos y habitent souvent.",
+     "source": [
+      "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hausa-0",
+      "https://books.openedition.org/ifra/718"
+     ],
      "pas_avec": []
     },
     {
@@ -14798,7 +14801,8 @@
      "info": "Le mot est né en 1999, dans un magazine en haoussa.",
      "source": [
       "https://www.africanews.com/2026/01/06/kannywood-northern-nigerias-film-industry-chasing-global-fame//",
-      "https://www.trtafrika.com/article/12647401"
+      "https://www.trtafrika.com/article/12647401",
+      "https://afropop.org/articles/carmen-mccain-the-culture-of-kannywood"
      ],
      "pas_avec": []
     },
