@@ -19,6 +19,7 @@ const site = 'https://kalungoraxu.vercel.app', chemin = { fr: id => `/${id}.html
 const e = s => s.replace(/&(?!\w+;)/g, '&amp;').replace(/"/g, '&quot;');
 const liens = l => l.map(([n, u]) => `<a href="${e(u)}">${n}</a>`).join(', ');
 
+// Pages anglaises : « notranslate », sinon Chrome les retraduit tout seul en français chez un visiteur francophone.
 // Tout ce qui est écrit dans la page en dehors du contenu.
 const TEXTES = {
     fr: {
@@ -48,7 +49,7 @@ function fabriquer(langue, id, p, carte) {
     const jouer = `${T.quizz}#peuple=${id}`;
     const html = `<!DOCTYPE html>
 <!-- Page fabriquée par tools/pages-peuples.mjs : ne pas la modifier à la main. -->
-<html lang="${langue}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="${langue}"${langue === 'en' ? ' translate="no"' : ''}><head><meta charset="utf-8">${langue === 'en' ? '<meta name="google" content="notranslate">' : ''}<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="only light">
 <title>${T.titre(p.nom)} | Kalungoraxu</title>
 <meta name="description" content="${e(p.description)}">
