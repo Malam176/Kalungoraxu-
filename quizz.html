@@ -24,7 +24,7 @@
     <link rel="icon" href="/icons/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Lilita+One&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
     <style>
         /* Mêmes couleurs que l'accueil. Page autonome : elle n'utilise pas styles.css. */
         :root {
@@ -56,6 +56,10 @@
         .plein { background: var(--terre-fonce); color: #fff; }
         .vert { background: #128C4B; color: #fff; }
         .large { width: 100%; }
+        .theme { min-height: 96px; padding: 14px; background-size: 210px auto; background-position: center; }
+        .theme[href*="wolof"], .theme[href*="dioula"], .theme[href*="dyula"] { background-size: 135px auto; background-position: calc(50% + 34px) calc(50% + 34px); } /* médaillons entiers */
+        .theme span { font: 400 clamp(22px, 6.6vw, 28px)/1.1 "Lilita One", "Plus Jakarta Sans", sans-serif; color: #fff; -webkit-text-stroke: 7px var(--noir); paint-order: stroke fill; }
+        #mode-page { min-height: 58px; padding: 8px 12px; } #mode-page span { font-size: 20px; -webkit-text-stroke-width: 6px; } /* plus petit avant de jouer : « Jouer seul » reste devant */
         .lien { background: none; border: 0; box-shadow: none; min-height: 44px; padding: 8px 4px; font-weight: 700; font-size: 14px; color: var(--brun); text-decoration: underline; text-underline-offset: 3px; }
         .lien:active { transform: none; }
         .source { margin-top: 4px; scroll-margin-bottom: 20px; font-size: 14px; overflow-wrap: anywhere; }
@@ -197,7 +201,7 @@
         @media (min-width: 560px) { #peuples { gap: 22px 12px; } .peuple { padding: 16px 14px 14px; } .peuple .bas { font-size: 13px; } .peuple .record { font-size: 12px; } .peuple .drapeaux { font-size: 17px; letter-spacing: 2px; } .pile.deux { grid-template-columns: 1fr 1fr; } main { padding-top: 32px; } }
         @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
         /* Affiché dans la page d'attente du chat : pas de liens vers l'accueil, la personne est déjà dans la file */
-    .integre header, .integre #mode-page, .integre a.bouton[href="/"] { display: none !important; }
+    .integre header, .integre #mode-page, .integre #fin-page, .integre #bloc-chat, .integre a.bouton[href="/"] { display: none !important; }
     </style>
 </head>
 <body>
@@ -246,7 +250,7 @@
                 <button type="button" id="mode-ami"><b>En direct avec un ami</b><span>Envoie-lui un lien, vous jouez en même temps.</span></button>
                 <button type="button" id="mode-hasard"><b>En direct contre quelqu'un</b><span>Une personne au hasard, qui attend aussi. Toujours 10 questions.</span></button>
             </div>
-            <a class="bouton large" id="mode-page" style="margin-top:14px" hidden></a>
+            <a class="bouton large theme" id="mode-page" style="margin-top:14px" hidden></a>
             <button type="button" class="lien large" id="mode-retour" style="margin-top:14px">Choisir un autre peuple</button>
         </section>
 
@@ -326,6 +330,10 @@
                 <button type="button" class="plein" id="revanche">Revanche</button>
                 <p id="revanche-etat" class="petit doux" role="status" hidden></p>
             </div>
+            <div class="pile">
+                <button type="button" class="plein" id="rejouer"></button>
+                <a class="bouton theme" id="fin-page" hidden></a>
+            </div>
             <div class="bloc" id="bloc-rencontres" hidden>
                 <h2>Les peuples que tu as rencontrés</h2>
                 <div id="rencontres"></div>
@@ -334,6 +342,10 @@
             <div class="bloc" id="bloc-shorts" hidden>
                 <h2>La réponse en vidéo</h2>
                 <div id="shorts"></div>
+            </div>
+            <div class="bloc" id="bloc-video">
+                <h2>En vidéo</h2>
+                <div class="pile"><a class="bouton" id="video" target="_blank" rel="noopener"></a></div>
             </div>
             <div class="bloc" id="bloc-partage">
                 <h2 id="partage-titre"></h2>
@@ -347,6 +359,10 @@
                     <button type="button" id="copier">Copier le lien</button>
                 </div>
             </div>
+            <div class="bloc" id="bloc-chat">
+                <h2>Discute en direct</h2>
+                <div class="pile"><a class="bouton" href="/">Discuter avec d'autres peuples d'Afrique</a></div>
+            </div>
             <div class="bloc">
                 <h2>Revoir les questions</h2>
                 <p class="doux petit">Touche une question pour lire l'explication, voir la source ou signaler une information fausse.</p>
@@ -355,10 +371,7 @@
             <div class="bloc">
                 <h2>Et maintenant&nbsp;?</h2>
                 <div class="pile">
-                    <button type="button" class="plein" id="rejouer"></button>
                     <button type="button" id="autre">Choisir un autre peuple</button>
-                    <a class="bouton" id="video" target="_blank" rel="noopener"></a>
-                    <a class="bouton" href="/">Discuter avec d'autres peuples d'Afrique</a>
                 </div>
             </div>
         </section>
@@ -458,6 +471,8 @@
         "Finir seul": "Finish alone",
         "Arrêter": "Stop",
         "Revanche": "Rematch",
+        "En vidéo": "On video",
+        "Discute en direct": "Chat live",
         "Revoir les questions": "Review the questions",
         "La réponse en vidéo": "The answer on video", "▶ Voir la réponse en Short sur YouTube": "▶ See the answer in a YouTube Short (in French)", "Réponse : {0}": "Answer: {0}",
         "Touche une question pour lire l'explication, voir la source ou signaler une information fausse.": "Tap a question to read the explanation, see the source or report wrong information.",
@@ -769,8 +784,16 @@
     }
     // Pages de présentation (en français) : ajouter ici chaque nouveau peuple.
     const PAGES = { soninkes: "/soninkes.html", peuls: "/peuls.html", bambaras: "/bambaras.html", wolofs: "/wolofs.html", mandinkas: "/mandinkas.html", dioulas: "/dioulas.html", sereres: "/sereres.html", malinkes: "/malinkes.html", diolas: "/diolas.html", manjaks: "/manjaks.html" };
+    const pageDe = (p) => PAGES[p.id] && (langue === "en" ? `/en/${p.nom.toLowerCase()}.html` : PAGES[p.id]);
+    function lienPage(a, p) {
+        const pg = pageDe(p); a.hidden = !pg;
+        if (!pg) return;
+        // Le thème de la page du peuple habille le bouton ; le texte a un contour noir pour rester lisible.
+        const e = document.createElement("span"); e.textContent = langue === "en" ? "Discover the " + p.nom : "Découvrir les " + p.nom;
+        a.href = pg; a.replaceChildren(e); a.style.backgroundImage = `url(/peuples/fond-${p.id}.webp)`;
+    }
     function vueMode(p) {
-        choisi = p; $("mode-titre").textContent = TP(p, "Les {0}", p.nom); $("mode-texte").hidden = !p.mixte; const pg = PAGES[p.id] && (langue === "en" ? `/en/${p.nom.toLowerCase()}.html` : PAGES[p.id]); $("mode-page").hidden = !pg; if (pg) { $("mode-page").href = pg; $("mode-page").textContent = langue === "en" ? "Discover the " + p.nom : "Découvrir les " + p.nom; } choixLongueur(); montrer("vue-mode");
+        choisi = p; $("mode-titre").textContent = TP(p, "Les {0}", p.nom); $("mode-texte").hidden = !p.mixte; lienPage($("mode-page"), p); choixLongueur(); montrer("vue-mode");
     }
     // Efface seulement les records : les questions déjà vues restent retenues, pour ne pas retomber sur les mêmes.
     function demanderEffacer(oui) { $("effacer").hidden = oui; $("effacer-sur").hidden = !oui; }
@@ -882,12 +905,14 @@
             $("partage-texte").textContent = T("Il aura les mêmes {0} questions que toi. Le meilleur gagne.", total);
         }
         $("fin-mot").textContent = fr(mot(score, p, total));
+        lienPage($("fin-page"), p);
         $("rejouer").textContent = T("Rejouer avec d'autres questions");
         $("bloc-revanche").hidden = true; $("bloc-partage").hidden = false; $("rejouer").className = "plein";
         remplirRevue();
         $("video").href = p.video ? "https://www.youtube.com/shorts/" + p.video : "https://www.youtube.com/@Kalungoraxu";
         $("video").textContent = p.video ? T("Voir une vidéo sur les {0}", p.nom) : T("Voir nos vidéos sur YouTube");
         remplirShorts(); remplirRencontres();
+        $("bloc-video").hidden = !$("bloc-shorts").hidden; // un seul bloc vidéo : les Shorts des réponses d'abord
         $("copier").textContent = T("Copier le lien");
         majPartage(); montrer("vue-fin"); $("fin-titre").focus({ preventScroll: true });
         feter(partie);
