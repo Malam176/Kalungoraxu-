@@ -461,10 +461,10 @@ dogons: {
 },
 soussous: {
     pays: "Guinea, Sierra Leone",
-    description: "Where the Susu live, the Sosso-Bala, the Yankadi, their road to the ocean, four words in Susu, a new fact every day and a quiz.",
+    description: "Where the Susu live, the Yankadi, the sabre dance, their road to the ocean, four words in Susu, a new fact every day and a quiz.",
     accroche: "A people of the coast, in <b>Guinea</b>. In Conakry, people from every community speak their language.",
-    ou: ["The Susu live mostly on the coast of <b>Guinea</b>. They are also found in north-western Sierra Leone.", "In green on the map: <b>Futa Jallon</b>, where they lived before the coast, and <b>Nyagassola</b>, the village where the Sosso-Bala is kept."],
-    bloc: { titre: "Three music words", liste: [["Sosso-Bala", "The sacred balafon of Sumaoro Kante, the king of Sosso. It has 20 keys."], ["Yankadi", "A slow dance, where young people from neighbouring villages met. Then comes the faster Makru."], ["Sangbai", "A drum. It is played with the hands, without sticks."]] },
+    ou: ["The Susu live mostly on the coast of <b>Guinea</b>. They are also found in north-western Sierra Leone.", "In green on the map: <b>Futa Jallon</b>, where they lived before the coast."],
+    bloc: { titre: "Three music words", liste: [["Korouba Faré", "The sabre dance. It was danced when leaving for battle. It was recorded in 1931."], ["Yankadi", "A slow dance, where young people from neighbouring villages met. Then comes the faster Makru."], ["Sangbai", "A drum. It is played with the hands, without sticks."]] },
     recit: { titre: "From the mountains to the ocean", textes: ["In the 13th century, the Susu live in the upper Senegal region. Their road to the coast will take centuries.", "They settle in the mountains of <b>Futa Jallon</b>. Around 1725, the Fulani drive them out, and they leave for the ocean.", "On the coast, they often mix with their neighbours, the Baga. Many live there from fishing and salt."] },
     langue: "Susu", mots: ["thank you", "person", "house", "one"],
     videos: []
@@ -512,7 +512,7 @@ export const SOURCES = {
     'Étude sur le patrimoine sérère (Évora)': 'Study on Serer heritage (Évora)', 'Étude sur les danses sérères': 'Study on Serer dances',
     'UNESCO, « Le Gèlèdè »': 'UNESCO, “Gelede”', 'UNESCO, « Le système de divination Ifa »': 'UNESCO, “Ifa divination system”', 'UNESCO, « Falaises de Bandiagara »': 'UNESCO, “Cliff of Bandiagara”', 'Cornell, « Serrure »': 'Cornell, “Lock and latch”',
     'Clio, « Les Dogons »': 'Clio, “Les Dogons” (in French)', 'Musée de La Nouvelle-Orléans (NOMA)': 'New Orleans Museum of Art (NOMA)', "Université de l'Iowa": 'University of Iowa', 'Universalis, « Soussou »': 'Universalis, “Soussou” (in French)',
-    'Ethnorêma, étude sur le soussou': 'Ethnorêma, study on Susu', 'Berghahn, livre de 1802': 'Berghahn, on a book from 1802', "Étude sur les perles d'Igbo-Ukwu": 'Study on the Igbo-Ukwu beads', 'UNESCO, « La mascarade Ijele »': 'UNESCO, “Ijele masquerade”',
+    'Gallica, Bibliothèque nationale de France': 'Gallica, National Library of France (in French)', 'Ethnorêma, étude sur le soussou': 'Ethnorêma, study on Susu', 'Berghahn, livre de 1802': 'Berghahn, on a book from 1802', "Étude sur les perles d'Igbo-Ukwu": 'Study on the Igbo-Ukwu beads', 'UNESCO, « La mascarade Ijele »': 'UNESCO, “Ijele masquerade”',
     'AfricaMuseum, « Le royaume Kongo »': 'AfricaMuseum, “The Kongo kingdom” (in French)', 'Gouvernement du Bénin': 'Government of Benin (in French)', 'Fondation Zinsou': 'Zinsou Foundation', 'La Nouvelle Tribune': 'La Nouvelle Tribune (in French)', 'Universalis, « Abomey »': 'Universalis, “Abomey” (in French)', 'Universalis, « Ifè »': 'Universalis, “Ifè” (in French)', 'UNESCO, « Le Sosso-Bala »': 'UNESCO, “The Sosso-Bala”'
 };
 

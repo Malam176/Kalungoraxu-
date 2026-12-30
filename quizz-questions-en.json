@@ -3628,7 +3628,7 @@
 "A buffalo",
 "A monkey"
 ],
-"info": "His son Agassou is said to have been born of a daughter of the King of Tado.",
+"info": "Agassou, the leopard's son, is said to have been born of a daughter of the King of Tado.",
 "n": 45
 },
 {
@@ -3771,7 +3771,7 @@
 "He floods them",
 "He gives them to a neighbour"
 ],
-"info": "The palaces of Guezo and Glele house the Historical Museum of Abomey.",
+"info": "The palaces of Ghezo and Glele house the Historical Museum of Abomey.",
 "n": 58
 },
 {
@@ -11036,17 +11036,6 @@
 "n": 57
 },
 {
-"q": "How tall is the Igbo Ijele mask?",
-"bonne": "About 4 metres",
-"fausses": [
-"About 1 metre",
-"About 12 metres",
-"About 25 metres"
-],
-"info": "It is made of colourful fabric on a bamboo frame.",
-"n": 58
-},
-{
 "q": "To prepare the Ijele mask, a hundred men work for how long?",
 "bonne": "Six months",
 "fausses": [
@@ -11103,7 +11092,7 @@
 "The Horn of Africa",
 "Southern Africa"
 ],
-"info": "Their homeland touches the Atlantic Ocean.",
+"info": "Their region touches the Atlantic Ocean.",
 "n": 1
 },
 {
@@ -14542,50 +14531,6 @@
 "n": 8
 },
 {
-"q": "Which famous king ruled the Sosso kingdom in the 13th century?",
-"bonne": "Soumaoro Kanté",
-"fausses": [
-"Shaka Zulu",
-"Osei Tutu",
-"Behanzin"
-],
-"info": "He was defeated by Sundiata Keita at the battle of Kirina in 1235.",
-"n": 9
-},
-{
-"q": "What is the Sosso-Bala?",
-"bonne": "A sacred balafon",
-"fausses": [
-"A horse",
-"A sword",
-"A palace"
-],
-"info": "UNESCO recognises it as heritage of humanity.",
-"n": 10
-},
-{
-"q": "In which village is the Sosso-Bala kept?",
-"bonne": "Nyagassola",
-"fausses": [
-"Boffa",
-"Dalaba",
-"Kindia"
-],
-"info": "A family of Kouyaté griots watches over it.",
-"n": 11
-},
-{
-"q": "From what age does the guardian of the Sosso-Bala teach children his instrument?",
-"bonne": "7",
-"fausses": [
-"3",
-"15",
-"20"
-],
-"info": "This guardian is called the Balatigui.",
-"n": 12
-},
-{
 "q": "In Susu, when do you say “I kena”?",
 "bonne": "In the morning",
 "fausses": [
@@ -14696,50 +14641,6 @@
 "n": 22
 },
 {
-"q": "How many wooden bars does the Sosso-Bala have?",
-"bonne": "20",
-"fausses": [
-"8",
-"12",
-"50"
-],
-"info": "It is about one and a half metres long.",
-"n": 23
-},
-{
-"q": "Under the bars of the Sosso-Bala, what makes the sound resonate?",
-"bonne": "Gourds",
-"fausses": [
-"Bells",
-"Bottles",
-"Seashells"
-],
-"info": "They are fixed under each bar.",
-"n": 24
-},
-{
-"q": "Which great epic is told with the Sosso-Bala?",
-"bonne": "The epic of Sundiata",
-"fausses": [
-"The epic of Ulysses",
-"The epic of Shaka",
-"The epic of Gilgamesh"
-],
-"info": "It tells of the birth of the Mali Empire.",
-"n": 25
-},
-{
-"q": "According to some stories, who gave the Sosso-Bala to the king?",
-"bonne": "A genie",
-"fausses": [
-"A sailor",
-"A merchant",
-"A lion"
-],
-"info": "Other stories say the king made it himself.",
-"n": 26
-},
-{
 "q": "Which alphabet is most often used to write Susu today?",
 "bonne": "The Latin alphabet",
 "fausses": [
@@ -14771,17 +14672,6 @@
 ],
 "info": "Their region is called Maritime Guinea.",
 "n": 29
-},
-{
-"q": "Who is the Balatigui, guardian of the Sosso-Bala?",
-"bonne": "The patriarch of the family",
-"fausses": [
-"The youngest son",
-"The village mayor",
-"A foreign musician"
-],
-"info": "He alone plays it on great occasions.",
-"n": 30
 },
 {
 "q": "To make their salt, what do the Susu traditionally mix with sea water?",
