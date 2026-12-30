@@ -6673,7 +6673,7 @@
 "Enampore",
 "Kafountine"
 ],
-"info": "She was born around 1920.",
+"info": "She was born between 1910 and 1920.",
 "n": 13
 },
 {
@@ -6695,7 +6695,7 @@
 "Segou",
 "Mopti"
 ],
-"info": "She died there in 1944, aged 24.",
+"info": "She died there in 1944.",
 "n": 15
 },
 {
@@ -6728,7 +6728,7 @@
 "The harmonica",
 "The drum kit"
 ],
-"info": "Researchers see the ekonting as an ancestor of the banjo.",
+"info": "Researchers see the ekonting as a possible ancestor of the banjo.",
 "n": 18
 },
 {
@@ -7335,6 +7335,17 @@
 ],
 "info": "If he wants to see her again, he keeps it.",
 "n": 73
+},
+{
+"q": "What was the king of Oussouye's job before the elders chose him?",
+"bonne": "Mechanic",
+"fausses": [
+"Fisherman",
+"Teacher",
+"Singer"
+],
+"info": "He also worked as a guard.",
+"n": 74
 }
 ]
 },
