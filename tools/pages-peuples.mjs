@@ -24,14 +24,14 @@ const TEXTES = {
     fr: {
         locale: 'fr_FR', les: n => `Les ${n}`, titre: n => `Les ${n} : histoire, culture et quizz`, accueil: 'Accueil', lienAccueil: '/', autreLangue: 'Read this page in English', jouer: n => `Jouer au quizz des ${n}`, quizz: '/quizz.html',
         ou: 'Où vivent-ils ?', carte: 'Carte simplifiée. Fond : Natural Earth.', source: l => `Source${l.length > 1 ? 's' : ''} :`, sources: 'Sources :', info: "L'information du jour", mots: l => `Quatre mots en ${l}`,
-        suite: 'Jouer aux autres questions', videos: n => `Nos vidéos sur les ${n}`, defiler: 'Vidéos, à faire défiler', autre: 'Continue avec un autre peuple', parler: "Envie d'en parler ?", chat: "Viens discuter avec d'autres peuples d'Afrique. L'arbre à palabre, c'est à 21 h, heure de Paris.", ouvrir: 'Ouvrir le chat',
+        suite: 'Continuer le quizz', videos: n => `Nos vidéos sur les ${n}`, defiler: 'Vidéos, à faire défiler', autre: 'Continue avec un autre peuple', parler: "Envie d'en parler ?", chat: "Viens discuter avec d'autres peuples d'Afrique. L'arbre à palabre, c'est à 21 h, heure de Paris.", ouvrir: 'Ouvrir le chat',
         erreur: 'Une erreur sur cette page ? Écris à kalungoraxu@gmail.com', bon: 'Bonne réponse !', rate: 'Raté ! La réponse : ', point: '.', voirSource: 'Voir la source', voir: 'Voir la réponse',
         date: "t.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'}).replace(' 1 ',' 1er ')"
     },
     en: {
         locale: 'en_GB', les: n => `The ${n}`, titre: n => `The ${n}: history, culture and quiz`, accueil: 'Home', lienAccueil: '/?l=en', autreLangue: 'Lire cette page en français', jouer: n => `Play the ${n} quiz`, quizz: '/quizz.html?l=en',
         ou: 'Where do they live?', carte: 'Simplified map. Base map: Natural Earth.', source: l => `Source${l.length > 1 ? 's' : ''}:`, sources: 'Sources:', info: 'Fact of the day', mots: l => `Four words in ${l}`,
-        suite: 'Play the other questions', videos: n => `Our videos about the ${n}`, defiler: 'Videos, scroll sideways', autre: 'Continue with another people', parler: 'Want to talk about it?', chat: 'Come and chat with people from other African ethnic groups. The palaver tree meets at 9 pm, Paris time.', ouvrir: 'Open the chat',
+        suite: 'Continue the quiz', videos: n => `Our videos about the ${n}`, defiler: 'Videos, scroll sideways', autre: 'Continue with another people', parler: 'Want to talk about it?', chat: 'Come and chat with people from other African ethnic groups. The palaver tree meets at 9 pm, Paris time.', ouvrir: 'Open the chat',
         erreur: 'Found a mistake on this page? Write to kalungoraxu@gmail.com', bon: 'Correct!', rate: 'Not quite! The answer: ', point: '.', voirSource: 'See the source', voir: 'See the answer',
         date: "t.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})"
     }
