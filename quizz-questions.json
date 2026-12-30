@@ -11581,7 +11581,7 @@
       "Enampore",
       "Kafountine"
      ],
-     "info": "Elle est née vers 1920.",
+     "info": "Elle est née entre 1910 et 1920.",
      "source": [
       "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/alinesitoue",
       "https://au-senegal.com/aline-sitoe-diatta,1628.html"
@@ -11615,7 +11615,7 @@
       "Ségou",
       "Mopti"
      ],
-     "info": "Elle y est morte en 1944, à 24 ans.",
+     "info": "Elle y est morte en 1944.",
      "source": [
       "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/alinesitoue",
       "https://au-senegal.com/aline-sitoe-diatta,1628.html"
@@ -11663,7 +11663,7 @@
       "L'harmonica",
       "La batterie"
      ],
-     "info": "Des chercheurs voient l'ekonting comme un ancêtre du banjo.",
+     "info": "Des chercheurs voient l'ekonting comme un ancêtre possible du banjo.",
      "source": [
       "https://www.npr.org/2011/08/23/139880625/the-banjos-roots-reconsidered",
       "https://ethnomusicologyreview.ucla.edu/node/763"
@@ -12360,7 +12360,8 @@
      "source": "https://au-senegal.com/le-roi-d-oussouye,2085.html",
      "pas_avec": [
       9
-     ]
+     ],
+     "retiree": true
     },
     {
      "n": 59,
@@ -12588,6 +12589,20 @@
      ],
      "info": "S'il veut la revoir, il le garde.",
      "source": "https://folkways-media.si.edu/docs/folkways/artwork/FW04323.pdf",
+     "pas_avec": []
+    },
+    {
+     "n": 74,
+     "niveau": "Rare",
+     "q": "Quel métier exerçait le roi d'Oussouye avant d'être choisi par les anciens ?",
+     "bonne": "Mécanicien",
+     "fausses": [
+      "Pêcheur",
+      "Instituteur",
+      "Chanteur"
+     ],
+     "info": "Il a aussi été gardien.",
+     "source": "https://au-senegal.com/le-roi-d-oussouye,2085.html",
      "pas_avec": []
     }
    ]
