@@ -42,7 +42,10 @@ header{border-bottom:2px solid var(--noir)}header .col{display:flex;align-items:
 #q{background:var(--peche);border-block:2px solid var(--noir)}#ch{display:grid;gap:11px;margin:16px 0}#ch .b{justify-content:space-between;text-align:left;width:100%}#ch .bon{background:var(--foret);color:#fff}#ch .faux{background:#FBE4E1;color:#7C1812;border-color:var(--rouge)}#ch .b:disabled{box-shadow:none;transform:none;cursor:default}
 #vid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:4px 16px 12px;scroll-padding:16px}#vid a{flex:0 0 200px;scroll-snap-align:start;color:var(--noir);text-decoration:none;font-weight:800;line-height:1.35}#vid img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border:2px solid var(--noir);border-radius:14px;margin-bottom:8px}
 #suite{border-top:2px solid var(--bord)}#suite nav{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:26px}
-#haut{position:relative;color:#fff;background-color:#1D1611}#haut .col{position:relative}#haut h1{color:#FFD24A;text-shadow:0 3px 0 #1D1611,0 0 16px rgba(0,0,0,.6)}#haut .g{text-shadow:0 1px 6px #000;font-weight:700}#haut .al{color:#fff}#haut .plein{border-color:#FFFDF9}#haut{--h:clamp(210px,34vw,400px)}#haut:before{content:"";position:absolute;inset:0 0 auto;height:var(--h);background:linear-gradient(transparent 62%,#1D1611),url(/peuples/fond-sereres.webp) 65% 60%/cover}#haut .col{padding-top:calc(var(--h) - 26px)}
+body{background:#1D1611 url(/peuples/fond-sereres.webp) 50% 0/460px}body #page{background:linear-gradient(rgba(250,246,240,.92),rgba(250,246,240,.92)),url(/peuples/fond-sereres.webp) 50% 0/460px}header{background:rgba(250,246,240,.6)}
+body #haut,body #noms,body #jour{background:linear-gradient(rgba(20,12,6,.66),rgba(20,12,6,.66)),url(/peuples/fond-sereres.webp) 50% 0/460px;color:#fff}body #q{background:linear-gradient(rgba(252,238,232,.9),rgba(252,238,232,.9)),url(/peuples/fond-sereres.webp) 50% 0/460px}
+body #haut h1,body #noms h2,body #noms dt,body #jour h2,body #jour h3{color:#FFD24A;text-shadow:0 2px 6px #000}body #haut h1{text-shadow:0 3px 0 #1D1611,0 0 16px rgba(0,0,0,.6)}body #haut .g,body #noms dd,body #noms .src,body #jour .d,body #jour .src{text-shadow:0 1px 5px #000}body #haut .g{font-weight:700}body #haut .al,body #noms .src a,body #jour .src a{color:#fff}body #haut .plein{border-color:#FFFDF9}
+body #mots li,body #mj li,body #info{border:9px solid transparent;background:linear-gradient(#FFFDF9,#FFFDF9) padding-box,url(/peuples/fond-sereres.webp) 50% 50%/300px border-box;box-shadow:0 0 0 2px #1D1611}body #jour #mots li,body #jour #mj li,body #info{box-shadow:0 0 0 2px #FFFDF9}body #vid img{border:7px solid transparent;background:url(/peuples/fond-sereres.webp) 50%/300px border-box;box-shadow:0 0 0 2px #1D1611}
 </style></head><body>
 <div id="page">
 <header><div class="col"><img src="/icons/apple-touch-icon.png" alt="" width="40" height="40"><b>Kalungoraxu</b><a class="b" href="/">Accueil</a></div></header>
@@ -74,7 +77,7 @@ header{border-bottom:2px solid var(--noir)}header .col{display:flex;align-items:
 <section id="suite"><div class="col"><h2>Continue avec un autre peuple</h2><nav><a class="b" href="/diolas.html">Diolas</a><a class="b" href="/wolofs.html">Wolofs</a><a class="b" href="/peuls.html">Peuls</a><a class="b" href="/mandinkas.html">Mandinkas</a></nav>
 <h2>Envie d'en parler ?</h2><p>Viens discuter avec d'autres peuples d'Afrique. L'arbre à palabre, c'est à 21 h, heure de Paris.</p><a class="b" href="/">Ouvrir le chat</a>
 <p class="src" style="margin-top:22px">Une erreur sur cette page ? Écris à kalungoraxu@gmail.com</p>
-<p class="src">Image du haut : Fadiouth, l’île aux coquillages, 1982. <a href="https://commons.wikimedia.org/wiki/File:Fadiouth_from_cemetery_island%2C_Senegal.jpg">John Atherton</a>, CC BY-SA 2.0, recadrée.</p></div></section>
+<p class="src">Thème de la page : Coquillages de Joal-Fadiouth. <a href="https://commons.wikimedia.org/wiki/File:Le_Cimeti%C3%A8re_mixte_de_Joal-Fadiouth_02.jpg">AdjoEsse</a>, CC BY-SA 4.0, retouché.</p></div></section>
 </div>
 <script>{
 const $=i=>document.getElementById(i);
