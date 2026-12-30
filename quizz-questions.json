@@ -12928,7 +12928,7 @@
       "Kenté",
       "Wax"
      ],
-     "info": "« Sëru » veut dire pagne en wolof.",
+     "info": "C'est un tissu épais, porté aux grandes étapes de la vie.",
      "source": [
       "https://www.metmuseum.org/toah/works-of-art/2009.259",
       "https://afrique.le360.ma/senegal/societe/2020/11/29/32680-senegal-le-pagne-tisse-le-tissu-qui-vous-accompagne-du-berceau-la-tombe-32680/"
@@ -13251,7 +13251,7 @@
       "La Tour des Rois",
       "Le Lion de Cacheu"
      ],
-     "info": "Il a la forme d'un grand poing noir.",
+     "info": "Il a la forme d'un grand poing.",
      "source": "https://www.atlasobscura.com/places/hand-of-timba",
      "pas_avec": [
       34
@@ -13452,7 +13452,7 @@
       "Lébou",
       "Serahulé"
      ],
-     "info": "Cela viendrait de « man njaago », « moi, je suis manjak ».",
+     "info": "Attention : certains Manjaks trouvent ce mot blessant. Mieux vaut dire « Manjak ».",
      "source": "https://www.seneweb.com/fr/news/Societe/les-njaago-dans-la-nasse-wolof-la-stigmatisation-joyeuse_n_18041.html",
      "pas_avec": [
       64
@@ -13901,8 +13901,11 @@
       "Oumou Sy",
       "Collé Ardo Sow"
      ],
-     "info": "Elle a élargi les bandes de tissu, de 15 à 60 centimètres.",
-     "source": "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
+     "info": "Elle a fait élargir les bandes de tissu pour l'ameublement.",
+     "source": [
+      "https://raco.cat/index.php/QuadernsICA/article/download/336935/446363/511152",
+      "https://www.bipiz.org/en/advanced-search/aissa-dione-revives-the-traditional-skills-of-weavers-in-senegal.html"
+     ],
      "pas_avec": [
       42
      ]
