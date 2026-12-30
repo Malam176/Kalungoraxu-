@@ -8,13 +8,16 @@ const racine = new URL('..', import.meta.url), lire = f => readFileSync(new URL(
 const quizz = JSON.parse(lire('quizz-questions.json')).peuples, noms = Object.fromEntries(quizz.map(p => [p.id, p.nom]));
 const pages = ['soninkes', ...Object.keys(peuples)];
 const style = lire('soninkes.html').match(/<style>\s*:root[\s\S]*?<\/style>/)[0];
+// Espaces insécables : pas de « ? » ni de guillemet seul en début de ligne.
+const fr = x => typeof x === 'string' ? x.replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : Array.isArray(x) ? x.map(fr) : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, fr(v)])) : x;
 const e = s => s.replace(/&(?!\w+;)/g, '&amp;').replace(/"/g, '&quot;');
 const liens = l => l.map(([n, u]) => `<a href="${e(u)}">${n}</a>`).join(', ');
 const src = (l, avant = 'Source') => `<p class="src">${avant}${avant === 'Source' && l.length > 1 ? 's' : ''} : ${liens(l)}</p>`;
 
-for (const [id, p] of Object.entries(peuples)) {
+for (const [id, brut] of Object.entries(peuples)) {
+    const p = fr(brut);
     const Q = quizz.find(x => x.id === id).questions, q = n => { const x = Q.find(y => y.n === n); if (!x || x.retiree) throw new Error(`${id} : question ${n} absente ou retirée`); return x; };
-    const s1 = x => Array.isArray(x.source) ? x.source[0] : x.source, mini = q(p.question);
+    const s1 = x => Array.isArray(x.source) ? x.source[0] : x.source, mini = fr(q(p.question));
     const jours = p.jours.map(([n, texte, demande, reponse]) => [texte, demande, reponse, s1(q(n))]);
     const jouer = `/quizz.html#peuple=${id}`;
     const html = `<!DOCTYPE html>

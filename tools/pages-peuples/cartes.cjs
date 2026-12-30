@@ -17,3 +17,9 @@ carte({out:D+'peuls.svg',h:320,x0:-18.5,x1:25,y1:24,lat:12,dec:0,pays:['Senegal'
 carte({out:D+'bambaras.svg',h:330,x0:-12.8,x1:-0.5,y1:17.2,lat:13.5,pays:['Mali'],alt:'Carte du Mali : le pays bambara au bord du fleuve Niger, de Bamako à Ké-Macina, autour de Ségou',
  zone:[[-8,12.64],[-7.3,12.95],[-6.26,13.43],[-5.36,13.96]],ep:44,noms:[['MALI',-3.2,16],['CÔTE D’IVOIRE',-6,9.75],['BURKINA FASO',-2,12.3],['GUINÉE',-10.3,10.8]],
  villes:[['Bamako',-8,12.64,-10,16,'end'],['Ségou',-6.26,13.43,4,27,'start'],['Ké-Macina',-5.36,13.96,12,0,'start'],['Nioro',-9.59,15.23,0,-12,'middle','#1E7A4F']]});
+carte({out:D+'wolofs.svg',h:330,x0:-18.6,x1:-11.4,y1:17.2,lat:15,pays:['Senegal','Gambia','Mauritania'],alt:'Carte : le pays wolof, dans l’ouest du Sénégal, avec les anciens royaumes du Waalo, du Djolof, du Cayor et du Baol',
+ noms:[['MAURITANIE',-14.4,16.85],['SÉNÉGAL',-13.6,14.3]],
+ villes:[['Dakar',-17.44,14.7,9,22,'start'],['Saint-Louis',-16.5,16.03,-10,-8,'end'],['Banjul',-16.58,13.45,10,18,'start'],['Waalo',-15.75,16.35,11,6,'start','#1E7A4F'],['Djolof',-15.1,15.4,11,6,'start','#1E7A4F'],['Cayor',-16.45,15.25,11,-2,'start','#1E7A4F'],['Baol',-16.1,14.72,11,6,'start','#1E7A4F']]});
+carte({out:D+'mandinkas.svg',h:330,x0:-17.6,x1:-11.2,y1:14.9,lat:13,pays:['Gambia','Senegal','Guinea-Bissau','Mali'],alt:'Carte : le pays mandinka, le long du fleuve Gambie, en Casamance et en Guinée-Bissau, avec Kansala, ancienne capitale du Kaabu',
+ noms:[['SÉNÉGAL',-14.4,14.35],['GUINÉE-BISSAU',-15,11.95],['MALI',-11.65,13.9]],
+ villes:[['Juffureh',-16.38,13.34,-2,-12,'middle'],['Janjanbureh',-14.76,13.54,0,-12,'middle'],['Sédhiou',-15.56,12.71,-9,18,'end'],['Kansala',-14.2,12.55,11,6,'start','#1E7A4F']]});

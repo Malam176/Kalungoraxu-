@@ -73,7 +73,7 @@ a{color:var(--terre)}
 const $=i=>document.getElementById(i),U='/quizz.html#peuple=';
 const V=[['gTMJwwPNS9k','Soninké et Ghana : l’empire de Wagadou'],['xaWr5x8vFy0','Un maître d’école vendu en Amérique'],['YDFO8rE2u0U','Ce mot soninké est arrivé jusqu’au Cameroun !'],['UhJBxwV9t4s','Diakhanké et Soninké : un seul peuple au départ ?']];
 $('vid').innerHTML=V.map(v=>`<a href="https://youtube.com/shorts/${v[0]}"><img src="/peuples/${v[0]}.jpg" alt="" loading="lazy">${v[1]}</a>`).join('');
-$('au').innerHTML=[['bambaras','Bambaras'],['peuls','Peuls'],['wolofs','Wolofs'],['mandinkas','Mandinkas']].map(p=>`<a class="b" href="${/^(bambaras|peuls)$/.test(p[0])?`/${p[0]}.html`:U+p[0]}">${p[1]}</a>`).join('');
+$('au').innerHTML=[['bambaras','Bambaras'],['peuls','Peuls'],['wolofs','Wolofs'],['mandinkas','Mandinkas']].map(p=>`<a class="b" href="/${p[0]}.html">${p[1]}</a>`).join('');
 const C=['La récolte du mil','La langue soninké','La fête des griots',"La fin de l'empire du Ghana"],ok=1;
 $('ch').innerHTML=C.map(c=>`<button class="b" type="button">${c}</button>`).join('');
 const B=[...$('ch').children];
