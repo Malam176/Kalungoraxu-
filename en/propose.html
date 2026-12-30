@@ -46,7 +46,11 @@ textarea{min-height:120px;resize:vertical}
 <p>If you leave your email, we will write to you when your people's page is ready.</p>
 <p>No promised date: a page takes serious research. But no suggestion is ever ignored.</p>
 </div>
-<form id="prop">
+<form id="prop" action="https://api.web3forms.com/submit" method="POST"> <input type="hidden" name="access_key" value="7560b8f6-c5ed-458d-921b-32d896a6647f">
+<input type="hidden" name="subject" value="People suggestion — Kalungoraxu">
+<input type="hidden" name="from_name" value="Kalungoraxu website">
+<input type="hidden" name="redirect" value="https://kalungoraxu.vercel.app/en/thanks.html">
+<input type="checkbox" name="botcheck" style="display:none">
 <label>The people you suggest *
 <input name="peuple" required autocomplete="off" placeholder="For example: the Hausa">
 </label>
@@ -67,29 +71,10 @@ textarea{min-height:120px;resize:vertical}
 <button class="b plein" id="envoyer" type="submit">Send my suggestion</button>
 <p class="src">Something wrong with the form? Write to <a href="mailto:kalungoraxu@gmail.com">kalungoraxu@gmail.com</a>.</p>
 </form>
-<div id="merci" class="cache" role="status">
-<h2>Thank you, received!</h2>
-<p>Your suggestion is on its way. We will read it with care — and if you left your email, we will write when your people's page is ready.</p>
-<p><a class="b" href="/en/peoples.html">See all the peoples</a></p>
-</div>
-<div id="secours" class="cache" role="alert">
-<h2>The automatic sending did not work</h2>
-<p>No problem: your suggestion still counts. Send it by email — the message is already prepared.</p>
-<p><a class="b plein" id="lien-secours" href="mailto:kalungoraxu@gmail.com">Send by email</a></p>
-</div>
+<p class="src">Any trouble with the form? Write to us directly: <a href="mailto:kalungoraxu@gmail.com?subject=People%20suggestion">kalungoraxu@gmail.com</a> — your suggestion counts just as much.</p>
 <p style="margin-top:22px"><a href="/en/peoples.html">← Back to all the peoples</a> · <a lang="fr" hreflang="fr" href="/proposer.html">Lire cette page en français</a></p>
 </div></main>
 </div>
 
-<script>
-const f=document.getElementById('prop'),ok=document.getElementById('merci'),ko=document.getElementById('secours'),btn=document.getElementById('envoyer');
-f.addEventListener('submit',async e=>{e.preventDefault();btn.disabled=true;btn.textContent='Sending…';
-const v=id=>document.getElementById(id).value.trim();
-const data={access_key:'7560b8f6-c5ed-458d-921b-32d896a6647f',subject:'People suggestion — Kalungoraxu',from_name:'Kalungoraxu website','Suggested people':v('peuple'),'Country or region':v('pays'),'Visitor message':v('message'),'First name or nickname':v('nom'),'Visitor email':v('email'),botcheck:''};
-try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});const j=await r.json();if(!j.success)throw 0;
-f.style.display='none';ok.style.display='block';window.scrollTo({top:0,behavior:'smooth'});}
-catch(err){const corps='Suggested people: '+v('peuple')+'%0D%0A'+'Country or region: '+v('pays')+'%0D%0A%0D%0A'+encodeURIComponent(v('message'))+'%0D%0A%0D%0A'+'First name or nickname: '+v('nom')+'%0D%0A'+'Email: '+v('email');
-document.getElementById('secours-mail').href='mailto:kalungoraxu@gmail.com?subject='+encodeURIComponent('People suggestion: '+v('peuple'))+'&body='+corps;
-ko.style.display='block';btn.disabled=false;btn.textContent='Try again';}});
-</script>
+
 </body></html>
