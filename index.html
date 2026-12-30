@@ -525,6 +525,7 @@
                     <p id="ui-tradition-desc" class="text-xs sm:text-sm font-semibold text-ebony-soft leading-relaxed">
                         Le mot Kalungoraxu est un mot soninké qui désigne une alliance ancestrale sacrée de cousinage à plaisanterie entre peuples d'Afrique (Kalungoraxu en soninké, Sanankuya en malinké, Sinankunya en bambara, Kal en wolof, Dendiraagal en pulaar). On se taquine avec bienveillance pour désamorcer les tensions, célébrer nos racines et sceller la fraternité.
                     </p>
+                    <a id="lien-soninkes" href="/soninkes.html" class="block w-full px-5 py-3.5 rounded-xl bg-terracotta hover:bg-[#983C1B] text-white text-center text-base font-black border-2 border-ebony shadow-ebony-sm transition-all cursor-pointer">Découvrir les Soninkés</a>
                 </section>
 
 
@@ -1358,6 +1359,7 @@
             currentLang = lang;
             document.documentElement.lang = lang;
             document.getElementById("lien-quizz").href = "/quizz.html" + (lang === "fr" ? "" : "?l=" + lang);
+            document.getElementById("lien-soninkes").style.display = lang === "fr" ? "" : "none"; // page en français seulement
             const en = lang === "en";
             document.querySelectorAll("[data-bloc]").forEach(b => { b.innerHTML = en ? EN_BLOCS[b.dataset.bloc] : FR_BLOCS[b.dataset.bloc]; });
             const texte = encodeURIComponent(PARTAGE[en ? "en" : "fr"]), url = encodeURIComponent("https://kalungoraxu.vercel.app");
