@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>Propose un peuple | Kalungoraxu</title>
+<meta name="description" content="Un peuple manque sur Kalungoraxu ? Propose-le ici : toutes les propositions sont lues avec attention, et tu reçois un e-mail quand sa page est prête.">
+<link rel="canonical" href="https://kalungoraxu.vercel.app/proposer.html"><link rel="alternate" hreflang="fr" href="https://kalungoraxu.vercel.app/proposer.html"><link rel="alternate" hreflang="en" href="https://kalungoraxu.vercel.app/en/propose.html">
+<meta name="theme-color" content="#FAF6F0"><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icons/apple-touch-icon.png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+<style>
+:root{color-scheme:only light;--noir:#1D1611;--brun:#4F4238;--creme:#FAF6F0;--ivoire:#FFFDF9;--peche:#FCEEE8;--terre:#A94722;--foret:#1E7A4F;--bord:#DFD3C3;--rouge:#B3261E}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--noir);background:#2B1D14 url(/quizz-fond.webp) 0 0/360px;font:600 16px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:900;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,10vw,48px)}h2{font-size:26px;margin-bottom:12px}p{margin:0 0 12px}
+a{color:var(--terre)}
+#page{margin:8px;background:var(--creme);border:2.5px solid var(--noir);border-radius:16px;overflow:hidden}
+.col{max-width:620px;margin:auto;padding:24px 16px}
+.b{font:inherit;font-weight:800;color:var(--noir);background:var(--ivoire);border:2px solid var(--noir);border-radius:14px;padding:12px 18px;min-height:48px;text-decoration:none;display:flex;align-items:center;justify-content:center;text-align:center;box-shadow:0 3px 0 var(--noir);cursor:pointer}
+.b:active{transform:translateY(3px);box-shadow:none}.plein{background:var(--terre);color:#fff;font-size:18px;min-height:56px}
+:focus-visible{outline:3px solid #D97724;outline-offset:2px}
+.src{font-size:14px;color:var(--brun);font-weight:500;margin:10px 0 0}.src a{display:inline-block;padding:5px 0;font-weight:700}
+header{border-bottom:2px solid var(--noir)}header .col{display:flex;align-items:center;gap:12px;padding-block:10px}header img{width:40px;height:40px}header .b{margin-left:auto;min-height:44px;padding:8px 14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+form{display:grid;gap:14px;margin-top:18px}
+label{font-weight:800;display:grid;gap:6px}
+label span{font-weight:600;color:var(--brun);font-size:14px}
+input,textarea{font:inherit;font-weight:600;color:var(--noir);background:var(--ivoire);border:2px solid var(--noir);border-radius:14px;padding:12px 14px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.etapes{display:grid;gap:8px;margin:16px 0 4px}
+.etapes p{margin:0;padding-left:26px;position:relative}
+.etapes p::before{content:"\2713";position:absolute;left:0;color:var(--foret);font-weight:900}
+.cache{display:none}
+#merci,#secours{background:var(--peche);border:2px solid var(--noir);border-radius:14px;padding:18px;margin-top:18px}
+
+</style></head>
+<body><div id="page">
+<header><div class="col"><img src="/icons/apple-touch-icon.png" alt="" width="40" height="40"><b>Kalungoraxu</b><a class="b" href="/">Accueil</a></div></header>
+<main><div class="col">
+<h1>Propose un peuple</h1>
+
+<p>Tous les peuples du site ont commencé par une rencontre. Si le tien n’y est pas encore, dis-le-nous ici : <b>on lit toutes les propositions, une par une, avec attention</b>. C’est souvent de là que naissent les prochaines pages — et les prochaines vidéos.</p>
+<div class="etapes">
+<p>On lit chaque proposition, une par une.</p>
+<p>Si tu laisses ton e-mail, on t’écrit quand la page de ton peuple est prête.</p>
+<p>Pas de promesse de date : une page demande des recherches sérieuses. Mais aucune proposition n’est ignorée.</p>
+</div>
+<form id="prop">
+<label>Le peuple que tu proposes *
+<input name="peuple" required autocomplete="off" placeholder="Par exemple : les Haoussas">
+</label>
+<label>Où vit-il ? <span>Pays, région…</span>
+<input name="pays" autocomplete="off" placeholder="Par exemple : Niger et Nigeria">
+</label>
+<label>Raconte-nous <span>Ce que tu connais de ce peuple, ou pourquoi il compte pour toi.</span>
+<textarea name="message" placeholder="Son histoire, ses traditions, un mot dans sa langue…"></textarea>
+</label>
+<label>Ton prénom ou ton pseudo <span>Facultatif — ce n’est pas obligatoire.</span>
+<input name="nom" autocomplete="off">
+</label>
+<label>Ton e-mail <span>Pas obligatoire du tout — seulement si tu veux être prévenu quand la page sera prête. Aucune publicité, jamais.</span>
+<input name="email" type="email" autocomplete="email" placeholder="ton@email.exemple">
+</label>
+<input type="text" name="_honey" class="cache" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="src">Ton nom et ton e-mail sont <b>facultatifs</b> : tu peux envoyer ta proposition sans les donner.</p>
+<button class="b plein" id="envoyer" type="submit">Envoyer ma proposition</button>
+<p class="src">Un souci avec le formulaire ? Écris à <a href="mailto:kalungoraxu@gmail.com">kalungoraxu@gmail.com</a>.</p>
+</form>
+<div id="merci" class="cache" role="status">
+<h2>Merci, c’est bien reçu !</h2>
+<p>Ta proposition est partie. On la lira avec attention — et si tu as laissé ton e-mail, on t’écrira quand la page de ton peuple sera prête.</p>
+<p><a class="b" href="/peuples.html">Voir tous les peuples</a></p>
+</div>
+<div id="secours" class="cache" role="alert">
+<h2>L’envoi automatique n’a pas marché</h2>
+<p>Ce n’est pas grave : ta proposition compte quand même. Envoie-la par e-mail, le message est déjà préparé.</p>
+<p><a class="b plein" id="lien-secours" href="mailto:kalungoraxu@gmail.com">Envoyer par e-mail</a></p>
+</div>
+<p style="margin-top:22px"><a href="/peuples.html">← Retour à tous les peuples</a> · <a lang="en" hreflang="en" href="/en/propose.html">Read this page in English</a></p>
+</div></main>
+</div>
+
+<script>
+const f=document.getElementById('prop');
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const b=document.getElementById('envoyer'); b.disabled=true; b.textContent='Envoi en cours\u2026';
+  const d=new FormData(f);
+  const corps={
+    _subject:'Proposition de peuple \u2014 Kalungoraxu',
+    _template:'table',
+    _honey:'',
+    'Peuple proposé':d.get('peuple'),
+    'Pays ou région':d.get('pays'),
+    'Message du visiteur':d.get('message'),
+    'Prénom ou pseudo':d.get('nom'),
+    'E-mail du visiteur':d.get('email')
+  };
+  if(d.get('email')) corps._replyto=d.get('email');
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/kalungoraxu@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(corps)});
+    if(!r.ok) throw new Error('envoi');
+    f.classList.add('cache');
+    document.getElementById('merci').classList.remove('cache');
+    window.scrollTo({top:0,behavior:'smooth'});
+  }catch(err){
+    const texte=encodeURIComponent('Bonjour,\n\nJe propose ce peuple : {peuple}\n'.replace('{peuple}',d.get('peuple')||''));
+    document.getElementById('lien-secours').href='mailto:kalungoraxu@gmail.com?subject='+encodeURIComponent('Proposition de peuple \u2014 Kalungoraxu')+'&body='+texte;
+    document.getElementById('secours').classList.remove('cache');
+    b.disabled=false; b.textContent='Réessayer';
+  }
+});
+</script>
+</body></html>

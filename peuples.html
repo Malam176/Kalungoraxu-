@@ -62,7 +62,7 @@ h1{font-size:clamp(34px,10vw,50px);margin-bottom:10px}#tete p{font-size:17px}#te
 <li data-m="Wolofs Wolof Sénégal, Gambie, Mauritanie Senegal, The Gambia, Mauritania"><a href="/wolofs.html" style="background-image:url(/peuples/case-wolofs.webp)"><b>Wolofs</b><span aria-hidden="true">🇸🇳🇬🇲🇲🇷</span></a></li>
 <li data-m="Yorubas Yoruba Nigeria, Bénin, Togo Nigeria, Benin, Togo"><a href="/yorubas.html" style="background-image:url(/peuples/case-yorubas.webp)"><b>Yorubas</b><span aria-hidden="true">🇳🇬🇧🇯🇹🇬</span></a></li>
 </ul></div></div></main>
-<section id="absent"><div class="col"><h2>Ton peuple n’est pas là ?</h2><p>L’Afrique compte bien plus de peuples. Dis-nous lequel tu veux voir ici.</p><a class="b plein" href="mailto:kalungoraxu@gmail.com?subject=Un%20peuple%20%C3%A0%20ajouter%20sur%20Kalungoraxu">Proposer un peuple</a><p class="src" style="margin-top:20px">L’auteur de chaque motif est indiqué en bas de la page du peuple.</p></div></section>
+<section id="absent"><div class="col"><h2>Ton peuple n’est pas là ?</h2><p>L’Afrique compte bien plus de peuples. Dis-nous lequel tu veux voir ici.</p><a class="b plein" href="/proposer.html">Proposer un peuple</a><p class="src" style="margin-top:20px">L’auteur de chaque motif est indiqué en bas de la page du peuple.</p></div></section>
 </div>
 <script>{const net=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim(),L=[...document.querySelectorAll('#cases li')],r=document.getElementById('rien'),c=document.getElementById('ch'),
 f=()=>{const q=net(c.value);let n=0;for(const l of L){l.hidden=!net(l.dataset.m).includes(q);n+=!l.hidden}r.textContent=n?'':"Pas encore de page pour cette recherche.";r.hidden=!!n};c.addEventListener('input',f);f()}</script>
