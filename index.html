@@ -359,6 +359,9 @@
             <!-- VUE 1 : ACCUEIL & CONFIGURATION -->
             <main id="view-home" class="w-full max-w-4xl mx-auto flex-1 p-4 sm:p-6 space-y-5 bg-cream">
 
+                <!-- DISCUTER : amène directement à l'étape 1 (texte selon l'heure : texteBoutonDiscuter) -->
+                <button type="button" id="aller-chat" class="block w-full px-5 py-3.5 rounded-xl bg-ebony text-ivory-card text-center text-base font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">💬 Discuter • rendez-vous à 21 h</button>
+
                 <!-- QUIZZ : jouable seul, même si personne n'est en ligne -->
                 <section class="bg-peach-light rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony space-y-3">
                     <!-- QUESTION DU JOUR : remplie par le script du bas. Si elle ne se charge pas, le bloc du quizz reste comme avant. -->
@@ -390,7 +393,7 @@
                 </section>
 
                 <!-- 3. ÉTAPE 1 : TON PSEUDO (OPTIONNEL) -->
-                <section class="bg-ivory-card rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony space-y-3">
+                <section id="etape-1" style="scroll-margin-top:12px" class="bg-ivory-card rounded-2xl border-2 border-ebony p-4 sm:p-5 shadow-ebony space-y-3">
                     <div class="flex flex-wrap items-center justify-between gap-2">
                         <div class="flex items-center gap-2.5">
                             <span class="w-7 h-7 rounded-full bg-ebony text-ivory-card text-xs font-black flex items-center justify-center shrink-0">1</span>
@@ -537,19 +540,15 @@
                         <a id="partage-wa" href="https://wa.me/?text=Viens%20discuter%20en%20direct%20avec%20un%20fr%C3%A8re%20ou%20une%20s%C5%93ur%20d%27une%20autre%20culture%20africaine%20sur%20Kalungoraxu%20%F0%9F%8C%8D%20https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#25D366] text-ebony text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">WhatsApp</a>
                         <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#1467D6] text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">Facebook</a>
                         <a id="partage-x" href="https://twitter.com/intent/tweet?text=Viens%20discuter%20en%20direct%20avec%20un%20fr%C3%A8re%20ou%20une%20s%C5%93ur%20d%27une%20autre%20culture%20africaine%20sur%20Kalungoraxu%20%F0%9F%8C%8D&url=https%3A%2F%2Fkalungoraxu.vercel.app" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-black text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer" aria-label="Partager sur X">X</a>
-                        <a href="https://www.youtube.com/@Kalungoraxu" target="_blank" rel="noopener" aria-label="Notre chaîne YouTube" class="px-4 py-2 rounded-xl bg-red-700 text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">YouTube</a>
                         <button type="button" onclick="navigator.clipboard.writeText('https://kalungoraxu.vercel.app');this.lastElementChild.textContent=currentLang==='en'?'Link copied!':'Lien copié !'" class="px-4 py-2 rounded-xl bg-ochre text-ebony text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer"><svg class="icone" aria-hidden="true"><use href="#i-link"/></svg> <span data-bloc="copier">Copier le lien</span></button>
                     </div>
+                    <a href="https://www.youtube.com/@Kalungoraxu" target="_blank" rel="noopener" class="inline-block px-4 py-2 rounded-xl bg-red-700 text-white text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer" data-bloc="youtube">Voir nos vidéos sur YouTube</a>
                 </section>
-                <!-- Contact -->
+                <!-- Contact et mentions légales -->
                 <section class="bg-ivory-card border-2 border-ebony rounded-2xl p-4 sm:p-5 shadow-ebony-sm text-center space-y-3">
-                    <h3 class="font-serif text-base sm:text-lg font-black"><svg class="icone" aria-hidden="true"><use href="#i-mail"/></svg> Contact</h3>
+                    <h3 class="font-serif text-base sm:text-lg font-black"><svg class="icone" aria-hidden="true"><use href="#i-mail"/></svg> <span data-bloc="legal1">Contact et mentions légales</span></h3>
                     <p class="text-xs sm:text-sm font-semibold text-ebony-soft" data-bloc="contact">Une question, une idée, un partenariat, un signalement ? Écris-nous, on te répond avec plaisir.</p>
                     <a href="mailto:kalungoraxu@gmail.com?subject=Contact%20Kalungoraxu" class="inline-block px-4 py-2 rounded-xl bg-ebony text-ivory-card text-xs font-black border-2 border-ebony shadow-ebony-sm cursor-pointer">kalungoraxu@gmail.com</a>
-                </section>
-                <!-- Mentions légales et conditions -->
-                <section class="bg-ivory-card border-2 border-ebony rounded-2xl p-4 sm:p-5 shadow-ebony-sm space-y-3">
-                    <h3 class="font-serif text-base sm:text-lg font-black text-center"><svg class="icone" aria-hidden="true"><use href="#i-scale"/></svg> <span data-bloc="legal1">Mentions légales &amp; conditions d'utilisation</span></h3>
                     <details class="text-xs sm:text-sm font-semibold text-ebony-soft space-y-2">
                         <summary class="cursor-pointer font-black text-ebony" data-bloc="legal2">Lire les conditions d'utilisation et la politique de confidentialité</summary>
                         <div data-bloc="legal3" class="space-y-2 pt-2 text-left leading-relaxed">
@@ -1253,8 +1252,9 @@
             "inviter": "Invite a brother or a sister!",
             "inviter2": "The more we are, the stronger the bond grows. Share Kalungoraxu around you.",
             "copier": "Copy the link",
+            "youtube": "Watch our videos on YouTube",
             "contact": "A question, an idea, a partnership, a report? Write to us, we will be happy to reply.",
-            "legal1": "Legal notice &amp; terms of use",
+            "legal1": "Contact and legal notice",
             "legal2": "Read the terms of use and the privacy policy",
             "signaler": "Report",
             "motif-titre": "Why are you reporting this person? Your choice sends the report, with the last 20 messages of the chat, and ends the chat.",
@@ -1726,7 +1726,20 @@
                 ? `🌳 The palaver tree: meet every evening at ${HEURE_RDV}:00 in Paris, ${gmt}:00 in Dakar, Bamako and Abidjan: come at the same time to find someone to talk to.`
                 : `🌳 L'arbre à palabre : rendez-vous tous les soirs à ${HEURE_RDV} h à Paris, ${gmt} h à Dakar, Bamako et Abidjan : venez à la même heure pour trouver quelqu'un avec qui discuter.`;
         }
+        // Bouton du haut : l'heure du rendez-vous est donnée à l'heure du téléphone (21 h à Paris, 20 h à Dakar en hiver).
+        function texteBoutonDiscuter() {
+            const now = new Date(), en = currentLang === "en";
+            const paris = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", hourCycle: "h23" }).format(now));
+            if (paris === HEURE_RDV) return en ? "💬 Chat now" : "💬 Discuter maintenant";
+            const ici = (HEURE_RDV + now.getHours() - paris + 24) % 24;
+            return en ? `💬 Chat • meet at ${ici}:00` : `💬 Discuter • rendez-vous à ${ici} h`;
+        }
+        document.getElementById("aller-chat").addEventListener("click", () => {
+            const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
+            document.getElementById("etape-1").scrollIntoView({ behavior: calme ? "auto" : "smooth", block: "start" });
+        });
         function textesAttente() {
+            document.getElementById("aller-chat").textContent = texteBoutonDiscuter();
             const en = currentLang === "en", joue = !!document.querySelector("#attente-cadre iframe");
             document.querySelectorAll(".rendez-vous").forEach(p => { p.textContent = texteRendezVous(); });
             document.getElementById("attente-texte").textContent = joue
@@ -1736,7 +1749,7 @@
                 ? (en ? "Close the quiz" : "Fermer le quizz")
                 : (en ? "Play the quiz while waiting" : "Jouer au quizz en attendant");
         }
-        setInterval(() => document.querySelectorAll(".rendez-vous").forEach(p => { p.textContent = texteRendezVous(); }), 60000);
+        setInterval(() => { document.querySelectorAll(".rendez-vous").forEach(p => { p.textContent = texteRendezVous(); }); document.getElementById("aller-chat").textContent = texteBoutonDiscuter(); }, 60000);
         function basculerQuizzAttente() {
             const cadre = document.getElementById("attente-cadre");
             if (cadre.firstChild) { fermerQuizzAttente(); textesAttente(); return; }
