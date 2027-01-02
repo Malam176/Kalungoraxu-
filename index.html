@@ -1583,7 +1583,7 @@
             ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { storage: sessionStore } }) : null;
         // Robots (aperçus de Vercel à chaque mise à jour, moteurs de recherche) : ni comptés, ni connectés au chat.
         const ROBOT = navigator.webdriver === true || (/headless|bot\b|crawler|spider|lighthouse/i.test(navigator.userAgent) && !/cubot/i.test(navigator.userAgent));
-        if (sb && !ROBOT) { try { sb.from('visits').insert({}).then(()=>{},()=>{}); } catch(e){} }
+        if (sb && !ROBOT) { try { sb.from('visits').insert({page:location.pathname}).then(()=>{},()=>{}); } catch(e){} }
         let myId = null;
         let authReady = null;
 
