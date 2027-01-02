@@ -63,7 +63,7 @@ function fabriquer(langue, id, p, carte) {
 <meta property="og:title" content="${T.titre(p.nom)}">
 <meta property="og:description" content="${e(p.description)}">
 <meta property="og:url" content="${site}${chemin[langue](id)}">
-<meta property="og:image" content="https://kalungoraxu.vercel.app/partage.jpg">
+<meta property="og:image" content="https://kalungoraxu.vercel.app/peuples/fond-${id}.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="${site}${chemin[langue](id)}">
 <link rel="alternate" hreflang="fr" href="${site}${chemin.fr(id)}"><link rel="alternate" hreflang="en" href="${site}${chemin.en(id)}">
